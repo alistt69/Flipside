@@ -82,7 +82,7 @@ Get help, hear about new versions and show off your desktop: [discord.gg/2x5TB3N
 
 ## Build it yourself
 
-Install the [.NET 10 SDK](https://dotnet.microsoft.com/download), then run:
+Install the [.NET 10 SDK](https://dotnet.microsoft.com/download), and [Inno Setup 6](https://jrsoftware.org/isinfo.php) if you want the installer too. Then run:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File build.ps1
