@@ -38,7 +38,7 @@ So far it has only been tested on one gaming PC with an NVIDIA card. On an older
 
 ## What it does
 
-- **Dock** with icons that grow under the mouse, live window previews and drag to reorder
+- **Dock** with icons that grow under the mouse, live window previews and drag to reorder. Put it at the bottom, on the left or on the right
 - **The Island**: a small pill at the top that comes out for music, volume and timers. Rest the mouse on it to open it
 - **Desktop widgets**: a glass clock, calendar and PC stats that lie on your wallpaper, behind your windows. They stay locked in place until you right-click one and choose **Edit widgets**
 - **Hot corners**: push the mouse into a corner of the screen and hold it there to open search, show the desktop, lock the PC and more. Off until you set one in Settings > Desktop & Dock, where "Show me" teaches you how

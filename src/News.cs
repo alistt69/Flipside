@@ -62,6 +62,7 @@ public static class News
         new("1.1", "Widgets for your desktop", "A clock, your PC's stats and a calendar. Switch them on in Settings, under Island & Widgets.", Widgets),
         new("1.1", "Hot corners", "Push your mouse into a corner to open search, show the desktop and more. Set them up in Settings, under Desktop & Dock.", Corner),
         new("1.1", "Ask an AI from the top bar", "Pick Claude, ChatGPT, Gemini or one that runs on your own PC. It's optional, and nothing is sent until you ask.", Chat),
+        new("1.1.1", "Put the dock where you like", "It can sit at the bottom, on the left or on the right. Pick one in Settings, under Desktop & Dock.", Sides),
         new("1.0.3", "Keep Awake", "Click the cup in the control centre and your PC won't sleep or turn the screen off. Click it again when you're done.", Cup),
     };
     static Version Read(string s) => Version.TryParse(System.Text.RegularExpressions.Regex.Replace((s ?? "").Split(' ')[0], @"^(\d+)\.0(\d)$", "$1.0.$2"), out var v) ? new(v.Major, v.Minor, Math.Max(0, v.Build)) : new(1, 0, 0);
@@ -153,6 +154,20 @@ public static class News
             double open = Stage.In(t, .3, .4) - Stage.In(t, 8.5, .35); card.Opacity = Math.Clamp(open, 0, 1); card.RenderTransformOrigin = new Point(.75, 0); double z = .92 + .08 * open; card.RenderTransform = new ScaleTransform(z, z); int n = (int)Math.Clamp((t - 1) / .045, 0, say.Length); bool sent = t > 2.8;
             at.Text = sent || n == 0 ? "Ask your AI" : say[..n]; at.Opacity = sent || n == 0 ? .5 : 1; send.Background = sent || n == 0 ? Stage.B(0xFFFFFF, .16) : K.Blue; double up = Stage.In(t, 2.8, .3); q.Opacity = up; q.RenderTransform = new TranslateTransform(0, 12 * (1 - up));
             a.Text = t < 3.2 ? "" : t < 4 ? new string('\u2022', (int)((t - 3.2) / .15) % 3 + 1) : reply[..(int)Math.Clamp((t - 4) / .025, 0, reply.Length)];
+        }; return s;
+    }
+
+    static Stage Sides()
+    {
+        const double each = 2.6, U = 34, G = 10, P = 12, Thick = U + P * 2; var s = new Stage("tide") { Long = each * 3 }; s.Bar(); var cols = new[] { 0x4AA8FF, 0xFFB340, 0x6EE7A8, 0xE0607A, 0xA98BFF, 0xF3F3F5 }; double len = U * cols.Length + G * (cols.Length - 1) + P * 2;
+        var dock = s.Put(Stage.Glass(len, Thick, 17), 0, 0); var tiles = cols.Select(c => s.Put(new Border { Width = U, Height = U, CornerRadius = new CornerRadius(10), Background = new LinearGradientBrush(Stage.B(c).Color, Stage.B(c, .72).Color, 90) }, 0, 0)).ToArray();
+        var word = Stage.Say("", 14, .95, true); word.HorizontalAlignment = HorizontalAlignment.Center; var chip = s.Put(Stage.Glass(112, 34, 17, word), (Stage.W - 112) / 2, 128);
+        s.Step = t =>
+        {
+            int k = Math.Min((int)(t / each), 2); double q = t - k * each, here = Stage.In(q, .05, .5) - Stage.In(q, each - .45, .4), off = (1 - here) * (Thick + 14); bool up = k > 0; double mid = up ? 25 + (Stage.H - 25 - len) / 2 : (Stage.W - len) / 2;
+            double x = k == 0 ? mid : k == 1 ? 8 - off : Stage.W - Thick - 8 + off, y = up ? mid : Stage.H - Thick - 8 + off; dock.Width = up ? Thick : len; dock.Height = up ? len : Thick; Stage.At(dock, x, y);
+            for (int i = 0; i < tiles.Length; i++) { double a = P + i * (U + G); Stage.At(tiles[i], x + (up ? P : a), y + (up ? a : P)); }
+            word.Text = k == 0 ? "Bottom" : k == 1 ? "Left" : "Right"; chip.Opacity = here;
         }; return s;
     }
 
