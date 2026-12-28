@@ -120,7 +120,7 @@ public static class App
             foreach (var k in Docks) if (k.D == d) { if (on && !game && Config.I.DockOn) k.Show(); else if (game) k.HideNow(); else k.Hide(); }
             if (!shotMode) d.Paused = !on || game && !(Search.Visible && Search.D == d);
         }
-        foreach (var id in Config.I.Widgets.Concat(Widgets.Select(w => w.Id)).Distinct().ToList()) { bool on = Config.I.Widgets.Contains(id) && Widget.Find(id) != null && !full && Welcoming != 1; var w = Widgets.Find(x => x.Id == id); if (on && w == null) Widgets.Add(w = new Widget(id)); if (on) w.Show(); else if (full) w?.HideNow(); else w?.Hide(); }
+        foreach (var id in Config.I.Widgets.Concat(Widgets.Select(w => w.Id)).Distinct().ToList()) { bool on = Config.I.Widgets.Contains(id) && Widget.Find(id) != null && !full && Welcoming != 1; var w = Widgets.Find(x => x.Id == id); if (on && w == null) Widgets.Add(w = new Widget(id)); if (on) w.Show(); else if (full) w?.SuspendDesktop(); else w?.Hide(); }
         Gpu.Fps = Lean.Away ? 15 : 30; // as smooth as most moving wallpapers, or the glass looks stuck next to them. While nothing moves, nothing is drawn
         if (!full && Gpu.Frames > 0 && Environment.TickCount64 > nextWall && !Apps.Covered(new RECT(Gpu.Mon.L + 40, Gpu.Mon.T + 40, Gpu.Mon.R - 40, Gpu.Mon.B - 40))) { nextWall = Environment.TickCount64 + (SettingsWindow.IsOpen ? 60_000 : 900_000); Display.WantWallpaper(); }
         foreach (var s in Surface.All) s.Rest(); Lean.Look();

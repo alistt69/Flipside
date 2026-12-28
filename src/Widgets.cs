@@ -17,7 +17,7 @@ public partial class Widget : Surface
     /// <summary>While this is on, widgets can be dragged about or hidden. Never saved, so they're always locked after a restart.</summary>
     public static bool Editing { get; private set; }
     public static void Edit(bool on) { if (Editing == on) return; Editing = on; foreach (var w in App.Widgets) { w.held = null; w.Dirty = true; } }
-    /// <summary>With a window right on top there's nothing to see. With one half over it, the half you can see still follows the wallpaper.</summary>
+    /// <summary>Keep tracking the desktop until it is completely covered.</summary>
     public override bool UsesBackdrop => !under;
 
     public Widget(string id) : base("Flipside Widget", 0, 0, 100, 100)
@@ -45,17 +45,55 @@ public partial class Widget : Surface
     }
     readonly Spring here = new(1, 250, 24); float later;
     protected override bool ClosesSoftly => Moves && !under; protected override bool Closed => here.V < .04f; protected override void BeginClose() { (here.K, here.D) = (520, 46); here.To = 0; }
-    public override void Show() { if (Visible) return; if (Moves) { if (!Closing) { here.Snap(0); later = Math.Max(0, Config.I.Widgets.IndexOf(Id)) * .05f; } (here.K, here.D) = (250, 24); here.To = 1; } base.Show(); if (!Film.On) Sink(true); }
+    bool resumeDesktop;
+    public void SuspendDesktop()
+    {
+        if (Visible) resumeDesktop = true;
+        HideNow();
+    }
+    public override void Show()
+    {
+        if (Visible) return;
+        if (resumeDesktop)
+        {
+            resumeDesktop = false;
+            here.Snap(1);
+            later = 0;
+            covered = true;
+        }
+        else if (Moves)
+        {
+            if (!Closing) { here.Snap(0); later = Math.Max(0, Config.I.Widgets.IndexOf(Id)) * .05f; }
+            (here.K, here.D) = (250, 24);
+            here.To = 1;
+        }
+        base.Show();
+        if (!Film.On) Sink(true);
+    }
     static readonly HashSet<IntPtr> afloat = new(); static long afloatAt = -999;
     /// <summary>Whether it's still above the desktop. Going through every window on the PC takes a while, so all widgets share one look.</summary>
     bool Afloat() { if (Clock.Now - afloatAt is < 0 or >= 150) { afloatAt = Clock.Now; afloat.Clear(); var at = GetTopWindow(0); for (int n = 0; at != 0 && n < 4000 && !Desktop(at); n++, at = GetWindow(at, 2)) afloat.Add(at); } return afloat.Contains(Hwnd); }
     static readonly List<RECT> frames = new(); static long framesAt = -999;
     /// <summary>Where every open window is. All widgets share one look.</summary>
-    static List<RECT> Frames() { if (Clock.Now - framesAt is >= 0 and < 150) return frames; framesAt = Clock.Now; frames.Clear(); foreach (var i in Apps.Items) foreach (var h in i.Wins) if (!N.IsIconic(h) && N.IsWindow(h)) frames.Add(N.Frame(h)); return frames; }
+    static IntPtr previousForeground;
+    static List<RECT> Frames()
+    {
+        var foreground = N.GetForegroundWindow();
+        if (previousForeground == foreground && Clock.Now - framesAt is >= 0 and < 40) return frames;
+        previousForeground = foreground;
+        framesAt = Clock.Now;
+        frames.Clear();
+        // A newly activated window may not be in the dock's app list yet.
+        if (Apps.IsAppWindow(foreground) && !N.IsIconic(foreground)) frames.Add(N.Frame(foreground));
+        foreach (var i in Apps.Items) foreach (var h in i.Wins)
+            if (h != foreground && N.IsWindowVisible(h) && !N.IsIconic(h)) frames.Add(N.Frame(h));
+        return frames;
+    }
     void Check()
     {
-        if (!Visible) return; if (!Afloat()) Sink(false); var b = Box; bool u = false, t = false; foreach (var f in Frames()) { if (!f.Hits(b)) continue; t = true; u |= f.L <= b.L && f.T <= b.T && f.R >= b.R && f.B >= b.B; }
-        if ((u, t) != (under, touched)) { bool back = under && !u; (under, touched) = (u, t); if (!t || back) Dirty = true; }
+        if (!Visible) return;
+        if (!Afloat()) Sink(false);
+        BeforeRender();
     }
 
     // ---------- what they show ----------

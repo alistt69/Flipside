@@ -104,6 +104,7 @@ public abstract class Surface
     const int Small = 8; bool resting = true; long hiddenAt;
     void Buffers(int w, int h)
     {
+        ReleaseGlass();
         Gpu.Dc.Target = null; Gpu.Ctx.OMSetRenderTargets((ID3D11RenderTargetView)null); rtv.Dispose(); target.Dispose(); Gpu.Ctx.Flush();
         sc.ResizeBuffers(2, (uint)w, (uint)h, Format.B8G8R8A8_UNorm).CheckError(); MakeTarget();
     }
@@ -171,8 +172,13 @@ public abstract class Surface
 
     /// <summary>For a panel that draws straight to the graphics card instead of using layers.</summary>
     protected virtual bool Paint(ID3D11RenderTargetView rtv) => false;
+    protected virtual void BeforeRender() { }
+    protected virtual bool RestoreGlass() => false;
+    protected virtual void RememberGlass() { }
+    protected virtual void ReleaseGlass() { }
     public void Render(float dt)
     {
+        BeforeRender();
         lock (Gpu.Lock)
         {
             if (resting) { long t1 = System.Diagnostics.Stopwatch.GetTimestamp(); resting = false; Buffers(W, H); Times.TryGetValue("wake", out var wk); Times["wake"] = (wk.n + 1, wk.t + System.Diagnostics.Stopwatch.GetElapsedTime(t1).TotalMilliseconds); }
@@ -189,7 +195,12 @@ public abstract class Surface
             if (!redraw && ++still == 2) Flatten();
             if (!Paint(rtv)) foreach (var l in layers)
             {
-                foreach (var q in l.G) Gpu.Shape(rtv, W, H, ToCB(q), q.Tex, null, D.DeskSrv);
+                bool baseGlass = Behind && l == layers[0] && l.G.Count != 0 && !Film.On;
+                if (!baseGlass || !RestoreGlass())
+                {
+                    foreach (var q in l.G) Gpu.Shape(rtv, W, H, ToCB(q), q.Tex, null, D.DeskSrv);
+                    if (baseGlass) RememberGlass();
+                }
                 if (!l.Ink) continue;
                 Gpu.Dc.Target = target; Gpu.Dc.BeginDraw(); Gpu.Dc.Transform = Matrix3x2.Identity;
                 if (l.Flat != null) Gpu.Dc.DrawBitmap(l.Flat, null, 1, InterpolationMode.NearestNeighbor, null, null); else Gpu.Dc.DrawImage(l.C);
