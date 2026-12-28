@@ -1,4 +1,4 @@
-﻿using System.Runtime.InteropServices;
+using System.Runtime.InteropServices;
 using Vortice.Mathematics;
 
 namespace Flipside;
@@ -113,19 +113,24 @@ public class MenuBar : Surface
         if (Awake.On) Ic("awake", 32, x => Sym("\uEC32", x, 15, 15, c), () => { App.ClosePopovers(); Awake.Set(false); }); // only there while it's on, a click turns it off
         if (Config.I.TrayIcons)
         {
-            var list = Tray.Icons_.Where(i => !i.Hidden && i.Bmp != null).ToList(); float full = list.Count * 27 * tray.V, right = r; k = 0;
-            if (tray.V > .02f) foreach (var i in list)
+            Ic("more", 28, x => { float d = tray.V > .5f ? -1 : 1; for (int j = 0; j < 2; j++) { float q = x - 2.5f + j * 6; Line(q + 2 * -d, 15, q + 2 * d, 10.5f, c, 1.4f); Line(q + 2 * -d, 15, q + 2 * d, 19.5f, c, 1.4f); } }, () => { Config.I.TrayOpen = !Config.I.TrayOpen; Config.Save(); foreach (var o in App.Bars) o.Dirty = true; });
+            var list = Tray.Icons_.Where(i => !i.Hidden && i.Bmp != null).ToList(); float progress = Math.Clamp(tray.V, 0, 1);
+            // Reserve the toggle first. Even mid-animation the last hit area ends at its left edge.
+            float full = list.Count == 0 ? 0 : 27 + (list.Count - 1) * 27 * progress;
+            if (progress <= .02f) full = 0;
+            int k = 0;
+            if (full > 0) foreach (var i in list)
                 {
-                    float ix = right - full + k++ * 27 * tray.V; A = Math.Clamp(tray.V, 0, 1); var id = "t" + i.Hwnd + "." + i.Id; float gl = Lit(id, Hot == id, dt); if (gl > .01f) Fill(ix, 3, 26, BarH - 6, 8, White(.2f * gl)); Image(i.Bmp, ix + 5, 7, 16, 16); A = 1; var ic = i;
+                    float ix = r - 27 - (list.Count - 1 - k++) * 27 * progress; A = progress; var id = "t" + i.Hwnd + "." + i.Id; float gl = Lit(id, Hot == id, dt); if (gl > .01f) Fill(ix, 3, 26, BarH - 6, 8, White(.2f * gl)); Image(i.Bmp, ix + 5, 7, 16, 16); A = 1; var ic = i;
                     void S_(bool rt) { App.ClosePopovers(); Tray.Send(ic, rt, false, X + (int)((ix + 13) * S), Y + (int)(BarH * S)); }
                     Area(id, ix, 0, 27, BarH, () => S_(false)).Right = () => S_(true);
                 }
-            r -= full; Ic("more", 28, x => { float d = tray.V > .5f ? -1 : 1; for (int j = 0; j < 2; j++) { float q = x - 2.5f + j * 6; Line(q + 2 * -d, 15, q + 2 * d, 10.5f, c, 1.4f); Line(q + 2 * -d, 15, q + 2 * d, 19.5f, c, 1.4f); } }, () => { Config.I.TrayOpen = !Config.I.TrayOpen; Config.Save(); foreach (var o in App.Bars) o.Dirty = true; });
+            r -= full;
         }
         if (Math.Abs(le - leftEnd) > .5f || Math.Abs(r - 4 - rightStart) > .5f) { (leftEnd, rightStart) = (le, r - 4); if (how == "Pills") Ui.Post(() => Dirty = true); }
         if (Media.Playing && !Config.I.Island) Ui.After(90, () => { if (Media.Playing && Visible) Dirty = true; });
     }
-    int k; float tMusic;
+    float tMusic;
     void Bars(float x, Color4 c) { tMusic += .09f; for (int i = 0; i < 4; i++) { float h = 4 + 5 * MathF.Abs(MathF.Sin(tMusic * (2.6f + i * .7f) + i * 1.3f)); Fill(x - 7.5f + i * 4.2f, 15 - h / 2 - .5f, 2.3f, h + 1, 1.15f, c); } }
 
     public float SpotOf(string id) => at.TryGetValue(id, out var a) ? a.x + a.w / 2 : 900;
