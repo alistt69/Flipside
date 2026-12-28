@@ -9,7 +9,8 @@ namespace Flipside;
 public partial class Widget : Surface
 {
     public static readonly (string id, string name, string sub, float w, float h)[] Kinds = { ("clock", "Clock", "The time on a glass dial.", 160, 160), ("stats", "PC stats", "Processor, memory and storage.", 160, 160), ("calendar", "Calendar", "Today and the month around it.", 336, 164),
-        ("music", "Now playing", "The song, its cover and buttons, with bars that follow the sound.", 336, 164), ("lyrics", "Lyrics", "The words, in time with the song.", 336, 220), ("bars", "Visualizer", "Just the bars, moving to your music.", 336, 110), ("focus", "Focus timer", "Click to start. Scroll on it to change the minutes.", 160, 160), ("world", "World clocks", "The time in three places.", 336, 164), ("photo", "Photo", "One of your pictures, on your desktop.", 336, 220) };
+        ("music", "Now playing", "The song, its cover and buttons, with bars that follow the sound.", 336, 164), ("lyrics", "Lyrics", "The words, in time with the song.", 336, 220), ("bars", "Visualizer", "Just the bars, moving to your music.", 336, 110), ("focus", "Focus timer", "Click to start. Scroll on it to change the minutes.", 160, 160), ("world", "World clocks", "The time in three places.", 336, 164), ("photo", "Photo", "One of your pictures, on your desktop.", 336, 220),
+        ("telemetry", "Telemetry", "CPU, NVIDIA GPU, RAM and VRAM over the last minute.", 336, 194) };
     const float Pad = 20, Gap = 16; public readonly string Id; float ww, hh; bool under, touched, inked_; // inked_: light or dark writing has been picked. A window half over it doesn't change that
     (int x, int y)? held; string shown;
     protected override bool Behind => true;
@@ -70,14 +71,14 @@ public partial class Widget : Surface
     }
     string Text_() { if (Id == "stats") { Read(); return $"{cpu * 100:0} {mem * 100:0} {disk * 100:0}"; } return Id is "clock" or "calendar" ? Now.ToString(Id == "clock" ? "HH:mm" : "yyyy-MM-dd") : More(); }
     readonly Spring s1 = new(0, 90, 19), s2 = new(0, 90, 19), s3 = new(0, 90, 19);
-    void Fresh() { if (Visible && !under && Text_() != shown) Dirty = true; Turn(); }
+    void Fresh() { if (Id == "telemetry") { SampleTelemetry(); return; } if (Visible && !under && Text_() != shown) Dirty = true; Turn(); }
 
     protected override void Draw(float dt)
     {
         if (later > 0) { later -= dt; Animating = true; } else EaseShort(here, dt); float sc = .84f + .16f * here.V, mx = Pad + ww / 2, my = Pad + hh / 2; A = Math.Clamp(here.V * 1.4f, 0, 1); // pops up in its place, one after the other
         shown = Text_(); float x = Pad, y = Pad; var g = MakeGlass(mx - ww / 2 * sc, my - hh / 2 * sc, ww * sc, hh * sc, 30 * sc); g.Blur = Math.Max(g.Blur, 9); g.Tint = new Color4(g.Tint.R, g.Tint.G, g.Tint.B, Math.Max(g.Tint.A, Theme.Light ? .46f : .36f)); if (Paint_ is { Back: >= 0 } pc) { g.Tint = Rgb(pc.Back, .90f); g.Auto = 0; g.Lift = 0; } g.ShadowS = 16; g.ShadowA = .16f; if (Paint_ is { Back: >= 0 }) { g.R = sc * Math.Min(Math.Min(ww, hh) / 2, 30 * Styles.Of("widgets").Round); Add(g); Halo = 0; dark = null; } else { Add(g, "widgets"); string how = Styles.Style("widgets"); if (!touched || !inked_) dark = how == "Glass" && Styles.Of("widgets").Colour < 0 || how == "Frosted" && Styles.Of("widgets").Colour < 0 ? null : DarkInk("widgets", Box.L, Box.T, Box.W, Box.H); inked_ = true; Halo = how is "Clear" or "Outline" or "None" ? .45f : 0; } NextLayer(); if (Paint_ is not { Back: >= 0 }) Edge("widgets", Fg); if (sc != 1) Gpu.Dc.Transform = Matrix3x2.CreateScale(sc, new Vector2(mx, my)) * Gpu.Dc.Transform;
-        var a = Area("w", x, y, ww, hh, () => { if (Editing) return; if (Id == "stats") N.Open("taskmgr.exe"); else if (Id == "calendar") Actions.Notifications(); else if (Id == "photo" && photo == null) ChoosePhoto(); }); a.Right = Menu; a.Drag = (_, _) => { if (Editing) Drag(); }; a.Drop = () => { if (held != null) Drop(); };
-        if (Id == "clock") Dial(x + ww / 2, y + hh / 2, ww / 2 - 13); else if (Id == "stats") Bars(x + 17, y + 17, ww - 34, dt); else if (Id == "calendar") Month(x, y); else DrawMore(x, y, dt);
+        var a = Area("w", x, y, ww, hh, () => { if (Editing) return; if (Id is "stats" or "telemetry") N.Open("taskmgr.exe"); else if (Id == "calendar") Actions.Notifications(); else if (Id == "photo" && photo == null) ChoosePhoto(); }); a.Right = Menu; a.Drag = (_, _) => { if (Editing) Drag(); }; a.Drop = () => { if (held != null) Drop(); };
+        if (Id == "clock") Dial(x + ww / 2, y + hh / 2, ww / 2 - 13); else if (Id == "stats") Bars(x + 17, y + 17, ww - 34, dt); else if (Id == "calendar") Month(x, y); else if (Id == "telemetry") DrawTelemetry(x, y); else DrawMore(x, y, dt);
         if (!Editing) return;
         Stroke(x + 1, y + 1, ww - 2, hh - 2, Round_ - 1, Rgb(0x2F7CF6), 2); NextLayer();
         Badge("hide", x + 8, y + 8, "\uE738", Rgb(0xEF4B4B), Remove); Badge("done", x + ww - 8, y + 8, "\uE73E", Rgb(0x2F7CF6), () => Edit(false));
