@@ -15,7 +15,7 @@ public static class WinKey
     [DllImport("user32")] static extern short GetAsyncKeyState(int k);
     [StructLayout(LayoutKind.Sequential)] struct KB { public uint vk, scan, flags, time; public IntPtr extra; }
     static readonly HookProc proc = Hook; static readonly IntPtr Mine = 0x464C4950; const int Mask = 0xE8;
-    static bool down, alone; static uint last; static bool started;
+    static bool down, alone, muted; static uint last; static bool started;
 
     public static void Start()
     {
@@ -30,6 +30,11 @@ public static class WinKey
     static bool Held(int k) => (GetAsyncKeyState(k) & 0x8000) != 0;
     static IntPtr Hook(int code, IntPtr w, IntPtr l)
     {
+        if (code >= 0 && Island.Takes && Marshal.ReadInt32(l) is var v and >= 0xAD and <= 0xAF)
+        {
+            // the Island shows the volume, so Windows never hears about these keys and doesn't put its own picture on top
+            bool on = (int)w is 0x100 or 0x104; if (v == 0xAD) { if (on && !muted) Sound.Step(0); muted = on; } else if (on) Sound.Step(v == 0xAF ? 1 : -1); return 1;
+        }
         if (code >= 0 && Config.I.WinKeySearch)
         {
             var k = Marshal.PtrToStructure<KB>(l); bool press = (int)w is 0x100 or 0x104;

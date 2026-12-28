@@ -49,14 +49,18 @@ public partial class Island : Surface
     bool Open => Countdown.Ringing || Met || !Loud && (Song || Countdown.On) && (Clock.Now < lookUntil || Inside && Clock.Now - hoverAt > 90 || App.Popup.Visible && App.Popup.Owner == this);
     /// <summary>Opens up for a moment by itself, for a new song or a timer that was just set.</summary>
     public void Look(int ms) { lookUntil = Clock.Now + ms; volUntil = 0; Watch(); }
-    public void ShowVolume() { volUntil = Clock.Now + 1600; Watch(); }
+    public void ShowVolume() { bright = -1; volUntil = Clock.Now + 1600; Watch(); }
+    float bright = -1; public void ShowBrightness(float v) { if (!Config.I.Island || App.Control.Visible) return; bright = v; volUntil = Clock.Now + 1600; Dirty = true; Watch(); }
+    /// <summary>True while the Island is there to show the volume, so the volume keys can be left to Flipside.</summary>
+    public static volatile bool Takes;
 
     static bool Tapped(int k) => (N.GetAsyncKeyState(k) & 0x8001) != 0;
     void Watch()
     {
-        if (!Film.On && (Tapped(0xAD) | Tapped(0xAE) | Tapped(0xAF))) { Sound.Soon(); if (Config.I.Island) volUntil = Clock.Now + 1600; }
+        Takes = Config.I.Island && !Film.On && !Apps.Fullscreen && App.Welcoming != 1 && Sound.Ready && !Met;
+        if (!Film.On && (Tapped(0xAD) | Tapped(0xAE) | Tapped(0xAF))) { Sound.Soon(); bright = -1; if (Config.I.Island) volUntil = Clock.Now + 1600; }
         Countdown.Check(); Lyrics.Check(); if (Media.Playing) playedAt = Clock.Now; bool settled = Clock.Now - born > 3000 || Film.On;
-        if (MathF.Abs(Sound.Level - lastLevel) > .004f || Sound.Muted != lastMute) { if (lastLevel >= 0 && settled && Config.I.Island && !App.Control.Visible) volUntil = Clock.Now + 1600; lastLevel = Sound.Level; lastMute = Sound.Muted; }
+        if (MathF.Abs(Sound.Level - lastLevel) > .004f || Sound.Muted != lastMute) { if (lastLevel >= 0 && settled && Config.I.Island && !App.Control.Visible) { bright = -1; volUntil = Clock.Now + 1600; } lastLevel = Sound.Level; lastMute = Sound.Muted; }
         if (Media.Title != lastTitle) { lastTitle = Media.Title; if (settled && Music && Media.Playing) lookUntil = Clock.Now + 2600; }
         if (!Inside) hoverAt = Clock.Now;
         bool want = (Loud || Met || Song || Countdown.On) && !Apps.Fullscreen && App.Welcoming != 1;
@@ -72,7 +76,7 @@ public partial class Island : Surface
 
     protected override void Draw(float dt)
     {
-        bool big = Open, song = Song, timer = Countdown.On, vol = Loud && !Countdown.Ringing; card.To = big ? 1 : 0; loud.To = vol ? 1 : 0; level.To = Sound.Muted ? 0 : Sound.Level; if (!Closing) here.To = 1;
+        bool big = Open, song = Song, timer = Countdown.On, vol = Loud && !Countdown.Ringing; card.To = big ? 1 : 0; loud.To = vol ? 1 : 0; level.To = bright >= 0 ? bright : Sound.Muted ? 0 : Sound.Level; if (!Closing) here.To = 1;
         string time = timer ? Countdown.Text(Countdown.Left) : null, title = Media.Title ?? "", line = song && !timer && Media.Playing ? Lyrics.Line : null, show = line ?? title; bool full = big && song && !Met && (Inside || seek != null) && !Countdown.Ringing; var (at, len) = full || Closing ? Media.Where() : (0, 0); bool words = Config.I.Lyrics;
         float name = Math.Min(Measure(show, 12.5f, 600), line != null ? 300 : 150), tw = timer ? Measure(time.Length > 5 ? "0:00:00" : "00:00", 12.5f, 650) : 0;
         float small = vol ? 214 : song ? 32 + name + (timer ? tw + 22 : 34) : timer ? tw + 42 : w.To, songH = !full ? 84 : 92 + (len > 0 ? 28 : 0) + 44 + (words ? 100 : 0), rows = (song ? songH : 0) + (timer && !Countdown.Ringing ? 58 : 0);
@@ -100,8 +104,8 @@ public partial class Island : Surface
         }
         A = a0 * Math.Clamp(ld * 2 - 1, 0, 1); if (A > .01f)
         {
-            Sym(Sound.Muted || Sound.Level <= .001f ? "\uE74F" : Sound.Level < .34f ? "\uE993" : Sound.Level < .67f ? "\uE994" : "\uE995", x + 17, my, 14, c);
-            float bx = x + 32, bw = ww - 76; Fill(bx, my - 2.5f, bw, 5, 2.5f, White(.22f)); Fill(bx, my - 2.5f, Math.Max(5, bw * Math.Clamp(level.V, 0, 1)), 5, 2.5f, c); Text($"{MathF.Round((Sound.Muted ? 0 : Sound.Level) * 100)}%", x + ww - 46, y - .5f, 36, Small, 12, c2, 600, 2);
+            Sym(bright >= 0 ? "\uE706" : Sound.Muted || Sound.Level <= .001f ? "\uE74F" : Sound.Level < .34f ? "\uE993" : Sound.Level < .67f ? "\uE994" : "\uE995", x + 17, my, 14, c);
+            float bx = x + 32, bw = ww - 76; Fill(bx, my - 2.5f, bw, 5, 2.5f, White(.22f)); Fill(bx, my - 2.5f, Math.Max(5, bw * Math.Clamp(level.V, 0, 1)), 5, 2.5f, c); Text($"{MathF.Round((bright >= 0 ? bright : Sound.Muted ? 0 : Sound.Level) * 100)}%", x + ww - 46, y - .5f, 36, Small, 12, c2, 600, 2);
         }
         A = a0 * Math.Clamp(cd * 2 - 1, 0, 1); if (A > .01f)
         {

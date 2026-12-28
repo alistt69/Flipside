@@ -52,6 +52,14 @@ public static class Sound
     }
     /// <summary>A volume key was just pressed: look at once instead of at the next regular check.</summary>
     public static void Soon() { if (en != null && q.Count < 2) q.Add(() => { Thread.Sleep(30); Poll(); }); }
+    public static bool Ready => vol != null;
+    /// <summary>A volume key: one step of two, up or down, just like Windows. Nought is the mute key.</summary>
+    public static void Step(int dir) => q.Add(() =>
+    {
+        if (vol == null) Poll(); if (vol == null) return; vol.GetMasterVolumeLevelScalar(out var v); vol.GetMute(out var m); mine = Environment.TickCount64;
+        if (dir == 0) vol.SetMute(m = !m, ref none); else { v = Math.Clamp((MathF.Round(v * 50) + dir) / 50, 0, 1); vol.SetMasterVolumeLevelScalar(v, ref none); if (m && dir > 0) vol.SetMute(m = false, ref none); }
+        Level = v; Muted = m; Ui.Post(() => { App.RedrawAll(); App.Island?.ShowVolume(); });
+    });
     static PROPERTYKEY nameKey = new() { fmtid = new Guid("a45c254e-df1c-4efd-8020-67d146a850e0"), pid = 14 };
     static string NameOf(IMMDevice d) { if (d.OpenPropertyStore(0, out var s) != 0) return "Speakers"; s.GetValue(ref nameKey, out var v); var r = v.vt == 31 ? Marshal.PtrToStringUni(v.p) : "Speakers"; N.PropVariantClear(ref v); Marshal.ReleaseComObject(s); return r; }
     public static void Set(float v)
@@ -78,8 +86,9 @@ public static class Brightness
     [DllImport("dxva2", CharSet = CharSet.Unicode)] static extern bool GetPhysicalMonitorsFromHMONITOR(IntPtr m, uint n, [Out] PM[] a);
     [DllImport("dxva2")] static extern bool GetMonitorBrightness(IntPtr h, out uint min, out uint cur, out uint max);
     [DllImport("dxva2")] static extern bool SetMonitorBrightness(IntPtr h, uint v);
-    public static float Level = .7f; public static bool Works = true; static IntPtr mon; static uint lo, hi = 100; static float want = -1; static readonly AutoResetEvent go = new(false); static bool read;
-    public static void Start() => new Thread(() =>
+    public static float Level = .7f; public static bool Works = true; static bool panel; static IntPtr mon; static uint lo, hi = 100; static float want = -1; static readonly AutoResetEvent go = new(false); static bool read;
+    public static void Start() { new Thread(Run) { IsBackground = true, Name = "brightness" }.Start(); if (LaptopScreen.Laptop) LaptopScreen.Listen(); }
+    static void Run()
     {
         while (true)
         {
@@ -87,14 +96,40 @@ public static class Brightness
             try
             {
                 if (mon == 0) { var m = N.MonitorFromPoint(new POINT { X = 5, Y = 5 }, 1); if (GetNumberOfPhysicalMonitorsFromHMONITOR(m, out uint n) && n > 0) { var a = new PM[n]; GetPhysicalMonitorsFromHMONITOR(m, n, a); mon = a[0].h; } }
-                if (read) { read = false; bool ok = false; for (int t = 0; t < 3 && !ok; t++) { ok = GetMonitorBrightness(mon, out lo, out uint c, out hi) && hi > lo; if (ok) Level = (c - lo) / (float)(hi - lo); } Works = ok; Ui.Post(App.RedrawAll); }
-                while (want >= 0 && Works) { float w = want; want = -1; SetMonitorBrightness(mon, lo + (uint)(w * (hi - lo) + .5f)); Thread.Sleep(45); }
+                if (read) { read = false; bool ok = false; for (int t = 0; t < 3 && !ok; t++) { ok = GetMonitorBrightness(mon, out lo, out uint c, out hi) && hi > lo; if (ok) Level = (c - lo) / (float)(hi - lo); } panel = false; if (!ok && LaptopScreen.Read() is >= 0 and var b) { ok = panel = true; Level = b / 100f; } Works = ok; Ui.Post(App.RedrawAll); }
+                while (want >= 0 && Works) { float w = want; want = -1; if (panel) LaptopScreen.Set(w); else SetMonitorBrightness(mon, lo + (uint)(w * (hi - lo) + .5f)); Thread.Sleep(45); }
             }
             catch (Exception e) { Log.Write("brightness: " + e.Message); Works = false; }
         }
-    }) { IsBackground = true, Name = "brightness" }.Start();
+    }
+    /// <summary>The brightness keys were used.</summary>
+    internal static void Heard(int b) { if (panel) { if (Environment.TickCount64 - set < 700) return; Level = b / 100f; } Ui.Post(() => { App.RedrawAll(); App.Island?.ShowBrightness(b / 100f); }); }
+    static long set;
     public static void Read() { read = true; go.Set(); }
-    public static void Set(float v) { Level = Math.Clamp(v, 0, 1); want = Level; go.Set(); }
+    public static void Set(float v) { Level = Math.Clamp(v, 0, 1); want = Level; set = Environment.TickCount64; go.Set(); }
+}
+
+/// <summary>A laptop's own screen doesn't answer over a cable like other monitors do. Windows dims it itself, and this asks Windows to.</summary>
+public static class LaptopScreen
+{
+    [StructLayout(LayoutKind.Sequential)] struct POWER { public byte ac, flag, percent, saver; public int left, full; } [DllImport("kernel32")] static extern bool GetSystemPowerStatus(out POWER p);
+    public static bool Laptop => GetSystemPowerStatus(out var p) && p.flag != 255 && (p.flag & 128) == 0; static bool told;
+    static dynamic Open() { dynamic l = Activator.CreateInstance(Type.GetTypeFromProgID("WbemScripting.SWbemLocator")); return l.ConnectServer(".", @"root\WMI"); }
+    /// <summary>From 0 to 100, or -1 if there is no such screen.</summary>
+    public static int Read()
+    {
+        try { foreach (dynamic o in Open().ExecQuery("SELECT * FROM WmiMonitorBrightness WHERE Active=TRUE")) if (o != null) return Convert.ToInt32((object)o.Properties_.Item("CurrentBrightness").Value); }
+        catch (Exception e) { if (!told) Log.Write("no laptop screen: " + e.Message.Trim()); told = true; } return -1;
+    }
+    public static void Set(float v) { foreach (dynamic o in Open().ExecQuery("SELECT * FROM WmiMonitorBrightnessMethods WHERE Active=TRUE")) if (o != null) o.ExecMethod_("WmiSetBrightness", Ask(o, v)); }
+    static dynamic Ask(dynamic o, float v) { dynamic q = o.Methods_.Item("WmiSetBrightness").InParameters.SpawnInstance_(); q.Properties_.Item("Timeout").Value = 0; q.Properties_.Item("Brightness").Value = (int)MathF.Round(Math.Clamp(v, 0, 1) * 100); return q; }
+    /// <summary>For testing on a PC without such a screen: fills in the request without sending it.</summary>
+    public static string Try() { dynamic q = Ask(Open().Get("WmiMonitorBrightnessMethods"), .37f); return $"brightness {q.Properties_.Item("Brightness").Value}, timeout {q.Properties_.Item("Timeout").Value}, now {Read()}, laptop {Laptop}"; }
+    public static void Listen() => new Thread(() =>
+    {
+        try { Thread.Sleep(6000); if (Read() < 0) return; dynamic s = Open().ExecNotificationQuery("SELECT * FROM WmiMonitorBrightnessEvent"); while (true) Brightness.Heard(Convert.ToInt32((object)s.NextEvent(-1).Properties_.Item("Brightness").Value)); }
+        catch (Exception e) { Log.Write("brightness keys: " + e.Message.Trim()); }
+    }) { IsBackground = true, Name = "brightness keys" }.Start();
 }
 
 // ---------- what's playing ----------

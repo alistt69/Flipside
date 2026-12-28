@@ -145,7 +145,13 @@ public static class Apps
             N.CloseHandle(p);
         }
         id = WindowAppId(h) ?? id;
-        return ident[h] = (exe, id);
+        return ident[h] = (Opener(exe), id);
+    }
+    /// <summary>Steam's window belongs to a helper that can't open Steam by itself, so what goes in the dock is Steam.</summary>
+    static string Opener(string exe)
+    {
+        if (exe == null || !exe.EndsWith(@"\steamwebhelper.exe", StringComparison.OrdinalIgnoreCase)) return exe;
+        for (var d = Path.GetDirectoryName(exe); d != null; d = Path.GetDirectoryName(d)) { var f = Path.Combine(d, "Steam.exe"); if (File.Exists(f)) return f; } return exe;
     }
     static PROPERTYKEY idKey = new() { fmtid = new Guid("9F4C2855-9F79-4B39-A8D0-E1D42DE1D5F3"), pid = 5 };
     static string WindowAppId(IntPtr h)
@@ -261,6 +267,7 @@ public static class Apps
     static Pin ToPin(AppItem i) => new() { Name = i.Name, Exe = i.Exe, Aumid = i.Aumid, Launch = i.Launch, Items = i.Inside?.Select(ToPin).ToList() };
     static AppItem FromPin(Pin p)
     {
+        if (Opener(p.Exe) is { } real && real != p.Exe) { if (p.Launch == null || p.Launch == p.Exe) p.Launch = real; p.Exe = real; p.Name = "Steam"; } // kept in the dock before 1.2.2
         var it = p.Items != null ? new AppItem { Kind = Kind.Folder, Key = "folder:" + Guid.NewGuid().ToString("N"), Name = p.Name ?? "Folder", Inside = p.Items.Select(FromPin).ToList(), Pinned = true } : new AppItem { Key = p.Aumid ?? p.Exe ?? p.Launch, Name = p.Name, Exe = p.Exe, Aumid = p.Aumid, Launch = p.Launch, Pinned = true }; it.Appear.Snap(1); return it;
     }
 

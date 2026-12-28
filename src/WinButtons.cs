@@ -11,7 +11,7 @@ public static class WinButtons
 {
     sealed class Set
     {
-        public IntPtr Target, Hwnd; public int W, H; public bool CanMin, CanMax, Known, Zoomed, Active, Shown, Dirty = true, Inside, Moved; public uint Dpi; public int Hot = -1, Down = -1, Tries; public long ShowAt, SampleAt;
+        public IntPtr Target, Hwnd; public int W, H; public bool CanMin, CanMax, Known, Zoomed, Active, Shown, Dirty = true, Inside, Moved; public uint Dpi; public int Hot = -1, Down = -1, Tries, Real; public long ShowAt, SampleAt, TryAt, CheckAt;
         public byte[] Column; public RECT Frame; public int X, Y;
     }
     static readonly Dictionary<IntPtr, Set> sets = new(), byHwnd = new(); static readonly HookProc hook = Event; static readonly N.WndProc proc = Proc;
@@ -25,7 +25,12 @@ public static class WinButtons
     [DllImport("user32")] static extern bool PostThreadMessage(uint t, uint m, IntPtr w, IntPtr l);
     [DllImport("kernel32")] static extern uint GetCurrentThreadId();
     [DllImport("user32")] static extern IntPtr SetTimer(IntPtr h, IntPtr id, uint ms, IntPtr p);
-    [DllImport("user32")] static extern uint GetDpiForWindow(IntPtr h);
+    [DllImport("user32", EntryPoint = "GetDpiForWindow")] static extern uint OwnDpi(IntPtr h);
+    [DllImport("shcore")] static extern int GetDpiForMonitor(IntPtr m, int t, out uint x, out uint y);
+    [DllImport("user32")] static extern bool PhysicalToLogicalPointForPerMonitorDPI(IntPtr h, ref POINT p);
+    /// <summary>How big things really are on the screen. Older programs are drawn small and then enlarged by Windows, and don't know it.</summary>
+    static uint GetDpiForWindow(IntPtr h) => GetDpiForMonitor(N.MonitorFromWindow(h, 2), 0, out uint d, out _) == 0 && d > 0 ? d : OwnDpi(h);
+    static POINT Theirs(IntPtr h, int x, int y) { var p = new POINT { X = x, Y = y }; if (OwnDpi(h) != GetDpiForWindow(h)) PhysicalToLogicalPointForPerMonitorDPI(h, ref p); return p; }
     [DllImport("user32")] static extern bool DestroyWindow(IntPtr h);
     [DllImport("user32")] static extern bool ReleaseCapture();
     [DllImport("user32")] static extern IntPtr GetDC(IntPtr h);
@@ -73,10 +78,11 @@ public static class WinButtons
         foreach (var h in order)
         {
             live.Add(h); if (!sets.TryGetValue(h, out var s)) sets[h] = s = new Set { Target = h, ShowAt = first ? 0 : now + 280, Zoomed = N.IsZoomed(h), Dpi = GetDpiForWindow(h) };
-            bool z = N.IsZoomed(h); uint dpi = GetDpiForWindow(h); if (z != s.Zoomed || dpi != s.Dpi) { s.Zoomed = z; s.Dpi = dpi; s.Known = false; s.Tries = 0; Hide(s); s.ShowAt = now + 280; }
+            bool z = N.IsZoomed(h); uint dpi = GetDpiForWindow(h); if (z != s.Zoomed || dpi != s.Dpi) { s.Zoomed = z; s.Dpi = dpi; s.Known = false; s.Tries = 0; s.TryAt = 0; Hide(s); s.ShowAt = now + 280; }
             if (now < s.ShowAt) continue;
-            bool act = h == fg || N.GetAncestor(fg, 3) == h; if (act != s.Active) { s.Active = act; s.Dirty = true; s.SampleAt = now + 60; if (!s.Known) s.Tries = 0; }
-            if (!s.Known) { if (s.Tries++ > 4) continue; s.Known = Find(s); if (!s.Known) { Hide(s); continue; } s.SampleAt = 0; }
+            bool act = h == fg || N.GetAncestor(fg, 3) == h; if (act != s.Active) { s.Active = act; s.Dirty = true; s.SampleAt = now + 60; if (!s.Known) { s.Tries = 0; s.TryAt = 0; } }
+            if (!s.Known) { if (now < s.TryAt) continue; s.Known = Find(s); if (!s.Known) { s.Tries++; s.TryAt = now + (s.Tries < 8 ? 300 : s.Tries < 16 ? 3000 : 30000); /* a slow program may not have drawn them yet */ Hide(s); continue; } s.SampleAt = 0; s.CheckAt = now + 2500; }
+            else if (s.Shown && now >= s.CheckAt && !WinAnim.Busy) { s.CheckAt = now + (act ? 2500 : 6000); if (Changed(s)) { s.SampleAt = 0; if (!Find(s)) { s.Known = false; s.Tries = 0; s.TryAt = now + 300; Hide(s); continue; } } }
             Follow(s); if (WinAnim.Busy) { s.SampleAt = Math.Min(s.SampleAt, now + 100); if (s.Column == null) continue; } else if (now >= s.SampleAt && (act || s.Column == null || s.Dirty)) { Sample(s); s.SampleAt = now + 900; }
             if (s.Column == null) continue; if (s.Dirty) Paint(s); Stack(s);
         }
@@ -86,20 +92,33 @@ public static class WinButtons
     // ---------- finding the original buttons ----------
 
     /// <summary>Asks the window what is under a point, exactly as Windows does whenever the mouse moves.</summary>
-    static int Hit(IntPtr h, int x, int y) => N.SendMessageTimeout(h, 0x84, 0, (IntPtr)(int)(((y & 0xFFFF) << 16) | (x & 0xFFFF)), 2, 40, out var r) == 0 ? -1 : (int)r;
+    static int Hit(IntPtr h, int x, int y) { var p = Theirs(h, x, y); return N.SendMessageTimeout(h, 0x84, 0, (IntPtr)(int)(((p.Y & 0xFFFF) << 16) | (p.X & 0xFFFF)), 2, 40, out var r) == 0 ? -1 : (int)r; }
+    /// <summary>Some programs rearrange their title bar later on. Two quick questions tell whether the buttons are still where they were.</summary>
+    static bool Changed(Set s)
+    {
+        if (s.Real == 0) return false; var f = Frame(s.Target); float k = s.Dpi / 96f; int y = f.T + (int)(14 * k), a = Hit(s.Target, f.R - s.Real + (int)(6 * k), y), b = Hit(s.Target, f.R - s.Real - (int)(8 * k), y);
+        return a != -1 && b != -1 && (a is not (8 or 9 or 20) || b is 8 or 9 or 20);
+    }
+    /// <summary>Steam draws its own buttons and only says that they aren't for dragging, so look where the part for dragging begins.</summary>
+    static bool Steam(Set s, RECT f, float k, out int far, out int h)
+    {
+        far = h = 0; if (N.Class(s.Target) != "SDL_app" || !(Apps.Identify(s.Target).exe ?? "").EndsWith("\\Steam.exe", StringComparison.OrdinalIgnoreCase)) return false;
+        int y = f.T + (int)(12 * k); for (int i = 4; i < 150 * k; i++) if (Hit(s.Target, f.R - i, y) == 2) { far = i; break; } if (far < 60 * k) return false;
+        for (int i = (int)(12 * k); i < 50 * k; i++) if (Hit(s.Target, f.R - (int)(16 * k), f.T + i) != 1) { h = i; break; } return h > 0;
+    }
     static bool Find(Set s)
     {
         var f = Frame(s.Target); float k = s.Dpi / 96f; int far = 0, y = f.T + (int)(14 * k); bool any = false, max = false, min = false;
         for (int i = 2; i < 220 * k; i += 3) { int q = Hit(s.Target, f.R - i, y); if (q == -1) return false; if (q is 8 or 9 or 20) { far = i; any |= q == 20; max |= q == 9; min |= q == 8; } else if (any && i - far > 12 * k) break; }
-        int h = 0; if (any) for (int i = 0; i < 48 * k; i += 2) if (Hit(s.Target, f.R - (int)(16 * k), f.T + i) == 20) h = i + 2;
-        if (any) { if (DwmGetWindowAttribute5(s.Target, out var cap) && N.GetWindowRect(s.Target, out var wr) && cap.R > cap.L) { int l = f.R - (wr.L + cap.L) - (s.Zoomed ? 0 : (int)(8 * k)); if (l > far && l < 230 * k) far = l; } }
+        int h = 0; if (any) for (int i = 0; i < 64 * k; i += 2) if (Hit(s.Target, f.R - (int)(16 * k), f.T + i) == 20) h = i + 2;
+        s.Real = far; if (any) { if (OwnDpi(s.Target) == s.Dpi && DwmGetWindowAttribute5(s.Target, out var cap) && N.GetWindowRect(s.Target, out var wr) && cap.R > cap.L) { int l = f.R - (wr.L + cap.L) - (s.Zoomed ? 0 : (int)(8 * k)); if (l > far && l < 230 * k) far = l; } }
         else
         {
-            // these two draw their own buttons, always the same size
-            if (N.Class(s.Target) == "CabinetWClass") { far = (int)(139 * k); h = (int)(32 * k); } else if ((Apps.Identify(s.Target).exe ?? "").EndsWith("\\Discord.exe", StringComparison.OrdinalIgnoreCase)) { far = (int)(108 * k); h = (int)(32 * k); } else return false;
+            // these draw their own buttons, always the same size
+            if (N.Class(s.Target) == "CabinetWClass") { far = (int)(139 * k); h = (int)(32 * k); } else if ((Apps.Identify(s.Target).exe ?? "").EndsWith("\\Discord.exe", StringComparison.OrdinalIgnoreCase)) { far = (int)(108 * k); h = (int)(32 * k); } else if (!Steam(s, f, k, out far, out h)) return false;
             max = min = true;
         }
-        long st = (long)N.GetWindowLongPtr(s.Target, -16); s.CanMin = min && (st & 0x20000) != 0; s.CanMax = max && (st & 0x10000) != 0; s.W = far; s.H = Math.Clamp(h, (int)(28 * k), (int)(44 * k)); s.Dirty = true; return s.W > 20 * k;
+        long st = (long)N.GetWindowLongPtr(s.Target, -16); s.CanMin = min && (st & 0x20000) != 0; s.CanMax = max && (st & 0x10000) != 0; s.W = far; s.H = Math.Clamp(h, (int)((s.Real == 0 ? 24 : 28) * k), (int)(64 * k)); s.Dirty = true; return s.W > 20 * k;
     }
     [DllImport("dwmapi")] static extern int DwmGetWindowAttribute(IntPtr h, int a, out RECT r, int n);
     static bool DwmGetWindowAttribute5(IntPtr h, out RECT r) => DwmGetWindowAttribute(h, 5, out r, 16) == 0;
@@ -189,7 +208,7 @@ public static class WinButtons
                 int hot = y < 0 || y >= s.H || x < 0 || x >= s.W ? -1 : Pick(s, x); if (hot != s.Hot) { s.Hot = hot; Safe(() => Paint(s)); } return 0;
             case 0x2A3: s.Inside = false; s.Hot = -1; Safe(() => Paint(s)); return 0;
             case 0x201 or 0x203:
-                s.Down = Pick(s, x); if (s.Down < 0) { N.SetForegroundWindow(s.Target); N.PostMessage(s.Target, 0xA1, 2, (IntPtr)(int)(((s.Y + y) << 16) | ((s.X + x) & 0xFFFF))); return 0; } // beside the dots it is still title bar: drag from here
+                s.Down = Pick(s, x); if (s.Down < 0) { N.SetForegroundWindow(s.Target); var q = Theirs(s.Target, s.X + x, s.Y + y); N.PostMessage(s.Target, 0xA1, 2, (IntPtr)(int)((q.Y << 16) | (q.X & 0xFFFF))); return 0; } // beside the dots it is still title bar: drag from here
                 N.SetCapture(h); Safe(() => Paint(s)); return 0;
             case 0x202:
                 int d = s.Down; s.Down = -1; ReleaseCapture(); if (d >= 0 && x >= 0 && x < s.W && y >= 0 && y < s.H && Pick(s, x) == d && Has(s, d)) N.PostMessage(s.Target, 0x112, d == 0 ? 0xF060 : d == 1 ? 0xF020 : N.IsZoomed(s.Target) ? 0xF120 : 0xF030, 0);

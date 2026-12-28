@@ -41,6 +41,9 @@ public sealed class WinAnim : Surface
     public static bool Busy => me?.playing == true;
     public static bool Want => me != null && Config.I.WindowAnimations && !Apps.Fullscreen;
     static readonly HashSet<IntPtr> known = new(); static IntPtr cur, prev; static RECT curR, prevR; static bool curZ, prevZ; static AppItem curI, prevI; static long switched;
+    /// <summary>Windows that aren't in use but still lie open to view, so they can be animated too when they're closed or minimised.</summary>
+    static readonly Dictionary<IntPtr, (RECT r, bool z, AppItem i)> open = new();
+    static void Turned(IntPtr to) { if (cur != 0 && cur != to) open[cur] = (curR, curZ, curI); open.Remove(to); var r = N.Frame(to); foreach (var k in open.Keys.ToArray()) if (open[k].r.Hits(r)) open.Remove(k); }
     static readonly Dictionary<IntPtr, Pic> kept = new(); static (IntPtr h, Pic p, long at) cloak;
 
     static bool Quick(IntPtr h)
@@ -52,7 +55,7 @@ public sealed class WinAnim : Surface
     static void Track()
     {
         var fg = N.GetForegroundWindow(); bool here = fg == 0 || Here(fg) || N.Class(fg) is "Progman" or "WorkerW"; Quiet(Want && here);
-        if (fg == 0 || N.IsIconic(fg) || !Quick(fg)) return; if (fg != cur) { (prev, prevR, prevZ, prevI) = (cur, curR, curZ, curI); switched = Environment.TickCount64; cur = fg; }
+        if (fg == 0 || N.IsIconic(fg) || !Quick(fg)) return; if (fg != cur) { Turned(fg); (prev, prevR, prevZ, prevI) = (cur, curR, curZ, curI); switched = Environment.TickCount64; cur = fg; }
         known.Add(fg); curR = N.Frame(fg); curZ = N.IsZoomed(fg); curI = Apps.Items.Find(i => i.Wins.Contains(fg));
     }
     static void Event(IntPtr h, uint ev, IntPtr w, int obj, int child, uint th, uint time)
@@ -78,7 +81,8 @@ public sealed class WinAnim : Surface
 
     static void Leave(IntPtr h, uint time, bool genie)
     {
-        RECT r; bool z; AppItem it; if (h == cur) (r, z, it) = (curR, curZ, curI); else if (h == prev && Environment.TickCount64 - switched < 250) (r, z, it) = (prevR, prevZ, prevI); else return;
+        RECT r; bool z; AppItem it; if (h == cur) (r, z, it) = (curR, curZ, curI); else if (h == prev && Environment.TickCount64 - switched < 250) (r, z, it) = (prevR, prevZ, prevI); else if (open.TryGetValue(h, out var v) && !(N.IsWindowVisible(cur) && !N.IsIconic(cur) && N.Frame(cur).Hits(v.r))) (r, z, it) = v; else return;
+        open.Remove(h);
         if (me.playing && me.coming && me.target == h) me.End(); if (r.W < 200 || r.H < 120 || !r.Hits(Gpu.Mon) || !OnMain(r)) return;
         Pic p; if (cloak.h == h && cloak.p != null && Environment.TickCount64 - cloak.at < 2500) { p = cloak.p; cloak = default; } else p = Shot(r, time, 45); if (p == null) return;
         if (genie) { lock (Gpu.Lock) { if (kept.Remove(h, out var o)) o.Free(); if (kept.Count >= 4) { var k = kept.Keys.First(); kept[k].Free(); kept.Remove(k); } } kept[h] = p; }

@@ -119,7 +119,7 @@ public sealed class Display
     }
     void Loop()
     {
-        IDXGIOutputDuplication dup = null; long busyAt = 0, keptAt = 0, missed = 0; var rects = new RawRect[256]; var moves = new OutduplMoveRect[64]; bool first = true;
+        IDXGIOutputDuplication dup = null; long busyAt = 0, keptAt = 0, missed = 0, openedAt = 0, again = 15_000; bool check = false, refused = false; var rects = new RawRect[256]; var moves = new OutduplMoveRect[64]; bool first = true;
         while (true)
         {
             try
@@ -129,12 +129,17 @@ public sealed class Display
                 if (dup == null)
                 {
                     lock (Gpu.Lock) { using var o5 = Output.QueryInterface<IDXGIOutput5>(); dup = o5.DuplicateOutput1(Gpu.Dev, new[] { Format.B8G8R8A8_UNorm }); }
-                    first = true;
+                    first = true; refused = false; openedAt = Environment.TickCount64;
                 }
                 // Never wait for a new picture inside Windows' own call: it holds on to the graphics card's lock while it waits, and with
                 // the drawing thread holding ours the two can wait for each other for ever. So look, and if there's nothing, sleep a little.
                 SharpGen.Runtime.Result r; OutduplFrameInfo info; IDXGIResource res; lock (Gpu.Lock) r = dup.AcquireNextFrame(0, out info, out res);
-                if (r == Vortice.DXGI.ResultCode.WaitTimeout) { long quiet = Environment.TickCount64 - busyAt; Thread.Sleep(Lean.Away && quiet > 1500 ? 250 : quiet < 400 ? 5 : quiet < 1500 ? 12 : quiet < 6000 ? 24 : 45); /* the longer the screen has been still, the less often it looks */ continue; }
+                if (r == Vortice.DXGI.ResultCode.WaitTimeout) {
+                    long quiet = Environment.TickCount64 - busyAt;
+                    // Still for a while? Now and then ask afresh, in case the picture has moved on and Windows stopped saying so. The longer that finds nothing, the less often it's done.
+                    if (quiet > 4000 && Environment.TickCount64 - openedAt > again && !Lean.Away) { lock (Gpu.Lock) dup.Dispose(); dup = null; check = true; continue; }
+                    Thread.Sleep(Lean.Away && quiet > 1500 ? 250 : quiet < 400 ? 5 : quiet < 1500 ? 12 : quiet < 6000 ? 24 : 45); /* the longer the screen has been still, the less often it looks */ continue;
+                }
                 r.CheckError();
                 bool tiny = false; long t0 = busyAt = Environment.TickCount64; bool wall = Main && wallSoon, news = info.LastPresentTime != 0;
                 bool useful = first || OneShot;
@@ -142,9 +147,10 @@ public sealed class Display
                 {
                     useful = info.TotalMetadataBufferSize == 0;
                     if (dup.GetFrameDirtyRects((uint)(rects.Length * 16), rects, out uint need).Success)
-                        for (int i = 0; i < need / 16 && !useful; i++) { var q = rects[i]; missed += (long)(q.Right - q.Left) * (q.Bottom - q.Top); useful = Cares(new RECT(q.Left, q.Top, q.Right, q.Bottom)); }
+                        for (int i = 0; i < need / 16; i++) if (!useful) { var q = rects[i]; missed += (long)(q.Right - q.Left) * (q.Bottom - q.Top); useful = Cares(new RECT(q.Left, q.Top, q.Right, q.Bottom)); }
                     else useful = true;
                     if (!useful && dup.GetFrameMoveRects((uint)(moves.Length * 24), moves, out uint mneed).Success && mneed > 0) useful = true;
+                    useful |= t0 - lastWhole > 2000; // whatever Windows says has changed, glass is never more than two seconds behind
                     tiny = !useful && missed < (long)Mon.W * Mon.H / 100 && t0 - keptAt < 300; // a blinking cursor or a small spinner: not worth copying the whole screen for, a few times a second is plenty
                 }
                 if (useful || news)
@@ -156,7 +162,7 @@ public sealed class Display
                         if (useful)
                         {
                             bool all = t0 - lastWhole > 400 || Calm || first || OneShot || wall; Refresh(tex, all);
-                            if (all) { lastWhole = t0; ReadLum(); if (wall) { wallSoon = false; Gpu.KeepWallpaper(); } }
+                            if (all) { lastWhole = t0; ReadLum(); if (check) { check = false; bool stale = changedAt >= t0; again = stale ? 5000 : Math.Min(again * 2, 300_000); if (stale) Log.Write("the picture behind the glass had stopped, asked for it again"); } if (wall) { wallSoon = false; Gpu.KeepWallpaper(); } }
                         }
                         else { behind = true; if (!keeps && !Lean.Away) Gpu.Ctx.CopySubresourceRegion(Desk, 0, 0, 0, 0, tex, 0); }
                     }
@@ -175,7 +181,7 @@ public sealed class Display
             catch (Exception e)
             {
                 // Lost on resolution changes, the lock screen and admin prompts. Just open it again.
-                if (dup != null) Log.Write("backdrop restart: " + e.Message);
+                if (dup != null || !refused) Log.Write((dup != null ? "backdrop restart: " : "backdrop refused: ") + e.Message); refused = dup == null;
                 try { lock (Gpu.Lock) dup?.Dispose(); } catch { }
                 dup = null; Thread.Sleep(600);
             }

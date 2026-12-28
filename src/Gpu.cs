@@ -37,6 +37,8 @@ public static class Gpu
     public static ID3D11Device Dev; public static ID3D11DeviceContext Ctx; public static IDXGIDevice Dxgi; public static IDXGIFactory2 Factory;
     public static ID2D1Factory1 D2F; public static ID2D1Device D2D; public static ID2D1DeviceContext Dc;
     public static IDWriteFactory DW; public static IDCompositionDevice Comp;
+    /// <summary>Windows has reset the graphics card (a new driver, a hiccup, a laptop changing cards). Nothing more can be drawn after that until Flipside starts again.</summary>
+    public static bool Lost => PretendLost || Dev != null && Dev.DeviceRemovedReason.Failure; public static volatile bool PretendLost;
     /// <summary>Every screen, the main one first.</summary>
     public static readonly List<Display> Displays = new(); public static Display Main; public static ID3D11Texture2D Desk => Main.Desk;
     public static RECT Mon => Main.Mon; public static float Scale => Main.Scale;

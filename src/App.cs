@@ -82,7 +82,8 @@ public static class App
     {
         long last = Stopwatch.GetTimestamp(); bool cont = false; var ev = new[] { Gpu.Wake };
         new Thread(() => { long was = -1; bool told = false; while (true) { Thread.Sleep(5000); if (loops != was) told = false; else if (!told) { told = true; Log.Write("the main thread has stopped answering"); } was = loops; } }) { IsBackground = true, Name = "watch" }.Start();
-        while (!quit)
+        new Thread(() => { while (!Gpu.Lost) Thread.Sleep(1000); Log.Write("the graphics card was reset: starting again"); Ui.Post(() => Restart()); }) { IsBackground = true, Name = "graphics watch" }.Start();
+        while (!quit) try
         {
             while (N.PeekMessage(out var m, 0, 0, 0, 1)) { msgs++; if (m.message == 0x12) return; N.TranslateMessage(ref m); N.DispatchMessage(ref m); }
             loops++; int wait = Ui.Run(); if (quit) break; WatchClicks();
@@ -92,6 +93,7 @@ public static class App
             cont = anim; if (anim) Lean.Moving();
             if (drew) { N.DwmFlush(); woke[3]++; } else woke[N.MsgWaitForMultipleObjectsEx(1, ev, (uint)(Popup.Visible || Control.Visible || Folder.Visible ? Math.Min(wait, 15) : wait), 0x1CFF, 4) switch { 0 => 0, 1 => 1, _ => 2 }]++;
         }
+        catch (Exception e) when (Gpu.Lost) { Log.Write("drawing stopped: " + e.Message); Thread.Sleep(1500); Restart(); }
     }
 
     public static void RedrawAll() { foreach (var s in Surface.All) s.Dirty = true; }
@@ -204,8 +206,8 @@ public static class App
             case "ai": Bar.OpenChat(); break; case "chat": Chat.Test(arg); break;
             case "preview": var it = Apps.Items.Find(x => x.Wins.Count > 0 && x.Name.Contains(arg, StringComparison.OrdinalIgnoreCase)); if (it != null) { Preview.Open(it, Gpu.Mon.L + Gpu.Mon.W / 2); } break;
             case "stats": Surface.Times.Clear(); Gpu.CopyMs = 0; loops = msgs = Ui.Fired = 0; Array.Clear(woke); Busy(); var before = (Gpu.Frames, Gpu.Skipped, Process.GetCurrentProcess().TotalProcessorTime); Ui.After(3000, () => { var t = Process.GetCurrentProcess(); Log.Write($"stats 3s: frames {Gpu.Frames - before.Frames}, skipped {Gpu.Skipped - before.Skipped}, cpu {(t.TotalProcessorTime - before.TotalProcessorTime).TotalMilliseconds / 30:0.0}% of one core, memory {t.WorkingSet64 >> 20} MB, private {t.PrivateMemorySize64 >> 20} MB, managed {GC.GetTotalMemory(false) >> 20} of {GC.GetGCMemoryInfo().TotalCommittedBytes >> 20} MB, loops {loops} (calls {woke[0]}, messages {woke[1]}, timers {woke[2]}, drawing {woke[3]}), messages {msgs}, timers {Ui.Fired}, by thread: {Busy()}, copy {Gpu.CopyMs:0} ms, " + string.Join(", ", Surface.Times.Select(k => $"{k.Key} x{k.Value.n} {k.Value.t:0} ms"))); }); break;
-            case "winshow": WinAnim.Reveal(arg == "on"); break; case "shots": ScreenshotMode(arg == "on"); break; case "ping": Log.Write("ping"); break; case "closesettings": SettingsWindow.Shut(); break;
-            case "island": if (arg == "volume") Island.ShowVolume(); else Island.Look(3000); break;
+            case "winshow": WinAnim.Reveal(arg == "on"); break; case "shots": ScreenshotMode(arg == "on"); break; case "ping": Log.Write("ping"); break; case "lost": Gpu.PretendLost = true; break; case "press": if (Apps.Items.Find(v => v.Name == arg) is { } hit) Apps.Click(hit); break; case "panel": Task.Run(() => { try { Log.Write("panel: " + LaptopScreen.Try()); } catch (Exception e) { Log.Write("panel: " + e.Message); } }); break; case "closesettings": SettingsWindow.Shut(); break;
+            case "island": if (arg == "volume") Island.ShowVolume(); else if (arg == "brightness") Island.ShowBrightness(.42f); else Island.Look(3000); break;
             case "song": { var v = arg.Split((char)124); Media.Title = v[0]; Media.Artist = v.Length > 1 ? v[1] : ""; Media.Any = v[0].Length > 0; Media.Playing = v.Length > 2; RedrawAll(); break; } // for testing
             case "packed": Log.Write($"packed {Packed.On}, at login {AtLogin}"); break; case "login": AtLogin = arg == "on"; Log.Write("at login " + AtLogin); break;
             case "lyrics": if (arg is "on" or "off") Lyrics.Switch(arg == "on"); Log.Write($"lyrics {Lyrics.Now} {Lyrics.Lines.Count} lines, at {Media.Where()} line {Lyrics.At(Media.Where().at)}"); break; case "beat": Log.Write($"beat level {Beat.Level:0.00} bass {Beat.Bass:0.00} middle {Beat.Middle:0.00} treble {Beat.Treble:0.00} colour {Media.Tone:X6}"); Beat.Want(); break;
