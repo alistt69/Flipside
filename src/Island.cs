@@ -37,63 +37,20 @@ public static class Countdown
 public partial class Island : Surface
 {
     const float WW = 460, HH = 348, Small = 25; readonly Spring w = new(60, 340, 27), h = new(Small, 340, 27), card = new(0, 300, 32), loud = new(0, 420, 38), here = new(0, 340, 30), level = new(0, 420, 40), sung = new(0, 150, 24), tall = new(0, 260, 30);
-    long volUntil, lookUntil, playedAt; float lastLevel = -1; bool lastMute; string lastTitle; long born = Clock.Now; bool ticking; readonly float[] bars = new float[5]; float? seek;
-    public Island() : base("Flipside Island", Gpu.Main.Mon.L + (Gpu.Main.Mon.W - (int)(WW * Gpu.Main.Scale)) / 2, Gpu.Main.Mon.T, (int)(WW * Gpu.Main.Scale), (int)(HH * Gpu.Main.Scale)) { Ui.Every(100, Watch); }
+    long volUntil, lookUntil, playedAt, hoverAt; float lastLevel = -1; bool lastMute; string lastTitle; long born = Clock.Now; bool ticking; readonly float[] bars = new float[5]; float? seek;
+    // The shell can raise the app bar. An owned popup stays above it for both drawing and hit testing.
+    public Island() : base("Flipside Island", Gpu.Main.Mon.L + (Gpu.Main.Mon.W - (int)(WW * Gpu.Main.Scale)) / 2, Gpu.Main.Mon.T, (int)(WW * Gpu.Main.Scale), (int)(HH * Gpu.Main.Scale), owner: App.Bar.Hwnd) { Ui.Every(100, Watch); }
     public override bool UsesBackdrop => card.V > .05f;
     protected override bool ClosesSoftly => true; protected override bool Closed => here.V < .03f; protected override void BeginClose() => here.To = 0;
 
     /// <summary>For the test bench: whether this spot on the screen is on the pill itself.</summary>
     public bool Under(float x, float y) => MathF.Abs(x - X - W / 2f) < w.V * S / 2 + 6 && y - Y < (h.V + 8) * S;
     static bool Music => Config.I.Island && Media.Any && !string.IsNullOrEmpty(Media.Title);
-    static bool Met => Gadgets.Now != null && Config.I.Island && !Countdown.Ringing; bool Loud => Clock.Now < volUntil && !Met; bool Song => Music && (Media.Playing || Clock.Now - playedAt < 8000 || Visible && (Inside || hovering));
-    bool Open => Countdown.Ringing || Met || !Loud && (Song || Countdown.On) && (Clock.Now < lookUntil || hovering || App.Popup.Visible && App.Popup.Owner == this);
+    static bool Met => Gadgets.Now != null && Config.I.Island && !Countdown.Ringing; bool Loud => Clock.Now < volUntil && !Met; bool Song => Music && (Media.Playing || Clock.Now - playedAt < 8000 || Visible && Inside);
+    bool Open => Countdown.Ringing || Met || !Loud && (Song || Countdown.On) && (Clock.Now < lookUntil || Inside && Clock.Now - hoverAt > 90 || App.Popup.Visible && App.Popup.Owner == this);
     /// <summary>Opens up for a moment by itself, for a new song or a timer that was just set.</summary>
     public void Look(int ms) { lookUntil = Clock.Now + ms; volUntil = 0; Watch(); }
     public void ShowVolume() { volUntil = Clock.Now + 1600; Watch(); }
-
-    // Resizing the native window region can generate a transient WM_MOUSELEAVE.
-    // Keep the full player and its outer card on the same hover state.
-    bool hovering;
-    long enteredAt = -1, leftAt = -1;
-    const int EnterMs = 90, ExitMs = 180;
-
-    void ResetHover()
-    {
-        hovering = false;
-        enteredAt = leftAt = -1;
-    }
-
-    protected override void Moved() => CheckHover();
-    protected override void Left() => CheckHover();
-
-    void CheckHover()
-    {
-        if (!Visible || Closing) return;
-        bool over = Inside;
-        if (!over && !Film.On && (hovering || enteredAt >= 0) && N.GetCursorPos(out var p))
-        {
-            // Cover the path to the buttons while the animation catches up.
-            float width = hovering ? Math.Max(w.V, w.To) : w.V;
-            float height = hovering ? Math.Max(h.V, h.To) : h.V;
-            over = Math.Abs(p.X - X - W / 2f) <= (width / 2 + 12) * S &&
-                   p.Y >= Y && p.Y - Y <= (height + 12) * S;
-        }
-        long now = Clock.Now;
-        if (over)
-        {
-            leftAt = -1;
-            if (hovering) return;
-            if (enteredAt < 0) { enteredAt = now; Ui.After(EnterMs, CheckHover); }
-            if (now - enteredAt >= EnterMs) { hovering = true; Dirty = true; }
-        }
-        else
-        {
-            enteredAt = -1;
-            if (!hovering) return;
-            if (leftAt < 0) { leftAt = now; Ui.After(ExitMs, CheckHover); }
-            if (now - leftAt >= ExitMs) { ResetHover(); Dirty = true; }
-        }
-    }
 
     static bool Tapped(int k) => (N.GetAsyncKeyState(k) & 0x8001) != 0;
     void Watch()
@@ -102,9 +59,9 @@ public partial class Island : Surface
         Countdown.Check(); Lyrics.Check(); if (Media.Playing) playedAt = Clock.Now; bool settled = Clock.Now - born > 3000 || Film.On;
         if (MathF.Abs(Sound.Level - lastLevel) > .004f || Sound.Muted != lastMute) { if (lastLevel >= 0 && settled && Config.I.Island && !App.Control.Visible) volUntil = Clock.Now + 1600; lastLevel = Sound.Level; lastMute = Sound.Muted; }
         if (Media.Title != lastTitle) { lastTitle = Media.Title; if (settled && Music && Media.Playing) lookUntil = Clock.Now + 2600; }
-        if (Visible) CheckHover();
+        if (!Inside) hoverAt = Clock.Now;
         bool want = (Loud || Met || Song || Countdown.On) && !Apps.Fullscreen && App.Welcoming != 1;
-        if (want && !Visible) { if (!Closing) { w.Snap(60); h.Snap(Small); card.Snap(0); loud.Snap(Loud ? 1 : 0); level.Snap(Sound.Level); } here.To = 1; Show(); } else if (!want && Visible) { ResetHover(); Hide(); }
+        if (want && !Visible) { if (!Closing) { w.Snap(60); h.Snap(Small); card.Snap(0); loud.Snap(Loud ? 1 : 0); level.Snap(Sound.Level); } here.To = 1; Show(); } else if (!want && Visible) Hide();
         if (!Visible) return; if ((card.To > .5f) != Open || gad.To > .5f != Met || (loud.To > .5f) != Loud) Dirty = true; Tick();
     }
     /// <summary>Keeps the little bars dancing and the seconds counting, and only while something is showing.</summary>
@@ -117,7 +74,7 @@ public partial class Island : Surface
     protected override void Draw(float dt)
     {
         bool big = Open, song = Song, timer = Countdown.On, vol = Loud && !Countdown.Ringing; card.To = big ? 1 : 0; loud.To = vol ? 1 : 0; level.To = Sound.Muted ? 0 : Sound.Level; if (!Closing) here.To = 1;
-        string time = timer ? Countdown.Text(Countdown.Left) : null, title = Media.Title ?? "", line = song && !timer && Media.Playing ? Lyrics.Line : null, show = line ?? title; bool full = big && song && !Met && (hovering || seek != null) && !Countdown.Ringing; var (at, len) = full || Closing ? Media.Where() : (0, 0); bool words = Config.I.Lyrics;
+        string time = timer ? Countdown.Text(Countdown.Left) : null, title = Media.Title ?? "", line = song && !timer && Media.Playing ? Lyrics.Line : null, show = line ?? title; bool full = big && song && !Met && (Inside || seek != null) && !Countdown.Ringing; var (at, len) = full || Closing ? Media.Where() : (0, 0); bool words = Config.I.Lyrics;
         float name = Math.Min(Measure(show, 12.5f, 600), line != null ? 300 : 150), tw = timer ? Measure(time.Length > 5 ? "0:00:00" : "00:00", 12.5f, 650) : 0;
         float small = vol ? 214 : song ? 32 + name + (timer ? tw + 22 : 34) : timer ? tw + 42 : w.To, songH = !full ? 84 : 92 + (len > 0 ? 28 : 0) + 44 + (words ? 100 : 0), rows = (song ? songH : 0) + (timer && !Countdown.Ringing ? 58 : 0);
         if (Countdown.Ringing) { w.To = 330; h.To = 66; } else if (Met) { w.To = 330; h.To = 76; } else if (big && rows > 0) { w.To = full ? 384 : 350; h.To = rows; } else { w.To = small; h.To = Small; }

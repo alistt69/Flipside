@@ -67,7 +67,7 @@ public abstract class Surface
     protected float A = 1;       // extra opacity for everything drawn
     bool affinityOn = true;
 
-    protected Surface(string title, int x, int y, int w, int h, bool clickThrough = false, Display on = null)
+    protected Surface(string title, int x, int y, int w, int h, bool clickThrough = false, Display on = null, IntPtr owner = default)
     {
         D = on ?? Gpu.Main;
         if (!registered)
@@ -79,7 +79,7 @@ public abstract class Surface
         uint ex = 0x00200000 | 0x80 | (Behind ? 0u : 0x8); // no redirection bitmap, tool window, topmost
         if (!TakesFocus) ex |= 0x08000000; // never steals focus
         if (clickThrough) ex |= 0x20 | 0x80000;
-        Hwnd = N.CreateWindowEx(ex, "FlipsideSurface", title, 0x80000000, x, y, w, h, 0, 0, N.GetModuleHandle(null), 0);
+        Hwnd = N.CreateWindowEx(ex, "FlipsideSurface", title, 0x80000000, x, y, w, h, owner, 0, N.GetModuleHandle(null), 0);
         byHwnd[Hwnd] = this; All.Add(this);
         ApplyAffinity(App.HideFromCapture);
         int no = 1; N.DwmSetWindowAttribute(Hwnd, 3, ref no, 4); // no window animations
