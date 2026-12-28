@@ -1,4 +1,4 @@
-using System.Runtime.InteropServices;
+﻿using System.Runtime.InteropServices;
 using Vortice.Mathematics;
 
 namespace Flipside;
@@ -93,7 +93,8 @@ public class MenuBar : Surface
         void T(string s, float x, float ww, int weight) { Text(s, x, .6f, ww, BarH - 1, 13.2f, sh, weight, 1); Text(s, x, -.4f, ww, BarH - 1, 13.2f, c, weight, 1); }
         void Pill(string id, float x, float ww) { at[id] = (x, ww); bool on = Hot == id || App.Popup.Visible && App.Popup.Owner == this && App.Popup.Tag == id || id == App.Control.Tag && App.Control.Visible && App.Control.D == D || id == "ai" && App.Chat is { Visible: true } && App.Chat.D == D; float gl = Lit(id, on, dt); if (gl > .01f) Fill(x, 3, ww, BarH - 6, (BarH - 6) / 2, dark ? Black(.13f * gl) : White(.20f * gl)); if (D.Main && App.Hint?.Spot == id) { float glow = .5f + .5f * MathF.Sin(Clock.Now % 100000 * .0045f); Fill(x, 3, ww, BarH - 6, (BarH - 6) / 2, new Color4(1, .42f, .36f, .22f + .38f * glow)); } }
 
-        float cx = 8; Pill("logo", cx, 32); Image(Logo.Small, cx + 6, 5, 20, 20); Menu("logo", cx, 32); cx += 34;
+        float cx = 8;
+        if (Config.I.MenuLogo) { Pill("logo", cx, 32); Image(Logo.Small, cx + 6, 5, 20, 20); Menu("logo", cx, 32); cx += 34; }
         string app = Apps.ActiveName ?? "Desktop"; if (app.Length > 34) app = app[..33] + "…";
         var kit = Film.On && !Film.Benching ? null : Tools.Now; foreach (var m in kit == null ? new[] { "app", "File", "Edit", "View", "Go", "Window" } : new[] { "app", "File", "Edit", "View", "kit", "Go", "Window" })
         { string s = m == "app" ? app : m == "kit" ? kit.Menu : m; int wt = m == "app" ? 700 : 450; float tw = Measure(s, 13.2f, wt) + 20; Pill(m, cx, tw); T(s, cx, tw, wt); Menu(m, cx, tw); cx += tw; }
@@ -107,7 +108,7 @@ public class MenuBar : Surface
         {
             bool add = Ai.Now == null; float aw = add ? Measure("Add AI", 13.2f, 500) + 38 : 32; Ic("ai", aw, x => { Chat.Star(this, add ? r + 17 : x, 15, add ? 7 : 8.2f, c); if (add) T("Add AI", r + 25, aw - 32, 500); }, OpenChat);
         }
-        Ic("media", 32, x => { if (Media.Playing) Bars(x, c); else { Ring(x, 15, 7.4f, c, 1.3f); Sym("\uF5B0", x + .6f, 15, 7.5f, c); } }, () => Pop("media", "media"), Media.Toggle);
+        if (Config.I.MenuMusic) Ic("media", 32, x => { if (Media.Playing) Bars(x, c); else { Ring(x, 15, 7.4f, c, 1.3f); Sym("\uF5B0", x + .6f, 15, 7.5f, c); } }, () => Pop("media", "media"), Media.Toggle);
         var v = Area("volw", 0, 0, 0, 0); Ic("vol", 34, x => Sym(Sound.Muted || Sound.Level <= .001f ? "\uE74F" : Sound.Level < .34f ? "\uE993" : Sound.Level < .67f ? "\uE994" : "\uE995", x, 15, 15, c), () => Pop("vol", "sound"), () => Sound.Mute(!Sound.Muted));
         hits[^1].Wheel = d => { Tips.Did("volume"); Sound.Set(Sound.Level + Math.Sign(d) * .02f); App.RedrawAll(); };
         if (Awake.On) Ic("awake", 32, x => Sym("\uEC32", x, 15, 15, c), () => { App.ClosePopovers(); Awake.Set(false); }); // only there while it's on, a click turns it off
@@ -128,7 +129,7 @@ public class MenuBar : Surface
             r -= full;
         }
         if (Math.Abs(le - leftEnd) > .5f || Math.Abs(r - 4 - rightStart) > .5f) { (leftEnd, rightStart) = (le, r - 4); if (how == "Pills") Ui.Post(() => Dirty = true); }
-        if (Media.Playing && !Config.I.Island) Ui.After(90, () => { if (Media.Playing && Visible) Dirty = true; });
+        if (Config.I.MenuMusic && Media.Playing && !Config.I.Island) Ui.After(90, () => { if (Media.Playing && Visible) Dirty = true; });
     }
     float tMusic;
     void Bars(float x, Color4 c) { tMusic += .09f; for (int i = 0; i < 4; i++) { float h = 4 + 5 * MathF.Abs(MathF.Sin(tMusic * (2.6f + i * .7f) + i * 1.3f)); Fill(x - 7.5f + i * 4.2f, 15 - h / 2 - .5f, 2.3f, h + 1, 1.15f, c); } }
@@ -141,7 +142,13 @@ public class MenuBar : Surface
     void Menu(string id, float x, float w)
     {
         var a = Area(id, x, 0, w, BarH, () => { bool same = App.Popup.Visible && App.Popup.Owner == this && App.Popup.Tag == id; App.ClosePopovers(); if (!same) Drop(id, x); });
-        a.Enter = () => { if (App.Popup.Visible && App.Popup.Owner == this && App.Popup.Tag != id) Drop(id, x); };
+        bool hiddenLogo = id == "app" && !Config.I.MenuLogo;
+        if (hiddenLogo) a.Right = () => { App.ClosePopovers(); Drop("logo", x); };
+        a.Enter = () =>
+        {
+            if (hiddenLogo && App.Popup.Tag == "logo") return;
+            if (App.Popup.Visible && App.Popup.Owner == this && App.Popup.Tag != id) Drop(id, x);
+        };
     }
     void Drop(string id, float x) => App.Popup.Open(this, Build(id), X + (int)(x * S), Y + (int)((BarH + 4) * S), false, id);
 

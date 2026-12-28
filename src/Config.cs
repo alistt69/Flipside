@@ -42,6 +42,8 @@ public class Config
     public bool HideTaskbar { get; set; } = true;
     public bool HideAllTaskbars { get; set; } = false;
     public bool MenuBar { get; set; } = true;
+    public bool MenuLogo { get; set; }
+    public bool MenuMusic { get; set; }
     public bool DockOn { get; set; } = true;
     public bool AllScreens { get; set; } = true;              // the dock and bar on every monitor, not just the main one
     public string WelcomedFor { get; set; } = "";             // the version the welcome screen last played for, so it plays again after every update
