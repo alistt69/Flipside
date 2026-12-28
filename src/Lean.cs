@@ -13,7 +13,7 @@ public static class Lean
 {
     [StructLayout(LayoutKind.Sequential)] struct LASTINPUT { public uint Size, Time; }
     [DllImport("user32")] static extern bool GetLastInputInfo(ref LASTINPUT i);
-    [DllImport("kernel32")] static extern uint GetProcessHeaps(uint n, [Out] IntPtr[] h); [DllImport("kernel32")] static extern nuint HeapCompact(IntPtr h, uint f);
+    [DllImport("kernel32")] static extern IntPtr GetProcessHeap(); [DllImport("kernel32")] static extern nuint HeapCompact(IntPtr h, uint f);
     [DllImport("kernel32")] static extern bool SetProcessWorkingSetSize(IntPtr p, nint min, nint max);
     [DllImport("winmm")] static extern uint timeBeginPeriod(uint ms); [DllImport("winmm")] static extern uint timeEndPeriod(uint ms);
 
@@ -33,13 +33,14 @@ public static class Lean
 
     /// <summary>Tidies up a little later, once, however often it's asked. Call after something big has closed.</summary>
     public static void Soon(int ms = 5000) { int me = ++mine; Ui.After(ms, () => { if (me != mine) return; if (Icons.Working && !Away) { Soon(1500); return; } Task.Run(Tidy); }); }
+    /// <summary>Only ever compacts our own heap. The others belong to the graphics driver and to Windows, which may be using or removing them that very moment, and that ended Flipside without a word in 1.2.</summary>
     static void Tidy()
     {
         try
         {
             Icons.Forget(); GC.Collect(2, GCCollectionMode.Aggressive, true, true); GC.WaitForPendingFinalizers();
             lock (Gpu.Lock) { Gpu.D2D.ClearResources(0); Gpu.Ctx.Flush(); using var d = Gpu.Dev.QueryInterface<IDXGIDevice3>(); d.Trim(); } Live.Lighten();
-            var h = new IntPtr[512]; uint n = GetProcessHeaps(512, h); for (int i = 0; i < n && i < 512; i++) HeapCompact(h[i], 0); GC.Collect(2, GCCollectionMode.Aggressive, true, true);
+            HeapCompact(GetProcessHeap(), 0); GC.Collect(2, GCCollectionMode.Aggressive, true, true);
             Shed();
         }
         catch (Exception e) { Log.Write("tidy: " + e.Message); }

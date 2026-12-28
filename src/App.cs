@@ -309,9 +309,12 @@ public static class App
         try { Taskbar.Restore(Taskbar.OldState); } catch { }
         Log.Write("---- stopped");
     }
+    /// <summary>Some crashes end a program before it can write anything down, so the guard does it.</summary>
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)] static void Ended(int code) => Log.Write($"crash: Flipside closed by itself, code 0x{code:X8}");
     static int Guard(int pid, uint state, int anim)
     {
-        try { using var p = Process.GetProcessById(pid); GC.Collect(2, GCCollectionMode.Aggressive, true, true); Lean.Shed(); p.WaitForExit(); } catch { }
+        int code = 0; try { using var p = Process.GetProcessById(pid); _ = p.SafeHandle; GC.Collect(2, GCCollectionMode.Aggressive, true, true); Lean.Shed(); p.WaitForExit(); code = p.ExitCode; } catch { }
+        if (code != 0) Ended(code);
         Thread.Sleep(400); if (N.FindWindow(HostClass, null) == 0) { Taskbar.Restore(state); if (anim >= 0) WinAnim.SetNative(anim); Live.GiveBack(); } return 0;
     }
 }

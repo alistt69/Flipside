@@ -26,7 +26,7 @@ public partial class SettingsWindow : Window
     internal static void Run(Action a)
     {
         if (disp != null) { disp.BeginInvoke(a); return; }
-        var t = new Thread(() => { disp = Dispatcher.CurrentDispatcher; a(); Dispatcher.Run(); }) { IsBackground = true, Name = "settings" }; t.SetApartmentState(ApartmentState.STA); t.Start();
+        var t = new Thread(() => { disp = Dispatcher.CurrentDispatcher; disp.UnhandledException += (_, e) => { Log.Write("window: " + e.Exception); e.Handled = true; }; disp.BeginInvoke(a); Dispatcher.Run(); }) { IsBackground = true, Name = "settings" }; t.SetApartmentState(ApartmentState.STA); t.Start();
     }
     /// <summary>Draws one page into a file without opening anything, for testing.</summary>
     internal static void Photo(string p, string file)

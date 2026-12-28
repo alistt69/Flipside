@@ -245,8 +245,8 @@ public static class Taskbar
         {
             if (!hidden)
             {
-                var d = new APPBARDATA { cbSize = Marshal.SizeOf<APPBARDATA>(), hWnd = Real }; oldState = (uint)Tray.AppBar(4, ref d);
-                if ((oldState & 1) == 0) { d.lParam = 1; Tray.AppBar(10, ref d); } // auto-hide frees the space the taskbar was using
+                var d = new APPBARDATA { cbSize = Marshal.SizeOf<APPBARDATA>(), hWnd = Real }; oldState = (uint)Tray.AppBar(4, ref d); if (Config.I.TaskbarWas >= 0) oldState = (uint)Config.I.TaskbarWas; else { Config.I.TaskbarWas = (int)oldState; Config.Save(); } // still written down means the PC went off before it could be put back, so what Windows says now is ours, not theirs
+                if ((Tray.AppBar(4, ref d) & 1) == 0) { d.lParam = 1; Tray.AppBar(10, ref d); } // auto-hide frees the space the taskbar was using
                 hidden = true;
             }
             foreach (var h in Bars(false)) if (N.IsWindowVisible(h)) N.ShowWindow(h, 0);
@@ -255,10 +255,12 @@ public static class Taskbar
         else if (hidden) Restore(oldState);
     }
     public static uint OldState => oldState == 99 ? 1 : oldState;
-    public static void Restore(uint state)
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)] public static void Restore(uint state)
     {
         hidden = false; foreach (var h in Bars(true)) N.ShowWindow(h, 8);
+        if (Config.I.TaskbarWas >= 0) state = (uint)Config.I.TaskbarWas; if (Real == 0) return; // Windows is closing: it stays written down for next time
         if ((state & 1) == 0) { var d = new APPBARDATA { cbSize = Marshal.SizeOf<APPBARDATA>(), hWnd = Real, lParam = (IntPtr)state }; Tray.AppBar(10, ref d); }
+        if (Config.I.TaskbarWas >= 0) { Config.I.TaskbarWas = -1; Config.Save(); }
     }
 }
 

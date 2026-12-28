@@ -38,6 +38,7 @@ public class Config
     public bool Previews { get; set; } = true;
     public bool RunningDots { get; set; } = true;
     public bool ShowRunning { get; set; } = true;
+    public int TaskbarWas { get; set; } = -1;                 // how the Windows taskbar was set before Flipside hid it, until it has been put back
     public bool HideTaskbar { get; set; } = true;
     public bool HideAllTaskbars { get; set; } = false;
     public bool MenuBar { get; set; } = true;
