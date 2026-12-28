@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Shisha
+
+Frosted
+Xira
+
+Pills
+Kapsula
+
+Shade
+Soya
+
+None
+Hech biri
+
+Solid
+Yaxlit
+
+Desktop
+Ish stoli
+
+File
+Fayl
+
+Edit
+Tahrirlash
+
+View
+Koʻrinish
+
+Go
+Oʻtish
+
+Window
+Oyna
+
+Add AI
+AI qoʻshish
+
+Update Flipside…
+Flipside’ni yangilash…
+
+About Flipside
+Flipside haqida
+
+About
+Haqida
+
+Wallpapers…
+Fon rasmlari…
+
+Setups…
+Toʻplamlar…
+
+Settings…
+Sozlamalar…
+
+Appearance
+Tashqi koʻrinish
+
+Report a problem…
+Muammo haqida xabar berish…
+
+Windows Settings…
+Windows sozlamalari…
+
+Task Manager
+Vazifalar menejeri
+
+Sleep
+Uyqu
+
+Restart…
+Qayta yoqish…
+
+Shut Down…
+Oʻchirish…
+
+Lock Screen
+Ekranni qulflash
+
+Quit Flipside
+Flipside’dan chiqish
+
+New Window
+Yangi oyna
+
+Show Desktop
+Ish stolini koʻrsatish
+
+New
+Yangi
+
+New Tab
+Yangi varaq
+
+Open…
+Ochish…
+
+Save
+Saqlash
+
+Print…
+Chop etish…
+
+Close Window
+Oynani yopish
+
+Undo
+Bekor qilish
+
+Redo
+Qaytarish
+
+Cut
+Kesish
+
+Copy
+Nusxalash
+
+Paste
+Joylash
+
+Select All
+Hammasini tanlash
+
+Find…
+Topish…
+
+Emoji & Symbols
+Emoji va belgilar
+
+Zoom In
+Kattalashtirish
+
+Zoom Out
+Kichiklashtirish
+
+Actual Size
+Asl oʻlcham
+
+Reload
+Qayta yuklash
+
+Full Screen
+Toʻliq ekran
+
+All Windows
+Barcha oynalar
+
+Back
+Orqaga
+
+Forward
+Oldinga
+
+Home
+Bosh sahifa
+
+Documents
+Hujjatlar
+
+Downloads
+Yuklanmalar
+
+Pictures
+Rasmlar
+
+This PC
+Bu kompyuter
+
+Recycle Bin
+Savat
+
+Minimise
+Yigʻish
+
+Restore Size
+Oʻlchamni tiklash
+
+Fill Screen
+Ekranni toʻldirish
+
+Left Half
+Chap yarmi
+
+Right Half
+Oʻng yarmi
+
+Try it
+Sinab koʻrish
+
+Wallpapers that move
+Harakatlanuvchi fon rasmlari
+
+Twenty of them, and some dance to your music.
+Yigirmata bor, baʼzilari musiqangizga raqsga tushadi.
+
+Pick one
+Birini tanlang
+
+Search everything
+Hamma narsani qidiring
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Windows tugmasini bosing va yozishni boshlang. Ilovalar, fayllar va sozlamalar hammasi chiqadi.
+
+Peek at open windows
+Ochiq oynalarga nazar soling
+
+Rest your mouse on an app in the dock to see its windows live.
+Sichqonchani dokdagi ilova ustida tuting, oynalarini jonli koʻrasiz.
+
+Wi-Fi, sound and brightness
+Wi-Fi, ovoz va yorqinlik
+
+They're all behind this button, with dark mode and screenshots.
+Hammasi shu tugma ortida, qorongʻi rejim va skrinshotlar bilan birga.
+
+Open it
+Ochish
+
+A whole new look in one click
+Bir bosishda butunlay yangi koʻrinish
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Toʻplam fon rasmi, belgilar, dok va vidjetlarni birga almashtiradi.
+
+See them
+Koʻrish
+
+Setups
+Toʻplamlar
+
+Set a timer by typing
+Yozib taymer qoʻying
+
+Open search and type “timer 10” for ten minutes.
+Qidiruvni oching va oʻn daqiqa uchun “timer 10” deb yozing.
+
+Put a clock on your desktop
+Ish stoliga soat qoʻying
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Yoki taqvim, surat, kompyuter holati yoki oʻzingiz yasaganini.
+
+Choose widgets
+Vidjetlarni tanlash
+
+Widgets
+Vidjetlar
+
+Make a folder in the dock
+Dokda jild yarating
+
+Drag one app onto another and hold it there for a moment.
+Bir ilovani boshqasining ustiga suring va bir lahza ushlab turing.
+
+Change every part
+Har bir qismini oʻzgartiring
+
+Icons, dock, top bar, clock and font each have their own styles.
+Belgilar, dok, yuqori panel, soat va shriftning oʻz uslublari bor.
+
+Open Styles
+Uslublarni ochish
+
+Styles
+Uslublar
+
+Transparent
+Shaffof
+
+Normal
+Oddiy
+
+Classic
+Klassik
+
+Scroll to change the volume
+Ovozni oʻzgartirish uchun aylantiring
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Sichqonchani karnay ustiga qoʻying va gʻildirakni aylantiring. Oʻng tugma ovozni oʻchiradi.
+
+Hot corners
+Faol burchaklar
+
+Push your mouse into a corner of the screen to make something happen.
+Sichqonchani ekran burchagiga suring, biror narsa sodir boʻladi.
+
+Set one up
+Birini sozlash
+
+Nothing
+Hech narsa
+
+Find what you copied earlier
+Avval nusxalaganingizni toping
+
+Search looks through the things you've copied too.
+Qidiruv siz nusxalagan narsalarni ham koʻradi.
+
+Clipboard
+Almashuv buferi
+
+Keep your PC awake
+Kompyuterni uygʻoq tuting
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Uzoq yuklab olish uchun Uygʻoq turishni yoqing, u uxlamaydi.
+
+Show me
+Menga koʻrsat
+
+The dock can go on the side
+Dok yon tomonda turishi mumkin
+
+Left or right leaves more room for tall windows.
+Chapda yoki oʻngda baland oynalarga koʻproq joy qoladi.
+
+Move it
+Koʻchirish
+
+Desktop & Dock
+Ish stoli va dok
+
+Bottom
+Pastda
+
+Do sums in search
+Qidiruvda hisoblang
+
+Type something like 18*24 and press Enter to copy the answer.
+18*24 kabi biror narsa yozing va javobni nusxalash uchun Enter bosing.
+
+Sing along
+Birga kuylang
+
+The Island at the top can show the words in time with your music.
+Yuqoridagi Orol soʻzlarni musiqa bilan bir vaqtda koʻrsata oladi.
+
+Turn on lyrics
+Qoʻshiq matnini yoqish
+
+Island
+Orol
+
+Right-click for more
+Koʻproq uchun oʻng tugma
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Dokdagi istalgan narsani oʻng tugma bilan bosing: mahkamlang, yoping yoki yangi oyna oching.
+
+Ask an AI from the top bar
+Yuqori paneldan AI’dan soʻrang
+
+Connect the one you already use. Nothing is sent until you ask something.
+Oʻzingiz ishlatadiganini ulang. Siz soʻramaguningizcha hech narsa yuborilmaydi.
+
+Choose one
+Birini tanlang
+
+Another tip
+Yana bir maslahat
+
+Got it
+Tushunarli
+
+Light
+Yorugʻ
+
+Auto
+Avtomatik
+
+General
+Umumiy
+
+Wallpaper
+Fon rasmi
+
+Menu Bar
+Menyu paneli
+
+Control Centre
+Boshqaruv markazi
+
+Spotlight
+Spotlight
+
+Tips
+Maslahatlar
+
+Search
+Qidiruv
+
+Same as Windows
+Windows bilan bir xil
+
+Language
+Til
+
+Flipside's own words. Apps and Windows keep theirs.
+Faqat Flipside’ning oʻz soʻzlari. Ilovalar va Windows oʻz tilida qoladi.
+
+Open Flipside when you sign in
+Kirganda Flipside ochilsin
+
+Starts with Windows.
+Windows bilan birga ishga tushadi.
+
+Hide the Windows taskbar
+Windows vazifalar panelini yashirish
+
+It comes straight back when you quit Flipside.
+Flipside’dan chiqishingiz bilan u qaytadi.
+
+Show Flipside on every screen
+Flipside’ni har bir ekranda koʻrsatish
+
+The dock and the bar at the top appear on all your monitors.
+Dok va yuqori panel barcha monitorlaringizda chiqadi.
+
+Hide the Windows taskbar on my other screens too
+Windows vazifalar panelini boshqa ekranlarda ham yashirish
+
+Screenshots
+Skrinshotlar
+
+Show Flipside in screenshots and recordings
+Flipside’ni skrinshot va yozuvlarda koʻrsatish
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Bu yoqilganda shisha ortidagining qotgan rasmini saqlaydi va oyna almashganda yangilanadi.
+
+Puts your normal taskbar back.
+Odatdagi vazifalar panelini qaytaradi.
+
+Quit
+Chiqish
+
+Dark
+Qorongʻi
+
+Clear to frosted.
+Shaffofdan xiragacha.
+
+Glass opacity
+Shisha qalinligi
+
+Everything else
+Qolgan hammasi
+
+Icons, dock, top bar, Island, widgets, clock and font
+Belgilar, dok, yuqori panel, Orol, vidjetlar, soat va shrift
+
+Each one has its own styles, shapes and colours.
+Har birining oʻz uslublari, shakllari va ranglari bor.
+
+Dock
+Dok
+
+Show the dock
+Dokni koʻrsatish
+
+Size
+Oʻlchami
+
+Where it sits
+Qayerda turadi
+
+Left
+Chap
+
+Right
+Oʻng
+
+Magnification
+Kattalashish
+
+Hide the dock
+Dokni yashirish
+
+Never
+Hech qachon
+
+When a window covers it
+Oyna uni yopganda
+
+Always
+Har doim
+
+Covered
+Yopilgan
+
+Coloured window buttons
+Rangli oyna tugmalari
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Qizil yopadi, sariq yigʻadi, yashil kattalashtiradi. Tugmalarini boshqa dasturlardan yashiradigan ilovalar oʻzinikini saqlaydi.
+
+Open and close animations
+Ochilish va yopilish animatsiyalari
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Oynalar dokdan oʻsib chiqadi va yana unga oqib kiradi. Asosiy ekraningizda.
+
+Never used them?
+Hech ishlatmaganmisiz?
+
+Try one out, it takes ten seconds.
+Birini sinab koʻring, oʻn soniya ketadi.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Sichqonchani ekran burchagiga suring va bir lahza ushlab turing. Oʻyin yoki video ekranni toʻldirganda ular dam oladi.
+
+Apps
+Ilovalar
+
+Show window previews
+Oynalarni oldindan koʻrsatish
+
+Rest the mouse on an app that's open.
+Sichqonchani ochiq ilova ustida tuting.
+
+Mark the apps that are open
+Ochiq ilovalarni belgilash
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Nuqtalar, chiziqlar, nur yoki ramka. Uslublar boʻlimida tanlang.
+
+Show open apps that aren't kept in the dock
+Dokda saqlanmagan ochiq ilovalarni koʻrsatish
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Tartibini oʻzgartirish uchun belgilarni suring. Jild uchun birini boshqasining ustida ushlang. Olib tashlash uchun dokdan uzoqqa suring, saqlash uchun oʻng tugmani bosing.
+
+Show the menu bar
+Menyu panelini koʻrsatish
+
+24-hour clock
+24 soatlik format
+
+Show seconds
+Soniyalarni koʻrsatish
+
+Other apps' tray icons
+Boshqa ilovalarning trey belgilari
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Koʻrsatish yoki yashirish uchun paneldagi « belgisini bosing. Buni oʻchirish Flipside keyingi safar ishga tushganda kuchga kiradi.
+
+The Island
+Orol
+
+Show the Island
+Orolni koʻrsatish
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Asosiy ekran tepasidagi kichik kapsula. Musiqa va ovoz uchun chiqadi. Ochish uchun sichqonchani ustida tuting.
+
+Lyrics
+Qoʻshiq matni
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Soʻzlarni qoʻshiq bilan bir vaqtda koʻrsatadi. Buning uchun qoʻshiq nomi, ijrochisi va uzunligini lrclib.net bepul matnlar kutubxonasiga yuboradi. Boshida oʻchiq.
+
+When a device connects
+Qurilma ulanganda
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad yoki shu kompyuterga bogʻlangan istalgan narsa. Nomini, maʼlum boʻlsa batareyasini ham koʻrsatadi.
+
+Any device
+Istalgan qurilma
+
+Apple only
+Faqat Apple
+
+Off
+Oʻchiq
+
+Timer
+Taymer
+
+Or open search and type “timer 10”.
+Yoki qidiruvni oching va “timer 10” deb yozing.
+
+Start a timer
+Taymerni boshlash
+
+1 minute
+1 daqiqa
+
+5 minutes
+5 daqiqa
+
+10 minutes
+10 daqiqa
+
+25 minutes
+25 daqiqa
+
+1 hour
+1 soat
+
+Music
+Musiqa
+
+Music wallpapers
+Musiqali fon rasmlari
+
+Eight that move to whatever your PC is playing.
+Kompyuteringiz nima chalsa, shunga qarab harakatlanadigan sakkiztasi.
+
+Browse
+Koʻrib chiqish
+
+Bars and wallpapers in
+Ustunlar va fon rasmlari rangi
+
+The colour of everything that moves to music.
+Musiqaga harakatlanadigan hamma narsaning rangi.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Ular kompyuteringiz chalayotgan ovozni tinglaydi, mikrofonni hech qachon emas. Hech narsa yozilmaydi, saqlanmaydi va yuborilmaydi.
+
+Tiles
+Plitkalar
+
+Shortcut
+Tezkor tugma
+
+Opens search from anywhere.
+Qidiruvni istalgan joydan ochadi.
+
+Another program is using this shortcut. Try a different one.
+Bu tugmalarni boshqa dastur ishlatmoqda. Boshqasini sinab koʻring.
+
+Windows key opens search
+Windows tugmasi qidiruvni ochadi
+
+Tap it on its own. Shortcuts like Win+E still work.
+Uni yolgʻiz bosing. Win+E kabi tugmalar baribir ishlaydi.
+
+Search files
+Fayllarni qidirish
+
+Uses Windows' own index of your user folder.
+Foydalanuvchi jildingiz uchun Windows’ning oʻz indeksidan foydalanadi.
+
+Search clipboard history
+Bufer tarixidan qidirish
+
+Only if clipboard history is on in Windows (Win+V).
+Faqat Windows’da bufer tarixi yoqilgan boʻlsa (Win+V).
+
+Web
+Veb
+
+Search with
+Nima bilan qidirish
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Windows 10 va 11 uchun shisha dok, menyu paneli, boshqaruv markazi va qidiruv.
+
+Welcome screen
+Kutib olish ekrani
+
+Set everything up again, and see how it all works.
+Hammasini qaytadan sozlang va qanday ishlashini koʻring.
+
+Open
+Ochish
+
+What's new
+Yangiliklar
+
+The newest things in Flipside, in moving pictures.
+Flipside’dagi eng yangi narsalar, harakatli rasmlarda.
+
+Show
+Koʻrsatish
+
+Get help, hear about new versions and show off your desktop.
+Yordam oling, yangi versiyalardan xabardor boʻling va ish stolingizni koʻrsating.
+
+Join
+Qoʻshilish
+
+Its files
+Uning fayllari
+
+Your settings and a log. They stay on this PC.
+Sozlamalaringiz va jurnal. Ular shu kompyuterda qoladi.
+
+Updates
+Yangilanishlar
+
+Newer versions
+Yangiroq versiyalar
+
+Look for new versions
+Yangi versiyalarni qidirish
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Kuniga bir marta GitHub’dan eng yangi versiyani soʻraydi. Yangilash tugmasini bosmaguningizcha hech narsa oʻrnatilmaydi.
+
+Everything Flipside can do that's easy to miss.
+Flipside qila oladigan va oson eʼtibordan chetda qoladigan hamma narsa.
+
+Point things out
+Menga narsalarni koʻrsatib tur
+
+A small note about something you haven't used yet. One a day at most.
+Hali ishlatmagan narsangiz haqida kichik eslatma. Kuniga koʻpi bilan bitta.
+
+Not tried yet
+Hali sinalmagan
+
+You've used these
+Bularni ishlatgansiz
+
+Not chosen yet
+Hali tanlanmagan
+
+Show the AI button
+AI tugmasini koʻrsatish
+
+In the bar at the top of the screen.
+Ekran tepasidagi panelda.
+
+Your AI
+Sizning AI
+
+Pick who answers your questions.
+Savollaringizga kim javob berishini tanlang.
+
+Model
+Model
+
+Bigger models answer better and use up more.
+Kattaroq modellar yaxshiroq javob beradi va koʻproq sarflaydi.
+
+Checking…
+Tekshirilmoqda…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Alohida bepul ilova. Modelini chatdagi nomni bosib tanlang.
+
+Don't have it?
+Sizda yoʻqmi?
+
+Get Ollama
+Ollama olish
+
+Not running
+Ishlamayapti
+
+Running, no models yet
+Ishlayapti, hali model yoʻq
+
+Ready, 1 model
+Tayyor, 1 model
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Kalitlar Windows’ning oʻz shifrlashi bilan qulflanadi, shuning uchun ularni faqat shu kompyuterdagi Windows hisobingiz ocha oladi. Kalit faqat tegishli kompaniyaga yuboriladi.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Siz soʻramaguningizcha Flipside hech narsa yubormaydi, keyin ham faqat siz tanlagan AI’ga. Chatlaringizni saqlamaydi, lekin oʻsha kompaniya yuborganingizni saqlashi mumkin. Claude yoki ChatGPT obunasida kalit yoʻq, shuning uchun ular uchun Claude ilovasini yoki ChatGPT saytini tanlang.
+
+Saved
+Saqlandi
+
+Flipside never shows it again.
+Flipside uni boshqa hech qachon koʻrsatmaydi.
+
+Remove
+Olib tashlash
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Bu kalitga oʻxshamaydi. Qayta nusxalang va toʻliq joylang.
+
+Windows couldn't save that key.
+Windows bu kalitni saqlay olmadi.
+
+Paste your key
+Kalitingizni joylang
+
+Google gives you a key for free
+Google sizga bepul kalit beradi
+
+Make a key
+Kalit yaratish
+
+Free use has a daily limit.
+Bepul foydalanishning kunlik chegarasi bor.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Yaratish bepul. Har bir savol uchun toʻlaysiz, odatda juda oz.
+
+See them big
+Ularni katta koʻring
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Hammasini toʻliq ekranda koʻring, Wallpaper Engine’dagilarni ham.
+
+Browse everything on the whole screen.
+Hammasini toʻliq ekranda koʻring.
+
+How a new one arrives
+Yangisi qanday keladi
+
+Between Flipside's own wallpapers.
+Flipside’ning oʻz fon rasmlari orasida.
+
+Circle
+Doira
+
+Wipe
+Artish
+
+Slide
+Sirpanish
+
+Fade
+Soʻnish
+
+Motion
+Harakat
+
+Turn it off to keep the picture still. That also saves power.
+Rasm qimirlamasligi uchun oʻchiring. Bu quvvatni ham tejaydi.
+
+Rest when you're away
+Siz yoʻqligingizda dam olish
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Sichqoncha va klaviaturasiz besh daqiqadan keyin harakatlanuvchi narsalar siz qaytguncha toʻxtaydi. Musiqa yoki video oʻynayotganda emas.
+
+Flowing colours
+Oquvchi ranglar
+
+Handmade
+Qoʻlda yasalgan
+
+Space
+Koinot
+
+Moves to your music
+Musiqangizga harakatlanadi
+
+Colour of the music ones
+Musiqalilarining rangi
+
+It can follow the cover of the song that's playing.
+U chalinayotgan qoʻshiq muqovasiga moslasha oladi.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Bular kompyuteringiz chalayotgan ovozni tinglaydi, mikrofonni hech qachon emas. Hech narsa yozilmaydi, saqlanmaydi va yuborilmaydi.
+
+Add a video
+Video qoʻshish
+
+Choose a video
+Video tanlash
+
+Your videos
+Videolaringiz
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Fon rasmlari ovozsiz oʻynaydi va oyna yoki oʻyin ekranni yopganda toʻxtaydi.
+
+From your Wallpaper Engine
+Wallpaper Engine’ingizdan
+
+Your Steam wallpapers
+Steam fon rasmlaringiz
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Nomlari bilan katta koʻrsatilgan. Ularni Wallpaper Engine oʻynatadi, shuning uchun Harakat kaliti ularni oʻzgartirmaydi. Kattalar uchun deb belgilangan hamma narsa olib tashlangan.
+
+From the cover
+Muqovadan
+
+White
+Oq
+
+Blue
+Koʻk
+
+Green
+Yashil
+
+Amber
+Kahrabo
+
+Coral
+Marjon
+
+Pink
+Pushti
+
+Violet
+Binafsha
+
+Remove from this list
+Bu roʻyxatdan olib tashlash
+
+Move them around
+Joyini oʻzgartirish
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Buni yoqmaguningizcha ular joyida qulflangan. Istagan joyingizga suring, soʻng koʻk belgini bosing.
+
+1 line
+1 qator
+
+Change
+Oʻzgartirish
+
+Make your own
+Oʻzingiznikini yasang
+
+Pick what it shows, how big and in which colours.
+Nimani koʻrsatishi, oʻlchami va ranglarini tanlang.
+
+New widget
+Yangi vidjet
+
+My widget
+Mening vidjetim
+
+Day
+Kun
+
+Medium
+Oʻrtacha
+
+Time
+Vaqt
+
+Huge
+Ulkan
+
+Date
+Sana
+
+Small
+Kichik
+
+Yours
+Sizniki
+
+Ready-made
+Tayyor
+
+Colours
+Ranglar
+
+Photo
+Surat
+
+No photo yet
+Hali surat yoʻq
+
+Choose
+Tanlash
+
+Focus timer
+Diqqat taymeri
+
+Minutes
+Daqiqa
+
+World clocks
+Dunyo soatlari
+
+Middle
+Oʻrta
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Vidjetlar asosiy ekranda fon rasmi ustida, oynalar ortida turadi. Koʻproq uchun oʻng tugmani bosing.
+
+Text
+Matn
+
+Six letters and digits, like FF8800
+Oltita harf va raqam, masalan FF8800
+
+Tall
+Baland
+
+Big
+Katta
+
+Name
+Nomi
+
+Shape
+Shakli
+
+In the middle
+Oʻrtada
+
+Or against the left side.
+Yoki chap tomonda.
+
+Your own words
+Oʻz soʻzlaringiz
+
+Hello
+Salom
+
+Turn lyrics on under Island to see the words.
+Soʻzlarni koʻrish uchun Orol boʻlimida qoʻshiq matnini yoqing.
+
+Line
+Qator
+
+Up
+Yuqoriga
+
+Down
+Pastga
+
+Add a line
+Qator qoʻshish
+
+Add
+Qoʻshish
+
+What it shows
+Nimani koʻrsatadi
+
+Pick a pair
+Bir juftni tanlang
+
+Or type your own.
+Yoki oʻzingiznikini yozing.
+
+Finished?
+Tugadimi?
+
+It's already on your desktop.
+U allaqachon ish stolingizda.
+
+Delete
+Oʻchirib tashlash
+
+Done
+Tayyor
+
+Changed your mind?
+Fikringiz oʻzgardimi?
+
+Puts everything back to how it was before the last setup.
+Hammasini oxirgi toʻplamdan oldingi holatga qaytaradi.
+
+Go back
+Qaytish
+
+Right-click one of yours to remove it.
+Oʻzingiznikini olib tashlash uchun oʻng tugma bilan bosing.
+
+Keep the way it looks now
+Hozirgi koʻrinishni saqlash
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Fon rasmi, ranglar, belgilar, dok va vidjetlarni saqlaydi.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Toʻplam fon rasmi, yorugʻ yoki qorongʻi rejim, belgilar, dok va vidjetlarni oʻzgartiradi. Ilovalaringiz va qolgan hammasi oʻz holicha qoladi.
+
+Clear
+Toza
+
+Outline
+Kontur
+
+Default
+Standart
+
+Tinted
+Tusli
+
+Bold
+Qalin
+
+Pixel
+Piksel
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Doiralar
+
+Dotted
+Nuqtali
+
+Squares
+Kvadratlar
+
+Hexagons
+Oltiburchaklar
+
+Flowers
+Gullar
+
+After hours
+Ishdan keyin
+
+Ink
+Siyoh
+
+Sunday paper
+Yakshanba gazetasi
+
+Glass tiles
+Shisha plitkalar
+
+Paper
+Qogʻoz
+
+Red
+Qizil
+
+Sherbet
+Sharbat
+
+Butter
+Sariyogʻ
+
+Mint
+Yalpiz
+
+Rose
+Atirgul
+
+Lilac
+Nastarin
+
+Deep end
+Chuqur suv
+
+Navy
+Toʻq koʻk
+
+Record shop
+Plastinka doʻkoni
+
+Greenhouse
+Issiqxona
+
+Forest
+Oʻrmon
+
+Arcade
+Oʻyin zali
+
+Far out
+Juda uzoqda
+
+Bare
+Sodda
+
+No tile
+Plitkasiz
+
+Late shift
+Tungi smena
+
+Glow
+Nur
+
+Rings
+Halqalar
+
+Black
+Qora
+
+Cartridge
+Kartrij
+
+Lines
+Chiziqlar
+
+Typewriter
+Yozuv mashinkasi
+
+Soft play
+Yumshoq oʻyin
+
+Minimal
+Minimal
+
+Friendly
+Samimiy
+
+Cover
+Muqova
+
+Dots
+Nuqtalar
+
+Before
+Avval
+
+Go back to how it was
+Avvalgidek qilish
+
+Save this one…
+Buni saqlash…
+
+Drops
+Tomchilar
+
+Leaves
+Barglar
+
+Frame
+Ramka
+
+Roman
+Rim
+
+Digital
+Raqamli
+
+Clean
+Ozoda
+
+Bookish
+Kitobiy
+
+Handwritten
+Qoʻlyozma
+
+Comic
+Komiks
+
+Style
+Uslub
+
+Colour
+Rang
+
+No colour
+Rangsiz
+
+Corners
+Burchaklar
+
+Square to round.
+Kvadratdan doiragacha.
+
+Surprise me
+Meni hayratlantir
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Yangi koʻrinish aralashtiradi. Fon rasmi va vidjetlar joyida qoladi.
+
+Back to normal
+Odatdagiga qaytish
+
+Every style on this page, the way Flipside comes.
+Bu sahifadagi barcha uslublar, Flipside qanday kelsa, shundayligicha.
+
+Reset
+Tiklash
+
+Icons
+Belgilar
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Nuqtali, Kontur va Mono sichqoncha ustida turganda ranglarini koʻrsatadi.
+
+Rounded
+Yumaloq
+
+For the Tinted style.
+Tusli uslub uchun.
+
+Stretch across the screen
+Ekran boʻylab choʻzish
+
+From one side to the other, like a taskbar.
+Bir chetdan ikkinchisigacha, vazifalar paneli kabi.
+
+Open apps
+Ochiq ilovalar
+
+Mark
+Belgi
+
+Turned off right now. Picking one turns them back on.
+Hozir oʻchiq. Birini tanlash uni yana yoqadi.
+
+Black or white, whichever shows best
+Qora yoki oq, qaysi biri yaxshi koʻrinsa
+
+Top bar
+Yuqori panel
+
+Not for Shade or None.
+Soya yoki Hech biri uchun emas.
+
+Cover takes its colour from the song that's playing.
+Muqova rangini chalinayotgan qoʻshiqdan oladi.
+
+Always dark enough to read.
+Har doim oʻqish uchun yetarlicha toʻq.
+
+Widgets you've given their own colours keep them.
+Oʻz rangini berganingiz vidjetlar uni saqlaydi.
+
+Clock
+Soat
+
+Menus, search and control centre
+Menyular, qidiruv va boshqaruv markazi
+
+Letters
+Harflar
+
+Font
+Shrift
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Yorugʻ va qorongʻi rejim hamda shisha shaffofligi Tashqi koʻrinish boʻlimida. Butun koʻrinishni Toʻplamlar boʻlimida saqlang.
+
+The time on a glass dial.
+Shisha siferblatdagi vaqt.
+
+PC stats
+Kompyuter holati
+
+Processor, memory and storage.
+Protsessor, xotira va disk.
+
+Calendar
+Taqvim
+
+Today and the month around it.
+Bugun va uning oyi.
+
+Now playing
+Hozir chalinmoqda
+
+The song, its cover and buttons, with bars that follow the sound.
+Qoʻshiq, muqovasi va tugmalari, ovozga ergashadigan ustunlar bilan.
+
+The words, in time with the song.
+Soʻzlar, qoʻshiq bilan bir vaqtda.
+
+Visualizer
+Vizualizator
+
+Just the bars, moving to your music.
+Faqat ustunlar, musiqangizga harakatlanadi.
+
+Click to start. Scroll on it to change the minutes.
+Boshlash uchun bosing. Daqiqalarni oʻzgartirish uchun ustida aylantiring.
+
+The time in three places.
+Uch joydagi vaqt.
+
+One of your pictures, on your desktop.
+Ish stolidagi bir suratingiz.
+
+Processor
+Protsessor
+
+Memory
+Xotira
+
+Storage
+Disk
+
+Done editing
+Tahrirni tugatish
+
+Edit widgets
+Vidjetlarni tahrirlash
+
+Hide this widget
+Bu vidjetni yashirish
+
+Put widgets back in the corner
+Vidjetlarni burchakka qaytarish
+
+Widget Settings…
+Vidjet sozlamalari…
+
+Sky
+Osmon
+
+Your own
+Oʻz tanlovingiz
+
+Square
+Kvadrat
+
+Wide
+Keng
+
+Music bars
+Musiqa ustunlari
+
+Nothing playing
+Hech narsa chalinmayapti
+
+Play something in any app
+Istalgan ilovada biror narsa qoʻying
+
+Lyrics are off
+Qoʻshiq matni oʻchiq
+
+This player doesn't say where it is
+Bu pleyer qayerdaligini aytmaydi
+
+Asks lrclib.net for the words of each song
+Har bir qoʻshiq soʻzlarini lrclib.net’dan soʻraydi
+
+Turn on
+Yoqish
+
+Click to stop
+Toʻxtatish uchun bosing
+
+min focus
+daq diqqat
+
+Tomorrow
+Ertaga
+
+Yesterday
+Kecha
+
+Today
+Bugun
+
+Click to choose a photo
+Surat tanlash uchun bosing
+
+That photo isn't there any more
+U surat endi u yerda yoʻq
+
+Choose a photo
+Surat tanlash
+
+Time with seconds
+Soniyali vaqt
+
+Greeting
+Salomlashuv
+
+Battery
+Batareya
+
+Song
+Qoʻshiq
+
+Artist
+Ijrochi
+
+Large
+Katta
+
+Good night
+Xayrli tun
+
+Good morning
+Xayrli tong
+
+Good afternoon
+Xayrli kun
+
+Good evening
+Xayrli kech
+
+Plugged in
+Quvvatlanmoqda
+
+No timer
+Taymer yoʻq
+
+Empty
+Boʻsh
+
+Choose a photo…
+Surat tanlash…
+
+Change this widget…
+Bu vidjetni oʻzgartirish…
+
+Colour…
+Rang…
+
+Your own…
+Oʻz tanlovingiz…
+
+Bluetooth
+Bluetooth
+
+Network
+Tarmoq
+
+Now Playing
+Hozir chalinmoqda
+
+Dark Mode
+Qorongʻi rejim
+
+Night Light
+Tungi yorugʻlik
+
+Second Screen
+Ikkinchi ekran
+
+Screenshot
+Skrinshot
+
+Screen Recording
+Ekranni yozish
+
+Keep Awake
+Uygʻoq turish
+
+Focus
+Diqqat
+
+Display
+Displey
+
+Sound
+Ovoz
+
+Not available
+Mavjud emas
+
+On
+Yoqilgan
+
+This screen can't be dimmed from Windows
+Bu ekranni Windows orqali xiralashtirib boʻlmaydi
+
+Edit Controls
+Boshqaruvni tahrirlash
+
+Not Playing
+Chalinmayapti
+
+No paired devices
+Bogʻlangan qurilma yoʻq
+
+Bluetooth is off
+Bluetooth oʻchiq
+
+Bluetooth Settings…
+Bluetooth sozlamalari…
+
+Output
+Chiqish
+
+Looking for speakers…
+Karnaylar qidirilmoqda…
+
+Play something and it shows up here
+Biror narsa qoʻying, shu yerda chiqadi
+
+Time's up
+Vaqt tugadi
+
+Again
+Yana
+
+Stop
+Toʻxtatish
+
++1 min
++1 daq
+
+This player doesn't say where it is in the song
+Bu pleyer qoʻshiqning qayeridaligini aytmaydi
+
+Stop the timer
+Taymerni toʻxtatish
+
+Music wallpapers…
+Musiqali fon rasmlari…
+
+Hide the Island
+Orolni yashirish
+
+Island Settings…
+Orol sozlamalari…
+
+Connected
+Ulandi
+
+Case
+Gʻilof
+
+Empty Recycle Bin…
+Savatni boʻshatish…
+
+Rename…
+Nomini oʻzgartirish…
+
+Take it apart
+Jildni tarqatish
+
+Remove from Dock
+Dokdan olib tashlash
+
+Keep in Dock
+Dokda saqlash
+
+Put in a folder…
+Jildga solish…
+
+New folder
+Yangi jild
+
+Show in File Explorer
+File Explorer’da koʻrsatish
+
+Dock Settings…
+Dok sozlamalari…
+
+Take out of the folder
+Jilddan chiqarish
+
+Name this folder
+Jildga nom bering
+
+Cancel
+Bekor qilish
+
+Settings
+Sozlamalar
+
+Files
+Fayllar
+
+Actions
+Amallar
+
+Default apps
+Standart ilovalar
+
+Browser, music, player
+Brauzer, musiqa, pleyer
+
+Resolution, scale, HDR
+Aniqlik, masshtab, HDR
+
+Sound settings
+Ovoz sozlamalari
+
+Speakers, microphone
+Karnaylar, mikrofon
+
+Wi-Fi settings
+Wi-Fi sozlamalari
+
+Networks
+Tarmoqlar
+
+Bluetooth & devices
+Bluetooth va qurilmalar
+
+Headphones, mice, phones
+Quloqchin, sichqoncha, telefon
+
+Background
+Orqa fon
+
+Dark mode, accent
+Qorongʻi rejim, urgʻu rangi
+
+Themes
+Mavzular
+
+Windows themes
+Windows mavzulari
+
+Lock screen
+Qulf ekrani
+
+Picture, status
+Rasm, holat
+
+Taskbar
+Vazifalar paneli
+
+Icons, behaviour
+Belgilar, xatti-harakat
+
+Start menu
+Boshlash menyusi
+
+Layout, folders
+Joylashuv, jildlar
+
+Installed apps
+Oʻrnatilgan ilovalar
+
+Uninstall, change
+Oʻchirish, oʻzgartirish
+
+Startup apps
+Ishga tushadigan ilovalar
+
+What opens at sign-in
+Kirganda nima ochiladi
+
+Windows Update
+Windows Update
+
+Get updates
+Yangilanishlarni olish
+
+Free up space
+Joy boʻshatish
+
+Notifications
+Bildirishnomalar
+
+Alerts, do not disturb
+Ogohlantirishlar, bezovta qilmang
+
+Power
+Quvvat
+
+Screen and sleep times
+Ekran va uyqu vaqtlari
+
+Mouse
+Sichqoncha
+
+Speed, buttons
+Tezlik, tugmalar
+
+Keyboard
+Klaviatura
+
+Typing, shortcuts
+Yozish, tezkor tugmalar
+
+Date & time
+Sana va vaqt
+
+Time zone, clock
+Vaqt mintaqasi, soat
+
+Region, keyboards
+Mintaqa, klaviaturalar
+
+Accounts
+Hisoblar
+
+Your info
+Maʼlumotlaringiz
+
+Privacy
+Maxfiylik
+
+Permissions
+Ruxsatlar
+
+Gaming
+Oʻyinlar
+
+Game mode, captures
+Oʻyin rejimi, yozuvlar
+
+Night light settings
+Tungi yorugʻlik sozlamalari
+
+Warmer colours
+Iliqroq ranglar
+
+Multitasking
+Koʻp vazifalilik
+
+Snap, desktops
+Oynalarni yopishtirish, ish stollari
+
+About this PC
+Bu kompyuter haqida
+
+Specs, name
+Xususiyatlar, nomi
+
+Troubleshoot
+Nosozliklarni topish
+
+Fix problems
+Muammolarni tuzatish
+
+Fonts
+Shriftlar
+
+Add and view fonts
+Shrift qoʻshish va koʻrish
+
+Accessibility
+Maxsus imkoniyatlar
+
+Text size, contrast
+Matn oʻlchami, kontrast
+
+Printers & scanners
+Printerlar va skanerlar
+
+Add a printer
+Printer qoʻshish
+
+Private networks
+Xususiy tarmoqlar
+
+Switch light and dark
+Yorugʻ va qorongʻini almashtirish
+
+Warmer screen colours
+Iliqroq ekran ranglari
+
+Lock this PC
+Bu kompyuterni qulflash
+
+Put this PC to sleep
+Bu kompyuterni uxlatish
+
+Stop this PC sleeping, or let it sleep again
+Kompyuter uxlashini toʻxtatish yoki yana ruxsat berish
+
+Restart
+Qayta yoqish
+
+Asks first
+Avval soʻraydi
+
+Shut Down
+Oʻchirish
+
+Empty Recycle Bin
+Savatni boʻshatish
+
+Capture part of the screen
+Ekranning bir qismini olish
+
+Record Screen
+Ekranni yozib olish
+
+Record a video
+Video yozish
+
+Hide every window
+Har bir oynani yashirish
+
+See everything that's open
+Ochiq narsalarning hammasini koʻrish
+
+Mute
+Ovozni oʻchirish
+
+Turn sound on or off
+Ovozni yoqish yoki oʻchirish
+
+Play or Pause
+Ijro yoki pauza
+
+Control your music
+Musiqangizni boshqaring
+
+Next Track
+Keyingi qoʻshiq
+
+Skip this song
+Bu qoʻshiqni oʻtkazib yuborish
+
+5 Minute Timer
+5 daqiqalik taymer
+
+Counts down at the top
+Yuqorida teskari sanaydi
+
+10 Minute Timer
+10 daqiqalik taymer
+
+25 Minute Timer
+25 daqiqalik taymer
+
+Stop Timer
+Taymerni toʻxtatish
+
+Ends the countdown
+Teskari sanoqni tugatadi
+
+Wallpapers
+Fon rasmlari
+
+Browse them on the whole screen
+Ularni toʻliq ekranda koʻring
+
+Change the whole look with one click
+Butun koʻrinishni bir bosishda oʻzgartiring
+
+Undo Setup
+Toʻplamni bekor qilish
+
+Go back to how your desktop was
+Ish stolini avvalgidek qilish
+
+Put things on your desktop, or make your own
+Ish stoliga narsalar qoʻying yoki oʻzingiz yasang
+
+Show or hide the words of songs
+Qoʻshiq soʻzlarini koʻrsatish yoki yashirish
+
+Focus Timer
+Diqqat taymeri
+
+Starts the minutes you picked for the focus widget
+Diqqat vidjeti uchun tanlagan daqiqalaringizni boshlaydi
+
+Look, dock and bar
+Koʻrinish, dok va panel
+
+Bring back the normal taskbar
+Odatdagi vazifalar panelini qaytarish
+
+Setup, changes the whole look
+Toʻplam, butun koʻrinishni oʻzgartiradi
+
+Calculator · Press Enter to copy
+Kalkulyator · Nusxalash uchun Enter bosing
+
+Timer · Press Enter to start
+Taymer · Boshlash uchun Enter bosing
+
+Web · Your browser
+Veb · Brauzeringiz
+
+App
+Ilova
+
+Search apps
+Ilovalarni qidirish
+
+Run
+Ishga tushirish
+
+Moving
+Harakatli
+
+Your Windows wallpaper
+Windows fon rasmingiz
+
+Picture
+Rasm
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Wallpaper Engine’dan soʻralmoqda…
+
+Fades in, as Wallpaper Engine shows this one itself
+Sekin chiqadi, chunki uni Wallpaper Engine oʻzi koʻrsatadi
+
+Next kind
+Keyingi tur
+
+Use it
+Ishlatish
+
+Close
+Yopish
+
+Silk
+Ipak
+
+Tide
+Koʻtarilish
+
+Dunes
+Qumtepalar
+
+Fern
+Qirqquloq
+
+Petals
+Gulbarglar
+
+Graphite
+Grafit
+
+Cut paper
+Qirqilgan qogʻoz
+
+Marbled ink
+Marmar siyoh
+
+Retro print
+Retro bosma
+
+Black hole
+Qora tuynuk
+
+Galaxy
+Galaktika
+
+Eclipse
+Tutilish
+
+Bars
+Ustunlar
+
+Dot matrix
+Nuqtali matritsa
+
+Ring
+Halqa
+
+Wave
+Toʻlqin
+
+Ridges
+Tizmalar
+
+Record
+Plastinka
+
+Ripples
+Mavjlar
+
+Skyline
+Shahar silueti
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine uni koʻrsatishni istamadi. Wallpaper Engine’ni oching va oʻsha yerdan tanlang.
+
+This wallpaper couldn't be shown.
+Bu fon rasmini koʻrsatib boʻlmadi.
+
+That video isn't there any more.
+U video endi u yerda yoʻq.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows bu videoni oʻynata olmaydi. MP4 (H.264) sinab koʻring.
+
+There's no picture in this video.
+Bu videoda tasvir yoʻq.
+
+Top left
+Yuqori chap
+
+Top right
+Yuqori oʻng
+
+Bottom left
+Pastki chap
+
+Bottom right
+Pastki oʻng
+
+All apps
+Barcha ilovalar
+
+Show the desktop
+Ish stolini koʻrsatish
+
+All open windows
+Barcha ochiq oynalar
+
+Lock the PC
+Kompyuterni qulflash
+
+Push your mouse into the glowing corner
+Sichqonchani porlayotgan burchakka suring
+
+Skip
+Oʻtkazib yuborish
+
+That's a hot corner!
+Bu — faol burchak!
+
+You're all set
+Hammasi tayyor
+
+Set more corners
+Yana burchaklar sozlash
+
+Looking for the lyrics…
+Qoʻshiq matni qidirilmoqda…
+
+No timed lyrics for this one
+Bunga vaqtli matn yoʻq
+
+Looking…
+Qidirilmoqda…
+
+You have the newest version.
+Sizda eng yangi versiya.
+
+Restarting…
+Qayta ishga tushmoqda…
+
+See if there's a newer Flipside.
+Yangiroq Flipside bor-yoʻqligini koʻring.
+
+Update
+Yangilash
+
+Check
+Tekshirish
+
+A new version
+Yangi versiya
+
+Couldn't reach GitHub. Try again later.
+GitHub’ga ulanib boʻlmadi. Keyinroq urinib koʻring.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside oʻz jildidagi fayllarni oʻzgartira olmaydi. Yangi versiyani GitHub’dan oling.
+
+The download came through damaged, so nothing was changed. Try again.
+Yuklanma buzilgan holda keldi, shuning uchun hech narsa oʻzgarmadi. Qayta urinib koʻring.
+
+The download stopped, so nothing was changed. Try again.
+Yuklab olish toʻxtadi, shuning uchun hech narsa oʻzgarmadi. Qayta urinib koʻring.
+
+Flipside will be back in a moment.
+Flipside bir lahzada qaytadi.
+
+The update didn't work
+Yangilash amalga oshmadi
+
+Would you like to update?
+Yangilashni xohlaysizmi?
+
+All your settings are just how you left them.
+Barcha sozlamalaringiz siz qoldirgandek.
+
+Not now
+Hozir emas
+
+Yes, update
+Ha, yangilash
+
+Open GitHub
+GitHub’ni ochish
+
+Nice
+Ajoyib
+
+What's new in Flipside
+Flipside’dagi yangiliklar
+
+Welcome to Flipside
+Flipside’ga xush kelibsiz
+
+Continue
+Davom etish
+
+Start using Flipside
+Flipside’dan foydalanishni boshlash
+
+How do you want it laid out?
+Qanday joylashtirishni xohlaysiz?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Birini tanlang va ekran oʻzgarishini koʻring. Keyin Sozlamalarda oʻzgartirishingiz mumkin.
+
+Dock and top bar
+Dok va yuqori panel
+
+The full Flipside look
+Flipside’ning toʻliq koʻrinishi
+
+Just the dock
+Faqat dok
+
+Nothing at the top
+Tepada hech narsa yoʻq
+
+Just the top bar
+Faqat yuqori panel
+
+Keeps the Windows taskbar
+Windows vazifalar paneli qoladi
+
+Show it on
+Qayerda koʻrsatish
+
+Every monitor
+Har bir monitor
+
+My main monitor only
+Faqat asosiy monitorim
+
+It comes straight back if you quit Flipside.
+Flipside’dan chiqsangiz, u darhol qaytadi.
+
+Your dock
+Dokingiz
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Siz doksiz joylashuvni tanladingiz, shuning uchun bu yerda sozlaydigan narsa yoʻq.
+
+Show the dock after all
+Baribir dokni koʻrsatish
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+U hozir ekranning pastida. Bularni siljiting va uni kuzating, soʻng sichqonchani ustidan yurgizing.
+
+How much icons grow
+Belgilar qanchalik kattalashadi
+
+When your mouse is over them.
+Sichqoncha ularning ustida boʻlganda.
+
+Show open windows
+Ochiq oynalarni koʻrsatish
+
+Small live pictures when you hover over an app.
+Ilovani koʻrsatganingizda kichik jonli rasmlar.
+
+The Island and widgets
+Orol va vidjetlar
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Vidjetlar fon rasmi ustida, oynalar ortida, shuning uchun bu yerda tugatganingizda ularni koʻrasiz.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Tepada musiqa, ovoz va taymerlar uchun chiqadigan kapsula. Ochish uchun sichqonchani ustida tuting. Taymer uchun qidiruvni oching va “timer 10” deb yozing.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Ular joyida qulflangan. Bu yerda tugatgach surish uchun buni yoqing, soʻng qayta qulflash uchun koʻk belgini bosing.
+
+Pick your look
+Koʻrinishingizni tanlang
+
+This changes the dock, the menus and every panel.
+Bu dok, menyular va har bir panelni oʻzgartiradi.
+
+Changes Windows and your apps too.
+Windows va ilovalaringizni ham oʻzgartiradi.
+
+Icon colour
+Belgi rangi
+
+Sound and everyday things
+Ovoz va kundalik narsalar
+
+The volume changes as you move it.
+Siljitganingiz sari ovoz oʻzgaradi.
+
+Volume
+Ovoz balandligi
+
+Shortcuts like Win+E still work.
+Win+E kabi tugmalar baribir ishlaydi.
+
+Red closes, yellow minimises, green fills the screen.
+Qizil yopadi, sariq yigʻadi, yashil ekranni toʻldiradi.
+
+Windows pour into the dock
+Oynalar dokka oqib kiradi
+
+When you open, close or minimise them.
+Ularni ochganda, yopganda yoki yigʻganda.
+
+How to use it
+Qanday foydalanish
+
+Try them now if you like. Click anywhere else to close what opens.
+Xohlasangiz hozir sinab koʻring. Ochilganni yopish uchun boshqa joyni bosing.
+
+Tap the Windows key
+Windows tugmasini bosing
+
+Click the magnifying glass at the top
+Yuqoridagi lupani bosing
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Ilovani ochish uchun bosing, yigʻish uchun yana bosing. Tartiblash uchun suring, koʻproq uchun oʻng tugma.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Chapdagi menyular siz ishlatayotgan ilovaniki. Musiqa, ovoz va soat oʻngda.
+
+Control centre
+Boshqaruv markazi
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Soat yonidagi ikki kichik kalit. Ovoz, yorqinlik, qorongʻi rejim va skrinshotlar.
+
+Window buttons
+Oyna tugmalari
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Har bir oynaning oʻng tomonida. Qizil yopadi, sariq yigʻadi, yashil ekranni toʻldiradi.
+
+Ask an AI
+AI’dan soʻrang
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude, ChatGPT, Gemini, Muse yoki kompyuteringizda ishlaydiganini tanlang. Siz soʻramaguningizcha hech narsa yuborilmaydi.
+
+Settings and quitting
+Sozlamalar va chiqish
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Sozlamalarni topish uchun "Flipside", oddiy Windows’ni qaytarish uchun "Flipside’dan chiqish" deb qidiring.
+
+This is what it looks like once you've picked one.
+Birini tanlaganingizdan keyin shunday koʻrinadi.
+
+Easiest
+Eng osoni
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude ilovasi yoki ChatGPT sayti. Savolingiz oʻsha yerda ochiladi, yuborishga tayyor.
+
+Free, right in the bar
+Bepul, toʻgʻridan-toʻgʻri panelda
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Google’ning bepul kaliti bilan Gemini yoki oʻz kompyuteringizda ishlaydigan Ollama.
+
+With your own API key
+Oʻz API kalitingiz bilan
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Paneldagi Claude, ChatGPT yoki Muse. Ishlatganingizga qarab toʻlaysiz.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Tanlash uchun yuqori panelda “AI qoʻshish” tugmasini bosing. Buni oʻtkazib yuborsa ham boʻladi.
+
+Ask your AI
+AI’ingizdan soʻrang
+
+Allow user tracking?
+Foydalanuvchini kuzatishga ruxsat berasizmi?
+
+It shows the person who makes Flipside how many people are using it.
+Bu Flipside yaratuvchisiga uni qancha odam ishlatayotganini koʻrsatadi.
+
+What it sends
+Nima yuboradi
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Flipside yoqilganini, har oʻn daqiqada bir marta, versiyasi va har ishga tushganda oʻzgaradigan tasodifiy kod bilan.
+
+What it never sends
+Hech qachon nima yubormaydi
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Ismingiz, fayllaringiz yoki kompyuterda qilgan ishlaringiz. Internet manzilingiz saqlanmaydi.
+
+Yes, allow
+Ha, ruxsat beraman
+
+No thanks
+Yoʻq, rahmat
+
+You can change this any time in Settings, under About.
+Buni istalgan vaqtda Sozlamalarda, Haqida boʻlimida oʻzgartirishingiz mumkin.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Sozlamalar uchun yoki chiqib, oddiy Windows’ni qaytarish uchun yuqori chap burchakdagi Flipside belgisini bosing.\nBuni yana Sozlamalarda, Haqida boʻlimida koʻrishingiz mumkin.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Sozlamalarni ochish uchun "Flipside", oddiy Windows’ni qaytarish uchun "Flipside’dan chiqish" deb qidiring.\nBuni yana Sozlamalarda, Haqida boʻlimida koʻrishingiz mumkin.
+
+It didn't send. Check your internet and try again.
+Yuborilmadi. Internetni tekshirib, qayta urinib koʻring.
+
+Your complaint
+Shikoyatingiz
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Yozganingizni, Flipside versiyangizni va Windows versiyangizni yuboradi. Ismlar, parollar va shaxsiy narsalarni yozmang.
+
+Send
+Yuborish
+
+Write a few words first.
+Avval bir necha soʻz yozing.
+
+Sending…
+Yuborilmoqda…
+
+Something wrong?
+Biror narsa notoʻgʻrimi?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Flipside yaratuvchisiga ayting. Har biri oʻqiladi, lekin bu yerdan javob berib boʻlmaydi.
+
+Complaints
+Shikoyatlar
+
+Test
+Sinov
+
+Server and Clients
+Server va mijozlar
+
+Find in All Scripts
+Barcha skriptlardan topish
+
+Recent places
+Soʻnggi joylar
+
+Play
+Oʻynatish
+
+Play or Stop
+Oʻynatish yoki toʻxtatish
+
+Pause
+Pauza
+
+Next Frame
+Keyingi kadr
+
+Build Settings…
+Yigʻish sozlamalari…
+
+Build and Run
+Yigʻish va ishga tushirish
+
+Recent projects
+Soʻnggi loyihalar
+
+Start Debugging
+Nosozlikni tuzatishni boshlash
+
+Run Without Debugging
+Nosozlik tuzatishsiz ishga tushirish
+
+Command Palette…
+Buyruqlar palitrasi…
+
+Go to File…
+Faylga oʻtish…
+
+Find in All Files
+Barcha fayllardan topish
+
+Render
+Render
+
+Render Image
+Rasmni renderlash
+
+Render Animation
+Animatsiyani renderlash
+
+Play Animation
+Animatsiyani oʻynatish
+
+Recent files
+Soʻnggi fayllar
+
+Speakers
+Karnaylar
+
+Not connected
+Ulanmagan
+
+Data
+Maʼlumot
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Savatdagi hamma narsa butunlay oʻchirilsinmi? Buni bekor qilib boʻlmaydi.
+
+Restart your PC now? Save your work first.
+Kompyuter hozir qayta yoqilsinmi? Avval ishingizni saqlang.
+
+Shut down your PC now? Save your work first.
+Kompyuter hozir oʻchirilsinmi? Avval ishingizni saqlang.
+
+Stopped.
+Toʻxtatildi.
+
+Choose your AI
+AI’ingizni tanlang
+
+Switch AI
+AI’ni almashtirish
+
+Try again
+Qayta urinib koʻring
+
+Settings, AI
+Sozlamalar, AI
+
+AI settings
+AI sozlamalari
+
+Google gives you one free.
+Google sizga bittasini bepul beradi.
+
+Making one is free, then you pay for what you use.
+Yaratish bepul, keyin ishlatganingizga toʻlaysiz.
+
+Add key
+Kalit qoʻshish
+
+Ask, and it opens in Claude
+Soʻrang, Claude’da ochiladi
+
+Ask, and it opens in ChatGPT
+Soʻrang, ChatGPT’da ochiladi
+
+Claude app
+Claude ilovasi
+
+Free, no key. Opens your question in the Claude app or website.
+Bepul, kalitsiz. Savolingizni Claude ilovasida yoki saytida ochadi.
+
+ChatGPT website
+ChatGPT sayti
+
+Free, no key. Opens your question in your browser.
+Bepul, kalitsiz. Savolingizni brauzerda ochadi.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Bepul, kalitsiz. Oʻz kompyuteringizda ishlaydi, shuning uchun hech narsa tashqariga chiqmaydi.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Kalit kerak. Google’ning bepul darajasi bor va u yerda yozganingizdan mahsulotlarini yaxshilash uchun foydalanishi mumkin.
+
+Get a key
+Kalit olish
+
+Needs an API key. You pay Anthropic for what you use.
+API kaliti kerak. Anthropic’ga ishlatganingizga qarab toʻlaysiz.
+
+Needs an API key. You pay OpenAI for what you use.
+API kaliti kerak. OpenAI’ga ishlatganingizga qarab toʻlaysiz.
+
+Needs an API key. You pay Meta for what you use.
+API kaliti kerak. Meta’ga ishlatganingizga qarab toʻlaysiz.
+
+Counting
+Sanash
+
+Count me
+Meni sanang
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Flipside yaratuvchisiga yana bir nusxa yoqilganini va qaysi versiya ekanini koʻrsatadi. Kimligingizni hech qachon aytmaydi.
+
+left
+chap
+
+right
+oʻng
+
+bottom
+pastki
+
+top left
+yuqori chap
+
+top right
+yuqori oʻng
+
+bottom left
+pastki chap
+
+bottom right
+pastki oʻng
+
+Folder
+Jild
+
+Speaks your language
+Sizning tilingizda gapiradi
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Uni Sozlamalarda, Umumiy boʻlimida tanlang. Kuniga bir marta kichik eslatma hali sinab koʻrmagan narsangizni koʻrsatadi.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Toʻplamlar fon rasmi, ranglar, belgilar, dok va vidjetlarni birga oʻzgartiradi. Ular Sozlamalarda, Toʻplamlar boʻlimida, istalgan vaqtda qaytishingiz mumkin.
+
+Make every part your own
+Har bir qismini oʻzingizniki qiling
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Oʻn bir belgi uslubi, sakkiz shakl hamda dok, yuqori panel, Orol, vidjetlar, soat va shrift uchun alohida uslublar. Sozlamalar, soʻng Uslublar.
+
+See your wallpapers big
+Fon rasmlaringizni katta koʻring
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Flipside logotipini, soʻng Fon rasmlarini bosing. Wallpaper Engine boʻlsa, undagilar ham shu yerda.
+
+Says hello to your AirPods
+AirPods’ingizga salom beradi
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods, iPhone yoki bogʻlangan biror narsa ulanganda Orol uni koʻrsatadi, maʼlum boʻlsa batareyasi bilan. Sozlamalar, soʻng Orol.
+
+Lyrics, and wallpapers that hear music
+Qoʻshiq matni va musiqani eshitadigan fon rasmlari
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Toʻliq pleyer uchun sichqonchani Orol ustida tuting. Matn yoqmaguningizcha oʻchiq. Sakkizta yangi fon rasmi musiqangizga harakatlanadi.
+
+Make your own widgets
+Oʻz vidjetlaringizni yasang
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Nimani koʻrsatishini tanlang va har biriga oʻz rangini bering. Hozir chalinmoqda, diqqat taymeri, dunyo soatlari va surat ham bor.
+
+Dotted icons and folders
+Nuqtali belgilar va jildlar
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Nuqtali belgilar sichqoncha ostida toʻliq rangda yonadi. Jild yaratish uchun dokda bir ilovani boshqasining ustiga suring.
+
+For people who make things
+Biror narsa yaratadiganlar uchun
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender va VS Code yuqori panelda oʻz menyusini oladi. Soʻnggi loyihalaringiz uchun dokda ularni oʻng tugma bilan bosing.
+
+AI
+AI
+
+Search languages
+Tillarni qidirish
+
+No language with that name.
+Bunday nomli til yoʻq.
+
+Choose your language
+Tilingizni tanlang
+
+You can change it later in Settings, under General.
+Keyin Sozlamalarda, Umumiy boʻlimida oʻzgartirishingiz mumkin.
+
+Write a script that says hello
+Salom deydigan skript yoz
+
+Here's one in Python:
+Mana Python’da bittasi:
+
+Save it as *hello.py*, then run it.
+Uni *hello.py* nomi bilan saqlang, soʻng ishga tushiring.
+
+Save it as hello.py, then run it.
+Uni hello.py nomi bilan saqlang, soʻng ishga tushiring.
+
+Example, not a real answer
+Namuna, haqiqiy javob emas
+
+Got an idea for dinner tonight?
+Bugun kechki ovqatga biror fikr bormi?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*Sarimsoqli sariyogʻli pasta* qanday? Taxminan 15 daqiqa ketadi, koʻpi uyingizda bordir.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Sarimsoqli sariyogʻli pasta qanday? Taxminan 15 daqiqa ketadi, koʻpi uyingizda bordir.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+“{1}” uchun istalgan vaqtda sichqonchani {0} burchakka suring. Oʻzgartirish uchun Sozlamalar, soʻng Ish stoli va dok boʻlimiga oʻting.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+U hozir ekranning {0} tomonida. Bularni siljiting va uni kuzating, soʻng sichqonchani ustidan yurgizing.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Ekranning {0} chetigacha boring va sichqonchani u yerda bir lahza tuting.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} tayyor. Bu beta, shuning uchun bir nechta xato boʻlishi mumkin.
+
+Push your mouse to the {0} edge to bring it back.
+Qaytarish uchun sichqonchani {0} chetga suring.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} uchun avval kalit kerak. Sozlamalar, AI boʻlimida qoʻshing.
+
+{0} is ready. Your settings stay as they are.
+{0} tayyor. Sozlamalaringiz oʻz holicha qoladi.
+
+{0}, then type an app, a file or a setting.
+{0}, soʻng ilova, fayl yoki sozlama yozing.
+
+{0} needs a key before it can answer here. 
+{0} bu yerda javob berishi uchun kalit kerak. 
+
+Tap the Windows key or press {0}
+Windows tugmasini yoki {0} bosing
+
+What should the {0} corner do?
+{0} burchak nima qilsin?
+
+Search “{0}” on the web
+Vebda “{0}” qidirish
+
+Windows Settings · {0}
+Windows sozlamalari · {0}
+
+Clipboard · Copied {0}
+Almashuv buferi · Nusxalandi {0}
+
+Updated to version {0}
+{0} versiyasiga yangilandi
+
+You have {0} monitors.
+Sizda {0} ta monitor bor.
+
+Start a timer for {0}
+{0} taymerini boshlash
+
+You've tried {0} of {1}
+{1} tadan {0} tasini sinab koʻrdingiz
+
+Downloading {0}… {1}%
+{0} yuklab olinmoqda… {1}%
+
+Folder · {0} items
+Jild · {0} ta narsa
+
+Ready, {0} models
+Tayyor, {0} ta model
+
+Close {0} Windows
+{0} ta oynani yopish
+
+Downloading {0}
+{0} yuklab olinmoqda
+
+Processor {0}%
+Protsessor {0}%
+
+{0} is out now
+{0} chiqdi
+
+You're on {0}
+Sizda {0}
+
+Storage {0}%
+Disk {0}%
+
+Battery {0}%
+Batareya {0}%
+
+Action · {0}
+Amal · {0}
+
+Starting {0}
+{0} ishga tushmoqda
+
+Version {0}
+Versiya {0}
+
+Memory {0}%
+Xotira {0}%
+
+{0} minutes
+{0} daqiqa
+
+{0} widget
+{0} vidjeti
+
+{0} lines
+{0} qator
+
+Press {0}
+{0} bosing
+
+Hide {0}
+Yashirish: {0}
+
+Quit {0}
+Chiqish: {0}
+
+Line {0}
+Qator {0}
+
+{0} key
+{0} kaliti
+
+{0} of {1}
+{1} dan {0}
+
+Ask {0}
+Soʻrash: {0}
+
+—  {0}
+—  {0}

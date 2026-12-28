@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Qelq
+
+Frosted
+I mjegullt
+
+Pills
+Kapsula
+
+Shade
+Hije
+
+None
+Asnjë
+
+Solid
+I plotë
+
+Desktop
+Desktopi
+
+File
+Skedari
+
+Edit
+Redakto
+
+View
+Pamja
+
+Go
+Shko
+
+Window
+Dritarja
+
+Add AI
+Shto një IA
+
+Update Flipside…
+Përditëso Flipside…
+
+About Flipside
+Rreth Flipside
+
+About
+Rreth
+
+Wallpapers…
+Sfondet…
+
+Setups…
+Kompletet…
+
+Settings…
+Cilësimet…
+
+Appearance
+Pamja e jashtme
+
+Report a problem…
+Raporto një problem…
+
+Windows Settings…
+Cilësimet e Windows…
+
+Task Manager
+Menaxheri i detyrave
+
+Sleep
+Gjumë
+
+Restart…
+Rinis…
+
+Shut Down…
+Fik…
+
+Lock Screen
+Kyç ekranin
+
+Quit Flipside
+Mbyll Flipside
+
+New Window
+Dritare e re
+
+Show Desktop
+Shfaq desktopin
+
+New
+I ri
+
+New Tab
+Skedë e re
+
+Open…
+Hap…
+
+Save
+Ruaj
+
+Print…
+Printo…
+
+Close Window
+Mbyll dritaren
+
+Undo
+Zhbëj
+
+Redo
+Ribëj
+
+Cut
+Prit
+
+Copy
+Kopjo
+
+Paste
+Ngjit
+
+Select All
+Zgjidh të gjitha
+
+Find…
+Gjej…
+
+Emoji & Symbols
+Emoji dhe simbole
+
+Zoom In
+Zmadho
+
+Zoom Out
+Zvogëlo
+
+Actual Size
+Madhësia reale
+
+Reload
+Ringarko
+
+Full Screen
+Ekran i plotë
+
+All Windows
+Të gjitha dritaret
+
+Back
+Prapa
+
+Forward
+Përpara
+
+Home
+Kreu
+
+Documents
+Dokumentet
+
+Downloads
+Shkarkimet
+
+Pictures
+Fotografitë
+
+This PC
+Ky kompjuter
+
+Recycle Bin
+Koshi
+
+Minimise
+Minimizo
+
+Restore Size
+Rikthe madhësinë
+
+Fill Screen
+Mbush ekranin
+
+Left Half
+Gjysma e majtë
+
+Right Half
+Gjysma e djathtë
+
+Try it
+Provoje
+
+Wallpapers that move
+Sfonde që lëvizin
+
+Twenty of them, and some dance to your music.
+Janë njëzet, dhe disa kërcejnë me muzikën tënde.
+
+Pick one
+Zgjidh një
+
+Search everything
+Kërko gjithçka
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Shtyp tastin Windows dhe fillo të shkruash. Dalin aplikacione, skedarë dhe cilësime.
+
+Peek at open windows
+Hidhu një sy dritareve të hapura
+
+Rest your mouse on an app in the dock to see its windows live.
+Mbaje miun mbi një aplikacion në dok për t'i parë dritaret e tij drejtpërdrejt.
+
+Wi-Fi, sound and brightness
+Wi-Fi, zëri dhe ndriçimi
+
+They're all behind this button, with dark mode and screenshots.
+Janë të gjitha pas këtij butoni, bashkë me modalitetin e errët dhe pamjet e ekranit.
+
+Open it
+Hape
+
+A whole new look in one click
+Një pamje krejt e re me një klikim
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Një komplet ndryshon njëherësh sfondin, ikonat, dokun dhe miniaplikacionet.
+
+See them
+Shihi
+
+Setups
+Kompletet
+
+Set a timer by typing
+Vendos një kohëmatës duke shkruar
+
+Open search and type “timer 10” for ten minutes.
+Hap kërkimin dhe shkruaj “timer 10” për dhjetë minuta.
+
+Put a clock on your desktop
+Vendos një orë në desktop
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Ose një kalendar, një foto, gjendjen e kompjuterit, ose një që e bën vetë.
+
+Choose widgets
+Zgjidh miniaplikacione
+
+Widgets
+Miniaplikacionet
+
+Make a folder in the dock
+Bëj një dosje në dok
+
+Drag one app onto another and hold it there for a moment.
+Tërhiqe një aplikacion mbi një tjetër dhe mbaje aty për një çast.
+
+Change every part
+Ndrysho çdo pjesë
+
+Icons, dock, top bar, clock and font each have their own styles.
+Ikonat, doku, shiriti i sipërm, ora dhe shkronjat kanë secila stilet e veta.
+
+Open Styles
+Hap Stilet
+
+Styles
+Stilet
+
+Transparent
+I tejdukshëm
+
+Normal
+Normal
+
+Classic
+Klasik
+
+Scroll to change the volume
+Rrotullo për të ndryshuar volumin
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Vendose miun mbi altoparlant dhe rrotullo rrotëzën. Klikimi i djathtë e hesht.
+
+Hot corners
+Këndet aktive
+
+Push your mouse into a corner of the screen to make something happen.
+Shtyje miun në një kënd të ekranit dhe diçka ndodh.
+
+Set one up
+Vendos një
+
+Nothing
+Asgjë
+
+Find what you copied earlier
+Gjej atë që kopjove më parë
+
+Search looks through the things you've copied too.
+Kërkimi shikon edhe gjërat që ke kopjuar.
+
+Clipboard
+Kujtesa e fragmenteve
+
+Keep your PC awake
+Mbaje kompjuterin zgjuar
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Aktivizo Mbaj zgjuar për një shkarkim të gjatë dhe nuk do të flejë.
+
+Show me
+Më trego
+
+The dock can go on the side
+Doku mund të rrijë anash
+
+Left or right leaves more room for tall windows.
+Majtas ose djathtas lë më shumë vend për dritare të larta.
+
+Move it
+Zhvendose
+
+Desktop & Dock
+Desktopi dhe doku
+
+Bottom
+Poshtë
+
+Do sums in search
+Bëj llogari në kërkim
+
+Type something like 18*24 and press Enter to copy the answer.
+Shkruaj diçka si 18*24 dhe shtyp Enter për të kopjuar përgjigjen.
+
+Sing along
+Këndo edhe ti
+
+The Island at the top can show the words in time with your music.
+Ishulli në krye mund t'i tregojë fjalët në ritmin e muzikës.
+
+Turn on lyrics
+Aktivizo tekstet
+
+Island
+Ishulli
+
+Right-click for more
+Klik i djathtë për më shumë
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Kliko me të djathtën mbi çdo gjë në dok për ta fiksuar, mbyllur ose për të hapur një dritare të re.
+
+Ask an AI from the top bar
+Pyet një IA nga shiriti i sipërm
+
+Connect the one you already use. Nothing is sent until you ask something.
+Lidh atë që përdor tashmë. Asgjë nuk dërgohet derisa të pyesësh.
+
+Choose one
+Zgjidh një
+
+Another tip
+Një këshillë tjetër
+
+Got it
+E kuptova
+
+Light
+E çelët
+
+Auto
+Automatik
+
+General
+Të përgjithshme
+
+Wallpaper
+Sfondi
+
+Menu Bar
+Shiriti i menysë
+
+Control Centre
+Qendra e kontrollit
+
+Spotlight
+Spotlight
+
+Tips
+Këshilla
+
+Search
+Kërkimi
+
+Same as Windows
+Njësoj si Windows
+
+Language
+Gjuha
+
+Flipside's own words. Apps and Windows keep theirs.
+Vetëm fjalët e Flipside. Aplikacionet dhe Windows i mbajnë të tyret.
+
+Open Flipside when you sign in
+Hap Flipside kur identifikohesh
+
+Starts with Windows.
+Niset bashkë me Windows.
+
+Hide the Windows taskbar
+Fshih shiritin e detyrave të Windows
+
+It comes straight back when you quit Flipside.
+Kthehet menjëherë kur e mbyll Flipside.
+
+Show Flipside on every screen
+Shfaq Flipside në çdo ekran
+
+The dock and the bar at the top appear on all your monitors.
+Doku dhe shiriti në krye shfaqen në të gjithë monitorët e tu.
+
+Hide the Windows taskbar on my other screens too
+Fshih shiritin e detyrave të Windows edhe në ekranet e tjera
+
+Screenshots
+Pamjet e ekranit
+
+Show Flipside in screenshots and recordings
+Shfaq Flipside në pamje dhe regjistrime të ekranit
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Kur kjo është aktive, qelqi mban një pamje të palëvizshme të asaj që ka pas dhe rifreskohet kur ndërron dritare.
+
+Puts your normal taskbar back.
+E kthen shiritin e zakonshëm të detyrave.
+
+Quit
+Mbyll
+
+Dark
+E errët
+
+Clear to frosted.
+Nga i kthjellët te i mjegullt.
+
+Glass opacity
+Patejdukshmëria e qelqit
+
+Everything else
+Gjithçka tjetër
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ikonat, doku, shiriti i sipërm, Ishulli, miniaplikacionet, ora dhe shkronjat
+
+Each one has its own styles, shapes and colours.
+Secila ka stilet, format dhe ngjyrat e veta.
+
+Dock
+Doku
+
+Show the dock
+Shfaq dokun
+
+Size
+Madhësia
+
+Where it sits
+Ku qëndron
+
+Left
+Majtas
+
+Right
+Djathtas
+
+Magnification
+Zmadhimi
+
+Hide the dock
+Fshih dokun
+
+Never
+Kurrë
+
+When a window covers it
+Kur e mbulon një dritare
+
+Always
+Gjithmonë
+
+Covered
+I mbuluar
+
+Coloured window buttons
+Butona dritaresh me ngjyra
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+I kuqi mbyll, i verdhi minimizon, i gjelbri maksimizon. Aplikacionet që ua fshehin butonat programeve të tjera mbajnë të vetët.
+
+Open and close animations
+Animacione gjatë hapjes dhe mbylljes
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Dritaret rriten nga doku dhe derdhen përsëri në të. Në ekranin kryesor.
+
+Never used them?
+Nuk i ke përdorur kurrë?
+
+Try one out, it takes ten seconds.
+Provo një, duhen dhjetë sekonda.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Shtyje miun në një kënd të ekranit dhe mbaje aty për një çast. Pushojnë kur një lojë ose video mbush ekranin.
+
+Apps
+Aplikacionet
+
+Show window previews
+Shfaq pamje paraprake të dritareve
+
+Rest the mouse on an app that's open.
+Mbaje miun mbi një aplikacion të hapur.
+
+Mark the apps that are open
+Shëno aplikacionet e hapura
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Pika, vija, një shkëlqim ose një kornizë. Zgjidhe te Stilet.
+
+Show open apps that aren't kept in the dock
+Shfaq aplikacionet e hapura që nuk mbahen në dok
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Tërhiq ikonat për t'i rirenditur. Mbaj njërën mbi tjetrën për të bërë një dosje. Tërhiqe larg dokut për ta hequr, ose kliko me të djathtën për ta mbajtur.
+
+Show the menu bar
+Shfaq shiritin e menysë
+
+24-hour clock
+Orë 24-orëshe
+
+Show seconds
+Shfaq sekondat
+
+Other apps' tray icons
+Ikonat e aplikacioneve të tjera në shirit
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Kliko « në shirit për t'i shfaqur ose fshehur. Çaktivizimi hyn në fuqi herën tjetër që niset Flipside.
+
+The Island
+Ishulli
+
+Show the Island
+Shfaq Ishullin
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Një kapsulë e vogël në krye të ekranit kryesor. Del për muzikën dhe volumin. Mbaje miun mbi të për ta hapur.
+
+Lyrics
+Tekstet e këngëve
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Tregon fjalët në ritmin e këngës. Për këtë dërgon emrin, artistin dhe kohëzgjatjen te lrclib.net, një bibliotekë falas tekstesh. Në fillim është joaktive.
+
+When a device connects
+Kur lidhet një pajisje
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, një iPhone ose iPad, ose çdo gjë e çiftuar me këtë kompjuter. Tregon emrin, dhe baterinë nëse dihet.
+
+Any device
+Çdo pajisje
+
+Apple only
+Vetëm Apple
+
+Off
+Joaktive
+
+Timer
+Kohëmatësi
+
+Or open search and type “timer 10”.
+Ose hap kërkimin dhe shkruaj “timer 10”.
+
+Start a timer
+Nis një kohëmatës
+
+1 minute
+1 minutë
+
+5 minutes
+5 minuta
+
+10 minutes
+10 minuta
+
+25 minutes
+25 minuta
+
+1 hour
+1 orë
+
+Music
+Muzika
+
+Music wallpapers
+Sfonde muzikore
+
+Eight that move to whatever your PC is playing.
+Tetë që lëvizin me atë që luan kompjuteri.
+
+Browse
+Shfleto
+
+Bars and wallpapers in
+Ngjyra e shtyllave dhe sfondeve
+
+The colour of everything that moves to music.
+Ngjyra e gjithçkaje që lëviz me muzikën.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Dëgjojnë zërin që luan kompjuteri, kurrë mikrofonin. Asgjë nuk regjistrohet, ruhet a dërgohet.
+
+Tiles
+Pllakat
+
+Shortcut
+Shkurtorja
+
+Opens search from anywhere.
+Hap kërkimin nga kudo.
+
+Another program is using this shortcut. Try a different one.
+Një program tjetër e përdor këtë shkurtore. Provo një tjetër.
+
+Windows key opens search
+Tasti Windows hap kërkimin
+
+Tap it on its own. Shortcuts like Win+E still work.
+Shtype vetëm atë. Shkurtoret si Win+E punojnë ende.
+
+Search files
+Kërko skedarë
+
+Uses Windows' own index of your user folder.
+Përdor indeksin e vetë Windows për dosjen tënde të përdoruesit.
+
+Search clipboard history
+Kërko në historikun e fragmenteve
+
+Only if clipboard history is on in Windows (Win+V).
+Vetëm nëse historiku i fragmenteve është aktiv në Windows (Win+V).
+
+Web
+Ueb
+
+Search with
+Kërko me
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Një dok qelqi, shirit menysë, qendër kontrolli dhe kërkim për Windows 10 dhe 11.
+
+Welcome screen
+Ekrani i mirëseardhjes
+
+Set everything up again, and see how it all works.
+Konfiguro gjithçka nga e para dhe shih si funksionon.
+
+Open
+Hap
+
+What's new
+Çfarë ka të re
+
+The newest things in Flipside, in moving pictures.
+Më të rejat në Flipside, me pamje në lëvizje.
+
+Show
+Shfaq
+
+Get help, hear about new versions and show off your desktop.
+Merr ndihmë, mëso për versione të reja dhe trego desktopin tënd.
+
+Join
+Bashkohu
+
+Its files
+Skedarët e tij
+
+Your settings and a log. They stay on this PC.
+Cilësimet e tua dhe një regjistër. Qëndrojnë në këtë kompjuter.
+
+Updates
+Përditësimet
+
+Newer versions
+Versione më të reja
+
+Look for new versions
+Kërko versione të reja
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Pyet GitHub një herë në ditë cili version është më i riu. Asgjë nuk instalohet derisa të shtypësh Përditëso.
+
+Everything Flipside can do that's easy to miss.
+Gjithçka që bën Flipside dhe që kalon lehtë pa u vënë re.
+
+Point things out
+Më trego gjëra
+
+A small note about something you haven't used yet. One a day at most.
+Një shënim i vogël për diçka që s'e ke përdorur ende. E shumta një në ditë.
+
+Not tried yet
+Ende pa provuar
+
+You've used these
+Këto i ke përdorur
+
+Not chosen yet
+Ende pa zgjedhur
+
+Show the AI button
+Shfaq butonin e IA-së
+
+In the bar at the top of the screen.
+Në shiritin në krye të ekranit.
+
+Your AI
+IA-ja jote
+
+Pick who answers your questions.
+Zgjidh kush u përgjigjet pyetjeve të tua.
+
+Model
+Modeli
+
+Bigger models answer better and use up more.
+Modelet më të mëdha përgjigjen më mirë dhe harxhojnë më shumë.
+
+Checking…
+Po kontrollohet…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Një aplikacion falas më vete. Zgjidh modelin duke klikuar emrin në bisedë.
+
+Don't have it?
+Nuk e ke?
+
+Get Ollama
+Merr Ollama
+
+Not running
+Nuk po punon
+
+Running, no models yet
+Po punon, ende pa modele
+
+Ready, 1 model
+Gati, 1 model
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Çelësat kyçen me enkriptimin e vetë Windows, prandaj vetëm llogaria jote e Windows në këtë kompjuter mund t'i hapë. Një çelës i dërgohet vetëm kompanisë së cilës i përket.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside nuk dërgon asgjë derisa të pyesësh, dhe atëherë vetëm te IA-ja që ke zgjedhur. Nuk i ruan bisedat, por ajo kompani mund ta mbajë atë që dërgon. Një abonim në Claude ose ChatGPT nuk përfshin çelës, prandaj për to zgjidh aplikacionin Claude ose faqen e ChatGPT.
+
+Saved
+U ruajt
+
+Flipside never shows it again.
+Flipside nuk e shfaq më kurrë.
+
+Remove
+Hiq
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Kjo nuk duket si çelës. Kopjoje sërish dhe ngjite të gjithin.
+
+Windows couldn't save that key.
+Windows nuk mundi ta ruante çelësin.
+
+Paste your key
+Ngjit çelësin tënd
+
+Google gives you a key for free
+Google të jep një çelës falas
+
+Make a key
+Krijo një çelës
+
+Free use has a daily limit.
+Përdorimi falas ka një kufi ditor.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Krijimi është falas. Paguan për çdo pyetje, zakonisht fare pak.
+
+See them big
+Shihi të mëdha
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Shfleto gjithçka në ekran të plotë, edhe ato të Wallpaper Engine.
+
+Browse everything on the whole screen.
+Shfleto gjithçka në ekran të plotë.
+
+How a new one arrives
+Si shfaqet një i ri
+
+Between Flipside's own wallpapers.
+Mes sfondeve të vetë Flipside.
+
+Circle
+Rreth
+
+Wipe
+Fshirje
+
+Slide
+Rrëshqitje
+
+Fade
+Zbehje
+
+Motion
+Lëvizja
+
+Turn it off to keep the picture still. That also saves power.
+Çaktivizoje që pamja të rrijë e palëvizshme. Kursen edhe energji.
+
+Rest when you're away
+Pusho kur nuk je aty
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Pas pesë minutash pa miun ose tastierën, gjërat që lëvizin ndalen derisa të kthehesh. Jo kur luan muzikë ose video.
+
+Flowing colours
+Ngjyra që rrjedhin
+
+Handmade
+Punuar me dorë
+
+Space
+Hapësira
+
+Moves to your music
+Lëvizin me muzikën tënde
+
+Colour of the music ones
+Ngjyra e atyre muzikore
+
+It can follow the cover of the song that's playing.
+Mund të ndjekë kopertinën e këngës që po luhet.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Këto dëgjojnë zërin që luan kompjuteri, kurrë mikrofonin. Asgjë nuk regjistrohet, ruhet a dërgohet.
+
+Add a video
+Shto një video
+
+Choose a video
+Zgjidh një video
+
+Your videos
+Videot e tua
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Sfondet luhen pa zë dhe ndalen kur një dritare ose lojë mbulon ekranin.
+
+From your Wallpaper Engine
+Nga Wallpaper Engine yt
+
+Your Steam wallpapers
+Sfondet e tua të Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Të shfaqura të mëdha, me emra. I luan Wallpaper Engine, prandaj çelësi Lëvizja nuk i ndryshon. Çdo gjë e shënuar për të rritur lihet jashtë.
+
+From the cover
+Nga kopertina
+
+White
+E bardhë
+
+Blue
+Blu
+
+Green
+E gjelbër
+
+Amber
+Qelibar
+
+Coral
+Koral
+
+Pink
+Rozë
+
+Violet
+Vjollcë
+
+Remove from this list
+Hiq nga lista
+
+Move them around
+Zhvendosi
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Qëndrojnë të kyçura në vend derisa ta aktivizosh këtë. Tërhiqi ku të duash, pastaj kliko shenjën blu.
+
+1 line
+1 rresht
+
+Change
+Ndrysho
+
+Make your own
+Bëj tëndin
+
+Pick what it shows, how big and in which colours.
+Zgjidh çfarë tregon, sa i madh dhe në cilat ngjyra.
+
+New widget
+Miniaplikacion i ri
+
+My widget
+Miniaplikacioni im
+
+Day
+Dita
+
+Medium
+Mesatar
+
+Time
+Ora
+
+Huge
+Gjigant
+
+Date
+Data
+
+Small
+I vogël
+
+Yours
+Të tuat
+
+Ready-made
+Të gatshme
+
+Colours
+Ngjyrat
+
+Photo
+Foto
+
+No photo yet
+Ende pa foto
+
+Choose
+Zgjidh
+
+Focus timer
+Kohëmatës përqendrimi
+
+Minutes
+Minuta
+
+World clocks
+Orët e botës
+
+Middle
+Mesi
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Miniaplikacionet qëndrojnë mbi sfond, pas dritareve, në ekranin kryesor. Kliko me të djathtën për më shumë.
+
+Text
+Tekst
+
+Six letters and digits, like FF8800
+Gjashtë shkronja dhe shifra, si FF8800
+
+Tall
+I lartë
+
+Big
+I madh
+
+Name
+Emri
+
+Shape
+Forma
+
+In the middle
+Në mes
+
+Or against the left side.
+Ose në anën e majtë.
+
+Your own words
+Fjalët e tua
+
+Hello
+Përshëndetje
+
+Turn lyrics on under Island to see the words.
+Aktivizo tekstet te Ishulli për t'i parë fjalët.
+
+Line
+Rreshti
+
+Up
+Lart
+
+Down
+Poshtë
+
+Add a line
+Shto një rresht
+
+Add
+Shto
+
+What it shows
+Çfarë tregon
+
+Pick a pair
+Zgjidh një çift
+
+Or type your own.
+Ose shkruaj tëndin.
+
+Finished?
+Mbarove?
+
+It's already on your desktop.
+Është tashmë në desktopin tënd.
+
+Delete
+Fshi
+
+Done
+U krye
+
+Changed your mind?
+Ndryshove mendje?
+
+Puts everything back to how it was before the last setup.
+E kthen gjithçka si ishte para kompletit të fundit.
+
+Go back
+Kthehu prapa
+
+Right-click one of yours to remove it.
+Kliko me të djathtën mbi një tëndin për ta hequr.
+
+Keep the way it looks now
+Mbaje pamjen siç është tani
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Ruan sfondin, ngjyrat, ikonat, dokun dhe miniaplikacionet.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Një komplet ndryshon sfondin, modalitetin e çelët ose të errët, ikonat, dokun dhe miniaplikacionet. Aplikacionet e tua dhe gjithçka tjetër mbeten si janë.
+
+Clear
+I kthjellët
+
+Outline
+Kontur
+
+Default
+I parazgjedhur
+
+Tinted
+I ngjyrosur
+
+Bold
+I trashë
+
+Pixel
+Piksel
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Rrathë
+
+Dotted
+Me pika
+
+Squares
+Katrorë
+
+Hexagons
+Gjashtëkëndësha
+
+Flowers
+Lule
+
+After hours
+Pas orarit
+
+Ink
+Bojë shkrimi
+
+Sunday paper
+Gazeta e së dielës
+
+Glass tiles
+Pllaka qelqi
+
+Paper
+Letër
+
+Red
+E kuqe
+
+Sherbet
+Sherbet
+
+Butter
+Gjalpë
+
+Mint
+Mente
+
+Rose
+Trëndafil
+
+Lilac
+Jargavan
+
+Deep end
+Ujë i thellë
+
+Navy
+Blu e errët
+
+Record shop
+Dyqan disqesh
+
+Greenhouse
+Serrë
+
+Forest
+Pyll
+
+Arcade
+Sallë lojërash
+
+Far out
+Shumë larg
+
+Bare
+Lakuriq
+
+No tile
+Pa pllakë
+
+Late shift
+Turni i natës
+
+Glow
+Shkëlqim
+
+Rings
+Unaza
+
+Black
+E zezë
+
+Cartridge
+Kasetë
+
+Lines
+Vija
+
+Typewriter
+Makinë shkrimi
+
+Soft play
+Lojë e butë
+
+Minimal
+Minimal
+
+Friendly
+Miqësor
+
+Cover
+Kopertina
+
+Dots
+Pika
+
+Before
+Përpara
+
+Go back to how it was
+Kthehu si ishte
+
+Save this one…
+Ruaj këtë…
+
+Drops
+Pikëla
+
+Leaves
+Gjethe
+
+Frame
+Kornizë
+
+Roman
+Romak
+
+Digital
+Dixhital
+
+Clean
+I pastër
+
+Bookish
+Si libër
+
+Handwritten
+Shkrim dore
+
+Comic
+Komik
+
+Style
+Stili
+
+Colour
+Ngjyra
+
+No colour
+Pa ngjyrë
+
+Corners
+Këndet
+
+Square to round.
+Nga katrore në të rrumbullakëta.
+
+Surprise me
+Më habit
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Përzien një pamje të re. Sfondi dhe miniaplikacionet mbeten ku janë.
+
+Back to normal
+Kthehu në normale
+
+Every style on this page, the way Flipside comes.
+Çdo stil në këtë faqe, siç vjen Flipside.
+
+Reset
+Rivendos
+
+Icons
+Ikonat
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Me pika, Kontur dhe Mono i tregojnë ngjyrat kur miu është mbi to.
+
+Rounded
+I rrumbullakosur
+
+For the Tinted style.
+Për stilin I ngjyrosur.
+
+Stretch across the screen
+Shtrije në gjithë ekranin
+
+From one side to the other, like a taskbar.
+Nga njëra anë te tjetra, si shirit detyrash.
+
+Open apps
+Aplikacionet e hapura
+
+Mark
+Shenja
+
+Turned off right now. Picking one turns them back on.
+Tani joaktive. Nëse zgjedh një, aktivizohet sërish.
+
+Black or white, whichever shows best
+E zezë ose e bardhë, cila duket më mirë
+
+Top bar
+Shiriti i sipërm
+
+Not for Shade or None.
+Jo për Hije ose Asnjë.
+
+Cover takes its colour from the song that's playing.
+Kopertina e merr ngjyrën nga kënga që po luhet.
+
+Always dark enough to read.
+Gjithmonë mjaft e errët për t'u lexuar.
+
+Widgets you've given their own colours keep them.
+Miniaplikacionet me ngjyra të vetat i mbajnë ato.
+
+Clock
+Ora
+
+Menus, search and control centre
+Menytë, kërkimi dhe qendra e kontrollit
+
+Letters
+Shkronjat
+
+Font
+Lloji i shkronjave
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Modaliteti i çelët e i errët dhe sa i kthjellët është qelqi janë te Pamja e jashtme. Ruaje gjithë pamjen te Kompletet.
+
+The time on a glass dial.
+Ora në një fushë qelqi.
+
+PC stats
+Gjendja e kompjuterit
+
+Processor, memory and storage.
+Procesori, kujtesa dhe hapësira.
+
+Calendar
+Kalendari
+
+Today and the month around it.
+Sot dhe muaji përreth.
+
+Now playing
+Po luhet
+
+The song, its cover and buttons, with bars that follow the sound.
+Kënga, kopertina dhe butonat, me shtylla që ndjekin zërin.
+
+The words, in time with the song.
+Fjalët, në ritmin e këngës.
+
+Visualizer
+Vizualizuesi
+
+Just the bars, moving to your music.
+Vetëm shtyllat, duke lëvizur me muzikën tënde.
+
+Click to start. Scroll on it to change the minutes.
+Kliko për të nisur. Rrotullo mbi të për të ndryshuar minutat.
+
+The time in three places.
+Ora në tri vende.
+
+One of your pictures, on your desktop.
+Një nga fotot e tua në desktop.
+
+Processor
+Procesori
+
+Memory
+Kujtesa
+
+Storage
+Hapësira
+
+Done editing
+Mbaro redaktimin
+
+Edit widgets
+Redakto miniaplikacionet
+
+Hide this widget
+Fshih këtë miniaplikacion
+
+Put widgets back in the corner
+Ktheji miniaplikacionet në kënd
+
+Widget Settings…
+Cilësimet e miniaplikacioneve…
+
+Sky
+Qielli
+
+Your own
+I personalizuar
+
+Square
+Katror
+
+Wide
+I gjerë
+
+Music bars
+Shtylla muzike
+
+Nothing playing
+Asgjë nuk po luhet
+
+Play something in any app
+Luaj diçka në cilindo aplikacion
+
+Lyrics are off
+Tekstet janë joaktive
+
+This player doesn't say where it is
+Ky lojtës nuk tregon ku është
+
+Asks lrclib.net for the words of each song
+I kërkon lrclib.net fjalët e çdo kënge
+
+Turn on
+Aktivizo
+
+Click to stop
+Kliko për të ndaluar
+
+min focus
+min përqendrim
+
+Tomorrow
+Nesër
+
+Yesterday
+Dje
+
+Today
+Sot
+
+Click to choose a photo
+Kliko për të zgjedhur një foto
+
+That photo isn't there any more
+Ajo foto nuk është më aty
+
+Choose a photo
+Zgjidh një foto
+
+Time with seconds
+Ora me sekonda
+
+Greeting
+Përshëndetja
+
+Battery
+Bateria
+
+Song
+Kënga
+
+Artist
+Artisti
+
+Large
+I madh
+
+Good night
+Natën e mirë
+
+Good morning
+Mirëmëngjes
+
+Good afternoon
+Mirëdita
+
+Good evening
+Mirëmbrëma
+
+Plugged in
+Në karikim
+
+No timer
+Pa kohëmatës
+
+Empty
+Bosh
+
+Choose a photo…
+Zgjidh një foto…
+
+Change this widget…
+Ndrysho këtë miniaplikacion…
+
+Colour…
+Ngjyra…
+
+Your own…
+I personalizuar…
+
+Bluetooth
+Bluetooth
+
+Network
+Rrjeti
+
+Now Playing
+Po luhet
+
+Dark Mode
+Modaliteti i errët
+
+Night Light
+Drita e natës
+
+Second Screen
+Ekrani i dytë
+
+Screenshot
+Pamje ekrani
+
+Screen Recording
+Regjistrim ekrani
+
+Keep Awake
+Mbaj zgjuar
+
+Focus
+Përqendrim
+
+Display
+Ekrani
+
+Sound
+Zëri
+
+Not available
+Nuk ofrohet
+
+On
+Aktiv
+
+This screen can't be dimmed from Windows
+Ky ekran nuk mund të zbehet nga Windows
+
+Edit Controls
+Redakto kontrollet
+
+Not Playing
+Nuk po luhet
+
+No paired devices
+Asnjë pajisje e çiftuar
+
+Bluetooth is off
+Bluetooth është joaktiv
+
+Bluetooth Settings…
+Cilësimet e Bluetooth…
+
+Output
+Dalja
+
+Looking for speakers…
+Po kërkohen altoparlantë…
+
+Play something and it shows up here
+Luaj diçka dhe shfaqet këtu
+
+Time's up
+Koha mbaroi
+
+Again
+Sërish
+
+Stop
+Ndalo
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Ky lojtës nuk tregon ku është në këngë
+
+Stop the timer
+Ndalo kohëmatësin
+
+Music wallpapers…
+Sfonde muzikore…
+
+Hide the Island
+Fshih Ishullin
+
+Island Settings…
+Cilësimet e Ishullit…
+
+Connected
+U lidh
+
+Case
+Kutia
+
+Empty Recycle Bin…
+Zbraz koshin…
+
+Rename…
+Riemërto…
+
+Take it apart
+Shpërbëj dosjen
+
+Remove from Dock
+Hiq nga doku
+
+Keep in Dock
+Mbaj në dok
+
+Put in a folder…
+Vendos në një dosje…
+
+New folder
+Dosje e re
+
+Show in File Explorer
+Shfaq në File Explorer
+
+Dock Settings…
+Cilësimet e dokut…
+
+Take out of the folder
+Nxirr nga dosja
+
+Name this folder
+Emërto këtë dosje
+
+Cancel
+Anulo
+
+Settings
+Cilësimet
+
+Files
+Skedarët
+
+Actions
+Veprimet
+
+Default apps
+Aplikacionet e parazgjedhura
+
+Browser, music, player
+Shfletuesi, muzika, lojtësi
+
+Resolution, scale, HDR
+Rezolucioni, shkalla, HDR
+
+Sound settings
+Cilësimet e zërit
+
+Speakers, microphone
+Altoparlantët, mikrofoni
+
+Wi-Fi settings
+Cilësimet e Wi-Fi
+
+Networks
+Rrjetet
+
+Bluetooth & devices
+Bluetooth dhe pajisjet
+
+Headphones, mice, phones
+Kufje, minj, telefona
+
+Background
+Sfondi i desktopit
+
+Dark mode, accent
+Modaliteti i errët, ngjyra theksuese
+
+Themes
+Temat
+
+Windows themes
+Temat e Windows
+
+Lock screen
+Ekrani i kyçjes
+
+Picture, status
+Fotografia, gjendja
+
+Taskbar
+Shiriti i detyrave
+
+Icons, behaviour
+Ikonat, sjellja
+
+Start menu
+Menyja Start
+
+Layout, folders
+Paraqitja, dosjet
+
+Installed apps
+Aplikacionet e instaluara
+
+Uninstall, change
+Çinstalo, ndrysho
+
+Startup apps
+Aplikacionet e nisjes
+
+What opens at sign-in
+Çfarë hapet kur identifikohesh
+
+Windows Update
+Windows Update
+
+Get updates
+Merr përditësime
+
+Free up space
+Liro hapësirë
+
+Notifications
+Njoftimet
+
+Alerts, do not disturb
+Sinjalizime, mos shqetëso
+
+Power
+Energjia
+
+Screen and sleep times
+Kohët e ekranit dhe gjumit
+
+Mouse
+Miu
+
+Speed, buttons
+Shpejtësia, butonat
+
+Keyboard
+Tastiera
+
+Typing, shortcuts
+Shkrimi, shkurtoret
+
+Date & time
+Data dhe ora
+
+Time zone, clock
+Zona orare, ora
+
+Region, keyboards
+Rajoni, tastierat
+
+Accounts
+Llogaritë
+
+Your info
+Të dhënat e tua
+
+Privacy
+Privatësia
+
+Permissions
+Lejet
+
+Gaming
+Lojërat
+
+Game mode, captures
+Modaliteti i lojës, regjistrimet
+
+Night light settings
+Cilësimet e dritës së natës
+
+Warmer colours
+Ngjyra më të ngrohta
+
+Multitasking
+Shumë detyra
+
+Snap, desktops
+Radhitja e dritareve, desktopët
+
+About this PC
+Rreth këtij kompjuteri
+
+Specs, name
+Specifikimet, emri
+
+Troubleshoot
+Zgjidhja e problemeve
+
+Fix problems
+Rregullo probleme
+
+Fonts
+Llojet e shkronjave
+
+Add and view fonts
+Shto dhe shih shkronja
+
+Accessibility
+Qasshmëria
+
+Text size, contrast
+Madhësia e tekstit, kontrasti
+
+Printers & scanners
+Printerë dhe skanerë
+
+Add a printer
+Shto një printer
+
+Private networks
+Rrjete private
+
+Switch light and dark
+Ndërro mes të çelëtës dhe të errëtës
+
+Warmer screen colours
+Ngjyra ekrani më të ngrohta
+
+Lock this PC
+Kyç këtë kompjuter
+
+Put this PC to sleep
+Vë kompjuterin në gjumë
+
+Stop this PC sleeping, or let it sleep again
+Mos e lër kompjuterin të flejë, ose lejoje sërish
+
+Restart
+Rinis
+
+Asks first
+Pyet më parë
+
+Shut Down
+Fik
+
+Empty Recycle Bin
+Zbraz koshin
+
+Capture part of the screen
+Kap një pjesë të ekranit
+
+Record Screen
+Regjistro ekranin
+
+Record a video
+Regjistro një video
+
+Hide every window
+Fshih të gjitha dritaret
+
+See everything that's open
+Shih gjithçka që është hapur
+
+Mute
+Hesht
+
+Turn sound on or off
+Aktivizo ose çaktivizo zërin
+
+Play or Pause
+Luaj ose ndalo përkohësisht
+
+Control your music
+Kontrollo muzikën
+
+Next Track
+Kënga tjetër
+
+Skip this song
+Kapërce këtë këngë
+
+5 Minute Timer
+Kohëmatës 5 minuta
+
+Counts down at the top
+Numëron mbrapsht në krye
+
+10 Minute Timer
+Kohëmatës 10 minuta
+
+25 Minute Timer
+Kohëmatës 25 minuta
+
+Stop Timer
+Ndalo kohëmatësin
+
+Ends the countdown
+Përfundon numërimin
+
+Wallpapers
+Sfondet
+
+Browse them on the whole screen
+Shfletoji në ekran të plotë
+
+Change the whole look with one click
+Ndrysho gjithë pamjen me një klikim
+
+Undo Setup
+Zhbëj kompletin
+
+Go back to how your desktop was
+Ktheje desktopin si ishte
+
+Put things on your desktop, or make your own
+Vendos gjëra në desktop ose bëj të tuat
+
+Show or hide the words of songs
+Shfaq ose fshih tekstet e këngëve
+
+Focus Timer
+Kohëmatës përqendrimi
+
+Starts the minutes you picked for the focus widget
+Nis minutat që zgjodhe për miniaplikacionin e përqendrimit
+
+Look, dock and bar
+Pamja, doku dhe shiriti
+
+Bring back the normal taskbar
+Ktheje shiritin e zakonshëm të detyrave
+
+Setup, changes the whole look
+Komplet, ndryshon gjithë pamjen
+
+Calculator · Press Enter to copy
+Makinë llogaritëse · Shtyp Enter për të kopjuar
+
+Timer · Press Enter to start
+Kohëmatës · Shtyp Enter për të nisur
+
+Web · Your browser
+Ueb · Shfletuesi yt
+
+App
+Aplikacion
+
+Search apps
+Kërko aplikacione
+
+Run
+Ekzekuto
+
+Moving
+Në lëvizje
+
+Your Windows wallpaper
+Sfondi yt i Windows
+
+Picture
+Fotografi
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Po pyetet Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Shfaqet dalëngadalë, sepse e tregon vetë Wallpaper Engine
+
+Next kind
+Lloji tjetër
+
+Use it
+Përdore
+
+Close
+Mbyll
+
+Silk
+Mëndafsh
+
+Tide
+Batica
+
+Dunes
+Dunat
+
+Fern
+Fier
+
+Petals
+Petale
+
+Graphite
+Grafit
+
+Cut paper
+Letër e prerë
+
+Marbled ink
+Bojë mermeri
+
+Retro print
+Shtyp retro
+
+Black hole
+Vrimë e zezë
+
+Galaxy
+Galaktikë
+
+Eclipse
+Eklips
+
+Bars
+Shtylla
+
+Dot matrix
+Matricë pikash
+
+Ring
+Unazë
+
+Wave
+Valë
+
+Ridges
+Kreshta
+
+Record
+Disk
+
+Ripples
+Valëzime
+
+Skyline
+Siluetë qyteti
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine nuk deshi ta shfaqte. Hap Wallpaper Engine dhe zgjidhe aty.
+
+This wallpaper couldn't be shown.
+Ky sfond nuk mund të shfaqej.
+
+That video isn't there any more.
+Ajo video nuk është më aty.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows nuk mund ta luajë këtë video. Provo një MP4 (H.264).
+
+There's no picture in this video.
+Kjo video nuk ka pamje.
+
+Top left
+Lart majtas
+
+Top right
+Lart djathtas
+
+Bottom left
+Poshtë majtas
+
+Bottom right
+Poshtë djathtas
+
+All apps
+Të gjitha aplikacionet
+
+Show the desktop
+Shfaq desktopin
+
+All open windows
+Të gjitha dritaret e hapura
+
+Lock the PC
+Kyç kompjuterin
+
+Push your mouse into the glowing corner
+Shtyje miun në këndin që shkëlqen
+
+Skip
+Kapërce
+
+That's a hot corner!
+Ky është një kënd aktiv!
+
+You're all set
+Gjithçka gati
+
+Set more corners
+Vendos më shumë kënde
+
+Looking for the lyrics…
+Po kërkohet teksti…
+
+No timed lyrics for this one
+Nuk ka tekst të sinkronizuar për këtë
+
+Looking…
+Po kërkohet…
+
+You have the newest version.
+E ke versionin më të ri.
+
+Restarting…
+Po riniset…
+
+See if there's a newer Flipside.
+Shih nëse ka një Flipside më të ri.
+
+Update
+Përditëso
+
+Check
+Kontrollo
+
+A new version
+Një version i ri
+
+Couldn't reach GitHub. Try again later.
+Nuk u arrit lidhja me GitHub. Provo më vonë.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside nuk mund t'i ndryshojë skedarët në dosjen e vet. Merre versionin e ri nga GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Shkarkimi erdhi i dëmtuar, prandaj asgjë s'u ndryshua. Provo sërish.
+
+The download stopped, so nothing was changed. Try again.
+Shkarkimi u ndal, prandaj asgjë s'u ndryshua. Provo sërish.
+
+Flipside will be back in a moment.
+Flipside kthehet pas një çasti.
+
+The update didn't work
+Përditësimi nuk funksionoi
+
+Would you like to update?
+Do të doje të përditësoje?
+
+All your settings are just how you left them.
+Të gjitha cilësimet janë tamam si i le.
+
+Not now
+Jo tani
+
+Yes, update
+Po, përditëso
+
+Open GitHub
+Hap GitHub
+
+Nice
+Bukur
+
+What's new in Flipside
+Çfarë ka të re në Flipside
+
+Welcome to Flipside
+Mirë se erdhe në Flipside
+
+Continue
+Vazhdo
+
+Start using Flipside
+Fillo të përdorësh Flipside
+
+How do you want it laid out?
+Si do ta kesh të vendosur?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Zgjidh një dhe shih si ndryshon ekrani. Mund ta ndryshosh më vonë te Cilësimet.
+
+Dock and top bar
+Doku dhe shiriti i sipërm
+
+The full Flipside look
+Pamja e plotë e Flipside
+
+Just the dock
+Vetëm doku
+
+Nothing at the top
+Asgjë në krye
+
+Just the top bar
+Vetëm shiriti i sipërm
+
+Keeps the Windows taskbar
+E mban shiritin e detyrave të Windows
+
+Show it on
+Shfaqe në
+
+Every monitor
+Çdo monitor
+
+My main monitor only
+Vetëm në monitorin kryesor
+
+It comes straight back if you quit Flipside.
+Kthehet menjëherë nëse e mbyll Flipside.
+
+Your dock
+Doku yt
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Ke zgjedhur paraqitjen pa dok, prandaj këtu s'ka çfarë të rregullosh.
+
+Show the dock after all
+Shfaqe dokun gjithsesi
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Tani është në fund të ekranit. Lëvizi këto dhe vëzhgoje, pastaj kaloje miun mbi të.
+
+How much icons grow
+Sa rriten ikonat
+
+When your mouse is over them.
+Kur miu është mbi to.
+
+Show open windows
+Shfaq dritaret e hapura
+
+Small live pictures when you hover over an app.
+Pamje të vogla drejtpërdrejt kur kalon mbi një aplikacion.
+
+The Island and widgets
+Ishulli dhe miniaplikacionet
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Miniaplikacionet qëndrojnë mbi sfond, pas dritareve, prandaj do t'i shohësh kur të mbarosh këtu.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Një kapsulë në krye që del për muzikën, volumin dhe kohëmatësit. Mbaje miun mbi të për ta hapur. Për një kohëmatës, hap kërkimin dhe shkruaj “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Qëndrojnë të kyçura në vend. Aktivizoje këtë për t'i tërhequr kur të mbarosh këtu, pastaj kliko shenjën blu për t'i kyçur sërish.
+
+Pick your look
+Zgjidh pamjen tënde
+
+This changes the dock, the menus and every panel.
+Kjo ndryshon dokun, menytë dhe çdo panel.
+
+Changes Windows and your apps too.
+Ndryshon edhe Windows dhe aplikacionet e tua.
+
+Icon colour
+Ngjyra e ikonave
+
+Sound and everyday things
+Zëri dhe gjërat e përditshme
+
+The volume changes as you move it.
+Volumi ndryshon ndërsa e lëviz.
+
+Volume
+Volumi
+
+Shortcuts like Win+E still work.
+Shkurtoret si Win+E punojnë ende.
+
+Red closes, yellow minimises, green fills the screen.
+I kuqi mbyll, i verdhi minimizon, i gjelbri mbush ekranin.
+
+Windows pour into the dock
+Dritaret derdhen në dok
+
+When you open, close or minimise them.
+Kur i hap, i mbyll ose i minimizon.
+
+How to use it
+Si përdoret
+
+Try them now if you like. Click anywhere else to close what opens.
+Provoji tani nëse do. Kliko diku tjetër për të mbyllur atë që hapet.
+
+Tap the Windows key
+Shtyp tastin Windows
+
+Click the magnifying glass at the top
+Kliko lupën në krye
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Kliko një aplikacion për ta hapur, sërish për ta minimizuar. Tërhiq për të rirenditur, klik i djathtë për më shumë.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Menytë majtas i përkasin aplikacionit që po përdor. Muzika, volumi dhe ora janë djathtas.
+
+Control centre
+Qendra e kontrollit
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Dy çelësat e vegjël pranë orës. Zëri, ndriçimi, modaliteti i errët dhe pamjet e ekranit.
+
+Window buttons
+Butonat e dritares
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Në të djathtë të çdo dritareje. I kuqi e mbyll, i verdhi e minimizon, i gjelbri mbush ekranin.
+
+Ask an AI
+Pyet një IA
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Zgjidh Claude, ChatGPT, Gemini, Muse ose një që punon në kompjuterin tënd. Asgjë nuk dërgohet derisa të pyesësh.
+
+Settings and quitting
+Cilësimet dhe mbyllja
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Kërko "Flipside" për të gjetur Cilësimet, ose "Mbyll Flipside" për të kthyer Windows normal.
+
+This is what it looks like once you've picked one.
+Kështu duket pasi të kesh zgjedhur një.
+
+Easiest
+Më e lehta
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Aplikacioni Claude ose faqja e ChatGPT. Pyetja hapet aty, gati për t'u dërguar.
+
+Free, right in the bar
+Falas, drejt në shirit
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini me një çelës falas nga Google, ose Ollama, që punon në kompjuterin tënd.
+
+With your own API key
+Me çelësin tënd API
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT ose Muse në shirit. U paguan atyre për sa përdor.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Kliko Shto një IA në shiritin e sipërm për të zgjedhur. Mund edhe ta kapërcesh.
+
+Ask your AI
+Pyet IA-në tënde
+
+Allow user tracking?
+Të lejohet gjurmimi i përdoruesve?
+
+It shows the person who makes Flipside how many people are using it.
+I tregon atij që bën Flipside sa njerëz e përdorin.
+
+What it sends
+Çfarë dërgon
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Që Flipside është aktiv, një herë në dhjetë minuta, me versionin dhe një kod të rastit që ndryshon në çdo nisje.
+
+What it never sends
+Çfarë nuk dërgon kurrë
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Emrin tënd, skedarët ose çfarëdo që bën në kompjuter. Adresa jote e internetit nuk ruhet.
+
+Yes, allow
+Po, lejo
+
+No thanks
+Jo, faleminderit
+
+You can change this any time in Settings, under About.
+Mund ta ndryshosh kur të duash te Cilësimet, te Rreth.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Kliko ikonën e Flipside lart majtas për Cilësimet, ose për ta mbyllur dhe për të kthyer Windows normal.\nMund ta shohësh sërish nga Cilësimet, te Rreth.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Kërko "Flipside" për të hapur Cilësimet, ose "Mbyll Flipside" për të kthyer Windows normal.\nMund ta shohësh sërish nga Cilësimet, te Rreth.
+
+It didn't send. Check your internet and try again.
+Nuk u dërgua. Kontrollo internetin dhe provo sërish.
+
+Your complaint
+Ankesa jote
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Dërgon atë që shkruan, versionin e Flipside dhe versionin e Windows. Të lutem mos shkruaj emra, fjalëkalime apo diçka private.
+
+Send
+Dërgo
+
+Write a few words first.
+Shkruaj më parë disa fjalë.
+
+Sending…
+Po dërgohet…
+
+Something wrong?
+Diçka nuk shkon?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Tregoji atij që bën Flipside. Lexohen të gjitha, por nga këtu s'mund të përgjigjet.
+
+Complaints
+Ankesat
+
+Test
+Provë
+
+Server and Clients
+Serveri dhe klientët
+
+Find in All Scripts
+Gjej në të gjitha skriptet
+
+Recent places
+Vendet e fundit
+
+Play
+Luaj
+
+Play or Stop
+Luaj ose ndalo
+
+Pause
+Pauzë
+
+Next Frame
+Kuadri tjetër
+
+Build Settings…
+Cilësimet e ndërtimit…
+
+Build and Run
+Ndërto dhe ekzekuto
+
+Recent projects
+Projektet e fundit
+
+Start Debugging
+Nis korrigjimin e gabimeve
+
+Run Without Debugging
+Ekzekuto pa korrigjim
+
+Command Palette…
+Paleta e komandave…
+
+Go to File…
+Shko te skedari…
+
+Find in All Files
+Gjej në të gjithë skedarët
+
+Render
+Rendero
+
+Render Image
+Rendero figurën
+
+Render Animation
+Rendero animacionin
+
+Play Animation
+Luaj animacionin
+
+Recent files
+Skedarët e fundit
+
+Speakers
+Altoparlantët
+
+Not connected
+I palidhur
+
+Data
+Të dhënat
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Të fshihet përgjithmonë gjithçka në kosh? Kjo nuk zhbëhet.
+
+Restart your PC now? Save your work first.
+Të riniset kompjuteri tani? Ruaje punën më parë.
+
+Shut down your PC now? Save your work first.
+Të fiket kompjuteri tani? Ruaje punën më parë.
+
+Stopped.
+U ndal.
+
+Choose your AI
+Zgjidh IA-në tënde
+
+Switch AI
+Ndërro IA-në
+
+Try again
+Provo sërish
+
+Settings, AI
+Cilësimet, IA
+
+AI settings
+Cilësimet e IA-së
+
+Google gives you one free.
+Google të jep një falas.
+
+Making one is free, then you pay for what you use.
+Krijimi është falas, pastaj paguan për sa përdor.
+
+Add key
+Shto çelës
+
+Ask, and it opens in Claude
+Pyet, dhe hapet në Claude
+
+Ask, and it opens in ChatGPT
+Pyet, dhe hapet në ChatGPT
+
+Claude app
+Aplikacioni Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Falas, pa çelës. E hap pyetjen në aplikacionin ose faqen e Claude.
+
+ChatGPT website
+Faqja e ChatGPT
+
+Free, no key. Opens your question in your browser.
+Falas, pa çelës. E hap pyetjen në shfletues.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Falas, pa çelës. Punon në kompjuterin tënd, prandaj asgjë nuk del prej tij.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Duhet një çelës. Google ka një nivel falas dhe mund ta përdorë atë që shkruan aty për të përmirësuar produktet e veta.
+
+Get a key
+Merr një çelës
+
+Needs an API key. You pay Anthropic for what you use.
+Duhet një çelës API. I paguan Anthropic për sa përdor.
+
+Needs an API key. You pay OpenAI for what you use.
+Duhet një çelës API. I paguan OpenAI për sa përdor.
+
+Needs an API key. You pay Meta for what you use.
+Duhet një çelës API. I paguan Meta për sa përdor.
+
+Counting
+Numërimi
+
+Count me
+Më numëro
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+I tregon atij që bën Flipside se një kopje më shumë është aktive dhe cili version. Nuk tregon kurrë kush je.
+
+left
+majtas
+
+right
+djathtas
+
+bottom
+poshtë
+
+top left
+lart majtas
+
+top right
+lart djathtas
+
+bottom left
+poshtë majtas
+
+bottom right
+poshtë djathtas
+
+Folder
+Dosje
+
+Speaks your language
+Flet gjuhën tënde
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Zgjidhe te Cilësimet, te Të përgjithshme. Dhe një herë në ditë, një shënim i vogël tregon diçka që s'e ke provuar ende.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Kompletet ndryshojnë njëherësh sfondin, ngjyrat, ikonat, dokun dhe miniaplikacionet. Gjenden te Cilësimet, te Kompletet, dhe mund të kthehesh kur të duash.
+
+Make every part your own
+Bëje çdo pjesë tënden
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Njëmbëdhjetë stile ikonash, tetë forma dhe stile më vete për dokun, shiritin e sipërm, Ishullin, miniaplikacionet, orën dhe shkronjat. Cilësimet, pastaj Stilet.
+
+See your wallpapers big
+Shihi sfondet e tua të mëdha
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Kliko logon e Flipside, pastaj Sfondet. Aty janë edhe ato të Wallpaper Engine, nëse e ke.
+
+Says hello to your AirPods
+Përshëndet AirPods e tu
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Kur lidhen AirPods, një iPhone ose diçka e çiftuar, Ishulli e tregon, me baterinë nëse dihet. Cilësimet, pastaj Ishulli.
+
+Lyrics, and wallpapers that hear music
+Tekste, dhe sfonde që dëgjojnë muzikën
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Mbaje miun mbi Ishull për një lojtës të plotë. Tekstet janë joaktive derisa t'i aktivizosh. Tetë sfonde të reja lëvizin me muzikën tënde.
+
+Make your own widgets
+Bëj miniaplikacionet e tua
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Zgjidh çfarë tregojnë dhe jepi secilit ngjyrat e veta. Ka edhe Po luhet, një kohëmatës përqendrimi, orët e botës dhe një foto.
+
+Dotted icons and folders
+Ikona me pika dhe dosje
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Ikonat me pika ndizen me ngjyra të plota nën mi. Tërhiqe një aplikacion mbi një tjetër në dok për të bërë një dosje.
+
+For people who make things
+Për ata që krijojnë gjëra
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender dhe VS Code kanë menynë e vet në shiritin e sipërm. Kliko me të djathtën mbi to në dok për projektet e fundit.
+
+AI
+IA
+
+Search languages
+Kërko gjuhë
+
+No language with that name.
+Nuk ka gjuhë me atë emër.
+
+Choose your language
+Zgjidh gjuhën tënde
+
+You can change it later in Settings, under General.
+Mund ta ndryshosh më vonë te Cilësimet, te Të përgjithshme.
+
+Write a script that says hello
+Shkruaj një skript që thotë përshëndetje
+
+Here's one in Python:
+Ja një në Python:
+
+Save it as *hello.py*, then run it.
+Ruaje si *hello.py*, pastaj ekzekutoje.
+
+Save it as hello.py, then run it.
+Ruaje si hello.py, pastaj ekzekutoje.
+
+Example, not a real answer
+Shembull, jo përgjigje e vërtetë
+
+Got an idea for dinner tonight?
+Ke ndonjë ide për darkë?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Si thua për *makarona me gjalpë dhe hudhër*? Duhen rreth 15 minuta, dhe shumicën ka të ngjarë ta kesh tashmë.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Si thua për makarona me gjalpë dhe hudhër? Duhen rreth 15 minuta, dhe shumicën ka të ngjarë ta kesh tashmë.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Shtyje miun në këndin {0} kur të duash për “{1}”. Për ta ndryshuar, shko te Cilësimet, pastaj Desktopi dhe doku.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Tani është {0} në ekran. Lëvizi këto dhe vëzhgoje, pastaj kaloje miun mbi të.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Shko deri në skajin e ekranit {0} dhe mbaje miun aty për një çast.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} është gati. Është beta, prandaj mund të ketë ndonjë gabim.
+
+Push your mouse to the {0} edge to bring it back.
+Shtyje miun në skajin {0} për ta kthyer.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} ka nevojë më parë për një çelës. Shtoje te Cilësimet, IA.
+
+{0} is ready. Your settings stay as they are.
+{0} është gati. Cilësimet e tua mbeten si janë.
+
+{0}, then type an app, a file or a setting.
+{0}, pastaj shkruaj një aplikacion, skedar ose cilësim.
+
+{0} needs a key before it can answer here. 
+{0} ka nevojë për një çelës para se të përgjigjet këtu. 
+
+Tap the Windows key or press {0}
+Shtyp tastin Windows ose {0}
+
+What should the {0} corner do?
+Çfarë duhet të bëjë këndi {0}?
+
+Search “{0}” on the web
+Kërko “{0}” në ueb
+
+Windows Settings · {0}
+Cilësimet e Windows · {0}
+
+Clipboard · Copied {0}
+Fragmentet · Kopjuar {0}
+
+Updated to version {0}
+U përditësua në versionin {0}
+
+You have {0} monitors.
+Ke {0} monitorë.
+
+Start a timer for {0}
+Nis një kohëmatës për {0}
+
+You've tried {0} of {1}
+Ke provuar {0} nga {1}
+
+Downloading {0}… {1}%
+Po shkarkohet {0}… {1}%
+
+Folder · {0} items
+Dosje · {0} artikuj
+
+Ready, {0} models
+Gati, {0} modele
+
+Close {0} Windows
+Mbyll {0} dritare
+
+Downloading {0}
+Po shkarkohet {0}
+
+Processor {0}%
+Procesori {0}%
+
+{0} is out now
+Doli {0}
+
+You're on {0}
+Ke {0}
+
+Storage {0}%
+Hapësira {0}%
+
+Battery {0}%
+Bateria {0}%
+
+Action · {0}
+Veprim · {0}
+
+Starting {0}
+Po niset {0}
+
+Version {0}
+Versioni {0}
+
+Memory {0}%
+Kujtesa {0}%
+
+{0} minutes
+{0} minuta
+
+{0} widget
+Miniaplikacioni {0}
+
+{0} lines
+{0} rreshta
+
+Press {0}
+Shtyp {0}
+
+Hide {0}
+Fshih {0}
+
+Quit {0}
+Mbyll {0}
+
+Line {0}
+Rreshti {0}
+
+{0} key
+Çelësi i {0}
+
+{0} of {1}
+{0} nga {1}
+
+Ask {0}
+Pyet {0}
+
+—  {0}
+—  {0}

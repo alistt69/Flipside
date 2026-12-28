@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Stiklas
+
+Frosted
+Matinis
+
+Pills
+Kapsulės
+
+Shade
+Šešėlis
+
+None
+Nieko
+
+Solid
+Vientisas
+
+Desktop
+Darbalaukis
+
+File
+Failas
+
+Edit
+Redaguoti
+
+View
+Rodymas
+
+Go
+Eiti
+
+Window
+Langas
+
+Add AI
+Pridėti DI
+
+Update Flipside…
+Atnaujinti Flipside…
+
+About Flipside
+Apie Flipside
+
+About
+Apie
+
+Wallpapers…
+Ekrano fonai…
+
+Setups…
+Rinkiniai…
+
+Settings…
+Nustatymai…
+
+Appearance
+Išvaizda
+
+Report a problem…
+Pranešti apie problemą…
+
+Windows Settings…
+Windows nustatymai…
+
+Task Manager
+Užduočių tvarkytuvė
+
+Sleep
+Miego režimas
+
+Restart…
+Paleisti iš naujo…
+
+Shut Down…
+Išjungti…
+
+Lock Screen
+Užrakinti ekraną
+
+Quit Flipside
+Uždaryti Flipside
+
+New Window
+Naujas langas
+
+Show Desktop
+Rodyti darbalaukį
+
+New
+Naujas
+
+New Tab
+Nauja kortelė
+
+Open…
+Atidaryti…
+
+Save
+Įrašyti
+
+Print…
+Spausdinti…
+
+Close Window
+Uždaryti langą
+
+Undo
+Anuliuoti
+
+Redo
+Perdaryti
+
+Cut
+Iškirpti
+
+Copy
+Kopijuoti
+
+Paste
+Įklijuoti
+
+Select All
+Žymėti viską
+
+Find…
+Rasti…
+
+Emoji & Symbols
+Jaustukai ir simboliai
+
+Zoom In
+Artinti
+
+Zoom Out
+Tolinti
+
+Actual Size
+Tikrasis dydis
+
+Reload
+Įkelti iš naujo
+
+Full Screen
+Visas ekranas
+
+All Windows
+Visi langai
+
+Back
+Atgal
+
+Forward
+Pirmyn
+
+Home
+Pradžia
+
+Documents
+Dokumentai
+
+Downloads
+Atsisiuntimai
+
+Pictures
+Paveikslėliai
+
+This PC
+Šis kompiuteris
+
+Recycle Bin
+Šiukšlinė
+
+Minimise
+Sumažinti
+
+Restore Size
+Atkurti dydį
+
+Fill Screen
+Užpildyti ekraną
+
+Left Half
+Kairė pusė
+
+Right Half
+Dešinė pusė
+
+Try it
+Išbandyti
+
+Wallpapers that move
+Judantys ekrano fonai
+
+Twenty of them, and some dance to your music.
+Iš viso dvidešimt, o kai kurie šoka pagal tavo muziką.
+
+Pick one
+Pasirinkti
+
+Search everything
+Ieškok bet ko
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Paspausk Windows klavišą ir pradėk rašyti. Randamos programos, failai ir nustatymai.
+
+Peek at open windows
+Žvilgtelėk į atvirus langus
+
+Rest your mouse on an app in the dock to see its windows live.
+Palaikyk pelę ant programos doke ir pamatysi jos langus gyvai.
+
+Wi-Fi, sound and brightness
+Wi-Fi, garsas ir ryškumas
+
+They're all behind this button, with dark mode and screenshots.
+Viskas už šio mygtuko, kartu su tamsiu režimu ir ekrano nuotraukomis.
+
+Open it
+Atidaryti
+
+A whole new look in one click
+Visiškai nauja išvaizda vienu spustelėjimu
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Rinkinys vienu metu pakeičia foną, piktogramas, doką ir valdiklius.
+
+See them
+Peržiūrėti
+
+Setups
+Rinkiniai
+
+Set a timer by typing
+Nustatyk laikmatį rašydamas
+
+Open search and type “timer 10” for ten minutes.
+Atidaryk paiešką ir įrašyk „timer 10“ dešimčiai minučių.
+
+Put a clock on your desktop
+Padėk laikrodį ant darbalaukio
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Arba kalendorių, nuotrauką, kompiuterio būseną ar savo sukurtą.
+
+Choose widgets
+Pasirinkti valdiklius
+
+Widgets
+Valdikliai
+
+Make a folder in the dock
+Sukurk aplanką doke
+
+Drag one app onto another and hold it there for a moment.
+Nutempk vieną programą ant kitos ir akimirką palaikyk.
+
+Change every part
+Pakeisk kiekvieną dalį
+
+Icons, dock, top bar, clock and font each have their own styles.
+Piktogramos, dokas, viršutinė juosta, laikrodis ir šriftas turi savo stilius.
+
+Open Styles
+Atidaryti stilius
+
+Styles
+Stiliai
+
+Transparent
+Permatomas
+
+Normal
+Įprastas
+
+Classic
+Klasikinis
+
+Scroll to change the volume
+Ratuku keisk garsą
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Užvesk pelę ant garsiakalbio ir suk ratuką. Dešinysis klavišas nutildo.
+
+Hot corners
+Aktyvūs kampai
+
+Push your mouse into a corner of the screen to make something happen.
+Įstumk pelę į ekrano kampą ir kažkas nutiks.
+
+Set one up
+Nustatyti vieną
+
+Nothing
+Nieko
+
+Find what you copied earlier
+Rask, ką kopijavai anksčiau
+
+Search looks through the things you've copied too.
+Paieška peržiūri ir nukopijuotus dalykus.
+
+Clipboard
+Iškarpinė
+
+Keep your PC awake
+Neleisk kompiuteriui užmigti
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Ilgam atsisiuntimui įjunk „Nemiegoti“ ir kompiuteris neužmigs.
+
+Show me
+Parodyk
+
+The dock can go on the side
+Dokas gali būti šone
+
+Left or right leaves more room for tall windows.
+Kairėje arba dešinėje lieka daugiau vietos aukštiems langams.
+
+Move it
+Perkelti
+
+Desktop & Dock
+Darbalaukis ir dokas
+
+Bottom
+Apačioje
+
+Do sums in search
+Skaičiuok paieškoje
+
+Type something like 18*24 and press Enter to copy the answer.
+Įrašyk ką nors, pvz., 18*24, ir paspausk Enter, kad nukopijuotum atsakymą.
+
+Sing along
+Dainuok kartu
+
+The Island at the top can show the words in time with your music.
+Sala viršuje gali rodyti žodžius pagal tavo muziką.
+
+Turn on lyrics
+Įjungti dainų žodžius
+
+Island
+Sala
+
+Right-click for more
+Dešiniuoju klavišu – daugiau
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Spustelėk bet ką doke dešiniuoju klavišu: gali prisegti, uždaryti ar atidaryti naują langą.
+
+Ask an AI from the top bar
+Klausk DI iš viršutinės juostos
+
+Connect the one you already use. Nothing is sent until you ask something.
+Prijunk tą, kurį jau naudoji. Niekas nesiunčiama, kol nepaklausi.
+
+Choose one
+Pasirinkti vieną
+
+Another tip
+Kitas patarimas
+
+Got it
+Supratau
+
+Light
+Šviesus
+
+Auto
+Automatiškai
+
+General
+Bendra
+
+Wallpaper
+Ekrano fonas
+
+Menu Bar
+Meniu juosta
+
+Control Centre
+Valdymo centras
+
+Spotlight
+Spotlight
+
+Tips
+Patarimai
+
+Search
+Paieška
+
+Same as Windows
+Kaip Windows
+
+Language
+Kalba
+
+Flipside's own words. Apps and Windows keep theirs.
+Tik Flipside žodžiai. Programos ir Windows lieka kaip buvę.
+
+Open Flipside when you sign in
+Atidaryti Flipside prisijungus
+
+Starts with Windows.
+Pasileidžia kartu su Windows.
+
+Hide the Windows taskbar
+Slėpti Windows užduočių juostą
+
+It comes straight back when you quit Flipside.
+Ji grįžta iškart, kai uždarai Flipside.
+
+Show Flipside on every screen
+Rodyti Flipside visuose ekranuose
+
+The dock and the bar at the top appear on all your monitors.
+Dokas ir viršutinė juosta rodomi visuose tavo monitoriuose.
+
+Hide the Windows taskbar on my other screens too
+Slėpti Windows užduočių juostą ir kituose ekranuose
+
+Screenshots
+Ekrano nuotraukos
+
+Show Flipside in screenshots and recordings
+Rodyti Flipside ekrano nuotraukose ir įrašuose
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Kol įjungta, stiklas rodo nejudantį vaizdą to, kas už jo, ir atsinaujina, kai pakeiti langą.
+
+Puts your normal taskbar back.
+Grąžina įprastą užduočių juostą.
+
+Quit
+Uždaryti
+
+Dark
+Tamsus
+
+Clear to frosted.
+Nuo skaidraus iki matinio.
+
+Glass opacity
+Stiklo nepermatomumas
+
+Everything else
+Visa kita
+
+Icons, dock, top bar, Island, widgets, clock and font
+Piktogramos, dokas, viršutinė juosta, Sala, valdikliai, laikrodis ir šriftas
+
+Each one has its own styles, shapes and colours.
+Kiekvienas turi savo stilius, formas ir spalvas.
+
+Dock
+Dokas
+
+Show the dock
+Rodyti doką
+
+Size
+Dydis
+
+Where it sits
+Kur jis yra
+
+Left
+Kairėje
+
+Right
+Dešinėje
+
+Magnification
+Didinimas
+
+Hide the dock
+Slėpti doką
+
+Never
+Niekada
+
+When a window covers it
+Kai jį uždengia langas
+
+Always
+Visada
+
+Covered
+Uždengtas
+
+Coloured window buttons
+Spalvoti langų mygtukai
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Raudonas uždaro, geltonas sumažina, žalias išdidina. Programos, slepiančios savo mygtukus nuo kitų, palieka savus.
+
+Open and close animations
+Atidarymo ir uždarymo animacijos
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Langai išauga iš doko ir suteka atgal į jį. Pagrindiniame ekrane.
+
+Never used them?
+Dar nenaudojai?
+
+Try one out, it takes ten seconds.
+Išbandyk vieną, užtruks dešimt sekundžių.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Įstumk pelę į ekrano kampą ir akimirką palaikyk. Kampai ilsisi, kol žaidimas ar vaizdo įrašas užpildo ekraną.
+
+Apps
+Programos
+
+Show window previews
+Rodyti langų peržiūras
+
+Rest the mouse on an app that's open.
+Palaikyk pelę ant atidarytos programos.
+
+Mark the apps that are open
+Žymėti atidarytas programas
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Taškai, brūkšniai, švytėjimas ar rėmelis. Pasirink Stiliuose.
+
+Show open apps that aren't kept in the dock
+Rodyti atidarytas programas, kurios neprisegtos doke
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Tempk piktogramas, kad pakeistum tvarką. Palaikyk vieną virš kitos – bus aplankas. Nutempk toli nuo doko, kad pašalintum, arba spustelėk dešiniuoju, kad paliktum.
+
+Show the menu bar
+Rodyti meniu juostą
+
+24-hour clock
+24 valandų laikrodis
+
+Show seconds
+Rodyti sekundes
+
+Other apps' tray icons
+Kitų programų piktogramos juostoje
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Spustelėk « juostoje, kad jas parodytum ar paslėptum. Išjungimas įsigalios kitą kartą paleidus Flipside.
+
+The Island
+Sala
+
+Show the Island
+Rodyti Salą
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Maža kapsulė pagrindinio ekrano viršuje. Pasirodo grojant muzikai ar keičiant garsą. Palaikyk pelę ant jos, kad atsidarytų.
+
+Lyrics
+Dainų žodžiai
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Rodo žodžius pagal dainą. Tam dainos pavadinimas, atlikėjas ir trukmė siunčiami į lrclib.net, nemokamą žodžių biblioteką. Iš pradžių išjungta.
+
+When a device connects
+Kai prisijungia įrenginys
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad ar bet kas, kas susieta su šiuo kompiuteriu. Rodo pavadinimą ir bateriją, jei ji žinoma.
+
+Any device
+Bet koks įrenginys
+
+Apple only
+Tik Apple
+
+Off
+Išjungta
+
+Timer
+Laikmatis
+
+Or open search and type “timer 10”.
+Arba atidaryk paiešką ir įrašyk „timer 10“.
+
+Start a timer
+Paleisti laikmatį
+
+1 minute
+1 minutė
+
+5 minutes
+5 minutės
+
+10 minutes
+10 minučių
+
+25 minutes
+25 minutės
+
+1 hour
+1 valanda
+
+Music
+Muzika
+
+Music wallpapers
+Muzikiniai fonai
+
+Eight that move to whatever your PC is playing.
+Aštuoni, judantys pagal tai, ką groja kompiuteris.
+
+Browse
+Naršyti
+
+Bars and wallpapers in
+Stulpelių ir fonų spalva
+
+The colour of everything that moves to music.
+Visko, kas juda pagal muziką, spalva.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Jie klausosi kompiuterio grojamo garso, niekada ne mikrofono. Niekas neįrašoma, nesaugoma ir nesiunčiama.
+
+Tiles
+Plytelės
+
+Shortcut
+Spartusis klavišas
+
+Opens search from anywhere.
+Atidaro paiešką iš bet kur.
+
+Another program is using this shortcut. Try a different one.
+Šį derinį naudoja kita programa. Išbandyk kitą.
+
+Windows key opens search
+Windows klavišas atidaro paiešką
+
+Tap it on its own. Shortcuts like Win+E still work.
+Paspausk vien jį. Deriniai kaip Win+E veikia toliau.
+
+Search files
+Ieškoti failų
+
+Uses Windows' own index of your user folder.
+Naudoja Windows rodyklę tavo naudotojo aplankui.
+
+Search clipboard history
+Ieškoti iškarpinės istorijoje
+
+Only if clipboard history is on in Windows (Win+V).
+Tik jei iškarpinės istorija įjungta sistemoje Windows (Win+V).
+
+Web
+Žiniatinklis
+
+Search with
+Ieškoti su
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Stiklinis dokas, meniu juosta, valdymo centras ir paieška, skirti Windows 10 ir 11.
+
+Welcome screen
+Pasveikinimo ekranas
+
+Set everything up again, and see how it all works.
+Nustatyk viską iš naujo ir pažiūrėk, kaip veikia.
+
+Open
+Atidaryti
+
+What's new
+Kas naujo
+
+The newest things in Flipside, in moving pictures.
+Naujausi Flipside dalykai judančiais vaizdais.
+
+Show
+Rodyti
+
+Get help, hear about new versions and show off your desktop.
+Gauk pagalbos, sužinok apie naujas versijas ir parodyk savo darbalaukį.
+
+Join
+Prisijungti
+
+Its files
+Jos failai
+
+Your settings and a log. They stay on this PC.
+Tavo nustatymai ir žurnalas. Jie lieka šiame kompiuteryje.
+
+Updates
+Atnaujinimai
+
+Newer versions
+Naujesnės versijos
+
+Look for new versions
+Ieškoti naujų versijų
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Kartą per dieną klausia GitHub, kuri versija naujausia. Niekas neįdiegiama, kol nepaspaudi „Atnaujinti“.
+
+Everything Flipside can do that's easy to miss.
+Viskas, ką Flipside gali ir ką lengva praleisti.
+
+Point things out
+Rodyti man patarimus
+
+A small note about something you haven't used yet. One a day at most.
+Mažas raštelis apie tai, ko dar nenaudojai. Daugiausia vienas per dieną.
+
+Not tried yet
+Dar neišbandyta
+
+You've used these
+Šiuos jau naudojai
+
+Not chosen yet
+Dar nepasirinkta
+
+Show the AI button
+Rodyti DI mygtuką
+
+In the bar at the top of the screen.
+Juostoje ekrano viršuje.
+
+Your AI
+Tavo DI
+
+Pick who answers your questions.
+Pasirink, kas atsako į tavo klausimus.
+
+Model
+Modelis
+
+Bigger models answer better and use up more.
+Didesni modeliai atsako geriau ir sunaudoja daugiau.
+
+Checking…
+Tikrinama…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Atskira nemokama programa. Modelį pasirink spustelėjęs pavadinimą pokalbyje.
+
+Don't have it?
+Neturi jos?
+
+Get Ollama
+Gauti Ollama
+
+Not running
+Neveikia
+
+Running, no models yet
+Veikia, modelių dar nėra
+
+Ready, 1 model
+Paruošta, 1 modelis
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Raktai užrakinti pačios Windows šifravimu, todėl juos gali atidaryti tik tavo Windows paskyra šiame kompiuteryje. Raktas siunčiamas tik įmonei, kuriai jis priklauso.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside nieko nesiunčia, kol nepaklausi, ir tada tik pasirinktam DI. Pokalbių ji nesaugo, bet ta įmonė gali pasilikti tai, ką siunti. Claude ar ChatGPT prenumerata rakto neapima, todėl jiems rinkis Claude programą arba ChatGPT svetainę.
+
+Saved
+Įrašyta
+
+Flipside never shows it again.
+Flipside jo daugiau niekada neparodys.
+
+Remove
+Pašalinti
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Tai nepanašu į raktą. Nukopijuok dar kartą ir įklijuok visą.
+
+Windows couldn't save that key.
+Windows nepavyko įrašyti rakto.
+
+Paste your key
+Įklijuok savo raktą
+
+Google gives you a key for free
+Google duoda raktą nemokamai
+
+Make a key
+Sukurti raktą
+
+Free use has a daily limit.
+Nemokamas naudojimas turi dienos ribą.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Sukurti nemokama. Moki už kiekvieną klausimą, paprastai labai mažai.
+
+See them big
+Pamatyk juos didelius
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Naršyk viską visame ekrane, ir savo Wallpaper Engine fonus.
+
+Browse everything on the whole screen.
+Naršyk viską visame ekrane.
+
+How a new one arrives
+Kaip pasirodo naujas
+
+Between Flipside's own wallpapers.
+Tarp pačios Flipside fonų.
+
+Circle
+Apskritimas
+
+Wipe
+Nubraukimas
+
+Slide
+Slydimas
+
+Fade
+Išblukimas
+
+Motion
+Judėjimas
+
+Turn it off to keep the picture still. That also saves power.
+Išjunk, kad vaizdas stovėtų vietoje. Taip pat taupo energiją.
+
+Rest when you're away
+Ilsėtis, kai manęs nėra
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Po penkių minučių be pelės ar klaviatūros judantys dalykai sustoja, kol grįši. Ne tada, kai groja muzika ar vaizdo įrašas.
+
+Flowing colours
+Tekančios spalvos
+
+Handmade
+Rankų darbo
+
+Space
+Kosmosas
+
+Moves to your music
+Juda pagal tavo muziką
+
+Colour of the music ones
+Muzikinių fonų spalva
+
+It can follow the cover of the song that's playing.
+Ji gali sekti grojamos dainos viršelį.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Šie klausosi kompiuterio grojamo garso, niekada ne mikrofono. Niekas neįrašoma, nesaugoma ir nesiunčiama.
+
+Add a video
+Pridėti vaizdo įrašą
+
+Choose a video
+Pasirinkti vaizdo įrašą
+
+Your videos
+Tavo vaizdo įrašai
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Fonai rodomi be garso ir sustoja, kai ekraną uždengia langas ar žaidimas.
+
+From your Wallpaper Engine
+Iš tavo Wallpaper Engine
+
+Your Steam wallpapers
+Tavo Steam fonai
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Rodomi dideli, su pavadinimais. Juos rodo Wallpaper Engine, todėl jungiklis „Judėjimas“ jų nekeičia. Viskas, kas pažymėta suaugusiesiems, praleista.
+
+From the cover
+Iš viršelio
+
+White
+Balta
+
+Blue
+Mėlyna
+
+Green
+Žalia
+
+Amber
+Gintarinė
+
+Coral
+Koralinė
+
+Pink
+Rožinė
+
+Violet
+Violetinė
+
+Remove from this list
+Pašalinti iš sąrašo
+
+Move them around
+Perkelti juos
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Jie užrakinti vietoje, kol neįjungsi šito. Nutempk juos, kur nori, tada spustelėk mėlyną varnelę.
+
+1 line
+1 eilutė
+
+Change
+Keisti
+
+Make your own
+Susikurk savo
+
+Pick what it shows, how big and in which colours.
+Pasirink, ką jis rodo, kokio dydžio ir kokiomis spalvomis.
+
+New widget
+Naujas valdiklis
+
+My widget
+Mano valdiklis
+
+Day
+Diena
+
+Medium
+Vidutinis
+
+Time
+Laikas
+
+Huge
+Milžiniškas
+
+Date
+Data
+
+Small
+Mažas
+
+Yours
+Tavo
+
+Ready-made
+Paruošti
+
+Colours
+Spalvos
+
+Photo
+Nuotrauka
+
+No photo yet
+Nuotraukos dar nėra
+
+Choose
+Pasirinkti
+
+Focus timer
+Susikaupimo laikmatis
+
+Minutes
+Minutės
+
+World clocks
+Pasaulio laikrodžiai
+
+Middle
+Vidurys
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Valdikliai yra ant fono, už langų, pagrindiniame ekrane. Spustelėk dešiniuoju klavišu, jei nori daugiau.
+
+Text
+Tekstas
+
+Six letters and digits, like FF8800
+Šešios raidės ir skaitmenys, pvz., FF8800
+
+Tall
+Aukštas
+
+Big
+Didelis
+
+Name
+Pavadinimas
+
+Shape
+Forma
+
+In the middle
+Viduryje
+
+Or against the left side.
+Arba prie kairio krašto.
+
+Your own words
+Tavo žodžiai
+
+Hello
+Labas
+
+Turn lyrics on under Island to see the words.
+Įjunk dainų žodžius skiltyje „Sala“, kad juos matytum.
+
+Line
+Eilutė
+
+Up
+Aukštyn
+
+Down
+Žemyn
+
+Add a line
+Pridėti eilutę
+
+Add
+Pridėti
+
+What it shows
+Ką jis rodo
+
+Pick a pair
+Pasirink porą
+
+Or type your own.
+Arba įrašyk savo.
+
+Finished?
+Baigta?
+
+It's already on your desktop.
+Jis jau ant tavo darbalaukio.
+
+Delete
+Ištrinti
+
+Done
+Baigta
+
+Changed your mind?
+Persigalvojai?
+
+Puts everything back to how it was before the last setup.
+Grąžina viską, kaip buvo prieš paskutinį rinkinį.
+
+Go back
+Grįžti
+
+Right-click one of yours to remove it.
+Savo rinkinį pašalinsi spustelėjęs jį dešiniuoju klavišu.
+
+Keep the way it looks now
+Pasilikti dabartinę išvaizdą
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Įrašo foną, spalvas, piktogramas, doką ir valdiklius.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Rinkinys pakeičia foną, šviesų ar tamsų režimą, piktogramas, doką ir valdiklius. Tavo programos ir visa kita lieka kaip buvę.
+
+Clear
+Skaidrus
+
+Outline
+Kontūras
+
+Default
+Numatytasis
+
+Tinted
+Atspalvis
+
+Bold
+Paryškintas
+
+Pixel
+Pikseliai
+
+Pastel
+Pastelinis
+
+Neon
+Neoninis
+
+Mono
+Mono
+
+Circles
+Apskritimai
+
+Dotted
+Taškuotas
+
+Squares
+Kvadratai
+
+Hexagons
+Šešiakampiai
+
+Flowers
+Gėlės
+
+After hours
+Po darbo
+
+Ink
+Rašalas
+
+Sunday paper
+Sekmadienio laikraštis
+
+Glass tiles
+Stiklo plytelės
+
+Paper
+Popierius
+
+Red
+Raudona
+
+Sherbet
+Šerbetas
+
+Butter
+Sviestas
+
+Mint
+Mėta
+
+Rose
+Rožė
+
+Lilac
+Alyvinė
+
+Deep end
+Gilus vanduo
+
+Navy
+Tamsiai mėlyna
+
+Record shop
+Plokštelių krautuvė
+
+Greenhouse
+Šiltnamis
+
+Forest
+Miškas
+
+Arcade
+Žaidimų salonas
+
+Far out
+Labai toli
+
+Bare
+Plikas
+
+No tile
+Be plytelės
+
+Late shift
+Naktinė pamaina
+
+Glow
+Švytėjimas
+
+Rings
+Žiedai
+
+Black
+Juoda
+
+Cartridge
+Kasetė
+
+Lines
+Linijos
+
+Typewriter
+Rašomoji mašinėlė
+
+Soft play
+Minkštas žaidimas
+
+Minimal
+Minimalus
+
+Friendly
+Draugiškas
+
+Cover
+Viršelis
+
+Dots
+Taškai
+
+Before
+Prieš tai
+
+Go back to how it was
+Grįžti, kaip buvo
+
+Save this one…
+Įrašyti šį…
+
+Drops
+Lašai
+
+Leaves
+Lapai
+
+Frame
+Rėmelis
+
+Roman
+Romėniškas
+
+Digital
+Skaitmeninis
+
+Clean
+Švarus
+
+Bookish
+Knyginis
+
+Handwritten
+Ranka rašytas
+
+Comic
+Komiksas
+
+Style
+Stilius
+
+Colour
+Spalva
+
+No colour
+Be spalvos
+
+Corners
+Kampai
+
+Square to round.
+Nuo kampuotų iki apvalių.
+
+Surprise me
+Nustebink mane
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Sumaišo naują išvaizdą. Fonas ir valdikliai lieka savo vietose.
+
+Back to normal
+Atgal į įprastą
+
+Every style on this page, the way Flipside comes.
+Visi šio puslapio stiliai tokie, kokius atsineša Flipside.
+
+Reset
+Atstatyti
+
+Icons
+Piktogramos
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Taškuotas, Kontūras ir Mono parodo spalvas, kai pelė ant jų.
+
+Rounded
+Suapvalintas
+
+For the Tinted style.
+Stiliui „Atspalvis“.
+
+Stretch across the screen
+Ištempti per visą ekraną
+
+From one side to the other, like a taskbar.
+Nuo vieno krašto iki kito, kaip užduočių juosta.
+
+Open apps
+Atidarytos programos
+
+Mark
+Žymė
+
+Turned off right now. Picking one turns them back on.
+Dabar išjungta. Pasirinkus vieną, vėl įsijungs.
+
+Black or white, whichever shows best
+Juoda arba balta, kuri geriau matoma
+
+Top bar
+Viršutinė juosta
+
+Not for Shade or None.
+Ne stiliams „Šešėlis“ ar „Nieko“.
+
+Cover takes its colour from the song that's playing.
+„Viršelis“ ima spalvą iš grojamos dainos.
+
+Always dark enough to read.
+Visada pakankamai tamsu skaityti.
+
+Widgets you've given their own colours keep them.
+Valdikliai, kuriems davei savo spalvas, jas pasilieka.
+
+Clock
+Laikrodis
+
+Menus, search and control centre
+Meniu, paieška ir valdymo centras
+
+Letters
+Raidės
+
+Font
+Šriftas
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Šviesus ir tamsus režimas bei stiklo skaidrumas yra skiltyje „Išvaizda“. Visą išvaizdą įrašyk skiltyje „Rinkiniai“.
+
+The time on a glass dial.
+Laikas ant stiklinio ciferblato.
+
+PC stats
+Kompiuterio būsena
+
+Processor, memory and storage.
+Procesorius, atmintis ir saugykla.
+
+Calendar
+Kalendorius
+
+Today and the month around it.
+Šiandiena ir visas mėnuo.
+
+Now playing
+Dabar groja
+
+The song, its cover and buttons, with bars that follow the sound.
+Daina, viršelis ir mygtukai su garsą sekančiais stulpeliais.
+
+The words, in time with the song.
+Žodžiai pagal dainą.
+
+Visualizer
+Vizualizatorius
+
+Just the bars, moving to your music.
+Tik stulpeliai, judantys pagal tavo muziką.
+
+Click to start. Scroll on it to change the minutes.
+Spustelėk, kad pradėtum. Suk ratuką ant jo, kad keistum minutes.
+
+The time in three places.
+Laikas trijose vietose.
+
+One of your pictures, on your desktop.
+Viena tavo nuotrauka ant darbalaukio.
+
+Processor
+Procesorius
+
+Memory
+Atmintis
+
+Storage
+Saugykla
+
+Done editing
+Baigti redaguoti
+
+Edit widgets
+Redaguoti valdiklius
+
+Hide this widget
+Slėpti šį valdiklį
+
+Put widgets back in the corner
+Grąžinti valdiklius į kampą
+
+Widget Settings…
+Valdiklių nustatymai…
+
+Sky
+Dangus
+
+Your own
+Savas
+
+Square
+Kvadratas
+
+Wide
+Platus
+
+Music bars
+Muzikos stulpeliai
+
+Nothing playing
+Niekas negroja
+
+Play something in any app
+Paleisk ką nors bet kurioje programoje
+
+Lyrics are off
+Dainų žodžiai išjungti
+
+This player doesn't say where it is
+Šis grotuvas nesako, kur yra
+
+Asks lrclib.net for the words of each song
+Prašo lrclib.net kiekvienos dainos žodžių
+
+Turn on
+Įjungti
+
+Click to stop
+Spustelėk, kad sustabdytum
+
+min focus
+min. susikaupimo
+
+Tomorrow
+Rytoj
+
+Yesterday
+Vakar
+
+Today
+Šiandien
+
+Click to choose a photo
+Spustelėk, kad pasirinktum nuotrauką
+
+That photo isn't there any more
+Tos nuotraukos nebėra
+
+Choose a photo
+Pasirinkti nuotrauką
+
+Time with seconds
+Laikas su sekundėmis
+
+Greeting
+Pasisveikinimas
+
+Battery
+Baterija
+
+Song
+Daina
+
+Artist
+Atlikėjas
+
+Large
+Didelis
+
+Good night
+Labanakt
+
+Good morning
+Labas rytas
+
+Good afternoon
+Laba diena
+
+Good evening
+Labas vakaras
+
+Plugged in
+Įkraunama
+
+No timer
+Nėra laikmačio
+
+Empty
+Tuščia
+
+Choose a photo…
+Pasirinkti nuotrauką…
+
+Change this widget…
+Keisti šį valdiklį…
+
+Colour…
+Spalva…
+
+Your own…
+Savas…
+
+Bluetooth
+Bluetooth
+
+Network
+Tinklas
+
+Now Playing
+Dabar groja
+
+Dark Mode
+Tamsus režimas
+
+Night Light
+Nakties šviesa
+
+Second Screen
+Antras ekranas
+
+Screenshot
+Ekrano nuotrauka
+
+Screen Recording
+Ekrano įrašas
+
+Keep Awake
+Nemiegoti
+
+Focus
+Susikaupimas
+
+Display
+Ekranas
+
+Sound
+Garsas
+
+Not available
+Nepasiekiama
+
+On
+Įjungta
+
+This screen can't be dimmed from Windows
+Šio ekrano negalima pritemdyti iš Windows
+
+Edit Controls
+Redaguoti valdymą
+
+Not Playing
+Negroja
+
+No paired devices
+Nėra susietų įrenginių
+
+Bluetooth is off
+Bluetooth išjungtas
+
+Bluetooth Settings…
+Bluetooth nustatymai…
+
+Output
+Išvestis
+
+Looking for speakers…
+Ieškoma garsiakalbių…
+
+Play something and it shows up here
+Paleisk ką nors ir tai pasirodys čia
+
+Time's up
+Laikas baigėsi
+
+Again
+Dar kartą
+
+Stop
+Stabdyti
+
++1 min
++1 min.
+
+This player doesn't say where it is in the song
+Šis grotuvas nesako, kurioje dainos vietoje yra
+
+Stop the timer
+Sustabdyti laikmatį
+
+Music wallpapers…
+Muzikiniai fonai…
+
+Hide the Island
+Slėpti Salą
+
+Island Settings…
+Salos nustatymai…
+
+Connected
+Prijungta
+
+Case
+Dėklas
+
+Empty Recycle Bin…
+Išvalyti šiukšlinę…
+
+Rename…
+Pervadinti…
+
+Take it apart
+Išardyti aplanką
+
+Remove from Dock
+Pašalinti iš doko
+
+Keep in Dock
+Laikyti doke
+
+Put in a folder…
+Įdėti į aplanką…
+
+New folder
+Naujas aplankas
+
+Show in File Explorer
+Rodyti failų naršyklėje
+
+Dock Settings…
+Doko nustatymai…
+
+Take out of the folder
+Išimti iš aplanko
+
+Name this folder
+Pavadink šį aplanką
+
+Cancel
+Atšaukti
+
+Settings
+Nustatymai
+
+Files
+Failai
+
+Actions
+Veiksmai
+
+Default apps
+Numatytosios programos
+
+Browser, music, player
+Naršyklė, muzika, grotuvas
+
+Resolution, scale, HDR
+Skiriamoji geba, mastelis, HDR
+
+Sound settings
+Garso nustatymai
+
+Speakers, microphone
+Garsiakalbiai, mikrofonas
+
+Wi-Fi settings
+Wi-Fi nustatymai
+
+Networks
+Tinklai
+
+Bluetooth & devices
+Bluetooth ir įrenginiai
+
+Headphones, mice, phones
+Ausinės, pelės, telefonai
+
+Background
+Fonas
+
+Dark mode, accent
+Tamsus režimas, pabrėžimo spalva
+
+Themes
+Temos
+
+Windows themes
+Windows temos
+
+Lock screen
+Užrakto ekranas
+
+Picture, status
+Paveikslėlis, būsena
+
+Taskbar
+Užduočių juosta
+
+Icons, behaviour
+Piktogramos, elgsena
+
+Start menu
+Meniu Pradėti
+
+Layout, folders
+Išdėstymas, aplankai
+
+Installed apps
+Įdiegtos programos
+
+Uninstall, change
+Šalinti, keisti
+
+Startup apps
+Paleisties programos
+
+What opens at sign-in
+Kas atsidaro prisijungus
+
+Windows Update
+Windows Update
+
+Get updates
+Gauti atnaujinimus
+
+Free up space
+Atlaisvinti vietos
+
+Notifications
+Pranešimai
+
+Alerts, do not disturb
+Įspėjimai, netrukdyti
+
+Power
+Maitinimas
+
+Screen and sleep times
+Ekrano ir miego laikai
+
+Mouse
+Pelė
+
+Speed, buttons
+Greitis, mygtukai
+
+Keyboard
+Klaviatūra
+
+Typing, shortcuts
+Rašymas, spartieji klavišai
+
+Date & time
+Data ir laikas
+
+Time zone, clock
+Laiko juosta, laikrodis
+
+Region, keyboards
+Regionas, klaviatūros
+
+Accounts
+Paskyros
+
+Your info
+Tavo informacija
+
+Privacy
+Privatumas
+
+Permissions
+Leidimai
+
+Gaming
+Žaidimai
+
+Game mode, captures
+Žaidimo režimas, įrašai
+
+Night light settings
+Nakties šviesos nustatymai
+
+Warmer colours
+Šiltesnės spalvos
+
+Multitasking
+Kelių užduočių atlikimas
+
+Snap, desktops
+Langų prikabinimas, darbalaukiai
+
+About this PC
+Apie šį kompiuterį
+
+Specs, name
+Specifikacijos, pavadinimas
+
+Troubleshoot
+Trikčių šalinimas
+
+Fix problems
+Taisyti problemas
+
+Fonts
+Šriftai
+
+Add and view fonts
+Pridėti ir peržiūrėti šriftus
+
+Accessibility
+Pritaikymas neįgaliesiems
+
+Text size, contrast
+Teksto dydis, kontrastas
+
+Printers & scanners
+Spausdintuvai ir skaitytuvai
+
+Add a printer
+Pridėti spausdintuvą
+
+Private networks
+Privatūs tinklai
+
+Switch light and dark
+Perjungti šviesų ir tamsų
+
+Warmer screen colours
+Šiltesnės ekrano spalvos
+
+Lock this PC
+Užrakinti šį kompiuterį
+
+Put this PC to sleep
+Užmigdyti šį kompiuterį
+
+Stop this PC sleeping, or let it sleep again
+Neleisti kompiuteriui užmigti arba vėl leisti
+
+Restart
+Paleisti iš naujo
+
+Asks first
+Pirma paklausia
+
+Shut Down
+Išjungti
+
+Empty Recycle Bin
+Išvalyti šiukšlinę
+
+Capture part of the screen
+Užfiksuoti ekrano dalį
+
+Record Screen
+Įrašyti ekraną
+
+Record a video
+Įrašyti vaizdo įrašą
+
+Hide every window
+Paslėpti visus langus
+
+See everything that's open
+Pamatyti viską, kas atidaryta
+
+Mute
+Nutildyti
+
+Turn sound on or off
+Įjungti arba išjungti garsą
+
+Play or Pause
+Groti arba pristabdyti
+
+Control your music
+Valdyti muziką
+
+Next Track
+Kitas kūrinys
+
+Skip this song
+Praleisti šią dainą
+
+5 Minute Timer
+5 minučių laikmatis
+
+Counts down at the top
+Skaičiuoja atgal viršuje
+
+10 Minute Timer
+10 minučių laikmatis
+
+25 Minute Timer
+25 minučių laikmatis
+
+Stop Timer
+Sustabdyti laikmatį
+
+Ends the countdown
+Baigia skaičiavimą
+
+Wallpapers
+Ekrano fonai
+
+Browse them on the whole screen
+Naršyti visame ekrane
+
+Change the whole look with one click
+Pakeisti visą išvaizdą vienu spustelėjimu
+
+Undo Setup
+Anuliuoti rinkinį
+
+Go back to how your desktop was
+Grįžti prie ankstesnio darbalaukio
+
+Put things on your desktop, or make your own
+Dėti dalykus ant darbalaukio arba kurti savo
+
+Show or hide the words of songs
+Rodyti arba slėpti dainų žodžius
+
+Focus Timer
+Susikaupimo laikmatis
+
+Starts the minutes you picked for the focus widget
+Paleidžia minutes, pasirinktas susikaupimo valdikliui
+
+Look, dock and bar
+Išvaizda, dokas ir juosta
+
+Bring back the normal taskbar
+Grąžinti įprastą užduočių juostą
+
+Setup, changes the whole look
+Rinkinys, pakeičia visą išvaizdą
+
+Calculator · Press Enter to copy
+Skaičiuotuvas · Enter – kopijuoti
+
+Timer · Press Enter to start
+Laikmatis · Enter – pradėti
+
+Web · Your browser
+Žiniatinklis · Tavo naršyklė
+
+App
+Programa
+
+Search apps
+Ieškoti programų
+
+Run
+Vykdyti
+
+Moving
+Judantys
+
+Your Windows wallpaper
+Tavo Windows fonas
+
+Picture
+Paveikslėlis
+
+Video
+Vaizdo įrašas
+
+Asking Wallpaper Engine…
+Klausiama Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Pasirodo pamažu, nes jį rodo pati Wallpaper Engine
+
+Next kind
+Kita rūšis
+
+Use it
+Naudoti
+
+Close
+Uždaryti
+
+Silk
+Šilkas
+
+Tide
+Potvynis
+
+Dunes
+Kopos
+
+Fern
+Papartis
+
+Petals
+Žiedlapiai
+
+Graphite
+Grafitas
+
+Cut paper
+Karpytas popierius
+
+Marbled ink
+Marmurinis rašalas
+
+Retro print
+Retro spauda
+
+Black hole
+Juodoji skylė
+
+Galaxy
+Galaktika
+
+Eclipse
+Užtemimas
+
+Bars
+Stulpeliai
+
+Dot matrix
+Taškinė matrica
+
+Ring
+Žiedas
+
+Wave
+Banga
+
+Ridges
+Kalvagūbriai
+
+Record
+Plokštelė
+
+Ripples
+Raibuliai
+
+Skyline
+Miesto siluetas
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine nenorėjo jo rodyti. Atidaryk Wallpaper Engine ir pasirink jį ten.
+
+This wallpaper couldn't be shown.
+Šio fono parodyti nepavyko.
+
+That video isn't there any more.
+To vaizdo įrašo nebėra.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows negali paleisti šio vaizdo įrašo. Išbandyk MP4 (H.264).
+
+There's no picture in this video.
+Šiame vaizdo įraše nėra vaizdo.
+
+Top left
+Viršuje kairėje
+
+Top right
+Viršuje dešinėje
+
+Bottom left
+Apačioje kairėje
+
+Bottom right
+Apačioje dešinėje
+
+All apps
+Visos programos
+
+Show the desktop
+Rodyti darbalaukį
+
+All open windows
+Visi atidaryti langai
+
+Lock the PC
+Užrakinti kompiuterį
+
+Push your mouse into the glowing corner
+Įstumk pelę į švytintį kampą
+
+Skip
+Praleisti
+
+That's a hot corner!
+Tai aktyvus kampas!
+
+You're all set
+Viskas paruošta
+
+Set more corners
+Nustatyti daugiau kampų
+
+Looking for the lyrics…
+Ieškoma žodžių…
+
+No timed lyrics for this one
+Šiai dainai nėra sinchronizuotų žodžių
+
+Looking…
+Ieškoma…
+
+You have the newest version.
+Turi naujausią versiją.
+
+Restarting…
+Paleidžiama iš naujo…
+
+See if there's a newer Flipside.
+Pažiūrėk, ar yra naujesnė Flipside.
+
+Update
+Atnaujinti
+
+Check
+Tikrinti
+
+A new version
+Nauja versija
+
+Couldn't reach GitHub. Try again later.
+Nepavyko pasiekti GitHub. Bandyk vėliau.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside negali keisti failų savo aplanke. Naują versiją pasiimk iš GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Atsisiųstas failas sugadintas, todėl niekas nepakeista. Bandyk dar kartą.
+
+The download stopped, so nothing was changed. Try again.
+Atsisiuntimas sustojo, todėl niekas nepakeista. Bandyk dar kartą.
+
+Flipside will be back in a moment.
+Flipside tuoj grįš.
+
+The update didn't work
+Atnaujinti nepavyko
+
+Would you like to update?
+Ar nori atnaujinti?
+
+All your settings are just how you left them.
+Visi nustatymai tokie, kokius palikai.
+
+Not now
+Ne dabar
+
+Yes, update
+Taip, atnaujinti
+
+Open GitHub
+Atidaryti GitHub
+
+Nice
+Puiku
+
+What's new in Flipside
+Kas naujo programoje Flipside
+
+Welcome to Flipside
+Sveiki atvykę į Flipside
+
+Continue
+Tęsti
+
+Start using Flipside
+Pradėti naudoti Flipside
+
+How do you want it laid out?
+Kaip nori viską išdėstyti?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Pasirink ir žiūrėk, kaip keičiasi ekranas. Vėliau galėsi pakeisti Nustatymuose.
+
+Dock and top bar
+Dokas ir viršutinė juosta
+
+The full Flipside look
+Visa Flipside išvaizda
+
+Just the dock
+Tik dokas
+
+Nothing at the top
+Viršuje nieko
+
+Just the top bar
+Tik viršutinė juosta
+
+Keeps the Windows taskbar
+Palieka Windows užduočių juostą
+
+Show it on
+Rodyti
+
+Every monitor
+Visuose monitoriuose
+
+My main monitor only
+Tik pagrindiniame monitoriuje
+
+It comes straight back if you quit Flipside.
+Ji iškart grįš, jei uždarysi Flipside.
+
+Your dock
+Tavo dokas
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Pasirinkai išdėstymą be doko, todėl čia nėra ko nustatyti.
+
+Show the dock after all
+Vis tiek rodyti doką
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Dabar jis ekrano apačioje. Stumdyk šiuos ir stebėk jį, tada pervesk per jį pelę.
+
+How much icons grow
+Kiek piktogramos padidėja
+
+When your mouse is over them.
+Kai pelė virš jų.
+
+Show open windows
+Rodyti atidarytus langus
+
+Small live pictures when you hover over an app.
+Maži gyvi vaizdai, kai užvedi pelę ant programos.
+
+The Island and widgets
+Sala ir valdikliai
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Valdikliai yra ant fono, už langų, todėl juos pamatysi čia baigęs.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Kapsulė viršuje, pasirodanti muzikai, garsui ir laikmačiams. Palaikyk pelę ant jos, kad atsidarytų. Laikmačiui atidaryk paiešką ir įrašyk „timer 10“.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Jie užrakinti vietoje. Įjunk šitą, kad čia baigęs galėtum juos tempti, tada spustelėk mėlyną varnelę, kad vėl užrakintum.
+
+Pick your look
+Pasirink išvaizdą
+
+This changes the dock, the menus and every panel.
+Tai pakeičia doką, meniu ir visus skydelius.
+
+Changes Windows and your apps too.
+Taip pat pakeičia Windows ir tavo programas.
+
+Icon colour
+Piktogramų spalva
+
+Sound and everyday things
+Garsas ir kasdieniai dalykai
+
+The volume changes as you move it.
+Garsas keičiasi tau tempiant.
+
+Volume
+Garsumas
+
+Shortcuts like Win+E still work.
+Deriniai kaip Win+E veikia toliau.
+
+Red closes, yellow minimises, green fills the screen.
+Raudonas uždaro, geltonas sumažina, žalias užpildo ekraną.
+
+Windows pour into the dock
+Langai suteka į doką
+
+When you open, close or minimise them.
+Kai juos atidarai, uždarai ar sumažini.
+
+How to use it
+Kaip tuo naudotis
+
+Try them now if you like. Click anywhere else to close what opens.
+Jei nori, išbandyk dabar. Spustelėk bet kur kitur, kad uždarytum, kas atsidarė.
+
+Tap the Windows key
+Paspausk Windows klavišą
+
+Click the magnifying glass at the top
+Spustelėk didinamąjį stiklą viršuje
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Spustelėk programą, kad atidarytum, dar kartą – kad sumažintum. Tempk, kad pertvarkytum, dešinysis klavišas – daugiau.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Kairėje esantys meniu priklauso programai, kurią naudoji. Muzika, garsas ir laikrodis – dešinėje.
+
+Control centre
+Valdymo centras
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Du maži jungikliai prie laikrodžio. Garsas, ryškumas, tamsus režimas ir ekrano nuotraukos.
+
+Window buttons
+Lango mygtukai
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Kiekvieno lango dešinėje. Raudonas uždaro, geltonas sumažina, žalias užpildo ekraną.
+
+Ask an AI
+Klausk DI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Rinkis Claude, ChatGPT, Gemini, Muse arba tokį, kuris veikia tavo kompiuteryje. Niekas nesiunčiama, kol nepaklausi.
+
+Settings and quitting
+Nustatymai ir uždarymas
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Ieškok "Flipside", kad rastum Nustatymus, arba "Uždaryti Flipside", kad grįžtų įprasta Windows.
+
+This is what it looks like once you've picked one.
+Taip atrodo, kai vieną pasirenki.
+
+Easiest
+Lengviausia
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude programa arba ChatGPT svetainė. Klausimas atsidaro ten, paruoštas siųsti.
+
+Free, right in the bar
+Nemokamai, tiesiai juostoje
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini su nemokamu Google raktu arba Ollama, veikianti tavo kompiuteryje.
+
+With your own API key
+Su savo API raktu
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT arba Muse juostoje. Moki jiems už tai, ką sunaudoji.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Spustelėk „Pridėti DI“ viršutinėje juostoje ir pasirink. Gali ir praleisti.
+
+Ask your AI
+Klausk savo DI
+
+Allow user tracking?
+Leisti naudotojų sekimą?
+
+It shows the person who makes Flipside how many people are using it.
+Flipside kūrėjui rodo, kiek žmonių ja naudojasi.
+
+What it sends
+Ką siunčia
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Kad Flipside įjungta, kartą per dešimt minučių, su versija ir atsitiktiniu kodu, kuris keičiasi kaskart paleidus.
+
+What it never sends
+Ko niekada nesiunčia
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Tavo vardo, failų ar to, ką darai kompiuteryje. Tavo interneto adresas neįrašomas.
+
+Yes, allow
+Taip, leisti
+
+No thanks
+Ne, ačiū
+
+You can change this any time in Settings, under About.
+Tai gali bet kada pakeisti Nustatymuose, skiltyje „Apie“.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Spustelėk Flipside piktogramą viršuje kairėje, kad atidarytum Nustatymus arba uždarytum ir grįžtų įprasta Windows.\nTai vėl pamatysi Nustatymuose, skiltyje „Apie“.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Ieškok "Flipside", kad atidarytum Nustatymus, arba "Uždaryti Flipside", kad grįžtų įprasta Windows.\nTai vėl pamatysi Nustatymuose, skiltyje „Apie“.
+
+It didn't send. Check your internet and try again.
+Neišsiųsta. Patikrink internetą ir bandyk dar kartą.
+
+Your complaint
+Tavo skundas
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Siunčia tai, ką parašai, Flipside versiją ir Windows versiją. Nerašyk vardų, slaptažodžių ar nieko asmeniško.
+
+Send
+Siųsti
+
+Write a few words first.
+Pirma parašyk kelis žodžius.
+
+Sending…
+Siunčiama…
+
+Something wrong?
+Kažkas negerai?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Pasakyk Flipside kūrėjui. Viskas perskaitoma, bet iš čia atsakyti negalima.
+
+Complaints
+Skundai
+
+Test
+Bandymas
+
+Server and Clients
+Serveris ir klientai
+
+Find in All Scripts
+Rasti visuose scenarijuose
+
+Recent places
+Naujausios vietos
+
+Play
+Leisti
+
+Play or Stop
+Leisti arba stabdyti
+
+Pause
+Pristabdyti
+
+Next Frame
+Kitas kadras
+
+Build Settings…
+Komponavimo nustatymai…
+
+Build and Run
+Komponuoti ir paleisti
+
+Recent projects
+Naujausi projektai
+
+Start Debugging
+Pradėti derinimą
+
+Run Without Debugging
+Vykdyti be derinimo
+
+Command Palette…
+Komandų paletė…
+
+Go to File…
+Eiti į failą…
+
+Find in All Files
+Rasti visuose failuose
+
+Render
+Atvaizduoti
+
+Render Image
+Atvaizduoti vaizdą
+
+Render Animation
+Atvaizduoti animaciją
+
+Play Animation
+Leisti animaciją
+
+Recent files
+Naujausi failai
+
+Speakers
+Garsiakalbiai
+
+Not connected
+Neprijungta
+
+Data
+Duomenys
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Visam laikui ištrinti viską iš šiukšlinės? To anuliuoti negalima.
+
+Restart your PC now? Save your work first.
+Paleisti kompiuterį iš naujo? Pirma įrašyk savo darbą.
+
+Shut down your PC now? Save your work first.
+Išjungti kompiuterį? Pirma įrašyk savo darbą.
+
+Stopped.
+Sustabdyta.
+
+Choose your AI
+Pasirink savo DI
+
+Switch AI
+Pakeisti DI
+
+Try again
+Bandyti dar kartą
+
+Settings, AI
+Nustatymai, DI
+
+AI settings
+DI nustatymai
+
+Google gives you one free.
+Google vieną duoda nemokamai.
+
+Making one is free, then you pay for what you use.
+Sukurti nemokama, paskui moki už tai, ką sunaudoji.
+
+Add key
+Pridėti raktą
+
+Ask, and it opens in Claude
+Paklausk ir atsidarys Claude
+
+Ask, and it opens in ChatGPT
+Paklausk ir atsidarys ChatGPT
+
+Claude app
+Claude programa
+
+Free, no key. Opens your question in the Claude app or website.
+Nemokamai, be rakto. Atidaro tavo klausimą Claude programoje ar svetainėje.
+
+ChatGPT website
+ChatGPT svetainė
+
+Free, no key. Opens your question in your browser.
+Nemokamai, be rakto. Atidaro tavo klausimą naršyklėje.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Nemokamai, be rakto. Veikia tavo kompiuteryje, todėl niekas iš jo neišeina.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Reikia rakto. Google turi nemokamą lygį ir tai, ką ten rašai, gali naudoti savo produktams gerinti.
+
+Get a key
+Gauti raktą
+
+Needs an API key. You pay Anthropic for what you use.
+Reikia API rakto. Moki Anthropic už tai, ką sunaudoji.
+
+Needs an API key. You pay OpenAI for what you use.
+Reikia API rakto. Moki OpenAI už tai, ką sunaudoji.
+
+Needs an API key. You pay Meta for what you use.
+Reikia API rakto. Moki Meta už tai, ką sunaudoji.
+
+Counting
+Skaičiavimas
+
+Count me
+Įskaičiuoti mane
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Flipside kūrėjui rodo, kad įjungta dar viena kopija ir kokia versija. Niekada nesako, kas tu esi.
+
+left
+kairėje
+
+right
+dešinėje
+
+bottom
+apačioje
+
+top left
+viršuje kairėje
+
+top right
+viršuje dešinėje
+
+bottom left
+apačioje kairėje
+
+bottom right
+apačioje dešinėje
+
+Folder
+Aplankas
+
+Speaks your language
+Kalba tavo kalba
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Pasirink ją Nustatymuose, skiltyje „Bendra“. O kartą per dieną mažas raštelis parodo tai, ko dar neišbandei.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Rinkiniai vienu metu pakeičia foną, spalvas, piktogramas, doką ir valdiklius. Rasi juos Nustatymuose, skiltyje „Rinkiniai“, ir bet kada galėsi grįžti.
+
+Make every part your own
+Padaryk kiekvieną dalį savą
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Vienuolika piktogramų stilių, aštuonios formos ir atskiri stiliai dokui, viršutinei juostai, Salai, valdikliams, laikrodžiui ir šriftui. Nustatymai, tada Stiliai.
+
+See your wallpapers big
+Pamatyk savo fonus didelius
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Spustelėk Flipside logotipą, tada „Ekrano fonai“. Ten ir Wallpaper Engine fonai, jei ją turi.
+
+Says hello to your AirPods
+Pasveikina tavo AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Kai prisijungia AirPods, iPhone ar kitas susietas įrenginys, Sala tai parodo, su baterija, jei ji žinoma. Nustatymai, tada Sala.
+
+Lyrics, and wallpapers that hear music
+Dainų žodžiai ir fonai, girdintys muziką
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Palaikyk pelę ant Salos ir pamatysi visą grotuvą. Žodžiai išjungti, kol jų neįjungi. Aštuoni nauji fonai juda pagal tavo muziką.
+
+Make your own widgets
+Susikurk savo valdiklius
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Pasirink, ką jie rodo, ir kiekvienam duok savo spalvas. Yra ir „Dabar groja“, susikaupimo laikmatis, pasaulio laikrodžiai ir nuotrauka.
+
+Dotted icons and folders
+Taškuotos piktogramos ir aplankai
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Taškuotos piktogramos po pele nušvinta visomis spalvomis. Doke nutempk vieną programą ant kitos – bus aplankas.
+
+For people who make things
+Tiems, kurie kuria
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender ir VS Code viršutinėje juostoje gauna savo meniu. Spustelėk juos doke dešiniuoju klavišu ir pamatysi naujausius projektus.
+
+AI
+DI
+
+Search languages
+Ieškoti kalbų
+
+No language with that name.
+Kalbos tokiu pavadinimu nėra.
+
+Choose your language
+Pasirink savo kalbą
+
+You can change it later in Settings, under General.
+Vėliau galėsi pakeisti Nustatymuose, skiltyje „Bendra“.
+
+Write a script that says hello
+Parašyk scenarijų, kuris pasisveikina
+
+Here's one in Python:
+Štai vienas Python kalba:
+
+Save it as *hello.py*, then run it.
+Įrašyk jį kaip *hello.py*, tada paleisk.
+
+Save it as hello.py, then run it.
+Įrašyk jį kaip hello.py, tada paleisk.
+
+Example, not a real answer
+Pavyzdys, ne tikras atsakymas
+
+Got an idea for dinner tonight?
+Turi minčių vakarienei?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Gal *makaronai su česnakiniu sviestu*? Užtrunka apie 15 minučių, o daugumą produktų turbūt jau turi.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Gal makaronai su česnakiniu sviestu? Užtrunka apie 15 minučių, o daugumą produktų turbūt jau turi.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Bet kada įstumk pelę į kampą {0} ir įvyks „{1}“. Pakeisi Nustatymuose, skiltyje „Darbalaukis ir dokas“.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Dabar jis ekrano {0}. Stumdyk šiuos ir stebėk jį, tada pervesk per jį pelę.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Nuvesk pelę iki pat ekrano krašto {0} ir akimirką palaikyk.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} paruošta. Tai beta, todėl gali būti klaidų.
+
+Push your mouse to the {0} edge to bring it back.
+Pristumk pelę prie krašto {0}, kad jį grąžintum.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} pirmiausia reikia rakto. Pridėk jį Nustatymuose, DI.
+
+{0} is ready. Your settings stay as they are.
+{0} paruošta. Tavo nustatymai lieka tokie patys.
+
+{0}, then type an app, a file or a setting.
+{0}, tada įrašyk programą, failą ar nustatymą.
+
+{0} needs a key before it can answer here. 
+{0} reikia rakto, kad galėtų čia atsakyti. 
+
+Tap the Windows key or press {0}
+Paspausk Windows klavišą arba {0}
+
+What should the {0} corner do?
+Ką turi daryti kampas {0}?
+
+Search “{0}” on the web
+Ieškoti „{0}“ žiniatinklyje
+
+Windows Settings · {0}
+Windows nustatymai · {0}
+
+Clipboard · Copied {0}
+Iškarpinė · Nukopijuota {0}
+
+Updated to version {0}
+Atnaujinta į versiją {0}
+
+You have {0} monitors.
+Tavo monitorių skaičius: {0}.
+
+Start a timer for {0}
+Paleisti laikmatį: {0}
+
+You've tried {0} of {1}
+Išbandyta {0} iš {1}
+
+Downloading {0}… {1}%
+Atsisiunčiama {0}… {1} %
+
+Folder · {0} items
+Aplankas · elementų: {0}
+
+Ready, {0} models
+Paruošta, modelių: {0}
+
+Close {0} Windows
+Uždaryti langus ({0})
+
+Downloading {0}
+Atsisiunčiama {0}
+
+Processor {0}%
+Procesorius {0} %
+
+{0} is out now
+Išleista {0}
+
+You're on {0}
+Turi {0}
+
+Storage {0}%
+Saugykla {0} %
+
+Battery {0}%
+Baterija {0} %
+
+Action · {0}
+Veiksmas · {0}
+
+Starting {0}
+Paleidžiama {0}
+
+Version {0}
+Versija {0}
+
+Memory {0}%
+Atmintis {0} %
+
+{0} minutes
+{0} min.
+
+{0} widget
+Valdiklis {0}
+
+{0} lines
+Eilučių: {0}
+
+Press {0}
+Paspausk {0}
+
+Hide {0}
+Slėpti {0}
+
+Quit {0}
+Uždaryti {0}
+
+Line {0}
+{0} eilutė
+
+{0} key
+{0} raktas
+
+{0} of {1}
+{0} iš {1}
+
+Ask {0}
+Klausti {0}
+
+—  {0}
+—  {0}

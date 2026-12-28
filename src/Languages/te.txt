@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+గాజు
+
+Frosted
+మసక
+
+Pills
+క్యాప్సూల్
+
+Shade
+నీడ
+
+None
+ఏదీ లేదు
+
+Solid
+గట్టి
+
+Desktop
+డెస్క్‌టాప్
+
+File
+ఫైల్
+
+Edit
+సవరణ
+
+View
+వీక్షణ
+
+Go
+వెళ్లు
+
+Window
+విండో
+
+Add AI
+AI జోడించు
+
+Update Flipside…
+Flipside అప్‌డేట్ చేయి…
+
+About Flipside
+Flipside గురించి
+
+About
+గురించి
+
+Wallpapers…
+వాల్‌పేపర్లు…
+
+Setups…
+సెటప్‌లు…
+
+Settings…
+సెట్టింగ్‌లు…
+
+Appearance
+రూపం
+
+Report a problem…
+సమస్య తెలియజేయి…
+
+Windows Settings…
+Windows సెట్టింగ్‌లు…
+
+Task Manager
+టాస్క్ మేనేజర్
+
+Sleep
+నిద్ర
+
+Restart…
+రీస్టార్ట్…
+
+Shut Down…
+ఆపివేయి…
+
+Lock Screen
+స్క్రీన్ లాక్ చేయి
+
+Quit Flipside
+Flipside నుండి నిష్క్రమించు
+
+New Window
+కొత్త విండో
+
+Show Desktop
+డెస్క్‌టాప్ చూపించు
+
+New
+కొత్తది
+
+New Tab
+కొత్త ట్యాబ్
+
+Open…
+తెరువు…
+
+Save
+సేవ్ చేయి
+
+Print…
+ప్రింట్…
+
+Close Window
+విండో మూసివేయి
+
+Undo
+రద్దు చేయి
+
+Redo
+మళ్లీ చేయి
+
+Cut
+కట్
+
+Copy
+కాపీ
+
+Paste
+పేస్ట్
+
+Select All
+అన్నీ ఎంచుకో
+
+Find…
+కనుగొను…
+
+Emoji & Symbols
+ఎమోజీ & గుర్తులు
+
+Zoom In
+పెద్దది చేయి
+
+Zoom Out
+చిన్నది చేయి
+
+Actual Size
+అసలు పరిమాణం
+
+Reload
+మళ్లీ లోడ్ చేయి
+
+Full Screen
+పూర్తి స్క్రీన్
+
+All Windows
+అన్ని విండోలు
+
+Back
+వెనుకకు
+
+Forward
+ముందుకు
+
+Home
+హోమ్
+
+Documents
+డాక్యుమెంట్లు
+
+Downloads
+డౌన్‌లోడ్‌లు
+
+Pictures
+చిత్రాలు
+
+This PC
+ఈ PC
+
+Recycle Bin
+రీసైకిల్ బిన్
+
+Minimise
+మినిమైజ్
+
+Restore Size
+పరిమాణం పునరుద్ధరించు
+
+Fill Screen
+స్క్రీన్ నింపు
+
+Left Half
+ఎడమ సగం
+
+Right Half
+కుడి సగం
+
+Try it
+ప్రయత్నించు
+
+Wallpapers that move
+కదిలే వాల్‌పేపర్లు
+
+Twenty of them, and some dance to your music.
+మొత్తం ఇరవై ఉన్నాయి, కొన్ని మీ సంగీతానికి నాట్యం చేస్తాయి.
+
+Pick one
+ఒకటి ఎంచుకో
+
+Search everything
+దేనినైనా వెతకండి
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Windows కీ నొక్కి టైప్ చేయడం మొదలుపెట్టండి. యాప్‌లు, ఫైల్‌లు, సెట్టింగ్‌లు అన్నీ వస్తాయి.
+
+Peek at open windows
+తెరిచిన విండోలను తొంగిచూడండి
+
+Rest your mouse on an app in the dock to see its windows live.
+డాక్‌లోని యాప్‌పై మౌస్ ఉంచితే దాని విండోలు లైవ్‌గా కనిపిస్తాయి.
+
+Wi-Fi, sound and brightness
+Wi-Fi, ధ్వని, ప్రకాశం
+
+They're all behind this button, with dark mode and screenshots.
+అన్నీ ఈ బటన్ వెనుక ఉన్నాయి, డార్క్ మోడ్, స్క్రీన్‌షాట్‌లతో సహా.
+
+Open it
+తెరువు
+
+A whole new look in one click
+ఒక్క క్లిక్‌తో పూర్తిగా కొత్త రూపం
+
+A setup changes the wallpaper, icons, dock and widgets together.
+సెటప్ వాల్‌పేపర్, ఐకాన్‌లు, డాక్, విడ్జెట్‌లను ఒకేసారి మారుస్తుంది.
+
+See them
+చూడండి
+
+Setups
+సెటప్‌లు
+
+Set a timer by typing
+టైప్ చేసి టైమర్ పెట్టండి
+
+Open search and type “timer 10” for ten minutes.
+సెర్చ్ తెరిచి పది నిమిషాలకు “timer 10” టైప్ చేయండి.
+
+Put a clock on your desktop
+డెస్క్‌టాప్‌పై గడియారం పెట్టండి
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+లేదా క్యాలెండర్, ఫోటో, PC స్థితి, లేదా మీరే తయారు చేసినది.
+
+Choose widgets
+విడ్జెట్‌లు ఎంచుకో
+
+Widgets
+విడ్జెట్‌లు
+
+Make a folder in the dock
+డాక్‌లో ఫోల్డర్ చేయండి
+
+Drag one app onto another and hold it there for a moment.
+ఒక యాప్‌ను మరొకదానిపైకి లాగి క్షణం పట్టుకోండి.
+
+Change every part
+ప్రతి భాగాన్ని మార్చండి
+
+Icons, dock, top bar, clock and font each have their own styles.
+ఐకాన్‌లు, డాక్, పై బార్, గడియారం, ఫాంట్ అన్నింటికీ సొంత శైలులు ఉన్నాయి.
+
+Open Styles
+శైలులు తెరువు
+
+Styles
+శైలులు
+
+Transparent
+పారదర్శకం
+
+Normal
+సాధారణం
+
+Classic
+క్లాసిక్
+
+Scroll to change the volume
+శబ్దం మార్చడానికి స్క్రోల్ చేయండి
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+స్పీకర్‌పై మౌస్ ఉంచి చక్రం తిప్పండి. కుడి-క్లిక్ మ్యూట్ చేస్తుంది.
+
+Hot corners
+హాట్ కార్నర్‌లు
+
+Push your mouse into a corner of the screen to make something happen.
+మౌస్‌ను స్క్రీన్ మూలకు తోయండి, ఏదో జరుగుతుంది.
+
+Set one up
+ఒకటి సెట్ చేయి
+
+Nothing
+ఏమీ లేదు
+
+Find what you copied earlier
+ముందు కాపీ చేసినది కనుగొనండి
+
+Search looks through the things you've copied too.
+మీరు కాపీ చేసిన వాటిలో కూడా సెర్చ్ చూస్తుంది.
+
+Clipboard
+క్లిప్‌బోర్డ్
+
+Keep your PC awake
+PCని మేల్కొని ఉంచండి
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+పొడవైన డౌన్‌లోడ్ కోసం “మేల్కొని ఉండు” ఆన్ చేయండి, PC నిద్రపోదు.
+
+Show me
+నాకు చూపించు
+
+The dock can go on the side
+డాక్ పక్కన కూడా ఉండగలదు
+
+Left or right leaves more room for tall windows.
+ఎడమ లేదా కుడి వైపున ఉంటే పొడవైన విండోలకు ఎక్కువ చోటు ఉంటుంది.
+
+Move it
+కదిలించు
+
+Desktop & Dock
+డెస్క్‌టాప్ & డాక్
+
+Bottom
+కింద
+
+Do sums in search
+సెర్చ్‌లో లెక్కలు చేయండి
+
+Type something like 18*24 and press Enter to copy the answer.
+18*24 లాంటిది టైప్ చేసి, జవాబు కాపీ చేయడానికి Enter నొక్కండి.
+
+Sing along
+కలిసి పాడండి
+
+The Island at the top can show the words in time with your music.
+పైనున్న ఐలాండ్ మీ సంగీతంతో పాటు సాహిత్యం చూపగలదు.
+
+Turn on lyrics
+సాహిత్యం ఆన్ చేయి
+
+Island
+ఐలాండ్
+
+Right-click for more
+మరిన్నింటికి కుడి-క్లిక్
+
+Right-click anything in the dock to pin it, close it or open a new window.
+డాక్‌లో దేనిపైనైనా కుడి-క్లిక్ చేసి పిన్ చేయండి, మూసివేయండి లేదా కొత్త విండో తెరవండి.
+
+Ask an AI from the top bar
+పై బార్ నుండి AIని అడగండి
+
+Connect the one you already use. Nothing is sent until you ask something.
+మీరు ఇప్పటికే వాడేదాన్ని కనెక్ట్ చేయండి. మీరు అడిగే వరకు ఏదీ పంపబడదు.
+
+Choose one
+ఒకటి ఎంచుకో
+
+Another tip
+మరో చిట్కా
+
+Got it
+అర్థమైంది
+
+Light
+లైట్
+
+Auto
+ఆటో
+
+General
+సాధారణ
+
+Wallpaper
+వాల్‌పేపర్
+
+Menu Bar
+మెనూ బార్
+
+Control Centre
+కంట్రోల్ సెంటర్
+
+Spotlight
+Spotlight
+
+Tips
+చిట్కాలు
+
+Search
+సెర్చ్
+
+Same as Windows
+Windows లాగే
+
+Language
+భాష
+
+Flipside's own words. Apps and Windows keep theirs.
+Flipside సొంత పదాలు మాత్రమే. యాప్‌లు, Windows తమ భాషలోనే ఉంటాయి.
+
+Open Flipside when you sign in
+సైన్ ఇన్ చేసినప్పుడు Flipside తెరువు
+
+Starts with Windows.
+Windowsతో పాటు మొదలవుతుంది.
+
+Hide the Windows taskbar
+Windows టాస్క్‌బార్ దాచు
+
+It comes straight back when you quit Flipside.
+Flipside నుండి నిష్క్రమించగానే అది తిరిగి వస్తుంది.
+
+Show Flipside on every screen
+ప్రతి స్క్రీన్‌పై Flipside చూపించు
+
+The dock and the bar at the top appear on all your monitors.
+డాక్, పై బార్ మీ అన్ని మానిటర్లపై కనిపిస్తాయి.
+
+Hide the Windows taskbar on my other screens too
+ఇతర స్క్రీన్‌లపై కూడా Windows టాస్క్‌బార్ దాచు
+
+Screenshots
+స్క్రీన్‌షాట్‌లు
+
+Show Flipside in screenshots and recordings
+స్క్రీన్‌షాట్‌లు, రికార్డింగ్‌లలో Flipside చూపించు
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+ఇది ఆన్‌లో ఉన్నప్పుడు గాజు వెనుక ఉన్నదాని స్థిర చిత్రాన్ని ఉంచుతుంది, విండో మారినప్పుడు తాజా అవుతుంది.
+
+Puts your normal taskbar back.
+మీ సాధారణ టాస్క్‌బార్‌ను తిరిగి తెస్తుంది.
+
+Quit
+నిష్క్రమించు
+
+Dark
+డార్క్
+
+Clear to frosted.
+స్పష్టం నుండి మసక వరకు.
+
+Glass opacity
+గాజు మందం
+
+Everything else
+మిగతావన్నీ
+
+Icons, dock, top bar, Island, widgets, clock and font
+ఐకాన్‌లు, డాక్, పై బార్, ఐలాండ్, విడ్జెట్‌లు, గడియారం, ఫాంట్
+
+Each one has its own styles, shapes and colours.
+ప్రతిదానికీ సొంత శైలులు, ఆకారాలు, రంగులు ఉన్నాయి.
+
+Dock
+డాక్
+
+Show the dock
+డాక్ చూపించు
+
+Size
+పరిమాణం
+
+Where it sits
+అది ఉండే చోటు
+
+Left
+ఎడమ
+
+Right
+కుడి
+
+Magnification
+పెద్దదవడం
+
+Hide the dock
+డాక్ దాచు
+
+Never
+ఎప్పుడూ వద్దు
+
+When a window covers it
+విండో కప్పినప్పుడు
+
+Always
+ఎల్లప్పుడూ
+
+Covered
+కప్పబడింది
+
+Coloured window buttons
+రంగు విండో బటన్‌లు
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+ఎరుపు మూస్తుంది, పసుపు మినిమైజ్ చేస్తుంది, ఆకుపచ్చ పెద్దది చేస్తుంది. ఇతర ప్రోగ్రామ్‌ల నుండి బటన్‌లు దాచే యాప్‌లు తమవే ఉంచుకుంటాయి.
+
+Open and close animations
+తెరిచే, మూసే యానిమేషన్‌లు
+
+Windows grow out of the dock and pour back into it. On your main screen.
+విండోలు డాక్ నుండి పెరిగి తిరిగి దానిలోకి ప్రవహిస్తాయి. మీ ప్రధాన స్క్రీన్‌పై.
+
+Never used them?
+ఎప్పుడూ వాడలేదా?
+
+Try one out, it takes ten seconds.
+ఒకటి ప్రయత్నించండి, పది సెకన్లు పడుతుంది.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+మౌస్‌ను స్క్రీన్ మూలకు తోసి క్షణం అక్కడ ఉంచండి. గేమ్ లేదా వీడియో స్క్రీన్ నింపినప్పుడు ఇవి విశ్రమిస్తాయి.
+
+Apps
+యాప్‌లు
+
+Show window previews
+విండో ప్రివ్యూలు చూపించు
+
+Rest the mouse on an app that's open.
+తెరిచిన యాప్‌పై మౌస్ ఉంచండి.
+
+Mark the apps that are open
+తెరిచిన యాప్‌లను గుర్తించు
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+చుక్కలు, గీతలు, వెలుగు లేదా ఫ్రేమ్. శైలులలో ఎంచుకోండి.
+
+Show open apps that aren't kept in the dock
+డాక్‌లో ఉంచని తెరిచిన యాప్‌లను చూపించు
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+క్రమం మార్చడానికి ఐకాన్‌లను లాగండి. ఫోల్డర్ కోసం ఒకదాన్ని మరొకదానిపై పట్టుకోండి. తొలగించడానికి డాక్ నుండి దూరంగా లాగండి, ఉంచడానికి కుడి-క్లిక్ చేయండి.
+
+Show the menu bar
+మెనూ బార్ చూపించు
+
+24-hour clock
+24 గంటల గడియారం
+
+Show seconds
+సెకన్లు చూపించు
+
+Other apps' tray icons
+ఇతర యాప్‌ల ట్రే ఐకాన్‌లు
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+వాటిని చూపడానికి లేదా దాచడానికి బార్‌లో « క్లిక్ చేయండి. దీన్ని ఆఫ్ చేస్తే Flipside తర్వాత మొదలైనప్పుడు వర్తిస్తుంది.
+
+The Island
+ఐలాండ్
+
+Show the Island
+ఐలాండ్ చూపించు
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+ప్రధాన స్క్రీన్ పైన చిన్న క్యాప్సూల్. సంగీతం, శబ్దం కోసం బయటకు వస్తుంది. తెరవడానికి దానిపై మౌస్ ఉంచండి.
+
+Lyrics
+సాహిత్యం
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+పాటతో పాటు పదాలు చూపిస్తుంది. అందుకోసం పాట పేరు, కళాకారుడు, నిడివిని ఉచిత సాహిత్య గ్రంథాలయమైన lrclib.net‌కు పంపుతుంది. మొదట ఆఫ్‌లో ఉంటుంది.
+
+When a device connects
+పరికరం కనెక్ట్ అయినప్పుడు
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad లేదా ఈ PCతో జత చేసిన ఏదైనా. పేరును, తెలిస్తే బ్యాటరీని చూపిస్తుంది.
+
+Any device
+ఏ పరికరమైనా
+
+Apple only
+Apple మాత్రమే
+
+Off
+ఆఫ్
+
+Timer
+టైమర్
+
+Or open search and type “timer 10”.
+లేదా సెర్చ్ తెరిచి “timer 10” టైప్ చేయండి.
+
+Start a timer
+టైమర్ మొదలుపెట్టు
+
+1 minute
+1 నిమిషం
+
+5 minutes
+5 నిమిషాలు
+
+10 minutes
+10 నిమిషాలు
+
+25 minutes
+25 నిమిషాలు
+
+1 hour
+1 గంట
+
+Music
+సంగీతం
+
+Music wallpapers
+సంగీత వాల్‌పేపర్లు
+
+Eight that move to whatever your PC is playing.
+మీ PC వాయించేదానికి కదిలే ఎనిమిది.
+
+Browse
+చూడండి
+
+Bars and wallpapers in
+బార్‌లు, వాల్‌పేపర్ల రంగు
+
+The colour of everything that moves to music.
+సంగీతానికి కదిలే ప్రతిదాని రంగు.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+ఇవి మీ PC వాయించే ధ్వనిని వింటాయి, మైక్రోఫోన్‌ను ఎప్పుడూ కాదు. ఏదీ రికార్డ్, సేవ్ లేదా పంపబడదు.
+
+Tiles
+టైల్స్
+
+Shortcut
+షార్ట్‌కట్
+
+Opens search from anywhere.
+ఎక్కడి నుండైనా సెర్చ్ తెరుస్తుంది.
+
+Another program is using this shortcut. Try a different one.
+మరో ప్రోగ్రామ్ ఈ షార్ట్‌కట్ వాడుతోంది. వేరేది ప్రయత్నించండి.
+
+Windows key opens search
+Windows కీ సెర్చ్ తెరుస్తుంది
+
+Tap it on its own. Shortcuts like Win+E still work.
+దాన్ని ఒక్కటే నొక్కండి. Win+E లాంటి షార్ట్‌కట్‌లు యథావిధిగా పనిచేస్తాయి.
+
+Search files
+ఫైల్‌లు వెతుకు
+
+Uses Windows' own index of your user folder.
+మీ యూజర్ ఫోల్డర్ కోసం Windows సొంత సూచికను వాడుతుంది.
+
+Search clipboard history
+క్లిప్‌బోర్డ్ చరిత్రలో వెతుకు
+
+Only if clipboard history is on in Windows (Win+V).
+Windowsలో క్లిప్‌బోర్డ్ చరిత్ర ఆన్‌లో ఉంటేనే (Win+V).
+
+Web
+వెబ్
+
+Search with
+దీనితో వెతుకు
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Windows 10, 11 కోసం గాజు డాక్, మెనూ బార్, కంట్రోల్ సెంటర్, సెర్చ్.
+
+Welcome screen
+స్వాగత స్క్రీన్
+
+Set everything up again, and see how it all works.
+అన్నీ మళ్లీ సెట్ చేసి, ఎలా పనిచేస్తుందో చూడండి.
+
+Open
+తెరువు
+
+What's new
+కొత్తవి ఏమిటి
+
+The newest things in Flipside, in moving pictures.
+Flipsideలో సరికొత్త విషయాలు, కదిలే చిత్రాలలో.
+
+Show
+చూపించు
+
+Get help, hear about new versions and show off your desktop.
+సహాయం పొందండి, కొత్త వెర్షన్‌ల గురించి తెలుసుకోండి, మీ డెస్క్‌టాప్ చూపించండి.
+
+Join
+చేరండి
+
+Its files
+దాని ఫైల్‌లు
+
+Your settings and a log. They stay on this PC.
+మీ సెట్టింగ్‌లు, ఒక లాగ్. అవి ఈ PCలోనే ఉంటాయి.
+
+Updates
+అప్‌డేట్‌లు
+
+Newer versions
+కొత్త వెర్షన్‌లు
+
+Look for new versions
+కొత్త వెర్షన్‌ల కోసం చూడు
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+ఏది సరికొత్తదో రోజుకు ఒకసారి GitHubను అడుగుతుంది. మీరు అప్‌డేట్ నొక్కే వరకు ఏదీ ఇన్‌స్టాల్ కాదు.
+
+Everything Flipside can do that's easy to miss.
+Flipside చేయగలిగిన, సులభంగా గమనించని అన్ని విషయాలు.
+
+Point things out
+నాకు విషయాలు చూపించు
+
+A small note about something you haven't used yet. One a day at most.
+మీరు ఇంకా వాడని దాని గురించి చిన్న నోట్. రోజుకు గరిష్ఠంగా ఒకటి.
+
+Not tried yet
+ఇంకా ప్రయత్నించలేదు
+
+You've used these
+వీటిని మీరు వాడారు
+
+Not chosen yet
+ఇంకా ఎంచుకోలేదు
+
+Show the AI button
+AI బటన్ చూపించు
+
+In the bar at the top of the screen.
+స్క్రీన్ పైనున్న బార్‌లో.
+
+Your AI
+మీ AI
+
+Pick who answers your questions.
+మీ ప్రశ్నలకు ఎవరు జవాబిస్తారో ఎంచుకోండి.
+
+Model
+మోడల్
+
+Bigger models answer better and use up more.
+పెద్ద మోడల్‌లు బాగా జవాబిస్తాయి, ఎక్కువ వాడతాయి.
+
+Checking…
+తనిఖీ చేస్తోంది…
+
+A separate free app. Pick its model by clicking the name in the chat.
+వేరే ఉచిత యాప్. చాట్‌లో పేరుపై క్లిక్ చేసి మోడల్ ఎంచుకోండి.
+
+Don't have it?
+మీ దగ్గర లేదా?
+
+Get Ollama
+Ollama పొందండి
+
+Not running
+నడవడం లేదు
+
+Running, no models yet
+నడుస్తోంది, ఇంకా మోడల్‌లు లేవు
+
+Ready, 1 model
+సిద్ధం, 1 మోడల్
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+కీలు Windows సొంత ఎన్‌క్రిప్షన్‌తో లాక్ అవుతాయి, కాబట్టి ఈ PCలోని మీ Windows ఖాతా మాత్రమే వాటిని తెరవగలదు. కీ దాని కంపెనీకి మాత్రమే పంపబడుతుంది.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+మీరు అడిగే వరకు Flipside ఏదీ పంపదు, అప్పుడు కూడా మీరు ఎంచుకున్న AIకి మాత్రమే. ఇది మీ చాట్‌లను సేవ్ చేయదు, కానీ ఆ కంపెనీ మీరు పంపినది ఉంచుకోవచ్చు. Claude లేదా ChatGPT సబ్‌స్క్రిప్షన్‌లో కీ ఉండదు, కాబట్టి వాటి కోసం Claude యాప్ లేదా ChatGPT వెబ్‌సైట్ ఎంచుకోండి.
+
+Saved
+సేవ్ అయింది
+
+Flipside never shows it again.
+Flipside దాన్ని మళ్లీ ఎప్పుడూ చూపదు.
+
+Remove
+తొలగించు
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+అది కీలా కనిపించడం లేదు. మళ్లీ కాపీ చేసి మొత్తం పేస్ట్ చేయండి.
+
+Windows couldn't save that key.
+Windows ఆ కీని సేవ్ చేయలేకపోయింది.
+
+Paste your key
+మీ కీ పేస్ట్ చేయండి
+
+Google gives you a key for free
+Google మీకు ఉచిత కీ ఇస్తుంది
+
+Make a key
+కీ సృష్టించు
+
+Free use has a daily limit.
+ఉచిత వాడకానికి రోజువారీ పరిమితి ఉంది.
+
+Making one is free. You pay for each question, usually a tiny amount.
+తయారు చేయడం ఉచితం. ప్రతి ప్రశ్నకు చెల్లిస్తారు, సాధారణంగా చాలా తక్కువ.
+
+See them big
+పెద్దగా చూడండి
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+మీ Wallpaper Engineలోనివి సహా అన్నింటినీ పూర్తి స్క్రీన్‌లో చూడండి.
+
+Browse everything on the whole screen.
+అన్నింటినీ పూర్తి స్క్రీన్‌లో చూడండి.
+
+How a new one arrives
+కొత్తది ఎలా వస్తుంది
+
+Between Flipside's own wallpapers.
+Flipside సొంత వాల్‌పేపర్ల మధ్య.
+
+Circle
+వృత్తం
+
+Wipe
+తుడుపు
+
+Slide
+జారడం
+
+Fade
+మసకబారడం
+
+Motion
+కదలిక
+
+Turn it off to keep the picture still. That also saves power.
+చిత్రం కదలకుండా ఉంచడానికి దీన్ని ఆఫ్ చేయండి. దీనివల్ల కరెంట్ కూడా ఆదా అవుతుంది.
+
+Rest when you're away
+మీరు లేనప్పుడు విశ్రాంతి
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+ఐదు నిమిషాలు మౌస్, కీబోర్డ్ వాడకపోతే, మీరు తిరిగి వచ్చే వరకు కదిలేవి ఆగుతాయి. సంగీతం లేదా వీడియో నడుస్తున్నప్పుడు కాదు.
+
+Flowing colours
+ప్రవహించే రంగులు
+
+Handmade
+చేతితో చేసినవి
+
+Space
+అంతరిక్షం
+
+Moves to your music
+మీ సంగీతానికి కదులుతాయి
+
+Colour of the music ones
+సంగీత వాల్‌పేపర్ల రంగు
+
+It can follow the cover of the song that's playing.
+వాయిస్తున్న పాట కవర్‌ను అనుసరించగలదు.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+ఇవి మీ PC వాయించే ధ్వనిని వింటాయి, మైక్రోఫోన్‌ను ఎప్పుడూ కాదు. ఏదీ రికార్డ్, సేవ్ లేదా పంపబడదు.
+
+Add a video
+వీడియో జోడించు
+
+Choose a video
+వీడియో ఎంచుకో
+
+Your videos
+మీ వీడియోలు
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+వాల్‌పేపర్లు శబ్దం లేకుండా నడుస్తాయి, విండో లేదా గేమ్ స్క్రీన్ కప్పినప్పుడు ఆగుతాయి.
+
+From your Wallpaper Engine
+మీ Wallpaper Engine నుండి
+
+Your Steam wallpapers
+మీ Steam వాల్‌పేపర్లు
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+పేర్లతో పెద్దగా చూపబడతాయి. Wallpaper Engine వీటిని నడుపుతుంది, కాబట్టి కదలిక స్విచ్ వీటిని మార్చదు. పెద్దలకని గుర్తించినవి వదిలేయబడ్డాయి.
+
+From the cover
+కవర్ నుండి
+
+White
+తెలుపు
+
+Blue
+నీలం
+
+Green
+ఆకుపచ్చ
+
+Amber
+అంబర్
+
+Coral
+పగడం
+
+Pink
+గులాబీ
+
+Violet
+ఊదా
+
+Remove from this list
+ఈ జాబితా నుండి తొలగించు
+
+Move them around
+వాటిని అటూ ఇటూ జరపండి
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+ఇది ఆన్ చేసే వరకు అవి స్థానంలో లాక్ అయి ఉంటాయి. కావలసిన చోటికి లాగి, నీలం టిక్ క్లిక్ చేయండి.
+
+1 line
+1 పంక్తి
+
+Change
+మార్చు
+
+Make your own
+మీ సొంతది చేయండి
+
+Pick what it shows, how big and in which colours.
+ఏమి చూపాలో, ఎంత పెద్దదో, ఏ రంగులో ఎంచుకోండి.
+
+New widget
+కొత్త విడ్జెట్
+
+My widget
+నా విడ్జెట్
+
+Day
+రోజు
+
+Medium
+మధ్యస్థం
+
+Time
+సమయం
+
+Huge
+భారీ
+
+Date
+తేదీ
+
+Small
+చిన్నది
+
+Yours
+మీవి
+
+Ready-made
+సిద్ధంగా ఉన్నవి
+
+Colours
+రంగులు
+
+Photo
+ఫోటో
+
+No photo yet
+ఇంకా ఫోటో లేదు
+
+Choose
+ఎంచుకో
+
+Focus timer
+ఫోకస్ టైమర్
+
+Minutes
+నిమిషాలు
+
+World clocks
+ప్రపంచ గడియారాలు
+
+Middle
+మధ్య
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+విడ్జెట్‌లు ప్రధాన స్క్రీన్‌పై, వాల్‌పేపర్ మీద, విండోల వెనుక ఉంటాయి. మరిన్నింటికి కుడి-క్లిక్ చేయండి.
+
+Text
+టెక్స్ట్
+
+Six letters and digits, like FF8800
+FF8800 లాంటి ఆరు అక్షరాలు, అంకెలు
+
+Tall
+పొడవు
+
+Big
+పెద్దది
+
+Name
+పేరు
+
+Shape
+ఆకారం
+
+In the middle
+మధ్యలో
+
+Or against the left side.
+లేదా ఎడమ వైపున.
+
+Your own words
+మీ సొంత పదాలు
+
+Hello
+నమస్కారం
+
+Turn lyrics on under Island to see the words.
+పదాలు చూడటానికి ఐలాండ్ కింద సాహిత్యం ఆన్ చేయండి.
+
+Line
+పంక్తి
+
+Up
+పైకి
+
+Down
+కిందికి
+
+Add a line
+పంక్తి జోడించు
+
+Add
+జోడించు
+
+What it shows
+ఇది చూపేది
+
+Pick a pair
+ఒక జత ఎంచుకోండి
+
+Or type your own.
+లేదా మీది టైప్ చేయండి.
+
+Finished?
+అయిపోయిందా?
+
+It's already on your desktop.
+ఇది ఇప్పటికే మీ డెస్క్‌టాప్‌పై ఉంది.
+
+Delete
+తొలగించు
+
+Done
+పూర్తయింది
+
+Changed your mind?
+మనసు మారిందా?
+
+Puts everything back to how it was before the last setup.
+చివరి సెటప్‌కు ముందు ఉన్నట్లు అన్నీ పెడుతుంది.
+
+Go back
+వెనక్కి వెళ్లు
+
+Right-click one of yours to remove it.
+మీదాన్ని తొలగించడానికి దానిపై కుడి-క్లిక్ చేయండి.
+
+Keep the way it looks now
+ఇప్పటి రూపాన్ని ఉంచు
+
+Saves the wallpaper, colours, icons, dock and widgets.
+వాల్‌పేపర్, రంగులు, ఐకాన్‌లు, డాక్, విడ్జెట్‌లను సేవ్ చేస్తుంది.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+సెటప్ వాల్‌పేపర్, లైట్ లేదా డార్క్ మోడ్, ఐకాన్‌లు, డాక్, విడ్జెట్‌లను మారుస్తుంది. మీ యాప్‌లు, మిగతావన్నీ అలాగే ఉంటాయి.
+
+Clear
+స్పష్టం
+
+Outline
+అవుట్‌లైన్
+
+Default
+డిఫాల్ట్
+
+Tinted
+రంగు ఛాయ
+
+Bold
+బోల్డ్
+
+Pixel
+పిక్సెల్
+
+Pastel
+పాస్టెల్
+
+Neon
+నియాన్
+
+Mono
+మోనో
+
+Circles
+వృత్తాలు
+
+Dotted
+చుక్కలు గలది
+
+Squares
+చతురస్రాలు
+
+Hexagons
+షడ్భుజాలు
+
+Flowers
+పువ్వులు
+
+After hours
+పని ముగిశాక
+
+Ink
+సిరా
+
+Sunday paper
+ఆదివారం పత్రిక
+
+Glass tiles
+గాజు టైల్స్
+
+Paper
+కాగితం
+
+Red
+ఎరుపు
+
+Sherbet
+షర్బత్
+
+Butter
+వెన్న
+
+Mint
+పుదీనా
+
+Rose
+గులాబీ పువ్వు
+
+Lilac
+లిలాక్
+
+Deep end
+లోతైన నీరు
+
+Navy
+ముదురు నీలం
+
+Record shop
+రికార్డ్ దుకాణం
+
+Greenhouse
+గ్రీన్‌హౌస్
+
+Forest
+అడవి
+
+Arcade
+ఆర్కేడ్
+
+Far out
+చాలా దూరంగా
+
+Bare
+సాదా
+
+No tile
+టైల్ లేదు
+
+Late shift
+రాత్రి షిఫ్ట్
+
+Glow
+వెలుగు
+
+Rings
+వలయాలు
+
+Black
+నలుపు
+
+Cartridge
+కార్ట్రిడ్జ్
+
+Lines
+గీతలు
+
+Typewriter
+టైప్‌రైటర్
+
+Soft play
+మెత్తని ఆట
+
+Minimal
+కనిష్ఠం
+
+Friendly
+స్నేహపూర్వకం
+
+Cover
+కవర్
+
+Dots
+చుక్కలు
+
+Before
+ముందు
+
+Go back to how it was
+ముందున్నట్లు పెట్టు
+
+Save this one…
+దీన్ని సేవ్ చేయి…
+
+Drops
+బిందువులు
+
+Leaves
+ఆకులు
+
+Frame
+ఫ్రేమ్
+
+Roman
+రోమన్
+
+Digital
+డిజిటల్
+
+Clean
+చక్కనిది
+
+Bookish
+పుస్తక శైలి
+
+Handwritten
+చేతిరాత
+
+Comic
+కామిక్
+
+Style
+శైలి
+
+Colour
+రంగు
+
+No colour
+రంగు లేదు
+
+Corners
+మూలలు
+
+Square to round.
+చతురస్రం నుండి గుండ్రం వరకు.
+
+Surprise me
+నన్ను ఆశ్చర్యపరచు
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+కొత్త రూపాన్ని కలుపుతుంది. వాల్‌పేపర్, విడ్జెట్‌లు అలాగే ఉంటాయి.
+
+Back to normal
+సాధారణ స్థితికి
+
+Every style on this page, the way Flipside comes.
+ఈ పేజీలోని ప్రతి శైలి, Flipside వచ్చినప్పటిలా.
+
+Reset
+రీసెట్
+
+Icons
+ఐకాన్‌లు
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+మౌస్ పైన ఉన్నప్పుడు చుక్కలు గలది, అవుట్‌లైన్, మోనో రంగులు చూపిస్తాయి.
+
+Rounded
+గుండ్రని
+
+For the Tinted style.
+రంగు ఛాయ శైలి కోసం.
+
+Stretch across the screen
+స్క్రీన్ అంతటా సాగదీయి
+
+From one side to the other, like a taskbar.
+టాస్క్‌బార్‌లా ఒక వైపు నుండి మరో వైపుకు.
+
+Open apps
+తెరిచిన యాప్‌లు
+
+Mark
+గుర్తు
+
+Turned off right now. Picking one turns them back on.
+ఇప్పుడు ఆఫ్‌లో ఉంది. ఒకటి ఎంచుకుంటే మళ్లీ ఆన్ అవుతుంది.
+
+Black or white, whichever shows best
+నలుపు లేదా తెలుపు, ఏది బాగా కనిపిస్తే అది
+
+Top bar
+పై బార్
+
+Not for Shade or None.
+నీడ లేదా ఏదీ లేదు కోసం కాదు.
+
+Cover takes its colour from the song that's playing.
+కవర్ వాయిస్తున్న పాట నుండి రంగు తీసుకుంటుంది.
+
+Always dark enough to read.
+ఎప్పుడూ చదవగలిగేంత ముదురు.
+
+Widgets you've given their own colours keep them.
+సొంత రంగులు ఇచ్చిన విడ్జెట్‌లు వాటినే ఉంచుకుంటాయి.
+
+Clock
+గడియారం
+
+Menus, search and control centre
+మెనూలు, సెర్చ్, కంట్రోల్ సెంటర్
+
+Letters
+అక్షరాలు
+
+Font
+ఫాంట్
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+లైట్, డార్క్ మోడ్, గాజు స్పష్టత రూపం కింద ఉన్నాయి. మొత్తం రూపాన్ని సెటప్‌లలో సేవ్ చేయండి.
+
+The time on a glass dial.
+గాజు డయల్‌పై సమయం.
+
+PC stats
+PC స్థితి
+
+Processor, memory and storage.
+ప్రాసెసర్, మెమరీ, స్టోరేజ్.
+
+Calendar
+క్యాలెండర్
+
+Today and the month around it.
+ఈరోజు, ఈ నెల.
+
+Now playing
+ఇప్పుడు వాయిస్తోంది
+
+The song, its cover and buttons, with bars that follow the sound.
+పాట, కవర్, బటన్‌లు, ధ్వనిని అనుసరించే బార్‌లతో.
+
+The words, in time with the song.
+పాటతో పాటు పదాలు.
+
+Visualizer
+విజువలైజర్
+
+Just the bars, moving to your music.
+బార్‌లు మాత్రమే, మీ సంగీతానికి కదులుతూ.
+
+Click to start. Scroll on it to change the minutes.
+మొదలుపెట్టడానికి క్లిక్ చేయండి. నిమిషాలు మార్చడానికి దానిపై స్క్రోల్ చేయండి.
+
+The time in three places.
+మూడు చోట్ల సమయం.
+
+One of your pictures, on your desktop.
+డెస్క్‌టాప్‌పై మీ చిత్రాలలో ఒకటి.
+
+Processor
+ప్రాసెసర్
+
+Memory
+మెమరీ
+
+Storage
+స్టోరేజ్
+
+Done editing
+సవరణ పూర్తి
+
+Edit widgets
+విడ్జెట్‌లు సవరించు
+
+Hide this widget
+ఈ విడ్జెట్ దాచు
+
+Put widgets back in the corner
+విడ్జెట్‌లను తిరిగి మూలలో పెట్టు
+
+Widget Settings…
+విడ్జెట్ సెట్టింగ్‌లు…
+
+Sky
+ఆకాశం
+
+Your own
+సొంత ఎంపిక
+
+Square
+చతురస్రం
+
+Wide
+వెడల్పు
+
+Music bars
+సంగీత బార్‌లు
+
+Nothing playing
+ఏదీ వాయించడం లేదు
+
+Play something in any app
+ఏ యాప్‌లోనైనా ఏదైనా వాయించండి
+
+Lyrics are off
+సాహిత్యం ఆఫ్‌లో ఉంది
+
+This player doesn't say where it is
+ఈ ప్లేయర్ ఎక్కడ ఉందో చెప్పదు
+
+Asks lrclib.net for the words of each song
+ప్రతి పాట పదాల కోసం lrclib.netను అడుగుతుంది
+
+Turn on
+ఆన్ చేయి
+
+Click to stop
+ఆపడానికి క్లిక్ చేయండి
+
+min focus
+నిమి ఫోకస్
+
+Tomorrow
+రేపు
+
+Yesterday
+నిన్న
+
+Today
+ఈరోజు
+
+Click to choose a photo
+ఫోటో ఎంచుకోవడానికి క్లిక్ చేయండి
+
+That photo isn't there any more
+ఆ ఫోటో ఇప్పుడు అక్కడ లేదు
+
+Choose a photo
+ఫోటో ఎంచుకో
+
+Time with seconds
+సెకన్లతో సమయం
+
+Greeting
+పలకరింపు
+
+Battery
+బ్యాటరీ
+
+Song
+పాట
+
+Artist
+కళాకారులు
+
+Large
+పెద్దది
+
+Good night
+శుభ రాత్రి
+
+Good morning
+శుభోదయం
+
+Good afternoon
+శుభ మధ్యాహ్నం
+
+Good evening
+శుభ సాయంత్రం
+
+Plugged in
+ఛార్జ్ అవుతోంది
+
+No timer
+టైమర్ లేదు
+
+Empty
+ఖాళీ
+
+Choose a photo…
+ఫోటో ఎంచుకో…
+
+Change this widget…
+ఈ విడ్జెట్ మార్చు…
+
+Colour…
+రంగు…
+
+Your own…
+సొంత ఎంపిక…
+
+Bluetooth
+Bluetooth
+
+Network
+నెట్‌వర్క్
+
+Now Playing
+ఇప్పుడు వాయిస్తోంది
+
+Dark Mode
+డార్క్ మోడ్
+
+Night Light
+నైట్ లైట్
+
+Second Screen
+రెండో స్క్రీన్
+
+Screenshot
+స్క్రీన్‌షాట్
+
+Screen Recording
+స్క్రీన్ రికార్డింగ్
+
+Keep Awake
+మేల్కొని ఉండు
+
+Focus
+ఫోకస్
+
+Display
+డిస్‌ప్లే
+
+Sound
+ధ్వని
+
+Not available
+అందుబాటులో లేదు
+
+On
+ఆన్
+
+This screen can't be dimmed from Windows
+ఈ స్క్రీన్‌ను Windows నుండి మసకబార్చలేము
+
+Edit Controls
+కంట్రోల్‌లు సవరించు
+
+Not Playing
+వాయించడం లేదు
+
+No paired devices
+జత చేసిన పరికరాలు లేవు
+
+Bluetooth is off
+Bluetooth ఆఫ్‌లో ఉంది
+
+Bluetooth Settings…
+Bluetooth సెట్టింగ్‌లు…
+
+Output
+అవుట్‌పుట్
+
+Looking for speakers…
+స్పీకర్ల కోసం చూస్తోంది…
+
+Play something and it shows up here
+ఏదైనా వాయించండి, ఇక్కడ కనిపిస్తుంది
+
+Time's up
+సమయం అయిపోయింది
+
+Again
+మళ్లీ
+
+Stop
+ఆపు
+
++1 min
++1 నిమి
+
+This player doesn't say where it is in the song
+ఈ ప్లేయర్ పాటలో ఎక్కడ ఉందో చెప్పదు
+
+Stop the timer
+టైమర్ ఆపు
+
+Music wallpapers…
+సంగీత వాల్‌పేపర్లు…
+
+Hide the Island
+ఐలాండ్ దాచు
+
+Island Settings…
+ఐలాండ్ సెట్టింగ్‌లు…
+
+Connected
+కనెక్ట్ అయింది
+
+Case
+కేస్
+
+Empty Recycle Bin…
+రీసైకిల్ బిన్ ఖాళీ చేయి…
+
+Rename…
+పేరు మార్చు…
+
+Take it apart
+ఫోల్డర్ విడదీయి
+
+Remove from Dock
+డాక్ నుండి తొలగించు
+
+Keep in Dock
+డాక్‌లో ఉంచు
+
+Put in a folder…
+ఫోల్డర్‌లో పెట్టు…
+
+New folder
+కొత్త ఫోల్డర్
+
+Show in File Explorer
+File Explorerలో చూపించు
+
+Dock Settings…
+డాక్ సెట్టింగ్‌లు…
+
+Take out of the folder
+ఫోల్డర్ నుండి తీయి
+
+Name this folder
+ఈ ఫోల్డర్‌కు పేరు పెట్టండి
+
+Cancel
+రద్దు
+
+Settings
+సెట్టింగ్‌లు
+
+Files
+ఫైల్‌లు
+
+Actions
+చర్యలు
+
+Default apps
+డిఫాల్ట్ యాప్‌లు
+
+Browser, music, player
+బ్రౌజర్, సంగీతం, ప్లేయర్
+
+Resolution, scale, HDR
+రిజల్యూషన్, స్కేల్, HDR
+
+Sound settings
+ధ్వని సెట్టింగ్‌లు
+
+Speakers, microphone
+స్పీకర్లు, మైక్రోఫోన్
+
+Wi-Fi settings
+Wi-Fi సెట్టింగ్‌లు
+
+Networks
+నెట్‌వర్క్‌లు
+
+Bluetooth & devices
+Bluetooth & పరికరాలు
+
+Headphones, mice, phones
+హెడ్‌ఫోన్‌లు, మౌస్, ఫోన్
+
+Background
+నేపథ్యం
+
+Dark mode, accent
+డార్క్ మోడ్, ముఖ్య రంగు
+
+Themes
+థీమ్‌లు
+
+Windows themes
+Windows థీమ్‌లు
+
+Lock screen
+లాక్ స్క్రీన్
+
+Picture, status
+చిత్రం, స్థితి
+
+Taskbar
+టాస్క్‌బార్
+
+Icons, behaviour
+ఐకాన్‌లు, ప్రవర్తన
+
+Start menu
+స్టార్ట్ మెనూ
+
+Layout, folders
+అమరిక, ఫోల్డర్లు
+
+Installed apps
+ఇన్‌స్టాల్ చేసిన యాప్‌లు
+
+Uninstall, change
+అన్‌ఇన్‌స్టాల్, మార్పు
+
+Startup apps
+స్టార్టప్ యాప్‌లు
+
+What opens at sign-in
+సైన్ ఇన్ చేసినప్పుడు తెరుచుకునేవి
+
+Windows Update
+Windows Update
+
+Get updates
+అప్‌డేట్‌లు పొందండి
+
+Free up space
+చోటు ఖాళీ చేయి
+
+Notifications
+నోటిఫికేషన్‌లు
+
+Alerts, do not disturb
+హెచ్చరికలు, ఇబ్బంది పెట్టవద్దు
+
+Power
+పవర్
+
+Screen and sleep times
+స్క్రీన్, నిద్ర సమయాలు
+
+Mouse
+మౌస్
+
+Speed, buttons
+వేగం, బటన్‌లు
+
+Keyboard
+కీబోర్డ్
+
+Typing, shortcuts
+టైపింగ్, షార్ట్‌కట్‌లు
+
+Date & time
+తేదీ & సమయం
+
+Time zone, clock
+టైమ్ జోన్, గడియారం
+
+Region, keyboards
+ప్రాంతం, కీబోర్డ్‌లు
+
+Accounts
+ఖాతాలు
+
+Your info
+మీ సమాచారం
+
+Privacy
+గోప్యత
+
+Permissions
+అనుమతులు
+
+Gaming
+గేమింగ్
+
+Game mode, captures
+గేమ్ మోడ్, క్యాప్చర్‌లు
+
+Night light settings
+నైట్ లైట్ సెట్టింగ్‌లు
+
+Warmer colours
+వెచ్చని రంగులు
+
+Multitasking
+మల్టీటాస్కింగ్
+
+Snap, desktops
+స్నాప్, డెస్క్‌టాప్‌లు
+
+About this PC
+ఈ PC గురించి
+
+Specs, name
+వివరాలు, పేరు
+
+Troubleshoot
+ట్రబుల్‌షూట్
+
+Fix problems
+సమస్యలు సరిచేయి
+
+Fonts
+ఫాంట్‌లు
+
+Add and view fonts
+ఫాంట్‌లు జోడించు, చూడు
+
+Accessibility
+యాక్సెసిబిలిటీ
+
+Text size, contrast
+టెక్స్ట్ పరిమాణం, కాంట్రాస్ట్
+
+Printers & scanners
+ప్రింటర్లు & స్కానర్లు
+
+Add a printer
+ప్రింటర్ జోడించు
+
+Private networks
+ప్రైవేట్ నెట్‌వర్క్‌లు
+
+Switch light and dark
+లైట్, డార్క్ మార్చు
+
+Warmer screen colours
+వెచ్చని స్క్రీన్ రంగులు
+
+Lock this PC
+ఈ PCని లాక్ చేయి
+
+Put this PC to sleep
+ఈ PCని నిద్రపుచ్చు
+
+Stop this PC sleeping, or let it sleep again
+PC నిద్రపోకుండా ఆపు, లేదా మళ్లీ అనుమతించు
+
+Restart
+రీస్టార్ట్
+
+Asks first
+ముందు అడుగుతుంది
+
+Shut Down
+ఆపివేయి
+
+Empty Recycle Bin
+రీసైకిల్ బిన్ ఖాళీ చేయి
+
+Capture part of the screen
+స్క్రీన్‌లో కొంత భాగం క్యాప్చర్ చేయి
+
+Record Screen
+స్క్రీన్ రికార్డ్ చేయి
+
+Record a video
+వీడియో రికార్డ్ చేయి
+
+Hide every window
+ప్రతి విండో దాచు
+
+See everything that's open
+తెరిచిన అన్నింటినీ చూడండి
+
+Mute
+మ్యూట్
+
+Turn sound on or off
+ధ్వనిని ఆన్ లేదా ఆఫ్ చేయి
+
+Play or Pause
+ప్లే లేదా పాజ్
+
+Control your music
+మీ సంగీతాన్ని నియంత్రించండి
+
+Next Track
+తర్వాతి పాట
+
+Skip this song
+ఈ పాట దాటవేయి
+
+5 Minute Timer
+5 నిమిషాల టైమర్
+
+Counts down at the top
+పైన కౌంట్‌డౌన్ చేస్తుంది
+
+10 Minute Timer
+10 నిమిషాల టైమర్
+
+25 Minute Timer
+25 నిమిషాల టైమర్
+
+Stop Timer
+టైమర్ ఆపు
+
+Ends the countdown
+కౌంట్‌డౌన్ ముగిస్తుంది
+
+Wallpapers
+వాల్‌పేపర్లు
+
+Browse them on the whole screen
+పూర్తి స్క్రీన్‌లో చూడండి
+
+Change the whole look with one click
+ఒక్క క్లిక్‌తో మొత్తం రూపం మార్చండి
+
+Undo Setup
+సెటప్ రద్దు చేయి
+
+Go back to how your desktop was
+డెస్క్‌టాప్‌ను ముందున్నట్లు పెట్టు
+
+Put things on your desktop, or make your own
+డెస్క్‌టాప్‌పై వస్తువులు పెట్టండి, లేదా మీరే చేయండి
+
+Show or hide the words of songs
+పాటల పదాలు చూపించు లేదా దాచు
+
+Focus Timer
+ఫోకస్ టైమర్
+
+Starts the minutes you picked for the focus widget
+ఫోకస్ విడ్జెట్ కోసం ఎంచుకున్న నిమిషాలు మొదలుపెడుతుంది
+
+Look, dock and bar
+రూపం, డాక్, బార్
+
+Bring back the normal taskbar
+సాధారణ టాస్క్‌బార్ తిరిగి తెండి
+
+Setup, changes the whole look
+సెటప్, మొత్తం రూపం మారుస్తుంది
+
+Calculator · Press Enter to copy
+క్యాలిక్యులేటర్ · కాపీకి Enter నొక్కండి
+
+Timer · Press Enter to start
+టైమర్ · మొదలుపెట్టడానికి Enter నొక్కండి
+
+Web · Your browser
+వెబ్ · మీ బ్రౌజర్
+
+App
+యాప్
+
+Search apps
+యాప్‌లు వెతుకు
+
+Run
+నడుపు
+
+Moving
+కదిలేవి
+
+Your Windows wallpaper
+మీ Windows వాల్‌పేపర్
+
+Picture
+చిత్రం
+
+Video
+వీడియో
+
+Asking Wallpaper Engine…
+Wallpaper Engineని అడుగుతోంది…
+
+Fades in, as Wallpaper Engine shows this one itself
+నెమ్మదిగా కనిపిస్తుంది, ఎందుకంటే Wallpaper Engine స్వయంగా చూపిస్తుంది
+
+Next kind
+తర్వాతి రకం
+
+Use it
+వాడు
+
+Close
+మూసివేయి
+
+Silk
+పట్టు
+
+Tide
+ఆటుపోటు
+
+Dunes
+ఇసుక దిబ్బలు
+
+Fern
+ఫెర్న్
+
+Petals
+రేకులు
+
+Graphite
+గ్రాఫైట్
+
+Cut paper
+కత్తిరించిన కాగితం
+
+Marbled ink
+పాలరాతి సిరా
+
+Retro print
+పాత ముద్రణ
+
+Black hole
+కృష్ణ బిలం
+
+Galaxy
+గెలాక్సీ
+
+Eclipse
+గ్రహణం
+
+Bars
+బార్‌లు
+
+Dot matrix
+చుక్కల గ్రిడ్
+
+Ring
+వలయం
+
+Wave
+అల
+
+Ridges
+కొండ శిఖరాలు
+
+Record
+రికార్డ్
+
+Ripples
+చిరు అలలు
+
+Skyline
+నగర దృశ్యం
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine దాన్ని చూపడానికి ఇష్టపడలేదు. Wallpaper Engine తెరిచి అక్కడ ఎంచుకోండి.
+
+This wallpaper couldn't be shown.
+ఈ వాల్‌పేపర్ చూపలేకపోయాం.
+
+That video isn't there any more.
+ఆ వీడియో ఇప్పుడు అక్కడ లేదు.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows ఈ వీడియో నడపలేదు. MP4 (H.264) ప్రయత్నించండి.
+
+There's no picture in this video.
+ఈ వీడియోలో చిత్రం లేదు.
+
+Top left
+పై ఎడమ
+
+Top right
+పై కుడి
+
+Bottom left
+కింది ఎడమ
+
+Bottom right
+కింది కుడి
+
+All apps
+అన్ని యాప్‌లు
+
+Show the desktop
+డెస్క్‌టాప్ చూపించు
+
+All open windows
+తెరిచిన అన్ని విండోలు
+
+Lock the PC
+PC లాక్ చేయి
+
+Push your mouse into the glowing corner
+మెరుస్తున్న మూలకు మౌస్ తోయండి
+
+Skip
+దాటవేయి
+
+That's a hot corner!
+అదే హాట్ కార్నర్!
+
+You're all set
+అంతా సిద్ధం
+
+Set more corners
+మరిన్ని మూలలు సెట్ చేయి
+
+Looking for the lyrics…
+సాహిత్యం కోసం చూస్తోంది…
+
+No timed lyrics for this one
+దీనికి సమయంతో కూడిన సాహిత్యం లేదు
+
+Looking…
+చూస్తోంది…
+
+You have the newest version.
+మీ దగ్గర సరికొత్త వెర్షన్ ఉంది.
+
+Restarting…
+రీస్టార్ట్ అవుతోంది…
+
+See if there's a newer Flipside.
+కొత్త Flipside ఉందేమో చూడండి.
+
+Update
+అప్‌డేట్
+
+Check
+తనిఖీ
+
+A new version
+కొత్త వెర్షన్
+
+Couldn't reach GitHub. Try again later.
+GitHubను చేరలేకపోయాం. తర్వాత ప్రయత్నించండి.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside తన ఫోల్డర్‌లోని ఫైల్‌లను మార్చలేదు. బదులుగా GitHub నుండి కొత్త వెర్షన్ తీసుకోండి.
+
+The download came through damaged, so nothing was changed. Try again.
+డౌన్‌లోడ్ పాడై వచ్చింది, కాబట్టి ఏదీ మారలేదు. మళ్లీ ప్రయత్నించండి.
+
+The download stopped, so nothing was changed. Try again.
+డౌన్‌లోడ్ ఆగిపోయింది, కాబట్టి ఏదీ మారలేదు. మళ్లీ ప్రయత్నించండి.
+
+Flipside will be back in a moment.
+Flipside క్షణంలో తిరిగి వస్తుంది.
+
+The update didn't work
+అప్‌డేట్ పనిచేయలేదు
+
+Would you like to update?
+అప్‌డేట్ చేయాలనుకుంటున్నారా?
+
+All your settings are just how you left them.
+మీ సెట్టింగ్‌లు అన్నీ మీరు వదిలినట్లే ఉన్నాయి.
+
+Not now
+ఇప్పుడు కాదు
+
+Yes, update
+అవును, అప్‌డేట్ చేయి
+
+Open GitHub
+GitHub తెరువు
+
+Nice
+బాగుంది
+
+What's new in Flipside
+Flipsideలో కొత్తవి
+
+Welcome to Flipside
+Flipsideకు స్వాగతం
+
+Continue
+కొనసాగించు
+
+Start using Flipside
+Flipside వాడటం మొదలుపెట్టు
+
+How do you want it laid out?
+ఎలా అమర్చాలనుకుంటున్నారు?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+ఒకటి ఎంచుకుని స్క్రీన్ మారడం చూడండి. తర్వాత సెట్టింగ్‌లలో మార్చవచ్చు.
+
+Dock and top bar
+డాక్, పై బార్
+
+The full Flipside look
+పూర్తి Flipside రూపం
+
+Just the dock
+డాక్ మాత్రమే
+
+Nothing at the top
+పైన ఏమీ లేదు
+
+Just the top bar
+పై బార్ మాత్రమే
+
+Keeps the Windows taskbar
+Windows టాస్క్‌బార్ ఉంటుంది
+
+Show it on
+దీనిపై చూపించు
+
+Every monitor
+ప్రతి మానిటర్
+
+My main monitor only
+నా ప్రధాన మానిటర్ మాత్రమే
+
+It comes straight back if you quit Flipside.
+Flipside నుండి నిష్క్రమిస్తే వెంటనే తిరిగి వస్తుంది.
+
+Your dock
+మీ డాక్
+
+You've chosen the layout without a dock, so there's nothing to set here.
+మీరు డాక్ లేని అమరిక ఎంచుకున్నారు, కాబట్టి ఇక్కడ సెట్ చేయడానికి ఏమీ లేదు.
+
+Show the dock after all
+అయినా డాక్ చూపించు
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+ఇది ఇప్పుడు స్క్రీన్ కింద ఉంది. వీటిని కదిలించి దాన్ని చూడండి, తర్వాత దానిపై మౌస్ తిప్పండి.
+
+How much icons grow
+ఐకాన్‌లు ఎంత పెరుగుతాయి
+
+When your mouse is over them.
+మౌస్ వాటిపై ఉన్నప్పుడు.
+
+Show open windows
+తెరిచిన విండోలు చూపించు
+
+Small live pictures when you hover over an app.
+యాప్‌ను చూపినప్పుడు చిన్న లైవ్ చిత్రాలు.
+
+The Island and widgets
+ఐలాండ్, విడ్జెట్‌లు
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+విడ్జెట్‌లు వాల్‌పేపర్‌పై, విండోల వెనుక ఉంటాయి, కాబట్టి ఇక్కడ పూర్తయ్యాక చూస్తారు.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+సంగీతం, శబ్దం, టైమర్ల కోసం బయటకు వచ్చే పైనున్న క్యాప్సూల్. తెరవడానికి దానిపై మౌస్ ఉంచండి. టైమర్ కోసం సెర్చ్ తెరిచి “timer 10” టైప్ చేయండి.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+అవి స్థానంలో లాక్ అయి ఉంటాయి. ఇక్కడ పూర్తయ్యాక లాగడానికి ఇది ఆన్ చేయండి, మళ్లీ లాక్ చేయడానికి నీలం టిక్ క్లిక్ చేయండి.
+
+Pick your look
+మీ రూపం ఎంచుకోండి
+
+This changes the dock, the menus and every panel.
+ఇది డాక్, మెనూలు, ప్రతి ప్యానెల్‌ను మారుస్తుంది.
+
+Changes Windows and your apps too.
+Windowsను, మీ యాప్‌లను కూడా మారుస్తుంది.
+
+Icon colour
+ఐకాన్ రంగు
+
+Sound and everyday things
+ధ్వని, రోజువారీ విషయాలు
+
+The volume changes as you move it.
+మీరు కదిలిస్తుంటే శబ్దం మారుతుంది.
+
+Volume
+శబ్ద స్థాయి
+
+Shortcuts like Win+E still work.
+Win+E లాంటి షార్ట్‌కట్‌లు యథావిధిగా పనిచేస్తాయి.
+
+Red closes, yellow minimises, green fills the screen.
+ఎరుపు మూస్తుంది, పసుపు మినిమైజ్ చేస్తుంది, ఆకుపచ్చ స్క్రీన్ నింపుతుంది.
+
+Windows pour into the dock
+విండోలు డాక్‌లోకి ప్రవహిస్తాయి
+
+When you open, close or minimise them.
+మీరు తెరిచినప్పుడు, మూసినప్పుడు లేదా మినిమైజ్ చేసినప్పుడు.
+
+How to use it
+ఎలా వాడాలి
+
+Try them now if you like. Click anywhere else to close what opens.
+కావాలంటే ఇప్పుడే ప్రయత్నించండి. తెరిచినది మూయడానికి వేరే చోట క్లిక్ చేయండి.
+
+Tap the Windows key
+Windows కీ నొక్కండి
+
+Click the magnifying glass at the top
+పైనున్న భూతద్దం క్లిక్ చేయండి
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+యాప్ తెరవడానికి క్లిక్ చేయండి, మినిమైజ్‌కు మళ్లీ క్లిక్ చేయండి. క్రమం మార్చడానికి లాగండి, మరిన్నింటికి కుడి-క్లిక్.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+ఎడమ వైపు మెనూలు మీరు వాడుతున్న యాప్‌వి. సంగీతం, శబ్దం, గడియారం కుడి వైపున ఉన్నాయి.
+
+Control centre
+కంట్రోల్ సెంటర్
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+గడియారం దగ్గర రెండు చిన్న స్విచ్‌లు. ధ్వని, ప్రకాశం, డార్క్ మోడ్, స్క్రీన్‌షాట్‌లు.
+
+Window buttons
+విండో బటన్‌లు
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+ప్రతి విండో కుడి వైపున. ఎరుపు మూస్తుంది, పసుపు మినిమైజ్ చేస్తుంది, ఆకుపచ్చ స్క్రీన్ నింపుతుంది.
+
+Ask an AI
+AIని అడగండి
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude, ChatGPT, Gemini, Muse లేదా మీ PCలో నడిచేది ఎంచుకోండి. మీరు అడిగే వరకు ఏదీ పంపబడదు.
+
+Settings and quitting
+సెట్టింగ్‌లు, నిష్క్రమణ
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+సెట్టింగ్‌ల కోసం "Flipside", సాధారణ Windows తిరిగి పొందడానికి "Flipside నుండి నిష్క్రమించు" అని వెతకండి.
+
+This is what it looks like once you've picked one.
+ఒకటి ఎంచుకున్నాక ఇలా కనిపిస్తుంది.
+
+Easiest
+అత్యంత సులభం
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude యాప్ లేదా ChatGPT వెబ్‌సైట్. మీ ప్రశ్న అక్కడ తెరుచుకుంటుంది, పంపడానికి సిద్ధంగా.
+
+Free, right in the bar
+ఉచితం, బార్‌లోనే
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Google ఉచిత కీతో Gemini, లేదా మీ సొంత PCలో నడిచే Ollama.
+
+With your own API key
+మీ సొంత API కీతో
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+బార్‌లో Claude, ChatGPT లేదా Muse. మీరు వాడినంతకు వారికి చెల్లిస్తారు.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+ఎంచుకోవడానికి పై బార్‌లో “AI జోడించు” క్లిక్ చేయండి. దీన్ని దాటవేసినా పర్వాలేదు.
+
+Ask your AI
+మీ AIని అడగండి
+
+Allow user tracking?
+యూజర్ ట్రాకింగ్‌ను అనుమతించాలా?
+
+It shows the person who makes Flipside how many people are using it.
+ఎంతమంది వాడుతున్నారో Flipside తయారుచేసేవారికి చూపిస్తుంది.
+
+What it sends
+ఇది పంపేది
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Flipside ఆన్‌లో ఉందని, పది నిమిషాలకు ఒకసారి, వెర్షన్‌తో పాటు ప్రతిసారీ మొదలైనప్పుడు మారే యాదృచ్ఛిక కోడ్‌తో.
+
+What it never sends
+ఇది ఎప్పుడూ పంపనిది
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+మీ పేరు, ఫైల్‌లు లేదా PCలో మీరు చేసేది ఏదీ. మీ ఇంటర్నెట్ చిరునామా సేవ్ కాదు.
+
+Yes, allow
+అవును, అనుమతించు
+
+No thanks
+వద్దు, ధన్యవాదాలు
+
+You can change this any time in Settings, under About.
+దీన్ని ఎప్పుడైనా సెట్టింగ్‌లలో, గురించి కింద మార్చవచ్చు.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+సెట్టింగ్‌ల కోసం, లేదా నిష్క్రమించి సాధారణ Windows తిరిగి పొందడానికి పై ఎడమ మూలలోని Flipside ఐకాన్ క్లిక్ చేయండి.\nదీన్ని మళ్లీ సెట్టింగ్‌లలో, గురించి కింద చూడవచ్చు.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+సెట్టింగ్‌లు తెరవడానికి "Flipside", సాధారణ Windows తిరిగి పొందడానికి "Flipside నుండి నిష్క్రమించు" అని వెతకండి.\nదీన్ని మళ్లీ సెట్టింగ్‌లలో, గురించి కింద చూడవచ్చు.
+
+It didn't send. Check your internet and try again.
+పంపబడలేదు. ఇంటర్నెట్ తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.
+
+Your complaint
+మీ ఫిర్యాదు
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+మీరు రాసినది, మీ Flipside వెర్షన్, Windows వెర్షన్ పంపుతుంది. పేర్లు, పాస్‌వర్డ్‌లు, వ్యక్తిగతమైనవి రాయవద్దు.
+
+Send
+పంపు
+
+Write a few words first.
+ముందు కొన్ని పదాలు రాయండి.
+
+Sending…
+పంపుతోంది…
+
+Something wrong?
+ఏదైనా తప్పుగా ఉందా?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Flipside తయారుచేసేవారికి చెప్పండి. ప్రతిదీ చదవబడుతుంది, కానీ ఇక్కడి నుండి జవాబివ్వలేరు.
+
+Complaints
+ఫిర్యాదులు
+
+Test
+పరీక్ష
+
+Server and Clients
+సర్వర్, క్లయింట్‌లు
+
+Find in All Scripts
+అన్ని స్క్రిప్ట్‌లలో కనుగొను
+
+Recent places
+ఇటీవలి చోట్లు
+
+Play
+ప్లే
+
+Play or Stop
+ప్లే లేదా ఆపు
+
+Pause
+పాజ్
+
+Next Frame
+తర్వాతి ఫ్రేమ్
+
+Build Settings…
+బిల్డ్ సెట్టింగ్‌లు…
+
+Build and Run
+బిల్డ్ చేసి నడుపు
+
+Recent projects
+ఇటీవలి ప్రాజెక్ట్‌లు
+
+Start Debugging
+డీబగ్గింగ్ మొదలుపెట్టు
+
+Run Without Debugging
+డీబగ్గింగ్ లేకుండా నడుపు
+
+Command Palette…
+కమాండ్ ప్యాలెట్…
+
+Go to File…
+ఫైల్‌కు వెళ్లు…
+
+Find in All Files
+అన్ని ఫైల్‌లలో కనుగొను
+
+Render
+రెండర్
+
+Render Image
+చిత్రం రెండర్ చేయి
+
+Render Animation
+యానిమేషన్ రెండర్ చేయి
+
+Play Animation
+యానిమేషన్ ప్లే చేయి
+
+Recent files
+ఇటీవలి ఫైల్‌లు
+
+Speakers
+స్పీకర్లు
+
+Not connected
+కనెక్ట్ కాలేదు
+
+Data
+డేటా
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+రీసైకిల్ బిన్‌లోని అన్నింటినీ శాశ్వతంగా తొలగించాలా? దీన్ని రద్దు చేయలేరు.
+
+Restart your PC now? Save your work first.
+PCని ఇప్పుడు రీస్టార్ట్ చేయాలా? ముందు మీ పని సేవ్ చేయండి.
+
+Shut down your PC now? Save your work first.
+PCని ఇప్పుడు ఆపివేయాలా? ముందు మీ పని సేవ్ చేయండి.
+
+Stopped.
+ఆగింది.
+
+Choose your AI
+మీ AI ఎంచుకోండి
+
+Switch AI
+AI మార్చు
+
+Try again
+మళ్లీ ప్రయత్నించు
+
+Settings, AI
+సెట్టింగ్‌లు, AI
+
+AI settings
+AI సెట్టింగ్‌లు
+
+Google gives you one free.
+Google మీకు ఒకటి ఉచితంగా ఇస్తుంది.
+
+Making one is free, then you pay for what you use.
+తయారు చేయడం ఉచితం, తర్వాత వాడినంతకు చెల్లిస్తారు.
+
+Add key
+కీ జోడించు
+
+Ask, and it opens in Claude
+అడగండి, Claudeలో తెరుచుకుంటుంది
+
+Ask, and it opens in ChatGPT
+అడగండి, ChatGPTలో తెరుచుకుంటుంది
+
+Claude app
+Claude యాప్
+
+Free, no key. Opens your question in the Claude app or website.
+ఉచితం, కీ అవసరం లేదు. మీ ప్రశ్నను Claude యాప్ లేదా వెబ్‌సైట్‌లో తెరుస్తుంది.
+
+ChatGPT website
+ChatGPT వెబ్‌సైట్
+
+Free, no key. Opens your question in your browser.
+ఉచితం, కీ అవసరం లేదు. మీ ప్రశ్నను బ్రౌజర్‌లో తెరుస్తుంది.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+ఉచితం, కీ అవసరం లేదు. మీ సొంత PCలో నడుస్తుంది, కాబట్టి ఏదీ బయటకు వెళ్లదు.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+కీ అవసరం. Googleకు ఉచిత స్థాయి ఉంది, అక్కడ మీరు టైప్ చేసినది తన ఉత్పత్తులను మెరుగుపరచడానికి వాడవచ్చు.
+
+Get a key
+కీ పొందండి
+
+Needs an API key. You pay Anthropic for what you use.
+API కీ అవసరం. వాడినంతకు Anthropicకు చెల్లిస్తారు.
+
+Needs an API key. You pay OpenAI for what you use.
+API కీ అవసరం. వాడినంతకు OpenAIకు చెల్లిస్తారు.
+
+Needs an API key. You pay Meta for what you use.
+API కీ అవసరం. వాడినంతకు Metaకు చెల్లిస్తారు.
+
+Counting
+లెక్కింపు
+
+Count me
+నన్ను లెక్కించు
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+మరో కాపీ ఆన్‌లో ఉందని, ఏ వెర్షన్ అని Flipside తయారుచేసేవారికి చూపిస్తుంది. మీరు ఎవరో ఎప్పుడూ చెప్పదు.
+
+left
+ఎడమ
+
+right
+కుడి
+
+bottom
+కింది
+
+top left
+పై ఎడమ
+
+top right
+పై కుడి
+
+bottom left
+కింది ఎడమ
+
+bottom right
+కింది కుడి
+
+Folder
+ఫోల్డర్
+
+Speaks your language
+మీ భాష మాట్లాడుతుంది
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+సెట్టింగ్‌లలో, సాధారణ కింద ఎంచుకోండి. రోజుకు ఒకసారి ఒక చిన్న నోట్ మీరు ఇంకా ప్రయత్నించనిది చూపిస్తుంది.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+సెటప్‌లు వాల్‌పేపర్, రంగులు, ఐకాన్‌లు, డాక్, విడ్జెట్‌లను ఒకేసారి మారుస్తాయి. అవి సెట్టింగ్‌లలో, సెటప్‌ల కింద ఉన్నాయి, ఎప్పుడైనా వెనక్కి వెళ్లవచ్చు.
+
+Make every part your own
+ప్రతి భాగాన్ని మీ సొంతం చేసుకోండి
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+పదకొండు ఐకాన్ శైలులు, ఎనిమిది ఆకారాలు, డాక్, పై బార్, ఐలాండ్, విడ్జెట్‌లు, గడియారం, ఫాంట్‌కు వేర్వేరు శైలులు. సెట్టింగ్‌లు, తర్వాత శైలులు.
+
+See your wallpapers big
+మీ వాల్‌పేపర్లను పెద్దగా చూడండి
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Flipside లోగో క్లిక్ చేసి, వాల్‌పేపర్లు. మీ దగ్గర Wallpaper Engine ఉంటే దానివి కూడా అక్కడ ఉంటాయి.
+
+Says hello to your AirPods
+మీ AirPodsకు హలో చెబుతుంది
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods, iPhone లేదా జత చేసినది కనెక్ట్ అయితే ఐలాండ్ చూపిస్తుంది, తెలిస్తే బ్యాటరీతో. సెట్టింగ్‌లు, తర్వాత ఐలాండ్.
+
+Lyrics, and wallpapers that hear music
+సాహిత్యం, సంగీతం వినే వాల్‌పేపర్లు
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+పూర్తి ప్లేయర్ కోసం ఐలాండ్‌పై మౌస్ ఉంచండి. ఆన్ చేసే వరకు సాహిత్యం ఆఫ్‌లో ఉంటుంది. ఎనిమిది కొత్త వాల్‌పేపర్లు మీ సంగీతానికి కదులుతాయి.
+
+Make your own widgets
+మీ సొంత విడ్జెట్‌లు చేయండి
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+అవి ఏమి చూపాలో ఎంచుకుని ఒక్కోదానికి సొంత రంగులు ఇవ్వండి. ఇప్పుడు వాయిస్తోంది, ఫోకస్ టైమర్, ప్రపంచ గడియారాలు, ఫోటో కూడా ఉన్నాయి.
+
+Dotted icons and folders
+చుక్కల ఐకాన్‌లు, ఫోల్డర్లు
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+చుక్కల ఐకాన్‌లు మౌస్ కింద పూర్తి రంగులో వెలుగుతాయి. ఫోల్డర్ కోసం డాక్‌లో ఒక యాప్‌ను మరొకదానిపైకి లాగండి.
+
+For people who make things
+ఏదైనా తయారుచేసేవారి కోసం
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender, VS Codeకు పై బార్‌లో సొంత మెనూ ఉంటుంది. ఇటీవలి ప్రాజెక్ట్‌ల కోసం డాక్‌లో వాటిపై కుడి-క్లిక్ చేయండి.
+
+AI
+AI
+
+Search languages
+భాషలు వెతుకు
+
+No language with that name.
+ఆ పేరుతో భాష లేదు.
+
+Choose your language
+మీ భాష ఎంచుకోండి
+
+You can change it later in Settings, under General.
+తర్వాత సెట్టింగ్‌లలో, సాధారణ కింద మార్చవచ్చు.
+
+Write a script that says hello
+హలో చెప్పే స్క్రిప్ట్ రాయి
+
+Here's one in Python:
+Pythonలో ఇదిగో:
+
+Save it as *hello.py*, then run it.
+దీన్ని *hello.py* పేరుతో సేవ్ చేసి, నడపండి.
+
+Save it as hello.py, then run it.
+దీన్ని hello.py పేరుతో సేవ్ చేసి, నడపండి.
+
+Example, not a real answer
+ఉదాహరణ, అసలు జవాబు కాదు
+
+Got an idea for dinner tonight?
+ఈ రాత్రి భోజనానికి ఏదైనా ఆలోచన?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*వెల్లుల్లి వెన్న పాస్తా* ఎలా ఉంటుంది? సుమారు 15 నిమిషాలు పడుతుంది, చాలావరకు మీ దగ్గర ఇప్పటికే ఉండవచ్చు.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+వెల్లుల్లి వెన్న పాస్తా ఎలా ఉంటుంది? సుమారు 15 నిమిషాలు పడుతుంది, చాలావరకు మీ దగ్గర ఇప్పటికే ఉండవచ్చు.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+“{1}” కోసం ఎప్పుడైనా {0} మూలకు మౌస్ తోయండి. మార్చడానికి సెట్టింగ్‌లు, తర్వాత డెస్క్‌టాప్ & డాక్‌కు వెళ్లండి.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+ఇది ఇప్పుడు స్క్రీన్ {0} వైపున ఉంది. వీటిని కదిలించి దాన్ని చూడండి, తర్వాత దానిపై మౌస్ తిప్పండి.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+స్క్రీన్ {0} అంచు వరకు వెళ్లి మౌస్‌ను క్షణం అక్కడ ఉంచండి.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} సిద్ధం. ఇది బీటా, కాబట్టి కొన్ని లోపాలు ఉండవచ్చు.
+
+Push your mouse to the {0} edge to bring it back.
+తిరిగి తీసుకురావడానికి మౌస్‌ను {0} అంచుకు తోయండి.
+
+{0} needs a key first. Add one in Settings, AI.
+{0}కు ముందు కీ అవసరం. సెట్టింగ్‌లు, AIలో జోడించండి.
+
+{0} is ready. Your settings stay as they are.
+{0} సిద్ధం. మీ సెట్టింగ్‌లు అలాగే ఉంటాయి.
+
+{0}, then type an app, a file or a setting.
+{0}, తర్వాత యాప్, ఫైల్ లేదా సెట్టింగ్ టైప్ చేయండి.
+
+{0} needs a key before it can answer here. 
+ఇక్కడ జవాబివ్వడానికి {0}కు కీ అవసరం. 
+
+Tap the Windows key or press {0}
+Windows కీ లేదా {0} నొక్కండి
+
+What should the {0} corner do?
+{0} మూల ఏమి చేయాలి?
+
+Search “{0}” on the web
+వెబ్‌లో “{0}” వెతుకు
+
+Windows Settings · {0}
+Windows సెట్టింగ్‌లు · {0}
+
+Clipboard · Copied {0}
+క్లిప్‌బోర్డ్ · కాపీ అయింది {0}
+
+Updated to version {0}
+వెర్షన్ {0}కు అప్‌డేట్ అయింది
+
+You have {0} monitors.
+మీకు {0} మానిటర్లు ఉన్నాయి.
+
+Start a timer for {0}
+{0} టైమర్ మొదలుపెట్టు
+
+You've tried {0} of {1}
+మీరు {1}లో {0} ప్రయత్నించారు
+
+Downloading {0}… {1}%
+{0} డౌన్‌లోడ్ అవుతోంది… {1}%
+
+Folder · {0} items
+ఫోల్డర్ · {0} అంశాలు
+
+Ready, {0} models
+సిద్ధం, {0} మోడల్‌లు
+
+Close {0} Windows
+{0} విండోలు మూసివేయి
+
+Downloading {0}
+{0} డౌన్‌లోడ్ అవుతోంది
+
+Processor {0}%
+ప్రాసెసర్ {0}%
+
+{0} is out now
+{0} వచ్చింది
+
+You're on {0}
+మీ దగ్గర {0} ఉంది
+
+Storage {0}%
+స్టోరేజ్ {0}%
+
+Battery {0}%
+బ్యాటరీ {0}%
+
+Action · {0}
+చర్య · {0}
+
+Starting {0}
+{0} మొదలవుతోంది
+
+Version {0}
+వెర్షన్ {0}
+
+Memory {0}%
+మెమరీ {0}%
+
+{0} minutes
+{0} నిమిషాలు
+
+{0} widget
+{0} విడ్జెట్
+
+{0} lines
+{0} పంక్తులు
+
+Press {0}
+{0} నొక్కండి
+
+Hide {0}
+{0} దాచు
+
+Quit {0}
+{0} నుండి నిష్క్రమించు
+
+Line {0}
+పంక్తి {0}
+
+{0} key
+{0} కీ
+
+{0} of {1}
+{1}లో {0}
+
+Ask {0}
+{0}ని అడుగు
+
+—  {0}
+—  {0}

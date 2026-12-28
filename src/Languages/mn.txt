@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Шил
+
+Frosted
+Бүдэг
+
+Pills
+Капсул
+
+Shade
+Сүүдэр
+
+None
+Байхгүй
+
+Solid
+Бүтэн
+
+Desktop
+Ширээ
+
+File
+Файл
+
+Edit
+Засах
+
+View
+Харагдац
+
+Go
+Очих
+
+Window
+Цонх
+
+Add AI
+AI нэмэх
+
+Update Flipside…
+Flipside шинэчлэх…
+
+About Flipside
+Flipside-ийн тухай
+
+About
+Тухай
+
+Wallpapers…
+Дэвсгэр зураг…
+
+Setups…
+Багцууд…
+
+Settings…
+Тохиргоо…
+
+Appearance
+Харагдах байдал
+
+Report a problem…
+Асуудал мэдэгдэх…
+
+Windows Settings…
+Windows тохиргоо…
+
+Task Manager
+Даалгаврын менежер
+
+Sleep
+Унтуулах
+
+Restart…
+Дахин асаах…
+
+Shut Down…
+Унтраах…
+
+Lock Screen
+Дэлгэц түгжих
+
+Quit Flipside
+Flipside-аас гарах
+
+New Window
+Шинэ цонх
+
+Show Desktop
+Ширээг харуулах
+
+New
+Шинэ
+
+New Tab
+Шинэ таб
+
+Open…
+Нээх…
+
+Save
+Хадгалах
+
+Print…
+Хэвлэх…
+
+Close Window
+Цонх хаах
+
+Undo
+Буцаах
+
+Redo
+Дахин хийх
+
+Cut
+Хайчлах
+
+Copy
+Хуулах
+
+Paste
+Буулгах
+
+Select All
+Бүгдийг сонгох
+
+Find…
+Олох…
+
+Emoji & Symbols
+Эможи ба тэмдэгт
+
+Zoom In
+Томруулах
+
+Zoom Out
+Жижигрүүлэх
+
+Actual Size
+Жинхэнэ хэмжээ
+
+Reload
+Дахин ачаалах
+
+Full Screen
+Бүтэн дэлгэц
+
+All Windows
+Бүх цонх
+
+Back
+Буцах
+
+Forward
+Урагш
+
+Home
+Нүүр
+
+Documents
+Баримт
+
+Downloads
+Татсан файл
+
+Pictures
+Зураг
+
+This PC
+Энэ компьютер
+
+Recycle Bin
+Хогийн сав
+
+Minimise
+Багасгах
+
+Restore Size
+Хэмжээг сэргээх
+
+Fill Screen
+Дэлгэц дүүргэх
+
+Left Half
+Зүүн тал
+
+Right Half
+Баруун тал
+
+Try it
+Туршаад үз
+
+Wallpapers that move
+Хөдөлдөг дэвсгэр зураг
+
+Twenty of them, and some dance to your music.
+Нийт хорь байгаа, зарим нь таны хөгжимд бүжиглэнэ.
+
+Pick one
+Нэгийг сонго
+
+Search everything
+Юуг ч хай
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Windows товчийг дараад бичиж эхэл. Апп, файл, тохиргоо бүгд гарч ирнэ.
+
+Peek at open windows
+Нээлттэй цонхоо хялбар хар
+
+Rest your mouse on an app in the dock to see its windows live.
+Док дахь апп дээр хулганаа барихад цонхнууд нь шууд харагдана.
+
+Wi-Fi, sound and brightness
+Wi-Fi, дуу, гэрэлтүүлэг
+
+They're all behind this button, with dark mode and screenshots.
+Бүгд энэ товчны цаана байгаа, харанхуй горим, дэлгэцийн зурагтай хамт.
+
+Open it
+Нээх
+
+A whole new look in one click
+Нэг товшилтоор цоо шинэ төрх
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Багц нь дэвсгэр зураг, дүрс, док, виджетийг хамтад нь солино.
+
+See them
+Харах
+
+Setups
+Багцууд
+
+Set a timer by typing
+Бичээд таймер тавь
+
+Open search and type “timer 10” for ten minutes.
+Хайлтыг нээгээд арван минутад “timer 10” гэж бич.
+
+Put a clock on your desktop
+Ширээн дээр цаг тавь
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Эсвэл календарь, зураг, компьютерийн төлөв, эсвэл өөрийн хийсэн зүйл.
+
+Choose widgets
+Виджет сонгох
+
+Widgets
+Виджетүүд
+
+Make a folder in the dock
+Док дотор хавтас хий
+
+Drag one app onto another and hold it there for a moment.
+Нэг аппыг нөгөө дээр чирээд түр барь.
+
+Change every part
+Хэсэг бүрийг өөрчил
+
+Icons, dock, top bar, clock and font each have their own styles.
+Дүрс, док, дээд самбар, цаг, фонт бүгд өөрийн загвартай.
+
+Open Styles
+Загварыг нээх
+
+Styles
+Загвар
+
+Transparent
+Тунгалаг
+
+Normal
+Энгийн
+
+Classic
+Сонгодог
+
+Scroll to change the volume
+Дууг өөрчлөхдөө гүйлгэ
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Хулганаа чанга яригч дээр тавиад хүрдийг эргүүл. Баруун товшилт дууг хаана.
+
+Hot corners
+Идэвхтэй булан
+
+Push your mouse into a corner of the screen to make something happen.
+Хулганаа дэлгэцийн булан руу түлхэхэд ямар нэг зүйл болно.
+
+Set one up
+Нэгийг тохируулах
+
+Nothing
+Юу ч үгүй
+
+Find what you copied earlier
+Өмнө хуулсан зүйлээ ол
+
+Search looks through the things you've copied too.
+Хайлт таны хуулсан зүйлсийг ч хардаг.
+
+Clipboard
+Түр санах ой
+
+Keep your PC awake
+Компьютерыг сэрүүн байлга
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Удаан таталтын үед “Сэрүүн байх”-ыг асаа, унтахгүй.
+
+Show me
+Надад харуул
+
+The dock can go on the side
+Док хажууд байж болно
+
+Left or right leaves more room for tall windows.
+Зүүн эсвэл баруунд байвал өндөр цонхонд илүү зай үлдэнэ.
+
+Move it
+Зөөх
+
+Desktop & Dock
+Ширээ ба док
+
+Bottom
+Доор
+
+Do sums in search
+Хайлт дотор тооцоол
+
+Type something like 18*24 and press Enter to copy the answer.
+18*24 гэх мэт зүйл бичээд хариуг хуулахын тулд Enter дар.
+
+Sing along
+Хамт дуул
+
+The Island at the top can show the words in time with your music.
+Дээрх Арал дууны үгийг хөгжимтэй зэрэг харуулж чадна.
+
+Turn on lyrics
+Дууны үг асаах
+
+Island
+Арал
+
+Right-click for more
+Илүүг баруун товшилтоор
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Док доторх юун дээр ч баруун товшоод бэхлэх, хаах, шинэ цонх нээх боломжтой.
+
+Ask an AI from the top bar
+Дээд самбараас AI-аас асуу
+
+Connect the one you already use. Nothing is sent until you ask something.
+Аль хэдийн хэрэглэдгээ холбо. Асуух хүртэл юу ч илгээгдэхгүй.
+
+Choose one
+Нэгийг сонго
+
+Another tip
+Өөр зөвлөгөө
+
+Got it
+Ойлголоо
+
+Light
+Цайвар
+
+Auto
+Автомат
+
+General
+Ерөнхий
+
+Wallpaper
+Дэвсгэр зураг
+
+Menu Bar
+Цэсний самбар
+
+Control Centre
+Удирдлагын төв
+
+Spotlight
+Spotlight
+
+Tips
+Зөвлөгөө
+
+Search
+Хайлт
+
+Same as Windows
+Windows-тай адил
+
+Language
+Хэл
+
+Flipside's own words. Apps and Windows keep theirs.
+Зөвхөн Flipside-ийн өөрийн үгс. Апп болон Windows өөрийнхөөрөө үлдэнэ.
+
+Open Flipside when you sign in
+Нэвтрэхэд Flipside нээх
+
+Starts with Windows.
+Windows-той хамт эхэлнэ.
+
+Hide the Windows taskbar
+Windows-ийн самбарыг нуух
+
+It comes straight back when you quit Flipside.
+Flipside-аас гарангуут буцаж ирнэ.
+
+Show Flipside on every screen
+Flipside-ийг бүх дэлгэц дээр харуулах
+
+The dock and the bar at the top appear on all your monitors.
+Док болон дээд самбар таны бүх дэлгэц дээр гарна.
+
+Hide the Windows taskbar on my other screens too
+Windows-ийн самбарыг бусад дэлгэц дээр ч нуух
+
+Screenshots
+Дэлгэцийн зураг
+
+Show Flipside in screenshots and recordings
+Flipside-ийг дэлгэцийн зураг, бичлэгт харуулах
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Энэ асаалттай үед шил ард байгаагийн хөдөлгөөнгүй зургийг хадгалж, цонх солиход шинэчлэгдэнэ.
+
+Puts your normal taskbar back.
+Ердийн самбарыг буцаан авчирна.
+
+Quit
+Гарах
+
+Dark
+Харанхуй
+
+Clear to frosted.
+Тунгалагаас бүдэг хүртэл.
+
+Glass opacity
+Шилний зузаан
+
+Everything else
+Бусад бүх зүйл
+
+Icons, dock, top bar, Island, widgets, clock and font
+Дүрс, док, дээд самбар, Арал, виджет, цаг, фонт
+
+Each one has its own styles, shapes and colours.
+Тус бүр өөрийн загвар, хэлбэр, өнгөтэй.
+
+Dock
+Док
+
+Show the dock
+Док харуулах
+
+Size
+Хэмжээ
+
+Where it sits
+Хаана байрлах
+
+Left
+Зүүн
+
+Right
+Баруун
+
+Magnification
+Томрох
+
+Hide the dock
+Док нуух
+
+Never
+Хэзээ ч үгүй
+
+When a window covers it
+Цонх халхлах үед
+
+Always
+Үргэлж
+
+Covered
+Халхлагдсан
+
+Coloured window buttons
+Өнгөт цонхны товч
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Улаан хаана, шар багасгана, ногоон томруулна. Товчоо бусад програмаас нуудаг апп өөрийнхөө товчийг хэвээр үлдээнэ.
+
+Open and close animations
+Нээх, хаах хөдөлгөөн
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Цонхнууд докоос томорч, буцаад түүн рүү урсана. Таны үндсэн дэлгэц дээр.
+
+Never used them?
+Хэзээ ч хэрэглэж үзээгүй юү?
+
+Try one out, it takes ten seconds.
+Нэгийг туршаад үз, арван секунд болно.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Хулганаа дэлгэцийн булан руу түлхээд түр барь. Тоглоом эсвэл видео дэлгэц дүүргэсэн үед амарна.
+
+Apps
+Аппууд
+
+Show window previews
+Цонхны урьдчилсан харагдац
+
+Rest the mouse on an app that's open.
+Хулганаа нээлттэй апп дээр барь.
+
+Mark the apps that are open
+Нээлттэй аппыг тэмдэглэх
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Цэг, шугам, гэрэлтэлт эсвэл хүрээ. Загвараас сонго.
+
+Show open apps that aren't kept in the dock
+Док дотор хадгалаагүй нээлттэй аппыг харуулах
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Байрлалыг солихдоо дүрсийг чир. Хавтас хийхдээ нэгийг нөгөө дээр барь. Хасахдаа докоос гарга, хадгалахдаа баруун товш.
+
+Show the menu bar
+Цэсний самбар харуулах
+
+24-hour clock
+24 цагийн формат
+
+Show seconds
+Секунд харуулах
+
+Other apps' tray icons
+Бусад аппын дүрс
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Тэднийг харуулах, нуухын тулд самбар дахь « дээр товш. Унтраах нь Flipside дараа эхлэхэд үйлчилнэ.
+
+The Island
+Арал
+
+Show the Island
+Арлыг харуулах
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Үндсэн дэлгэцийн дээд талын жижиг капсул. Хөгжим, дууны үед гарч ирнэ. Нээхдээ хулганаа дээр нь барь.
+
+Lyrics
+Дууны үг
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Үгийг дуутай зэрэг харуулна. Үүний тулд дууны нэр, дуучин, уртыг lrclib.net гэдэг үнэгүй дууны үгийн сан руу илгээнэ. Эхэндээ унтраалттай.
+
+When a device connects
+Төхөөрөмж холбогдох үед
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad эсвэл энэ компьютертой холбосон юу ч байж болно. Нэрийг, мэдэгдэж байвал цэнэгийг харуулна.
+
+Any device
+Ямар ч төхөөрөмж
+
+Apple only
+Зөвхөн Apple
+
+Off
+Унтраалттай
+
+Timer
+Таймер
+
+Or open search and type “timer 10”.
+Эсвэл хайлтыг нээгээд “timer 10” гэж бич.
+
+Start a timer
+Таймер эхлүүлэх
+
+1 minute
+1 минут
+
+5 minutes
+5 минут
+
+10 minutes
+10 минут
+
+25 minutes
+25 минут
+
+1 hour
+1 цаг
+
+Music
+Хөгжим
+
+Music wallpapers
+Хөгжмийн дэвсгэр
+
+Eight that move to whatever your PC is playing.
+Компьютерийн тоглуулж байгаад хөдөлдөг найм.
+
+Browse
+Үзэх
+
+Bars and wallpapers in
+Багана ба дэвсгэрийн өнгө
+
+The colour of everything that moves to music.
+Хөгжимд хөдөлдөг бүх зүйлийн өнгө.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Тэд компьютерийн тоглуулж буй дууг сонсдог, микрофоныг хэзээ ч үгүй. Юу ч бичигдэхгүй, хадгалагдахгүй, илгээгдэхгүй.
+
+Tiles
+Хавтан
+
+Shortcut
+Товчлол
+
+Opens search from anywhere.
+Хаанаас ч хайлтыг нээнэ.
+
+Another program is using this shortcut. Try a different one.
+Өөр програм энэ товчлолыг ашиглаж байна. Өөрийг туршаарай.
+
+Windows key opens search
+Windows товч хайлтыг нээнэ
+
+Tap it on its own. Shortcuts like Win+E still work.
+Дангаар нь дар. Win+E гэх мэт товчлол хэвээр ажиллана.
+
+Search files
+Файл хайх
+
+Uses Windows' own index of your user folder.
+Таны хэрэглэгчийн хавтсанд Windows-ийн өөрийн индексийг ашиглана.
+
+Search clipboard history
+Түр санах ойн түүхээс хайх
+
+Only if clipboard history is on in Windows (Win+V).
+Зөвхөн Windows-д түр санах ойн түүх асаалттай бол (Win+V).
+
+Web
+Веб
+
+Search with
+Юугаар хайх
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Windows 10 ба 11-д зориулсан шилэн док, цэсний самбар, удирдлагын төв, хайлт.
+
+Welcome screen
+Угтах дэлгэц
+
+Set everything up again, and see how it all works.
+Бүгдийг дахин тохируулж, хэрхэн ажилладгийг хар.
+
+Open
+Нээх
+
+What's new
+Шинэ зүйлс
+
+The newest things in Flipside, in moving pictures.
+Flipside-ийн хамгийн шинэ зүйлс, хөдөлгөөнт зургаар.
+
+Show
+Харуулах
+
+Get help, hear about new versions and show off your desktop.
+Тусламж авч, шинэ хувилбарын тухай мэдэж, ширээгээ харуул.
+
+Join
+Нэгдэх
+
+Its files
+Түүний файлууд
+
+Your settings and a log. They stay on this PC.
+Таны тохиргоо ба бүртгэл. Тэд энэ компьютер дээр үлдэнэ.
+
+Updates
+Шинэчлэл
+
+Newer versions
+Шинэ хувилбарууд
+
+Look for new versions
+Шинэ хувилбар хайх
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Аль хувилбар хамгийн шинийг GitHub-аас өдөрт нэг удаа асууна. Шинэчлэх дарах хүртэл юу ч суухгүй.
+
+Everything Flipside can do that's easy to miss.
+Flipside-ийн чаддаг, анзааралгүй өнгөрч болох бүх зүйл.
+
+Point things out
+Надад юм харуулж бай
+
+A small note about something you haven't used yet. One a day at most.
+Та хараахан хэрэглээгүй зүйлийн тухай жижиг тэмдэглэл. Өдөрт ихдээ нэг.
+
+Not tried yet
+Хараахан туршаагүй
+
+You've used these
+Эдгээрийг хэрэглэсэн
+
+Not chosen yet
+Хараахан сонгоогүй
+
+Show the AI button
+AI товч харуулах
+
+In the bar at the top of the screen.
+Дэлгэцийн дээд талын самбарт.
+
+Your AI
+Таны AI
+
+Pick who answers your questions.
+Асуултад тань хэн хариулахыг сонго.
+
+Model
+Модел
+
+Bigger models answer better and use up more.
+Том модел илүү сайн хариулж, илүү их зарцуулна.
+
+Checking…
+Шалгаж байна…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Тусдаа үнэгүй апп. Чатад нэр дээр товшиж моделоо сонго.
+
+Don't have it?
+Байхгүй юү?
+
+Get Ollama
+Ollama авах
+
+Not running
+Ажиллахгүй байна
+
+Running, no models yet
+Ажиллаж байна, модел алга
+
+Ready, 1 model
+Бэлэн, 1 модел
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Түлхүүрүүд Windows-ийн өөрийн шифрлэлтээр түгжигддэг тул зөвхөн энэ компьютер дээрх таны Windows бүртгэл нээж чадна. Түлхүүр зөвхөн эзэмшигч компани руугаа илгээгдэнэ.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Та ямар нэг юм асуух хүртэл Flipside юу ч илгээхгүй, тэгээд ч зөвхөн таны сонгосон AI руу. Чатыг тань хадгалдаггүй ч тэр компани илгээснийг тань хадгалж болно. Claude эсвэл ChatGPT захиалгад түлхүүр ордоггүй тул тэдэнд Claude апп эсвэл ChatGPT вэбсайтыг сонго.
+
+Saved
+Хадгаллаа
+
+Flipside never shows it again.
+Flipside үүнийг дахин хэзээ ч харуулахгүй.
+
+Remove
+Хасах
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Энэ түлхүүр шиг харагдахгүй байна. Дахин хуулаад бүтнээр нь буулга.
+
+Windows couldn't save that key.
+Windows тэр түлхүүрийг хадгалж чадсангүй.
+
+Paste your key
+Түлхүүрээ буулга
+
+Google gives you a key for free
+Google танд үнэгүй түлхүүр өгдөг
+
+Make a key
+Түлхүүр үүсгэх
+
+Free use has a daily limit.
+Үнэгүй хэрэглээ өдрийн хязгаартай.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Үүсгэх нь үнэгүй. Асуулт бүрт төлнө, ихэвчлэн маш бага.
+
+See them big
+Томоор нь хар
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Wallpaper Engine-ийнхийг оролцуулаад бүгдийг бүтэн дэлгэцээр үз.
+
+Browse everything on the whole screen.
+Бүгдийг бүтэн дэлгэцээр үз.
+
+How a new one arrives
+Шинэ нь хэрхэн орж ирэх
+
+Between Flipside's own wallpapers.
+Flipside-ийн өөрийн дэвсгэрүүдийн хооронд.
+
+Circle
+Тойрог
+
+Wipe
+Арчих
+
+Slide
+Гулсах
+
+Fade
+Уусах
+
+Motion
+Хөдөлгөөн
+
+Turn it off to keep the picture still. That also saves power.
+Зургийг хөдөлгөөнгүй байлгахдаа унтраа. Энэ нь цахилгаан ч хэмнэнэ.
+
+Rest when you're away
+Байхгүй үед амрах
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Хулгана, гаргүй таван минутын дараа хөдөлдөг зүйлс таныг ирэх хүртэл зогсоно. Хөгжим, видео тоглож байвал үгүй.
+
+Flowing colours
+Урсдаг өнгө
+
+Handmade
+Гараар хийсэн
+
+Space
+Сансар
+
+Moves to your music
+Таны хөгжимд хөдөлнө
+
+Colour of the music ones
+Хөгжмийн дэвсгэрийн өнгө
+
+It can follow the cover of the song that's playing.
+Тоглож буй дууны хавтсыг дагаж чадна.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Эдгээр нь компьютерийн тоглуулж буй дууг сонсдог, микрофоныг хэзээ ч үгүй. Юу ч бичигдэхгүй, хадгалагдахгүй, илгээгдэхгүй.
+
+Add a video
+Видео нэмэх
+
+Choose a video
+Видео сонгох
+
+Your videos
+Таны видео
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Дэвсгэр дуугүй тоглож, цонх эсвэл тоглоом дэлгэцийг халхлахад түр зогсоно.
+
+From your Wallpaper Engine
+Таны Wallpaper Engine-ээс
+
+Your Steam wallpapers
+Таны Steam дэвсгэр
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Нэртэй нь томоор харуулсан. Тэднийг Wallpaper Engine тоглуулдаг тул Хөдөлгөөн унтраалга тэднийг өөрчлөхгүй. Насанд хүрэгчдийнх гэж тэмдэглэснийг хассан.
+
+From the cover
+Хавтсаас
+
+White
+Цагаан
+
+Blue
+Цэнхэр
+
+Green
+Ногоон
+
+Amber
+Хув
+
+Coral
+Шүр
+
+Pink
+Ягаан
+
+Violet
+Нил ягаан
+
+Remove from this list
+Энэ жагсаалтаас хасах
+
+Move them around
+Тэднийг зөөх
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Үүнийг асаах хүртэл байрандаа түгжээтэй. Хүссэн газраа чирээд цэнхэр тэмдэг дээр товш.
+
+1 line
+1 мөр
+
+Change
+Солих
+
+Make your own
+Өөрийнхөө хий
+
+Pick what it shows, how big and in which colours.
+Юу харуулах, хэр том, ямар өнгөтэйг сонго.
+
+New widget
+Шинэ виджет
+
+My widget
+Миний виджет
+
+Day
+Өдөр
+
+Medium
+Дунд зэрэг
+
+Time
+Цаг
+
+Huge
+Асар том
+
+Date
+Огноо
+
+Small
+Жижиг
+
+Yours
+Таных
+
+Ready-made
+Бэлэн
+
+Colours
+Өнгө
+
+Photo
+Зураг
+
+No photo yet
+Зураг алга
+
+Choose
+Сонгох
+
+Focus timer
+Төвлөрлийн таймер
+
+Minutes
+Минут
+
+World clocks
+Дэлхийн цаг
+
+Middle
+Дунд
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Виджет үндсэн дэлгэцийн дэвсгэр дээр, цонхны ард байрлана. Илүүг баруун товш.
+
+Text
+Текст
+
+Six letters and digits, like FF8800
+FF8800 гэх мэт зургаан үсэг, тоо
+
+Tall
+Өндөр
+
+Big
+Том
+
+Name
+Нэр
+
+Shape
+Хэлбэр
+
+In the middle
+Голд нь
+
+Or against the left side.
+Эсвэл зүүн талд.
+
+Your own words
+Өөрийн үгс
+
+Hello
+Сайн уу
+
+Turn lyrics on under Island to see the words.
+Үгийг харахын тулд Арал дотор дууны үгийг асаа.
+
+Line
+Мөр
+
+Up
+Дээш
+
+Down
+Доош
+
+Add a line
+Мөр нэмэх
+
+Add
+Нэмэх
+
+What it shows
+Юу харуулах
+
+Pick a pair
+Хос сонго
+
+Or type your own.
+Эсвэл өөрийнхөө бич.
+
+Finished?
+Дууссан уу?
+
+It's already on your desktop.
+Аль хэдийн таны ширээн дээр байна.
+
+Delete
+Устгах
+
+Done
+Болсон
+
+Changed your mind?
+Бодлоо өөрчилсөн үү?
+
+Puts everything back to how it was before the last setup.
+Бүгдийг сүүлийн багцын өмнөх шиг болгоно.
+
+Go back
+Буцах
+
+Right-click one of yours to remove it.
+Өөрийнхөө нэгийг хасахдаа баруун товш.
+
+Keep the way it looks now
+Одоогийн төрхийг хадгалах
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Дэвсгэр, өнгө, дүрс, док, виджетийг хадгална.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Багц нь дэвсгэр, цайвар эсвэл харанхуй горим, дүрс, док, виджетийг солино. Апп болон бусад бүх зүйл хэвээр үлдэнэ.
+
+Clear
+Цэлгэр
+
+Outline
+Хүрээт зураас
+
+Default
+Үндсэн
+
+Tinted
+Өнгөлсөн
+
+Bold
+Тод
+
+Pixel
+Пиксел
+
+Pastel
+Пастел
+
+Neon
+Неон
+
+Mono
+Моно
+
+Circles
+Дугуйнууд
+
+Dotted
+Цэгэн
+
+Squares
+Дөрвөлжин
+
+Hexagons
+Зургаан өнцөгт
+
+Flowers
+Цэцэг
+
+After hours
+Хаасны дараа
+
+Ink
+Бэх
+
+Sunday paper
+Ням гарагийн сонин
+
+Glass tiles
+Шилэн хавтан
+
+Paper
+Цаас
+
+Red
+Улаан
+
+Sherbet
+Шербет
+
+Butter
+Цөцгийн тос
+
+Mint
+Гаа
+
+Rose
+Сарнай
+
+Lilac
+Голт бор
+
+Deep end
+Гүн ус
+
+Navy
+Хар хөх
+
+Record shop
+Пянзны дэлгүүр
+
+Greenhouse
+Хүлэмж
+
+Forest
+Ой
+
+Arcade
+Тоглоомын танхим
+
+Far out
+Маш хол
+
+Bare
+Энгийн загвар
+
+No tile
+Хавтангүй
+
+Late shift
+Шөнийн ээлж
+
+Glow
+Гэрэлтэлт
+
+Rings
+Цагиргууд
+
+Black
+Хар
+
+Cartridge
+Хуурцаг
+
+Lines
+Шугам
+
+Typewriter
+Бичгийн машин
+
+Soft play
+Зөөлөн тоглоом
+
+Minimal
+Хамгийн бага
+
+Friendly
+Найрсаг
+
+Cover
+Хавтас зураг
+
+Dots
+Цэгүүд
+
+Before
+Өмнөх
+
+Go back to how it was
+Байсан шиг нь болгох
+
+Save this one…
+Үүнийг хадгалах…
+
+Drops
+Дуслууд
+
+Leaves
+Навчис
+
+Frame
+Хүрээ
+
+Roman
+Ром
+
+Digital
+Тоон
+
+Clean
+Цэвэрхэн
+
+Bookish
+Номын
+
+Handwritten
+Гар бичмэл
+
+Comic
+Комикс
+
+Style
+Хэв маяг
+
+Colour
+Өнгө сонголт
+
+No colour
+Өнгөгүй
+
+Corners
+Булангууд
+
+Square to round.
+Дөрвөлжнөөс дугуй хүртэл.
+
+Surprise me
+Гайхшруул
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Шинэ төрх холино. Дэвсгэр, виджет байрандаа үлдэнэ.
+
+Back to normal
+Ердийн рүү буцах
+
+Every style on this page, the way Flipside comes.
+Энэ хуудасны бүх загвар, Flipside анх ирсэн шигээ.
+
+Reset
+Анхдагч болгох
+
+Icons
+Дүрс
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Хулгана дээр нь байхад Цэгэн, Хүрээт зураас, Моно өнгөө харуулна.
+
+Rounded
+Мөлгөр
+
+For the Tinted style.
+Өнгөлсөн загварт.
+
+Stretch across the screen
+Дэлгэц даяар сунгах
+
+From one side to the other, like a taskbar.
+Самбар шиг нэг талаас нөгөө тал хүртэл.
+
+Open apps
+Нээлттэй апп
+
+Mark
+Тэмдэг
+
+Turned off right now. Picking one turns them back on.
+Одоо унтраалттай. Нэгийг сонговол дахин асна.
+
+Black or white, whichever shows best
+Хар эсвэл цагаан, аль нь илүү харагдаж байгаа нь
+
+Top bar
+Дээд самбар
+
+Not for Shade or None.
+Сүүдэр, Байхгүй хоёрт хамаарахгүй.
+
+Cover takes its colour from the song that's playing.
+Хавтас зураг өнгөө тоглож буй дуунаас авна.
+
+Always dark enough to read.
+Үргэлж уншихад хангалттай бараан.
+
+Widgets you've given their own colours keep them.
+Өөрийн өнгө өгсөн виджет түүнийгээ хадгална.
+
+Clock
+Цаг хэмжүүр
+
+Menus, search and control centre
+Цэс, хайлт, удирдлагын төв
+
+Letters
+Үсэг
+
+Font
+Фонт
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Цайвар, харанхуй горим ба шилний тунгалаг байдал Харагдах байдал дотор бий. Бүхэл төрхийг Багцууд дотор хадгал.
+
+The time on a glass dial.
+Шилэн цагны нүүрэн дээрх цаг.
+
+PC stats
+Компьютерийн төлөв
+
+Processor, memory and storage.
+Процессор, санах ой, хадгалалт.
+
+Calendar
+Календарь
+
+Today and the month around it.
+Өнөөдөр, энэ сар.
+
+Now playing
+Одоо тоглож байна
+
+The song, its cover and buttons, with bars that follow the sound.
+Дуу, хавтас, товчнууд, дууг дагах баганатай.
+
+The words, in time with the song.
+Дуутай зэрэг үгс.
+
+Visualizer
+Дүрслэгч
+
+Just the bars, moving to your music.
+Зөвхөн баганууд, таны хөгжимд хөдөлнө.
+
+Click to start. Scroll on it to change the minutes.
+Эхлүүлэхдээ товш. Минутыг өөрчлөхдөө дээр нь гүйлгэ.
+
+The time in three places.
+Гурван газрын цаг.
+
+One of your pictures, on your desktop.
+Ширээн дээрх таны нэг зураг.
+
+Processor
+Процессор
+
+Memory
+Санах ой
+
+Storage
+Хадгалалт
+
+Done editing
+Засварыг дуусгах
+
+Edit widgets
+Виджет засах
+
+Hide this widget
+Энэ виджетийг нуух
+
+Put widgets back in the corner
+Виджетийг буланд буцаах
+
+Widget Settings…
+Виджетийн тохиргоо…
+
+Sky
+Тэнгэр
+
+Your own
+Өөрийн
+
+Square
+Дөрвөлжин хэлбэр
+
+Wide
+Өргөн
+
+Music bars
+Хөгжмийн багана
+
+Nothing playing
+Юу ч тоглохгүй байна
+
+Play something in any app
+Ямар ч аппаас юм тоглуул
+
+Lyrics are off
+Дууны үг унтраалттай
+
+This player doesn't say where it is
+Энэ тоглуулагч хаана яваагаа хэлдэггүй
+
+Asks lrclib.net for the words of each song
+Дуу бүрийн үгийг lrclib.net-ээс асууна
+
+Turn on
+Асаах
+
+Click to stop
+Зогсоохдоо товш
+
+min focus
+мин төвлөрөл
+
+Tomorrow
+Маргааш
+
+Yesterday
+Өчигдөр
+
+Today
+Өнөөдөр
+
+Click to choose a photo
+Зураг сонгохдоо товш
+
+That photo isn't there any more
+Тэр зураг тэнд байхаа больжээ
+
+Choose a photo
+Зураг сонгох
+
+Time with seconds
+Секундтэй цаг
+
+Greeting
+Мэндчилгээ
+
+Battery
+Батарей
+
+Song
+Дуу
+
+Artist
+Дуучин
+
+Large
+Том хэмжээ
+
+Good night
+Сайхан амраарай
+
+Good morning
+Өглөөний мэнд
+
+Good afternoon
+Өдрийн мэнд
+
+Good evening
+Оройн мэнд
+
+Plugged in
+Цэнэглэж байна
+
+No timer
+Таймер алга
+
+Empty
+Хоосон
+
+Choose a photo…
+Зураг сонгох…
+
+Change this widget…
+Энэ виджетийг солих…
+
+Colour…
+Өнгө…
+
+Your own…
+Өөрийн…
+
+Bluetooth
+Bluetooth
+
+Network
+Сүлжээ
+
+Now Playing
+Одоо тоглож байна
+
+Dark Mode
+Харанхуй горим
+
+Night Light
+Шөнийн гэрэл
+
+Second Screen
+Хоёр дахь дэлгэц
+
+Screenshot
+Дэлгэцийн зураг
+
+Screen Recording
+Дэлгэц бичих
+
+Keep Awake
+Сэрүүн байх
+
+Focus
+Төвлөрөл
+
+Display
+Дэлгэц
+
+Sound
+Дуу чимээ
+
+Not available
+Боломжгүй
+
+On
+Асаалттай
+
+This screen can't be dimmed from Windows
+Энэ дэлгэцийг Windows-оос бүдгэрүүлэх боломжгүй
+
+Edit Controls
+Удирдлагыг засах
+
+Not Playing
+Тоглохгүй байна
+
+No paired devices
+Холбосон төхөөрөмж алга
+
+Bluetooth is off
+Bluetooth унтраалттай
+
+Bluetooth Settings…
+Bluetooth тохиргоо…
+
+Output
+Гаралт
+
+Looking for speakers…
+Чанга яригч хайж байна…
+
+Play something and it shows up here
+Юм тоглуулбал энд гарна
+
+Time's up
+Цаг дууслаа
+
+Again
+Дахин
+
+Stop
+Зогсоох
+
++1 min
++1 мин
+
+This player doesn't say where it is in the song
+Энэ тоглуулагч дууны хаана яваагаа хэлдэггүй
+
+Stop the timer
+Таймер зогсоох
+
+Music wallpapers…
+Хөгжмийн дэвсгэр…
+
+Hide the Island
+Арлыг нуух
+
+Island Settings…
+Арлын тохиргоо…
+
+Connected
+Холбогдсон
+
+Case
+Хайрцаг
+
+Empty Recycle Bin…
+Хогийн савыг хоослох…
+
+Rename…
+Нэр солих…
+
+Take it apart
+Хавтсыг задлах
+
+Remove from Dock
+Докоос хасах
+
+Keep in Dock
+Док дотор үлдээх
+
+Put in a folder…
+Хавтсанд хийх…
+
+New folder
+Шинэ хавтас
+
+Show in File Explorer
+File Explorer-т харуулах
+
+Dock Settings…
+Докийн тохиргоо…
+
+Take out of the folder
+Хавтаснаас гаргах
+
+Name this folder
+Энэ хавтсыг нэрлэ
+
+Cancel
+Болих
+
+Settings
+Тохиргоо
+
+Files
+Файлууд
+
+Actions
+Үйлдлүүд
+
+Default apps
+Үндсэн аппууд
+
+Browser, music, player
+Хөтөч, хөгжим, тоглуулагч
+
+Resolution, scale, HDR
+Нягтрал, масштаб, HDR
+
+Sound settings
+Дууны тохиргоо
+
+Speakers, microphone
+Чанга яригч, микрофон
+
+Wi-Fi settings
+Wi-Fi тохиргоо
+
+Networks
+Сүлжээнүүд
+
+Bluetooth & devices
+Bluetooth ба төхөөрөмж
+
+Headphones, mice, phones
+Чихэвч, хулгана, утас
+
+Background
+Дэвсгэр
+
+Dark mode, accent
+Харанхуй горим, өргөлтийн өнгө
+
+Themes
+Загварын сэдэв
+
+Windows themes
+Windows сэдэв
+
+Lock screen
+Түгжээний дэлгэц
+
+Picture, status
+Зураг, төлөв
+
+Taskbar
+Windows самбар
+
+Icons, behaviour
+Дүрс, ажиллагаа
+
+Start menu
+Эхлэх цэс
+
+Layout, folders
+Байрлал, хавтас
+
+Installed apps
+Суулгасан аппууд
+
+Uninstall, change
+Устгах, өөрчлөх
+
+Startup apps
+Эхлэх үеийн аппууд
+
+What opens at sign-in
+Нэвтрэхэд юу нээгдэх
+
+Windows Update
+Windows Update
+
+Get updates
+Шинэчлэл авах
+
+Free up space
+Зай чөлөөлөх
+
+Notifications
+Мэдэгдэл
+
+Alerts, do not disturb
+Сэрэмжлүүлэг, бүү саад бол
+
+Power
+Тэжээл
+
+Screen and sleep times
+Дэлгэц, унтах хугацаа
+
+Mouse
+Хулгана
+
+Speed, buttons
+Хурд, товчнууд
+
+Keyboard
+Гар
+
+Typing, shortcuts
+Бичих, товчлол
+
+Date & time
+Огноо ба цаг
+
+Time zone, clock
+Цагийн бүс, цаг
+
+Region, keyboards
+Бүс нутаг, гар
+
+Accounts
+Бүртгэлүүд
+
+Your info
+Таны мэдээлэл
+
+Privacy
+Нууцлал
+
+Permissions
+Зөвшөөрөл
+
+Gaming
+Тоглоом
+
+Game mode, captures
+Тоглоомын горим, бичлэг
+
+Night light settings
+Шөнийн гэрлийн тохиргоо
+
+Warmer colours
+Дулаан өнгө
+
+Multitasking
+Олон ажил зэрэг
+
+Snap, desktops
+Цонх наах, ширээнүүд
+
+About this PC
+Энэ компьютерийн тухай
+
+Specs, name
+Үзүүлэлт, нэр
+
+Troubleshoot
+Асуудал олох
+
+Fix problems
+Асуудлыг засах
+
+Fonts
+Фонтууд
+
+Add and view fonts
+Фонт нэмэх, үзэх
+
+Accessibility
+Хүртээмж
+
+Text size, contrast
+Текстийн хэмжээ, ялгарал
+
+Printers & scanners
+Принтер ба сканнер
+
+Add a printer
+Принтер нэмэх
+
+Private networks
+Хувийн сүлжээ
+
+Switch light and dark
+Цайвар, харанхуйг солих
+
+Warmer screen colours
+Дэлгэцийн дулаан өнгө
+
+Lock this PC
+Энэ компьютерийг түгжих
+
+Put this PC to sleep
+Энэ компьютерийг унтуулах
+
+Stop this PC sleeping, or let it sleep again
+Компьютерийг унтуулахгүй байх, эсвэл дахин зөвшөөрөх
+
+Restart
+Дахин асаах
+
+Asks first
+Эхлээд асууна
+
+Shut Down
+Унтраах
+
+Empty Recycle Bin
+Хогийн савыг хоослох
+
+Capture part of the screen
+Дэлгэцийн хэсгийг авах
+
+Record Screen
+Дэлгэцийг бичих
+
+Record a video
+Видео бичих
+
+Hide every window
+Бүх цонхыг нуух
+
+See everything that's open
+Нээлттэй бүх зүйлээ хар
+
+Mute
+Дууг хаах
+
+Turn sound on or off
+Дууг асаах эсвэл хаах
+
+Play or Pause
+Тоглуулах эсвэл түр зогсоох
+
+Control your music
+Хөгжмөө удирд
+
+Next Track
+Дараагийн дуу
+
+Skip this song
+Энэ дууг алгасах
+
+5 Minute Timer
+5 минутын таймер
+
+Counts down at the top
+Дээр тоолно
+
+10 Minute Timer
+10 минутын таймер
+
+25 Minute Timer
+25 минутын таймер
+
+Stop Timer
+Таймер зогсоох
+
+Ends the countdown
+Тооллогыг дуусгана
+
+Wallpapers
+Дэвсгэр зургууд
+
+Browse them on the whole screen
+Бүтэн дэлгэцээр үз
+
+Change the whole look with one click
+Нэг товшилтоор бүх төрхийг соль
+
+Undo Setup
+Багцыг буцаах
+
+Go back to how your desktop was
+Ширээг байсан шиг нь болгох
+
+Put things on your desktop, or make your own
+Ширээн дээр юм тавь, эсвэл өөрөө хий
+
+Show or hide the words of songs
+Дууны үгийг харуулах эсвэл нуух
+
+Focus Timer
+Төвлөрлийн таймер
+
+Starts the minutes you picked for the focus widget
+Төвлөрлийн виджетэд сонгосон минутыг эхлүүлнэ
+
+Look, dock and bar
+Төрх, док, самбар
+
+Bring back the normal taskbar
+Ердийн самбарыг буцаах
+
+Setup, changes the whole look
+Багц, бүх төрхийг солино
+
+Calculator · Press Enter to copy
+Тооны машин · Хуулахдаа Enter дар
+
+Timer · Press Enter to start
+Таймер · Эхлүүлэхдээ Enter дар
+
+Web · Your browser
+Веб · Таны хөтөч
+
+App
+Апп
+
+Search apps
+Апп хайх
+
+Run
+Ажиллуулах
+
+Moving
+Хөдөлгөөнт
+
+Your Windows wallpaper
+Таны Windows дэвсгэр
+
+Picture
+Зураг файл
+
+Video
+Видео
+
+Asking Wallpaper Engine…
+Wallpaper Engine-ээс асууж байна…
+
+Fades in, as Wallpaper Engine shows this one itself
+Удаан гарна, учир нь Wallpaper Engine өөрөө харуулж байна
+
+Next kind
+Дараагийн төрөл
+
+Use it
+Хэрэглэх
+
+Close
+Хаах
+
+Silk
+Торго
+
+Tide
+Түрлэг
+
+Dunes
+Элсэн манхан
+
+Fern
+Ойм
+
+Petals
+Дэлбээ
+
+Graphite
+Бал чулуу
+
+Cut paper
+Хайчилсан цаас
+
+Marbled ink
+Гантиг бэх
+
+Retro print
+Ретро хэвлэл
+
+Black hole
+Хар нүх
+
+Galaxy
+Галактик
+
+Eclipse
+Хиртэлт
+
+Bars
+Баганууд
+
+Dot matrix
+Цэгэн матриц
+
+Ring
+Цагираг
+
+Wave
+Долгион
+
+Ridges
+Нуруу
+
+Record
+Пянз
+
+Ripples
+Жирвэгэр долгио
+
+Skyline
+Хотын дүрс
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine үүнийг харуулахыг хүссэнгүй. Wallpaper Engine-ийг нээгээд тэндээс сонго.
+
+This wallpaper couldn't be shown.
+Энэ дэвсгэрийг харуулж чадсангүй.
+
+That video isn't there any more.
+Тэр видео тэнд байхаа больжээ.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows энэ видеог тоглуулж чадахгүй. MP4 (H.264) туршаарай.
+
+There's no picture in this video.
+Энэ видеонд дүрс алга.
+
+Top left
+Дээд зүүн
+
+Top right
+Дээд баруун
+
+Bottom left
+Доод зүүн
+
+Bottom right
+Доод баруун
+
+All apps
+Бүх апп
+
+Show the desktop
+Ширээг харуулах
+
+All open windows
+Бүх нээлттэй цонх
+
+Lock the PC
+Компьютер түгжих
+
+Push your mouse into the glowing corner
+Хулганаа гэрэлтэж буй булан руу түлх
+
+Skip
+Алгасах
+
+That's a hot corner!
+Энэ бол идэвхтэй булан!
+
+You're all set
+Бүгд бэлэн
+
+Set more corners
+Өөр булан тохируулах
+
+Looking for the lyrics…
+Дууны үг хайж байна…
+
+No timed lyrics for this one
+Үүнд цагтай тааруулсан үг алга
+
+Looking…
+Хайж байна…
+
+You have the newest version.
+Танд хамгийн шинэ хувилбар байна.
+
+Restarting…
+Дахин эхэлж байна…
+
+See if there's a newer Flipside.
+Шинэ Flipside байгаа эсэхийг хар.
+
+Update
+Шинэчлэх
+
+Check
+Шалгах
+
+A new version
+Шинэ хувилбар
+
+Couldn't reach GitHub. Try again later.
+GitHub-д холбогдож чадсангүй. Дараа дахин оролдоорой.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside хавтас доторх файлаа өөрчилж чадахгүй. Шинэ хувилбарыг GitHub-аас аваарай.
+
+The download came through damaged, so nothing was changed. Try again.
+Татсан файл гэмтэж ирсэн тул юу ч өөрчлөгдөөгүй. Дахин оролдоорой.
+
+The download stopped, so nothing was changed. Try again.
+Таталт зогссон тул юу ч өөрчлөгдөөгүй. Дахин оролдоорой.
+
+Flipside will be back in a moment.
+Flipside удахгүй буцаж ирнэ.
+
+The update didn't work
+Шинэчлэл болсонгүй
+
+Would you like to update?
+Шинэчлэх үү?
+
+All your settings are just how you left them.
+Бүх тохиргоо тань орхисон шигээ байна.
+
+Not now
+Одоо биш
+
+Yes, update
+Тийм, шинэчил
+
+Open GitHub
+GitHub нээх
+
+Nice
+Гоё
+
+What's new in Flipside
+Flipside-д шинэ юу байна
+
+Welcome to Flipside
+Flipside-д тавтай морил
+
+Continue
+Үргэлжлүүлэх
+
+Start using Flipside
+Flipside-ийг хэрэглэж эхлэх
+
+How do you want it laid out?
+Хэрхэн байрлуулмаар байна?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Нэгийг сонгоод дэлгэц өөрчлөгдөхийг хар. Дараа нь Тохиргооноос сольж болно.
+
+Dock and top bar
+Док ба дээд самбар
+
+The full Flipside look
+Flipside-ийн бүрэн төрх
+
+Just the dock
+Зөвхөн док
+
+Nothing at the top
+Дээр юу ч үгүй
+
+Just the top bar
+Зөвхөн дээд самбар
+
+Keeps the Windows taskbar
+Windows-ийн самбар үлдэнэ
+
+Show it on
+Хаана харуулах
+
+Every monitor
+Бүх дэлгэц
+
+My main monitor only
+Зөвхөн үндсэн дэлгэц
+
+It comes straight back if you quit Flipside.
+Flipside-аас гарвал шууд буцаж ирнэ.
+
+Your dock
+Таны док
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Та докгүй байрлал сонгосон тул энд тохируулах зүйл алга.
+
+Show the dock after all
+Гэсэн ч док харуулах
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Одоо дэлгэцийн доор байна. Эдгээрийг хөдөлгөж түүнийг хар, дараа нь хулганаа дээгүүр нь гүйлгэ.
+
+How much icons grow
+Дүрс хэр их томрох
+
+When your mouse is over them.
+Хулгана дээр нь байх үед.
+
+Show open windows
+Нээлттэй цонхыг харуулах
+
+Small live pictures when you hover over an app.
+Апп дээр заахад жижиг шууд зураг.
+
+The Island and widgets
+Арал ба виджет
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Виджет дэвсгэр дээр, цонхны ард байрладаг тул энд дуусаад харна.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Хөгжим, дуу, таймерын үед гарч ирдэг дээд талын капсул. Нээхдээ хулганаа дээр нь барь. Таймерт хайлтыг нээгээд “timer 10” гэж бич.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Тэд байрандаа түгжээтэй. Энд дууссаны дараа чирэхийн тулд үүнийг асаа, дараа нь дахин түгжихдээ цэнхэр тэмдэг дээр товш.
+
+Pick your look
+Төрхөө сонго
+
+This changes the dock, the menus and every panel.
+Энэ нь док, цэс, бүх самбарыг солино.
+
+Changes Windows and your apps too.
+Windows болон аппуудыг ч солино.
+
+Icon colour
+Дүрсний өнгө
+
+Sound and everyday things
+Дуу ба өдөр тутмын зүйлс
+
+The volume changes as you move it.
+Хөдөлгөх тусам дуу өөрчлөгдөнө.
+
+Volume
+Дууны түвшин
+
+Shortcuts like Win+E still work.
+Win+E гэх мэт товчлол хэвээр ажиллана.
+
+Red closes, yellow minimises, green fills the screen.
+Улаан хаана, шар багасгана, ногоон дэлгэц дүүргэнэ.
+
+Windows pour into the dock
+Цонхнууд док руу урсана
+
+When you open, close or minimise them.
+Тэднийг нээх, хаах, багасгах үед.
+
+How to use it
+Хэрхэн хэрэглэх
+
+Try them now if you like. Click anywhere else to close what opens.
+Хүсвэл одоо туршаад үз. Нээгдсэнийг хаахдаа өөр газар товш.
+
+Tap the Windows key
+Windows товчийг дар
+
+Click the magnifying glass at the top
+Дээд талын томруулагч дээр товш
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Апп дээр товшиж нээ, дахин товшиж багасга. Чирж байрлуул, илүүг баруун товш.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Зүүн талын цэс таны хэрэглэж буй аппынх. Хөгжим, дуу, цаг баруун талд байна.
+
+Control centre
+Удирдлагын төв
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Цагны хажуугийн хоёр жижиг унтраалга. Дуу, гэрэлтүүлэг, харанхуй горим, дэлгэцийн зураг.
+
+Window buttons
+Цонхны товч
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Цонх бүрийн баруун талд. Улаан хаана, шар багасгана, ногоон дэлгэц дүүргэнэ.
+
+Ask an AI
+AI-аас асуу
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude, ChatGPT, Gemini, Muse эсвэл компьютер дээр тань ажилладгийг сонго. Асуух хүртэл юу ч илгээгдэхгүй.
+
+Settings and quitting
+Тохиргоо ба гарах
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Тохиргоог "Flipside" гэж, ердийн Windows-оо буцаахдаа "Flipside-аас гарах" гэж хай.
+
+This is what it looks like once you've picked one.
+Нэгийг сонгосны дараа ингэж харагдана.
+
+Easiest
+Хамгийн амархан
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude апп эсвэл ChatGPT-ийн вэбсайт. Асуулт тань тэнд илгээхэд бэлэн нээгдэнэ.
+
+Free, right in the bar
+Үнэгүй, самбар дотор нь
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Google-ийн үнэгүй түлхүүртэй Gemini, эсвэл өөрийн компьютер дээр ажилладаг Ollama.
+
+With your own API key
+Өөрийн API түлхүүрээр
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Самбар дахь Claude, ChatGPT эсвэл Muse. Хэрэглэснээрээ тэдэнд төлнө.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Сонгохдоо дээд самбар дахь “AI нэмэх” дээр товш. Үүнийг алгассан ч болно.
+
+Ask your AI
+AI-аасаа асуу
+
+Allow user tracking?
+Хэрэглэгчийн мөрдөлтийг зөвшөөрөх үү?
+
+It shows the person who makes Flipside how many people are using it.
+Энэ нь Flipside-ийг бүтээгчид хэдэн хүн хэрэглэж байгааг харуулна.
+
+What it sends
+Юу илгээдэг вэ
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Flipside асаалттай гэдгийг арван минут тутамд нэг удаа, хувилбар болон эхлэх бүрд солигддог санамсаргүй кодтой хамт.
+
+What it never sends
+Юуг хэзээ ч илгээдэггүй вэ
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Таны нэр, файл, компьютер дээр хийдэг юу ч. Таны интернэт хаяг хадгалагдахгүй.
+
+Yes, allow
+Тийм, зөвшөөрнө
+
+No thanks
+Үгүй, баярлалаа
+
+You can change this any time in Settings, under About.
+Үүнийг хэзээ ч Тохиргоо, Тухай дотор сольж болно.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Тохиргоо эсвэл гарч ердийн Windows-оо буцаахдаа дээд зүүн буланд байгаа Flipside дүрс дээр товш.\nҮүнийг Тохиргоо, Тухай дотроос дахин харж болно.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Тохиргоог нээхдээ "Flipside" гэж, ердийн Windows-оо буцаахдаа "Flipside-аас гарах" гэж хай.\nҮүнийг Тохиргоо, Тухай дотроос дахин харж болно.
+
+It didn't send. Check your internet and try again.
+Илгээгдсэнгүй. Интернэтээ шалгаад дахин оролдоорой.
+
+Your complaint
+Таны гомдол
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Бичсэн зүйл, Flipside болон Windows хувилбарыг тань илгээнэ. Нэр, нууц үг, хувийн зүйл бүү бичээрэй.
+
+Send
+Илгээх
+
+Write a few words first.
+Эхлээд хэдэн үг бич.
+
+Sending…
+Илгээж байна…
+
+Something wrong?
+Ямар нэг зүйл буруу байна уу?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Flipside-ийг бүтээгчид хэл. Бүгдийг уншдаг ч эндээс хариулах боломжгүй.
+
+Complaints
+Гомдол
+
+Test
+Туршилт
+
+Server and Clients
+Сервер ба клиентүүд
+
+Find in All Scripts
+Бүх скриптээс олох
+
+Recent places
+Сүүлийн газрууд
+
+Play
+Тоглуулах
+
+Play or Stop
+Тоглуулах эсвэл зогсоох
+
+Pause
+Түр зогсоох
+
+Next Frame
+Дараагийн кадр
+
+Build Settings…
+Бүтээх тохиргоо…
+
+Build and Run
+Бүтээж ажиллуулах
+
+Recent projects
+Сүүлийн төслүүд
+
+Start Debugging
+Дебаг эхлүүлэх
+
+Run Without Debugging
+Дебаггүй ажиллуулах
+
+Command Palette…
+Командын самбар…
+
+Go to File…
+Файл руу очих…
+
+Find in All Files
+Бүх файлаас олох
+
+Render
+Рендер
+
+Render Image
+Зураг рендерлэх
+
+Render Animation
+Анимаци рендерлэх
+
+Play Animation
+Анимаци тоглуулах
+
+Recent files
+Сүүлийн файлууд
+
+Speakers
+Чанга яригч
+
+Not connected
+Холбогдоогүй
+
+Data
+Өгөгдөл
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Хогийн савны бүгдийг бүрмөсөн устгах уу? Үүнийг буцаах боломжгүй.
+
+Restart your PC now? Save your work first.
+Компьютерийг одоо дахин асаах уу? Эхлээд ажлаа хадгал.
+
+Shut down your PC now? Save your work first.
+Компьютерийг одоо унтраах уу? Эхлээд ажлаа хадгал.
+
+Stopped.
+Зогслоо.
+
+Choose your AI
+AI-аа сонго
+
+Switch AI
+AI солих
+
+Try again
+Дахин оролдох
+
+Settings, AI
+Тохиргоо, AI
+
+AI settings
+AI тохиргоо
+
+Google gives you one free.
+Google танд нэгийг үнэгүй өгдөг.
+
+Making one is free, then you pay for what you use.
+Үүсгэх нь үнэгүй, дараа нь хэрэглэснээрээ төлнө.
+
+Add key
+Түлхүүр нэмэх
+
+Ask, and it opens in Claude
+Асуу, Claude дотор нээгдэнэ
+
+Ask, and it opens in ChatGPT
+Асуу, ChatGPT дотор нээгдэнэ
+
+Claude app
+Claude апп
+
+Free, no key. Opens your question in the Claude app or website.
+Үнэгүй, түлхүүргүй. Асуултыг тань Claude апп эсвэл вэбсайтад нээнэ.
+
+ChatGPT website
+ChatGPT вэбсайт
+
+Free, no key. Opens your question in your browser.
+Үнэгүй, түлхүүргүй. Асуултыг тань хөтчид нээнэ.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Үнэгүй, түлхүүргүй. Өөрийн компьютер дээр ажилладаг тул юу ч гадагш гарахгүй.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Түлхүүр хэрэгтэй. Google үнэгүй түвшинтэй бөгөөд тэнд бичсэнийг тань бүтээгдэхүүнээ сайжруулахад ашиглаж болно.
+
+Get a key
+Түлхүүр авах
+
+Needs an API key. You pay Anthropic for what you use.
+API түлхүүр хэрэгтэй. Anthropic-т хэрэглэснээрээ төлнө.
+
+Needs an API key. You pay OpenAI for what you use.
+API түлхүүр хэрэгтэй. OpenAI-д хэрэглэснээрээ төлнө.
+
+Needs an API key. You pay Meta for what you use.
+API түлхүүр хэрэгтэй. Meta-д хэрэглэснээрээ төлнө.
+
+Counting
+Тоолох
+
+Count me
+Намайг тоол
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Flipside-ийг бүтээгчид нэг хуулбар нэмж асаалттай байгааг, аль хувилбар болохыг харуулна. Таныг хэн болохыг хэзээ ч хэлэхгүй.
+
+left
+зүүн
+
+right
+баруун
+
+bottom
+доод
+
+top left
+дээд зүүн
+
+top right
+дээд баруун
+
+bottom left
+доод зүүн
+
+bottom right
+доод баруун
+
+Folder
+Хавтас
+
+Speaks your language
+Таны хэлээр ярьдаг
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Тохиргоо, Ерөнхий дотроос сонго. Өдөрт нэг удаа жижиг тэмдэглэл хараахан туршаагүй зүйлийг тань харуулна.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Багцууд дэвсгэр, өнгө, дүрс, док, виджетийг хамтад нь солино. Тохиргоо, Багцууд дотор байгаа, хэзээ ч буцаж болно.
+
+Make every part your own
+Хэсэг бүрийг өөрийн болго
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Дүрсний арван нэгэн загвар, найман хэлбэр, док, дээд самбар, Арал, виджет, цаг, фонтод тусдаа загварууд. Тохиргоо, дараа нь Загвар.
+
+See your wallpapers big
+Дэвсгэрээ томоор хар
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Flipside лого, дараа нь Дэвсгэр зураг дээр товш. Танд Wallpaper Engine байвал түүнийх ч тэнд бий.
+
+Says hello to your AirPods
+AirPods-той тань мэндэлнэ
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods, iPhone эсвэл холбосон зүйл холбогдоход Арал түүнийг харуулна, мэдэгдэж байвал цэнэгтэй нь. Тохиргоо, дараа нь Арал.
+
+Lyrics, and wallpapers that hear music
+Дууны үг ба хөгжим сонсдог дэвсгэр
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Бүтэн тоглуулагчийг харахдаа хулганаа Арал дээр барь. Асаах хүртэл үг унтраалттай. Найман шинэ дэвсгэр таны хөгжимд хөдөлнө.
+
+Make your own widgets
+Өөрийн виджет хий
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Юу харуулахыг сонгоод тус бүрд өөрийн өнгө өг. Мөн Одоо тоглож байна, төвлөрлийн таймер, дэлхийн цаг, зураг бий.
+
+Dotted icons and folders
+Цэгэн дүрс ба хавтас
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Цэгэн дүрс хулганы доор бүрэн өнгөөрөө асна. Хавтас хийхдээ док дотор нэг аппыг нөгөө дээр чир.
+
+For people who make things
+Юм бүтээдэг хүмүүст
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender, VS Code дээд самбарт өөрийн цэстэй болно. Сүүлийн төслүүдээ харахдаа док дотор баруун товш.
+
+AI
+AI
+
+Search languages
+Хэл хайх
+
+No language with that name.
+Ийм нэртэй хэл алга.
+
+Choose your language
+Хэлээ сонго
+
+You can change it later in Settings, under General.
+Дараа нь Тохиргоо, Ерөнхий дотор сольж болно.
+
+Write a script that says hello
+Сайн уу гэж хэлдэг скрипт бич
+
+Here's one in Python:
+Python дээрх нэг нь энэ:
+
+Save it as *hello.py*, then run it.
+Үүнийг *hello.py* нэрээр хадгалаад ажиллуул.
+
+Save it as hello.py, then run it.
+Үүнийг hello.py нэрээр хадгалаад ажиллуул.
+
+Example, not a real answer
+Жишээ, жинхэнэ хариулт биш
+
+Got an idea for dinner tonight?
+Өнөө оройн хоолонд санаа байна уу?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*Сармистай, цөцгийн тостой паста* ямар вэ? 15 минут орчим болно, ихэнх нь танд аль хэдийн байгаа байх.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Сармистай, цөцгийн тостой паста ямар вэ? 15 минут орчим болно, ихэнх нь танд аль хэдийн байгаа байх.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+“{1}”-д хүссэн үедээ хулганаа {0} булан руу түлх. Солихдоо Тохиргоо, дараа нь Ширээ ба док руу оч.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Одоо дэлгэцийн {0} талд байна. Эдгээрийг хөдөлгөж түүнийг хар, дараа нь хулганаа дээгүүр нь гүйлгэ.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Дэлгэцийн {0} ирмэг хүртэл очоод хулганаа тэнд түр барь.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} бэлэн. Бета хувилбар тул цөөн алдаа байж болно.
+
+Push your mouse to the {0} edge to bring it back.
+Буцааж авчрахдаа хулганаа {0} ирмэг рүү түлх.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} эхлээд түлхүүр хэрэгтэй. Тохиргоо, AI дотор нэмээрэй.
+
+{0} is ready. Your settings stay as they are.
+{0} бэлэн. Тохиргоо тань хэвээр үлдэнэ.
+
+{0}, then type an app, a file or a setting.
+{0}, дараа нь апп, файл эсвэл тохиргоо бич.
+
+{0} needs a key before it can answer here. 
+{0} энд хариулахын тулд түлхүүр хэрэгтэй. 
+
+Tap the Windows key or press {0}
+Windows товч эсвэл {0} дар
+
+What should the {0} corner do?
+{0} булан юу хийх вэ?
+
+Search “{0}” on the web
+Вебээс “{0}” хайх
+
+Windows Settings · {0}
+Windows тохиргоо · {0}
+
+Clipboard · Copied {0}
+Түр санах ой · Хуулсан {0}
+
+Updated to version {0}
+{0} хувилбар руу шинэчлэгдлээ
+
+You have {0} monitors.
+Танд {0} дэлгэц байна.
+
+Start a timer for {0}
+{0} таймер эхлүүлэх
+
+You've tried {0} of {1}
+Та {1}-ээс {0}-г туршсан
+
+Downloading {0}… {1}%
+{0} татаж байна… {1}%
+
+Folder · {0} items
+Хавтас · {0} зүйл
+
+Ready, {0} models
+Бэлэн, {0} модел
+
+Close {0} Windows
+{0} цонх хаах
+
+Downloading {0}
+{0} татаж байна
+
+Processor {0}%
+Процессор {0}%
+
+{0} is out now
+{0} гарлаа
+
+You're on {0}
+Танд {0} байна
+
+Storage {0}%
+Хадгалалт {0}%
+
+Battery {0}%
+Батарей {0}%
+
+Action · {0}
+Үйлдэл · {0}
+
+Starting {0}
+{0} эхэлж байна
+
+Version {0}
+Хувилбар {0}
+
+Memory {0}%
+Санах ой {0}%
+
+{0} minutes
+{0} минут
+
+{0} widget
+{0} виджет
+
+{0} lines
+{0} мөр
+
+Press {0}
+{0} дар
+
+Hide {0}
+Нуух: {0}
+
+Quit {0}
+Гарах: {0}
+
+Line {0}
+Мөр {0}
+
+{0} key
+{0} түлхүүр
+
+{0} of {1}
+{1}-ээс {0}
+
+Ask {0}
+Асуух: {0}
+
+—  {0}
+—  {0}

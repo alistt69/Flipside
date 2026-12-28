@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Ապակի
+
+Frosted
+Փայլատ
+
+Pills
+Պատիճ
+
+Shade
+Ստվեր
+
+None
+Ոչ մեկը
+
+Solid
+Հոծ
+
+Desktop
+Աշխատասեղան
+
+File
+Ֆայլ
+
+Edit
+Խմբագրել
+
+View
+Տեսք
+
+Go
+Անցնել
+
+Window
+Պատուհան
+
+Add AI
+Ավելացնել AI
+
+Update Flipside…
+Թարմացնել Flipside-ը…
+
+About Flipside
+Flipside-ի մասին
+
+About
+Մասին
+
+Wallpapers…
+Պաստառներ…
+
+Setups…
+Հավաքածուներ…
+
+Settings…
+Կարգավորումներ…
+
+Appearance
+Արտաքին տեսք
+
+Report a problem…
+Հայտնել խնդրի մասին…
+
+Windows Settings…
+Windows-ի կարգավորումներ…
+
+Task Manager
+Առաջադրանքների կառավարիչ
+
+Sleep
+Քուն
+
+Restart…
+Վերագործարկել…
+
+Shut Down…
+Անջատել…
+
+Lock Screen
+Կողպել էկրանը
+
+Quit Flipside
+Փակել Flipside-ը
+
+New Window
+Նոր պատուհան
+
+Show Desktop
+Ցույց տալ աշխատասեղանը
+
+New
+Նոր
+
+New Tab
+Նոր ներդիր
+
+Open…
+Բացել…
+
+Save
+Պահել
+
+Print…
+Տպել…
+
+Close Window
+Փակել պատուհանը
+
+Undo
+Հետարկել
+
+Redo
+Կրկնել
+
+Cut
+Կտրել
+
+Copy
+Պատճենել
+
+Paste
+Տեղադրել
+
+Select All
+Ընտրել բոլորը
+
+Find…
+Գտնել…
+
+Emoji & Symbols
+Էմոջիներ և նշաններ
+
+Zoom In
+Մեծացնել
+
+Zoom Out
+Փոքրացնել
+
+Actual Size
+Իրական չափ
+
+Reload
+Վերաբեռնել
+
+Full Screen
+Լիաէկրան
+
+All Windows
+Բոլոր պատուհանները
+
+Back
+Հետ
+
+Forward
+Առաջ
+
+Home
+Գլխավոր
+
+Documents
+Փաստաթղթեր
+
+Downloads
+Ներբեռնումներ
+
+Pictures
+Նկարներ
+
+This PC
+Այս համակարգիչը
+
+Recycle Bin
+Աղբարկղ
+
+Minimise
+Ծալել
+
+Restore Size
+Վերականգնել չափը
+
+Fill Screen
+Լցնել էկրանը
+
+Left Half
+Ձախ կեսը
+
+Right Half
+Աջ կեսը
+
+Try it
+Փորձել
+
+Wallpapers that move
+Շարժվող պաստառներ
+
+Twenty of them, and some dance to your music.
+Դրանք քսանն են, և մի քանիսը պարում են քո երաժշտության տակ։
+
+Pick one
+Ընտրել մեկը
+
+Search everything
+Որոնիր ինչ ուզես
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Սեղմիր Windows ստեղնը և սկսիր գրել։ Հավելվածները, ֆայլերը և կարգավորումները բոլորը կհայտնվեն։
+
+Peek at open windows
+Նայիր բաց պատուհաններին
+
+Rest your mouse on an app in the dock to see its windows live.
+Մկնիկը պահիր դոկի հավելվածի վրա՝ նրա պատուհանները ուղիղ տեսնելու համար։
+
+Wi-Fi, sound and brightness
+Wi-Fi, ձայն և պայծառություն
+
+They're all behind this button, with dark mode and screenshots.
+Դրանք բոլորն այս կոճակի հետևում են՝ մուգ ռեժիմի և էկրանի նկարների հետ։
+
+Open it
+Բացել
+
+A whole new look in one click
+Միանգամայն նոր տեսք մեկ սեղմումով
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Հավաքածուն միասին փոխում է պաստառը, պատկերակները, դոկը և վիջեթները։
+
+See them
+Նայել
+
+Setups
+Հավաքածուներ
+
+Set a timer by typing
+Դիր ժամաչափ՝ գրելով
+
+Open search and type “timer 10” for ten minutes.
+Բացիր որոնումը և տասը րոպեի համար գրիր “timer 10”։
+
+Put a clock on your desktop
+Դիր ժամացույց աշխատասեղանին
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Կամ օրացույց, լուսանկար, համակարգչի վիճակը, կամ քո պատրաստածը։
+
+Choose widgets
+Ընտրել վիջեթներ
+
+Widgets
+Վիջեթներ
+
+Make a folder in the dock
+Պանակ ստեղծիր դոկում
+
+Drag one app onto another and hold it there for a moment.
+Մի հավելվածը քաշիր մյուսի վրա և մի պահ պահիր։
+
+Change every part
+Փոխիր ամեն մասը
+
+Icons, dock, top bar, clock and font each have their own styles.
+Պատկերակները, դոկը, վերևի գոտին, ժամացույցը և տառատեսակը իրենց ոճերն ունեն։
+
+Open Styles
+Բացել Ոճերը
+
+Styles
+Ոճեր
+
+Transparent
+Կիսաթափանց
+
+Normal
+Սովորական
+
+Classic
+Դասական
+
+Scroll to change the volume
+Պտտիր՝ ձայնը փոխելու համար
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Մկնիկը դիր բարձրախոսի վրա և պտտիր անիվը։ Աջ սեղմումը լռեցնում է։
+
+Hot corners
+Ակտիվ անկյուններ
+
+Push your mouse into a corner of the screen to make something happen.
+Մկնիկը հրիր էկրանի անկյունը, և ինչ-որ բան կլինի։
+
+Set one up
+Կարգավորել մեկը
+
+Nothing
+Ոչինչ
+
+Find what you copied earlier
+Գտիր՝ ինչ պատճենել էիր ավելի վաղ
+
+Search looks through the things you've copied too.
+Որոնումը նայում է նաև քո պատճենածների մեջ։
+
+Clipboard
+Սեղմատախտակ
+
+Keep your PC awake
+Արթուն պահիր համակարգիչը
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Երկար ներբեռնման համար միացրու «Արթուն մնալը», և այն չի քնի։
+
+Show me
+Ցույց տուր
+
+The dock can go on the side
+Դոկը կարող է լինել կողքին
+
+Left or right leaves more room for tall windows.
+Ձախ կամ աջ կողմում ավելի շատ տեղ է մնում բարձր պատուհանների համար։
+
+Move it
+Տեղափոխել
+
+Desktop & Dock
+Աշխատասեղան և դոկ
+
+Bottom
+Ներքև
+
+Do sums in search
+Հաշվիր որոնման մեջ
+
+Type something like 18*24 and press Enter to copy the answer.
+Գրիր 18*24-ի պես բան և սեղմիր Enter՝ պատասխանը պատճենելու համար։
+
+Sing along
+Երգիր հետը
+
+The Island at the top can show the words in time with your music.
+Վերևի Կղզին կարող է բառերը ցույց տալ երաժշտության հետ համաժամ։
+
+Turn on lyrics
+Միացնել երգի բառերը
+
+Island
+Կղզի
+
+Right-click for more
+Աջ սեղմիր՝ ավելին տեսնելու համար
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Աջ սեղմիր դոկի ցանկացած բանի վրա՝ ամրացնելու, փակելու կամ նոր պատուհան բացելու համար։
+
+Ask an AI from the top bar
+Հարցրու AI-ին վերևի գոտուց
+
+Connect the one you already use. Nothing is sent until you ask something.
+Միացրու նրան, որն արդեն օգտագործում ես։ Ոչինչ չի ուղարկվում, մինչև չհարցնես։
+
+Choose one
+Ընտրել մեկը
+
+Another tip
+Եվս մեկ խորհուրդ
+
+Got it
+Հասկացա
+
+Light
+Բաց
+
+Auto
+Ավտոմատ
+
+General
+Ընդհանուր
+
+Wallpaper
+Պաստառ
+
+Menu Bar
+Մենյուի գոտի
+
+Control Centre
+Կառավարման կենտրոն
+
+Spotlight
+Spotlight
+
+Tips
+Խորհուրդներ
+
+Search
+Որոնում
+
+Same as Windows
+Ինչպես Windows-ում
+
+Language
+Լեզու
+
+Flipside's own words. Apps and Windows keep theirs.
+Միայն Flipside-ի սեփական բառերը։ Հավելվածներն ու Windows-ը պահում են իրենցը։
+
+Open Flipside when you sign in
+Բացել Flipside-ը մուտք գործելիս
+
+Starts with Windows.
+Սկսվում է Windows-ի հետ։
+
+Hide the Windows taskbar
+Թաքցնել Windows-ի առաջադրանքների գոտին
+
+It comes straight back when you quit Flipside.
+Այն վերադառնում է հենց որ փակես Flipside-ը։
+
+Show Flipside on every screen
+Ցույց տալ Flipside-ը բոլոր էկրաններին
+
+The dock and the bar at the top appear on all your monitors.
+Դոկը և վերևի գոտին երևում են քո բոլոր մոնիտորներին։
+
+Hide the Windows taskbar on my other screens too
+Թաքցնել Windows-ի գոտին նաև մյուս էկրաններին
+
+Screenshots
+Էկրանի նկարներ
+
+Show Flipside in screenshots and recordings
+Ցույց տալ Flipside-ը էկրանի նկարներում և ձայնագրություններում
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Երբ սա միացված է, ապակին պահում է իր հետևի անշարժ պատկերը և թարմանում է պատուհանը փոխելիս։
+
+Puts your normal taskbar back.
+Վերադարձնում է քո սովորական գոտին։
+
+Quit
+Փակել
+
+Dark
+Մուգ
+
+Clear to frosted.
+Թափանցիկից մինչև փայլատ։
+
+Glass opacity
+Ապակու հաստությունը
+
+Everything else
+Մնացած ամենը
+
+Icons, dock, top bar, Island, widgets, clock and font
+Պատկերակներ, դոկ, վերևի գոտի, Կղզի, վիջեթներ, ժամացույց և տառատեսակ
+
+Each one has its own styles, shapes and colours.
+Յուրաքանչյուրն ունի իր ոճերը, ձևերը և գույները։
+
+Dock
+Դոկ
+
+Show the dock
+Ցույց տալ դոկը
+
+Size
+Չափ
+
+Where it sits
+Որտեղ է գտնվում
+
+Left
+Ձախ
+
+Right
+Աջ
+
+Magnification
+Խոշորացում
+
+Hide the dock
+Թաքցնել դոկը
+
+Never
+Երբեք
+
+When a window covers it
+Երբ պատուհանը ծածկում է այն
+
+Always
+Միշտ
+
+Covered
+Ծածկված
+
+Coloured window buttons
+Պատուհանի գունավոր կոճակներ
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Կարմիրը փակում է, դեղինը ծալում է, կանաչը մեծացնում է։ Հավելվածները, որոնք կոճակները թաքցնում են այլ ծրագրերից, պահում են իրենցը։
+
+Open and close animations
+Բացման և փակման անիմացիաներ
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Պատուհանները աճում են դոկից և հետ հոսում դրա մեջ։ Քո հիմնական էկրանին։
+
+Never used them?
+Երբեք չե՞ս օգտագործել
+
+Try one out, it takes ten seconds.
+Փորձիր մեկը, տասը վայրկյան է պետք։
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Մկնիկը հրիր էկրանի անկյունը և մի պահ պահիր այնտեղ։ Դրանք հանգստանում են, երբ խաղը կամ տեսանյութը լցնում է էկրանը։
+
+Apps
+Հավելվածներ
+
+Show window previews
+Ցույց տալ պատուհանների նախադիտումը
+
+Rest the mouse on an app that's open.
+Մկնիկը պահիր բաց հավելվածի վրա։
+
+Mark the apps that are open
+Նշել բաց հավելվածները
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Կետեր, գծեր, փայլ կամ շրջանակ։ Ընտրիր Ոճերում։
+
+Show open apps that aren't kept in the dock
+Ցույց տալ բաց հավելվածները, որոնք դոկում չեն պահվում
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Քաշիր պատկերակները՝ դասավորելու համար։ Մեկը պահիր մյուսի վրա՝ պանակի համար։ Հեռացնելու համար քաշիր դոկից դուրս, պահելու համար աջ սեղմիր։
+
+Show the menu bar
+Ցույց տալ մենյուի գոտին
+
+24-hour clock
+24-ժամյա ձևաչափ
+
+Show seconds
+Ցույց տալ վայրկյանները
+
+Other apps' tray icons
+Այլ հավելվածների պատկերակները
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Սեղմիր «-ը գոտում՝ դրանք ցույց տալու կամ թաքցնելու համար։ Անջատելը կգործի, երբ Flipside-ը հաջորդ անգամ միանա։
+
+The Island
+Կղզին
+
+Show the Island
+Ցույց տալ Կղզին
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Փոքրիկ պատիճ հիմնական էկրանի վերևում։ Դուրս է գալիս երաժշտության և ձայնի համար։ Մկնիկը պահիր վրան՝ բացելու համար։
+
+Lyrics
+Երգի բառեր
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Բառերը ցույց է տալիս երգի հետ համաժամ։ Դրա համար երգի անունը, կատարողին և տևողությունը ուղարկում է lrclib.net՝ բառերի անվճար գրադարան։ Սկզբում անջատված է։
+
+When a device connects
+Երբ սարք է միանում
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad կամ այս համակարգչի հետ զուգակցված ցանկացած բան։ Ցույց է տալիս անունը և մարտկոցը, եթե հայտնի է։
+
+Any device
+Ցանկացած սարք
+
+Apple only
+Միայն Apple
+
+Off
+Անջատված
+
+Timer
+Ժամաչափ
+
+Or open search and type “timer 10”.
+Կամ բացիր որոնումը և գրիր “timer 10”։
+
+Start a timer
+Սկսել ժամաչափը
+
+1 minute
+1 րոպե
+
+5 minutes
+5 րոպե
+
+10 minutes
+10 րոպե
+
+25 minutes
+25 րոպե
+
+1 hour
+1 ժամ
+
+Music
+Երաժշտություն
+
+Music wallpapers
+Երաժշտական պաստառներ
+
+Eight that move to whatever your PC is playing.
+Ութը, որոնք շարժվում են համակարգչի նվագածի հետ։
+
+Browse
+Դիտել
+
+Bars and wallpapers in
+Սյունակների և պաստառների գույնը
+
+The colour of everything that moves to music.
+Գույնը ամեն ինչի, որ շարժվում է երաժշտության հետ։
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Դրանք լսում են համակարգչի նվագած ձայնը, երբեք՝ խոսափողը։ Ոչինչ չի ձայնագրվում, պահվում կամ ուղարկվում։
+
+Tiles
+Սալիկներ
+
+Shortcut
+Դյուրանցում
+
+Opens search from anywhere.
+Բացում է որոնումը ցանկացած տեղից։
+
+Another program is using this shortcut. Try a different one.
+Մեկ այլ ծրագիր օգտագործում է այս դյուրանցումը։ Փորձիր ուրիշը։
+
+Windows key opens search
+Windows ստեղնը բացում է որոնումը
+
+Tap it on its own. Shortcuts like Win+E still work.
+Սեղմիր միայն այն։ Win+E-ի պես դյուրանցումները շարունակում են աշխատել։
+
+Search files
+Որոնել ֆայլեր
+
+Uses Windows' own index of your user folder.
+Օգտագործում է Windows-ի սեփական ինդեքսը քո պանակի համար։
+
+Search clipboard history
+Որոնել սեղմատախտակի պատմության մեջ
+
+Only if clipboard history is on in Windows (Win+V).
+Միայն եթե սեղմատախտակի պատմությունը միացված է Windows-ում (Win+V)։
+
+Web
+Վեբ
+
+Search with
+Որոնել սրանով
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Ապակե դոկ, մենյուի գոտի, կառավարման կենտրոն և որոնում Windows 10-ի և 11-ի համար։
+
+Welcome screen
+Ողջույնի էկրան
+
+Set everything up again, and see how it all works.
+Կարգավորիր ամեն ինչ նորից և տես, թե ինչպես է աշխատում։
+
+Open
+Բացել
+
+What's new
+Ինչ նոր կա
+
+The newest things in Flipside, in moving pictures.
+Ամենանորը Flipside-ում՝ շարժվող նկարներով։
+
+Show
+Ցույց տալ
+
+Get help, hear about new versions and show off your desktop.
+Օգնություն ստացիր, իմացիր նոր տարբերակների մասին և ցույց տուր քո աշխատասեղանը։
+
+Join
+Միանալ
+
+Its files
+Նրա ֆայլերը
+
+Your settings and a log. They stay on this PC.
+Քո կարգավորումները և մատյանը։ Դրանք մնում են այս համակարգչում։
+
+Updates
+Թարմացումներ
+
+Newer versions
+Ավելի նոր տարբերակներ
+
+Look for new versions
+Փնտրել նոր տարբերակներ
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Օրը մեկ անգամ GitHub-ին հարցնում է, թե որն է ամենանոր տարբերակը։ Ոչինչ չի տեղադրվում, մինչև չսեղմես «Թարմացնել»։
+
+Everything Flipside can do that's easy to miss.
+Այն ամենը, ինչ Flipside-ը կարող է, և հեշտ է բաց թողնել։
+
+Point things out
+Ցույց տուր ինձ բաներ
+
+A small note about something you haven't used yet. One a day at most.
+Փոքրիկ գրություն մի բանի մասին, որ դեռ չես օգտագործել։ Օրը առավելագույնը մեկը։
+
+Not tried yet
+Դեռ չփորձած
+
+You've used these
+Սրանք օգտագործել ես
+
+Not chosen yet
+Դեռ ընտրված չէ
+
+Show the AI button
+Ցույց տալ AI կոճակը
+
+In the bar at the top of the screen.
+Էկրանի վերևի գոտում։
+
+Your AI
+Քո AI-ը
+
+Pick who answers your questions.
+Ընտրիր, թե ով է պատասխանում քո հարցերին։
+
+Model
+Մոդել
+
+Bigger models answer better and use up more.
+Ավելի մեծ մոդելները ավելի լավ են պատասխանում և ավելի շատ են ծախսում։
+
+Checking…
+Ստուգվում է…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Առանձին անվճար հավելված։ Մոդելն ընտրիր՝ չաթում սեղմելով անվան վրա։
+
+Don't have it?
+Չունե՞ս
+
+Get Ollama
+Ստանալ Ollama
+
+Not running
+Չի աշխատում
+
+Running, no models yet
+Աշխատում է, մոդելներ դեռ չկան
+
+Ready, 1 model
+Պատրաստ է, 1 մոդել
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Բանալիները կողպված են Windows-ի սեփական գաղտնագրմամբ, այնպես որ միայն այս համակարգչի քո Windows հաշիվը կարող է բացել դրանք։ Բանալին ուղարկվում է միայն այն ընկերությանը, որին պատկանում է։
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside-ը ոչինչ չի ուղարկում, մինչև ինչ-որ բան չհարցնես, և այդ դեպքում էլ՝ միայն քո ընտրած AI-ին։ Այն չի պահում քո չաթերը, բայց այդ ընկերությունը կարող է պահել ուղարկածդ։ Claude-ի կամ ChatGPT-ի բաժանորդագրությունը բանալի չի ներառում, ուստի դրանց համար ընտրիր Claude հավելվածը կամ ChatGPT-ի կայքը։
+
+Saved
+Պահված է
+
+Flipside never shows it again.
+Flipside-ը այլևս երբեք ցույց չի տալիս այն։
+
+Remove
+Հեռացնել
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Սա բանալու նման չէ։ Նորից պատճենիր և ամբողջը տեղադրիր։
+
+Windows couldn't save that key.
+Windows-ը չկարողացավ պահել այդ բանալին։
+
+Paste your key
+Տեղադրիր քո բանալին
+
+Google gives you a key for free
+Google-ը քեզ անվճար բանալի է տալիս
+
+Make a key
+Ստեղծել բանալի
+
+Free use has a daily limit.
+Անվճար օգտագործումը օրական սահման ունի։
+
+Making one is free. You pay for each question, usually a tiny amount.
+Ստեղծելն անվճար է։ Վճարում ես յուրաքանչյուր հարցի համար, սովորաբար շատ քիչ։
+
+See them big
+Տես դրանք մեծ
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Դիտիր բոլորը լիաէկրան, ներառյալ քո Wallpaper Engine-ի պաստառները։
+
+Browse everything on the whole screen.
+Դիտիր բոլորը լիաէկրան։
+
+How a new one arrives
+Ինչպես է գալիս նորը
+
+Between Flipside's own wallpapers.
+Flipside-ի սեփական պաստառների միջև։
+
+Circle
+Շրջան
+
+Wipe
+Սրբում
+
+Slide
+Սահում
+
+Fade
+Մարում
+
+Motion
+Շարժում
+
+Turn it off to keep the picture still. That also saves power.
+Անջատիր, որ պատկերն անշարժ մնա։ Դա նաև էներգիա է խնայում։
+
+Rest when you're away
+Հանգստանալ, երբ այստեղ չես
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Առանց մկնիկի և ստեղնաշարի հինգ րոպե անց շարժվող բաները կանգ են առնում, մինչև վերադառնաս։ Ոչ այն ժամանակ, երբ երաժշտություն կամ տեսանյութ է նվագում։
+
+Flowing colours
+Հոսող գույներ
+
+Handmade
+Ձեռագործ
+
+Space
+Տիեզերք
+
+Moves to your music
+Շարժվում են քո երաժշտության հետ
+
+Colour of the music ones
+Երաժշտական պաստառների գույնը
+
+It can follow the cover of the song that's playing.
+Կարող է հետևել հնչող երգի շապիկին։
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Սրանք լսում են համակարգչի նվագած ձայնը, երբեք՝ խոսափողը։ Ոչինչ չի ձայնագրվում, պահվում կամ ուղարկվում։
+
+Add a video
+Ավելացնել տեսանյութ
+
+Choose a video
+Ընտրել տեսանյութ
+
+Your videos
+Քո տեսանյութերը
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Պաստառները նվագում են առանց ձայնի և դադարում, երբ պատուհանը կամ խաղը ծածկում է էկրանը։
+
+From your Wallpaper Engine
+Քո Wallpaper Engine-ից
+
+Your Steam wallpapers
+Քո Steam պաստառները
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Ցուցադրված են մեծ՝ անուններով։ Դրանք նվագարկում է Wallpaper Engine-ը, ուստի «Շարժում» անջատիչը դրանք չի փոխում։ Մեծահասակների համար նշված ամեն ինչ դուրս է թողնված։
+
+From the cover
+Շապիկից
+
+White
+Սպիտակ
+
+Blue
+Կապույտ
+
+Green
+Կանաչ
+
+Amber
+Սաթագույն
+
+Coral
+Մարջան
+
+Pink
+Վարդագույն
+
+Violet
+Մանուշակագույն
+
+Remove from this list
+Հեռացնել այս ցանկից
+
+Move them around
+Տեղաշարժել դրանք
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Դրանք կողպված են իրենց տեղում, մինչև միացնես սա։ Քաշիր ուր ուզում ես, հետո սեղմիր կապույտ նշանը։
+
+1 line
+1 տող
+
+Change
+Փոխել
+
+Make your own
+Պատրաստիր քոնը
+
+Pick what it shows, how big and in which colours.
+Ընտրիր՝ ինչ է ցույց տալիս, ինչ չափի է և ինչ գույներով։
+
+New widget
+Նոր վիջեթ
+
+My widget
+Իմ վիջեթը
+
+Day
+Օր
+
+Medium
+Միջին
+
+Time
+Ժամ
+
+Huge
+Հսկա
+
+Date
+Ամսաթիվ
+
+Small
+Փոքր
+
+Yours
+Քոնը
+
+Ready-made
+Պատրաստի
+
+Colours
+Գույներ
+
+Photo
+Լուսանկար
+
+No photo yet
+Դեռ լուսանկար չկա
+
+Choose
+Ընտրել
+
+Focus timer
+Կենտրոնացման ժամաչափ
+
+Minutes
+Րոպեներ
+
+World clocks
+Աշխարհի ժամացույցներ
+
+Middle
+Մեջտեղ
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Վիջեթները պաստառի վրա են, պատուհանների հետևում, հիմնական էկրանին։ Աջ սեղմիր՝ ավելին տեսնելու համար։
+
+Text
+Տեքստ
+
+Six letters and digits, like FF8800
+Վեց տառ ու թիվ, օրինակ՝ FF8800
+
+Tall
+Բարձր
+
+Big
+Մեծ
+
+Name
+Անուն
+
+Shape
+Ձև
+
+In the middle
+Կենտրոնում
+
+Or against the left side.
+Կամ ձախ կողմում։
+
+Your own words
+Քո բառերը
+
+Hello
+Բարև
+
+Turn lyrics on under Island to see the words.
+Կղզու բաժնում միացրու երգի բառերը՝ դրանք տեսնելու համար։
+
+Line
+Տող
+
+Up
+Վերև
+
+Down
+Ներքև
+
+Add a line
+Ավելացնել տող
+
+Add
+Ավելացնել
+
+What it shows
+Ինչ է ցույց տալիս
+
+Pick a pair
+Ընտրիր զույգ
+
+Or type your own.
+Կամ գրիր քոնը։
+
+Finished?
+Վերջացրի՞ր
+
+It's already on your desktop.
+Այն արդեն քո աշխատասեղանին է։
+
+Delete
+Ջնջել
+
+Done
+Պատրաստ է
+
+Changed your mind?
+Միտքդ փոխեցի՞ր
+
+Puts everything back to how it was before the last setup.
+Ամեն ինչ վերադարձնում է այնպես, ինչպես վերջին հավաքածուից առաջ էր։
+
+Go back
+Հետ գնալ
+
+Right-click one of yours to remove it.
+Աջ սեղմիր քոններից մեկի վրա՝ հեռացնելու համար։
+
+Keep the way it looks now
+Պահել այժմյան տեսքը
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Պահում է պաստառը, գույները, պատկերակները, դոկը և վիջեթները։
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Հավաքածուն փոխում է պաստառը, բաց կամ մուգ ռեժիմը, պատկերակները, դոկը և վիջեթները։ Հավելվածներդ և մնացած ամենը մնում են այնպես, ինչպես կան։
+
+Clear
+Թափանցիկ
+
+Outline
+Ուրվագիծ
+
+Default
+Լռելյայն
+
+Tinted
+Երանգավոր
+
+Bold
+Թավ
+
+Pixel
+Փիքսել
+
+Pastel
+Պաստել
+
+Neon
+Նեոն
+
+Mono
+Մոնո
+
+Circles
+Շրջաններ
+
+Dotted
+Կետավոր
+
+Squares
+Քառակուսիներ
+
+Hexagons
+Վեցանկյուններ
+
+Flowers
+Ծաղիկներ
+
+After hours
+Փակվելուց հետո
+
+Ink
+Թանաք
+
+Sunday paper
+Կիրակնօրյա թերթ
+
+Glass tiles
+Ապակե սալիկներ
+
+Paper
+Թուղթ
+
+Red
+Կարմիր
+
+Sherbet
+Շարբաթ
+
+Butter
+Կարագ
+
+Mint
+Անանուխ
+
+Rose
+Վարդ
+
+Lilac
+Յասաման
+
+Deep end
+Խոր ջուր
+
+Navy
+Մուգ կապույտ
+
+Record shop
+Ձայնասկավառակների խանութ
+
+Greenhouse
+Ջերմոց
+
+Forest
+Անտառ
+
+Arcade
+Խաղասրահ
+
+Far out
+Շատ հեռու
+
+Bare
+Պարզ
+
+No tile
+Առանց սալիկի
+
+Late shift
+Գիշերային հերթափոխ
+
+Glow
+Փայլ
+
+Rings
+Օղակներ
+
+Black
+Սև
+
+Cartridge
+Քարթրիջ
+
+Lines
+Գծեր
+
+Typewriter
+Գրամեքենա
+
+Soft play
+Փափուկ խաղ
+
+Minimal
+Մինիմալ
+
+Friendly
+Ընկերական
+
+Cover
+Շապիկ
+
+Dots
+Կետեր
+
+Before
+Առաջ
+
+Go back to how it was
+Վերադարձնել ինչպես կար
+
+Save this one…
+Պահել սա…
+
+Drops
+Կաթիլներ
+
+Leaves
+Տերևներ
+
+Frame
+Շրջանակ
+
+Roman
+Հռոմեական
+
+Digital
+Թվային
+
+Clean
+Մաքուր
+
+Bookish
+Գրքային
+
+Handwritten
+Ձեռագիր
+
+Comic
+Կոմիքս
+
+Style
+Ոճ
+
+Colour
+Գույն
+
+No colour
+Առանց գույնի
+
+Corners
+Անկյուններ
+
+Square to round.
+Քառակուսուց մինչև կլոր։
+
+Surprise me
+Զարմացրու ինձ
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Խառնում է նոր տեսք։ Պաստառն ու վիջեթները մնում են իրենց տեղում։
+
+Back to normal
+Վերադառնալ սովորականին
+
+Every style on this page, the way Flipside comes.
+Այս էջի բոլոր ոճերը, ինչպես Flipside-ը գալիս է։
+
+Reset
+Վերակայել
+
+Icons
+Պատկերակներ
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Կետավորը, Ուրվագիծը և Մոնոն ցույց են տալիս իրենց գույները, երբ մկնիկը վրան է։
+
+Rounded
+Կլորացված
+
+For the Tinted style.
+Երանգավոր ոճի համար։
+
+Stretch across the screen
+Ձգել ամբողջ էկրանով
+
+From one side to the other, like a taskbar.
+Մի կողմից մյուսը, առաջադրանքների գոտու պես։
+
+Open apps
+Բաց հավելվածներ
+
+Mark
+Նշան
+
+Turned off right now. Picking one turns them back on.
+Հիմա անջատված է։ Մեկն ընտրելը նորից կմիացնի։
+
+Black or white, whichever shows best
+Սև կամ սպիտակ, որն ավելի լավ է երևում
+
+Top bar
+Վերևի գոտի
+
+Not for Shade or None.
+Ոչ Ստվերի կամ Ոչ մեկի համար։
+
+Cover takes its colour from the song that's playing.
+Շապիկը իր գույնը վերցնում է հնչող երգից։
+
+Always dark enough to read.
+Միշտ բավական մուգ՝ կարդալու համար։
+
+Widgets you've given their own colours keep them.
+Վիջեթները, որոնց սեփական գույներ ես տվել, պահում են դրանք։
+
+Clock
+Ժամացույց
+
+Menus, search and control centre
+Մենյուներ, որոնում և կառավարման կենտրոն
+
+Letters
+Տառեր
+
+Font
+Տառատեսակ
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Բաց ու մուգ ռեժիմը և ապակու թափանցիկությունը «Արտաքին տեսք» բաժնում են։ Ամբողջ տեսքը պահիր «Հավաքածուներ» բաժնում։
+
+The time on a glass dial.
+Ժամը ապակե թվատախտակին։
+
+PC stats
+Համակարգչի վիճակը
+
+Processor, memory and storage.
+Պրոցեսոր, հիշողություն և պահոց։
+
+Calendar
+Օրացույց
+
+Today and the month around it.
+Այսօրը և նրա ամիսը։
+
+Now playing
+Հնչում է հիմա
+
+The song, its cover and buttons, with bars that follow the sound.
+Երգը, շապիկը և կոճակները՝ ձայնին հետևող սյունակներով։
+
+The words, in time with the song.
+Բառերը՝ երգի հետ համաժամ։
+
+Visualizer
+Տեսապատկեր
+
+Just the bars, moving to your music.
+Միայն սյունակները՝ շարժվելով քո երաժշտության հետ։
+
+Click to start. Scroll on it to change the minutes.
+Սեղմիր՝ սկսելու համար։ Պտտիր վրան՝ րոպեները փոխելու համար։
+
+The time in three places.
+Ժամը երեք վայրում։
+
+One of your pictures, on your desktop.
+Քո նկարներից մեկը՝ աշխատասեղանին։
+
+Processor
+Պրոցեսոր
+
+Memory
+Հիշողություն
+
+Storage
+Պահոց
+
+Done editing
+Ավարտել խմբագրումը
+
+Edit widgets
+Խմբագրել վիջեթները
+
+Hide this widget
+Թաքցնել այս վիջեթը
+
+Put widgets back in the corner
+Վիջեթները վերադարձնել անկյուն
+
+Widget Settings…
+Վիջեթի կարգավորումներ…
+
+Sky
+Երկինք
+
+Your own
+Սեփական
+
+Square
+Քառակուսի
+
+Wide
+Լայն
+
+Music bars
+Երաժշտական սյունակներ
+
+Nothing playing
+Ոչինչ չի հնչում
+
+Play something in any app
+Միացրու ինչ-որ բան ցանկացած հավելվածում
+
+Lyrics are off
+Երգի բառերն անջատված են
+
+This player doesn't say where it is
+Այս նվագարկիչը չի ասում, թե որտեղ է
+
+Asks lrclib.net for the words of each song
+lrclib.net-ին հարցնում է յուրաքանչյուր երգի բառերը
+
+Turn on
+Միացնել
+
+Click to stop
+Սեղմիր՝ կանգնեցնելու համար
+
+min focus
+ր կենտրոնացում
+
+Tomorrow
+Վաղը
+
+Yesterday
+Երեկ
+
+Today
+Այսօր
+
+Click to choose a photo
+Սեղմիր՝ լուսանկար ընտրելու համար
+
+That photo isn't there any more
+Այդ լուսանկարն այլևս այնտեղ չէ
+
+Choose a photo
+Ընտրել լուսանկար
+
+Time with seconds
+Ժամը վայրկյաններով
+
+Greeting
+Ողջույն
+
+Battery
+Մարտկոց
+
+Song
+Երգ
+
+Artist
+Կատարող
+
+Large
+Մեծ
+
+Good night
+Բարի գիշեր
+
+Good morning
+Բարի լույս
+
+Good afternoon
+Բարի օր
+
+Good evening
+Բարի երեկո
+
+Plugged in
+Լիցքավորվում է
+
+No timer
+Ժամաչափ չկա
+
+Empty
+Դատարկ
+
+Choose a photo…
+Ընտրել լուսանկար…
+
+Change this widget…
+Փոխել այս վիջեթը…
+
+Colour…
+Գույն…
+
+Your own…
+Սեփական…
+
+Bluetooth
+Bluetooth
+
+Network
+Ցանց
+
+Now Playing
+Հնչում է հիմա
+
+Dark Mode
+Մուգ ռեժիմ
+
+Night Light
+Գիշերային լույս
+
+Second Screen
+Երկրորդ էկրան
+
+Screenshot
+Էկրանի նկար
+
+Screen Recording
+Էկրանի տեսագրում
+
+Keep Awake
+Արթուն մնալ
+
+Focus
+Կենտրոնացում
+
+Display
+Էկրան
+
+Sound
+Ձայն
+
+Not available
+Հասանելի չէ
+
+On
+Միացված
+
+This screen can't be dimmed from Windows
+Այս էկրանը հնարավոր չէ մթնեցնել Windows-ից
+
+Edit Controls
+Խմբագրել կառավարումը
+
+Not Playing
+Չի հնչում
+
+No paired devices
+Զուգակցված սարքեր չկան
+
+Bluetooth is off
+Bluetooth-ն անջատված է
+
+Bluetooth Settings…
+Bluetooth-ի կարգավորումներ…
+
+Output
+Ելք
+
+Looking for speakers…
+Բարձրախոսների որոնում…
+
+Play something and it shows up here
+Միացրու ինչ-որ բան, և այն կհայտնվի այստեղ
+
+Time's up
+Ժամանակն ավարտվեց
+
+Again
+Նորից
+
+Stop
+Կանգնեցնել
+
++1 min
++1 ր
+
+This player doesn't say where it is in the song
+Այս նվագարկիչը չի ասում, թե երգի որ մասում է
+
+Stop the timer
+Կանգնեցնել ժամաչափը
+
+Music wallpapers…
+Երաժշտական պաստառներ…
+
+Hide the Island
+Թաքցնել Կղզին
+
+Island Settings…
+Կղզու կարգավորումներ…
+
+Connected
+Միացված է
+
+Case
+Պատյան
+
+Empty Recycle Bin…
+Դատարկել աղբարկղը…
+
+Rename…
+Վերանվանել…
+
+Take it apart
+Քանդել պանակը
+
+Remove from Dock
+Հեռացնել դոկից
+
+Keep in Dock
+Պահել դոկում
+
+Put in a folder…
+Դնել պանակի մեջ…
+
+New folder
+Նոր պանակ
+
+Show in File Explorer
+Ցույց տալ File Explorer-ում
+
+Dock Settings…
+Դոկի կարգավորումներ…
+
+Take out of the folder
+Հանել պանակից
+
+Name this folder
+Անուն տուր այս պանակին
+
+Cancel
+Չեղարկել
+
+Settings
+Կարգավորումներ
+
+Files
+Ֆայլեր
+
+Actions
+Գործողություններ
+
+Default apps
+Լռելյայն հավելվածներ
+
+Browser, music, player
+Դիտարկիչ, երաժշտություն, նվագարկիչ
+
+Resolution, scale, HDR
+Կետայնություն, մասշտաբ, HDR
+
+Sound settings
+Ձայնի կարգավորումներ
+
+Speakers, microphone
+Բարձրախոսներ, խոսափող
+
+Wi-Fi settings
+Wi-Fi-ի կարգավորումներ
+
+Networks
+Ցանցեր
+
+Bluetooth & devices
+Bluetooth և սարքեր
+
+Headphones, mice, phones
+Ականջակալ, մկնիկ, հեռախոս
+
+Background
+Ֆոն
+
+Dark mode, accent
+Մուգ ռեժիմ, շեշտի գույն
+
+Themes
+Թեմաներ
+
+Windows themes
+Windows-ի թեմաներ
+
+Lock screen
+Կողպման էկրան
+
+Picture, status
+Նկար, վիճակ
+
+Taskbar
+Առաջադրանքների գոտի
+
+Icons, behaviour
+Պատկերակներ, վարքագիծ
+
+Start menu
+Մեկնարկի մենյու
+
+Layout, folders
+Դասավորություն, պանակներ
+
+Installed apps
+Տեղադրված հավելվածներ
+
+Uninstall, change
+Ապատեղադրել, փոխել
+
+Startup apps
+Մեկնարկի հավելվածներ
+
+What opens at sign-in
+Ինչ է բացվում մուտք գործելիս
+
+Windows Update
+Windows Update
+
+Get updates
+Ստանալ թարմացումներ
+
+Free up space
+Տեղ ազատել
+
+Notifications
+Ծանուցումներ
+
+Alerts, do not disturb
+Զգուշացումներ, չանհանգստացնել
+
+Power
+Սնուցում
+
+Screen and sleep times
+Էկրանի և քնի ժամանակներ
+
+Mouse
+Մկնիկ
+
+Speed, buttons
+Արագություն, կոճակներ
+
+Keyboard
+Ստեղնաշար
+
+Typing, shortcuts
+Մուտքագրում, դյուրանցումներ
+
+Date & time
+Ամսաթիվ և ժամ
+
+Time zone, clock
+Ժամային գոտի, ժամացույց
+
+Region, keyboards
+Տարածաշրջան, ստեղնաշարեր
+
+Accounts
+Հաշիվներ
+
+Your info
+Քո տվյալները
+
+Privacy
+Գաղտնիություն
+
+Permissions
+Թույլտվություններ
+
+Gaming
+Խաղեր
+
+Game mode, captures
+Խաղի ռեժիմ, տեսագրություններ
+
+Night light settings
+Գիշերային լույսի կարգավորումներ
+
+Warmer colours
+Ավելի տաք գույներ
+
+Multitasking
+Բազմաառաջադրանք
+
+Snap, desktops
+Պատուհանների ամրացում, սեղաններ
+
+About this PC
+Այս համակարգչի մասին
+
+Specs, name
+Բնութագիր, անուն
+
+Troubleshoot
+Խնդիրների լուծում
+
+Fix problems
+Շտկել խնդիրները
+
+Fonts
+Տառատեսակներ
+
+Add and view fonts
+Ավելացնել և դիտել տառատեսակներ
+
+Accessibility
+Մատչելիություն
+
+Text size, contrast
+Տեքստի չափ, հակադրություն
+
+Printers & scanners
+Տպիչներ և սկաներներ
+
+Add a printer
+Ավելացնել տպիչ
+
+Private networks
+Մասնավոր ցանցեր
+
+Switch light and dark
+Փոխել բացն ու մուգը
+
+Warmer screen colours
+Էկրանի ավելի տաք գույներ
+
+Lock this PC
+Կողպել այս համակարգիչը
+
+Put this PC to sleep
+Քնեցնել այս համակարգիչը
+
+Stop this PC sleeping, or let it sleep again
+Թույլ չտալ, որ համակարգիչը քնի, կամ նորից թույլ տալ
+
+Restart
+Վերագործարկել
+
+Asks first
+Նախ հարցնում է
+
+Shut Down
+Անջատել
+
+Empty Recycle Bin
+Դատարկել աղբարկղը
+
+Capture part of the screen
+Նկարել էկրանի մի մասը
+
+Record Screen
+Տեսագրել էկրանը
+
+Record a video
+Տեսանյութ գրել
+
+Hide every window
+Թաքցնել բոլոր պատուհանները
+
+See everything that's open
+Տես այն ամենը, ինչ բաց է
+
+Mute
+Լռեցնել
+
+Turn sound on or off
+Միացնել կամ անջատել ձայնը
+
+Play or Pause
+Նվագարկել կամ դադարեցնել
+
+Control your music
+Կառավարիր երաժշտությունդ
+
+Next Track
+Հաջորդ երգը
+
+Skip this song
+Բաց թողնել այս երգը
+
+5 Minute Timer
+5 րոպեի ժամաչափ
+
+Counts down at the top
+Հետհաշվարկ է անում վերևում
+
+10 Minute Timer
+10 րոպեի ժամաչափ
+
+25 Minute Timer
+25 րոպեի ժամաչափ
+
+Stop Timer
+Կանգնեցնել ժամաչափը
+
+Ends the countdown
+Ավարտում է հետհաշվարկը
+
+Wallpapers
+Պաստառներ
+
+Browse them on the whole screen
+Դիտիր դրանք լիաէկրան
+
+Change the whole look with one click
+Փոխիր ամբողջ տեսքը մեկ սեղմումով
+
+Undo Setup
+Հետարկել հավաքածուն
+
+Go back to how your desktop was
+Աշխատասեղանը վերադարձնել ինչպես կար
+
+Put things on your desktop, or make your own
+Իրեր դիր աշխատասեղանին կամ պատրաստիր քոնը
+
+Show or hide the words of songs
+Ցույց տալ կամ թաքցնել երգերի բառերը
+
+Focus Timer
+Կենտրոնացման ժամաչափ
+
+Starts the minutes you picked for the focus widget
+Սկսում է այն րոպեները, որ ընտրել ես կենտրոնացման վիջեթի համար
+
+Look, dock and bar
+Տեսք, դոկ և գոտի
+
+Bring back the normal taskbar
+Վերադարձնել սովորական գոտին
+
+Setup, changes the whole look
+Հավաքածու, փոխում է ամբողջ տեսքը
+
+Calculator · Press Enter to copy
+Հաշվիչ · Սեղմիր Enter՝ պատճենելու համար
+
+Timer · Press Enter to start
+Ժամաչափ · Սեղմիր Enter՝ սկսելու համար
+
+Web · Your browser
+Վեբ · Քո դիտարկիչը
+
+App
+Հավելված
+
+Search apps
+Որոնել հավելվածներ
+
+Run
+Գործարկել
+
+Moving
+Շարժվող
+
+Your Windows wallpaper
+Քո Windows-ի պաստառը
+
+Picture
+Նկար
+
+Video
+Տեսանյութ
+
+Asking Wallpaper Engine…
+Հարցնում ենք Wallpaper Engine-ին…
+
+Fades in, as Wallpaper Engine shows this one itself
+Դանդաղ է հայտնվում, քանի որ այն ցույց է տալիս հենց Wallpaper Engine-ը
+
+Next kind
+Հաջորդ տեսակը
+
+Use it
+Օգտագործել
+
+Close
+Փակել
+
+Silk
+Մետաքս
+
+Tide
+Մակընթացություն
+
+Dunes
+Ավազաբլուրներ
+
+Fern
+Պտեր
+
+Petals
+Թերթիկներ
+
+Graphite
+Գրաֆիտ
+
+Cut paper
+Կտրված թուղթ
+
+Marbled ink
+Մարմարե թանաք
+
+Retro print
+Ռետրո տպագրություն
+
+Black hole
+Սև խոռոչ
+
+Galaxy
+Գալակտիկա
+
+Eclipse
+Խավարում
+
+Bars
+Սյունակներ
+
+Dot matrix
+Կետերի մատրից
+
+Ring
+Օղակ
+
+Wave
+Ալիք
+
+Ridges
+Լեռնաշղթաներ
+
+Record
+Ձայնասկավառակ
+
+Ripples
+Ալյակներ
+
+Skyline
+Քաղաքի ուրվագիծ
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine-ը չուզեց ցույց տալ դա։ Բացիր Wallpaper Engine-ը և ընտրիր այնտեղ։
+
+This wallpaper couldn't be shown.
+Այս պաստառը հնարավոր չեղավ ցույց տալ։
+
+That video isn't there any more.
+Այդ տեսանյութն այլևս այնտեղ չէ։
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows-ը չի կարող նվագարկել այս տեսանյութը։ Փորձիր MP4 (H.264)։
+
+There's no picture in this video.
+Այս տեսանյութում պատկեր չկա։
+
+Top left
+Վերև ձախ
+
+Top right
+Վերև աջ
+
+Bottom left
+Ներքև ձախ
+
+Bottom right
+Ներքև աջ
+
+All apps
+Բոլոր հավելվածները
+
+Show the desktop
+Ցույց տալ աշխատասեղանը
+
+All open windows
+Բոլոր բաց պատուհանները
+
+Lock the PC
+Կողպել համակարգիչը
+
+Push your mouse into the glowing corner
+Մկնիկը հրիր փայլող անկյունը
+
+Skip
+Բաց թողնել
+
+That's a hot corner!
+Սա ակտիվ անկյուն է։
+
+You're all set
+Ամեն ինչ պատրաստ է
+
+Set more corners
+Կարգավորել ավելի շատ անկյուններ
+
+Looking for the lyrics…
+Երգի բառերի որոնում…
+
+No timed lyrics for this one
+Սրա համար ժամանակին կապված բառեր չկան
+
+Looking…
+Որոնում…
+
+You have the newest version.
+Դու ունես ամենանոր տարբերակը։
+
+Restarting…
+Վերագործարկվում է…
+
+See if there's a newer Flipside.
+Տես՝ կա՞ ավելի նոր Flipside։
+
+Update
+Թարմացնել
+
+Check
+Ստուգել
+
+A new version
+Նոր տարբերակ
+
+Couldn't reach GitHub. Try again later.
+Հնարավոր չեղավ կապվել GitHub-ի հետ։ Փորձիր ավելի ուշ։
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside-ը չի կարող փոխել իր պանակի ֆայլերը։ Նոր տարբերակը վերցրու GitHub-ից։
+
+The download came through damaged, so nothing was changed. Try again.
+Ներբեռնումը վնասված եկավ, ուստի ոչինչ չփոխվեց։ Նորից փորձիր։
+
+The download stopped, so nothing was changed. Try again.
+Ներբեռնումը կանգնեց, ուստի ոչինչ չփոխվեց։ Նորից փորձիր։
+
+Flipside will be back in a moment.
+Flipside-ը մի պահից կվերադառնա։
+
+The update didn't work
+Թարմացումը չստացվեց
+
+Would you like to update?
+Ուզո՞ւմ ես թարմացնել
+
+All your settings are just how you left them.
+Քո բոլոր կարգավորումները ճիշտ այնպես են, ինչպես թողել ես։
+
+Not now
+Ոչ հիմա
+
+Yes, update
+Այո, թարմացնել
+
+Open GitHub
+Բացել GitHub-ը
+
+Nice
+Հիանալի է
+
+What's new in Flipside
+Ինչ նոր կա Flipside-ում
+
+Welcome to Flipside
+Բարի գալուստ Flipside
+
+Continue
+Շարունակել
+
+Start using Flipside
+Սկսել օգտվել Flipside-ից
+
+How do you want it laid out?
+Ինչպե՞ս ես ուզում դասավորել
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Ընտրիր մեկը և տես, թե ինչպես է էկրանը փոխվում։ Հետո կարող ես փոխել Կարգավորումներում։
+
+Dock and top bar
+Դոկ և վերևի գոտի
+
+The full Flipside look
+Flipside-ի ամբողջական տեսքը
+
+Just the dock
+Միայն դոկը
+
+Nothing at the top
+Վերևում ոչինչ
+
+Just the top bar
+Միայն վերևի գոտին
+
+Keeps the Windows taskbar
+Պահում է Windows-ի գոտին
+
+Show it on
+Որտեղ ցույց տալ
+
+Every monitor
+Բոլոր մոնիտորներին
+
+My main monitor only
+Միայն իմ հիմնական մոնիտորին
+
+It comes straight back if you quit Flipside.
+Անմիջապես վերադառնում է, եթե փակես Flipside-ը։
+
+Your dock
+Քո դոկը
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Դու ընտրել ես դասավորություն առանց դոկի, ուստի այստեղ կարգավորելու բան չկա։
+
+Show the dock after all
+Միևնույն է, ցույց տալ դոկը
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Այն հիմա էկրանի ներքևում է։ Շարժիր սրանք և նայիր դրան, հետո մկնիկն անցկացրու վրայով։
+
+How much icons grow
+Որքան են մեծանում պատկերակները
+
+When your mouse is over them.
+Երբ մկնիկը դրանց վրա է։
+
+Show open windows
+Ցույց տալ բաց պատուհանները
+
+Small live pictures when you hover over an app.
+Փոքրիկ կենդանի պատկերներ, երբ ցույց ես տալիս հավելվածը։
+
+The Island and widgets
+Կղզին և վիջեթները
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Վիջեթները պաստառի վրա են, պատուհանների հետևում, ուստի կտեսնես դրանք, երբ ավարտես այստեղ։
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Վերևի պատիճ, որը դուրս է գալիս երաժշտության, ձայնի և ժամաչափերի համար։ Մկնիկը պահիր վրան՝ բացելու համար։ Ժամաչափի համար բացիր որոնումը և գրիր “timer 10”։
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Դրանք կողպված են իրենց տեղում։ Միացրու սա՝ այստեղ ավարտելուց հետո քաշելու համար, հետո սեղմիր կապույտ նշանը՝ նորից կողպելու համար։
+
+Pick your look
+Ընտրիր քո տեսքը
+
+This changes the dock, the menus and every panel.
+Սա փոխում է դոկը, մենյուները և բոլոր վահանակները։
+
+Changes Windows and your apps too.
+Փոխում է նաև Windows-ը և հավելվածներդ։
+
+Icon colour
+Պատկերակների գույնը
+
+Sound and everyday things
+Ձայն և ամենօրյա բաներ
+
+The volume changes as you move it.
+Ձայնը փոխվում է, երբ շարժում ես։
+
+Volume
+Ձայնի մակարդակ
+
+Shortcuts like Win+E still work.
+Win+E-ի պես դյուրանցումները շարունակում են աշխատել։
+
+Red closes, yellow minimises, green fills the screen.
+Կարմիրը փակում է, դեղինը ծալում է, կանաչը լցնում է էկրանը։
+
+Windows pour into the dock
+Պատուհանները հոսում են դոկի մեջ
+
+When you open, close or minimise them.
+Երբ դրանք բացում, փակում կամ ծալում ես։
+
+How to use it
+Ինչպես օգտվել
+
+Try them now if you like. Click anywhere else to close what opens.
+Փորձիր հիմա, եթե ուզում ես։ Սեղմիր ուրիշ տեղ՝ բացվածը փակելու համար։
+
+Tap the Windows key
+Սեղմիր Windows ստեղնը
+
+Click the magnifying glass at the top
+Սեղմիր վերևի խոշորացույցը
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Սեղմիր հավելվածը՝ բացելու համար, նորից սեղմիր՝ ծալելու համար։ Քաշիր՝ դասավորելու, աջ սեղմիր՝ ավելին տեսնելու համար։
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Ձախ մենյուները պատկանում են քո օգտագործած հավելվածին։ Երաժշտությունը, ձայնը և ժամացույցը աջում են։
+
+Control centre
+Կառավարման կենտրոն
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Ժամացույցի մոտի երկու փոքր անջատիչները։ Ձայն, պայծառություն, մուգ ռեժիմ և էկրանի նկարներ։
+
+Window buttons
+Պատուհանի կոճակներ
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Յուրաքանչյուր պատուհանի աջ կողմում։ Կարմիրը փակում է, դեղինը ծալում է, կանաչը լցնում է էկրանը։
+
+Ask an AI
+Հարցրու AI-ին
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Ընտրիր Claude, ChatGPT, Gemini, Muse կամ մեկը, որն աշխատում է քո համակարգչում։ Ոչինչ չի ուղարկվում, մինչև չհարցնես։
+
+Settings and quitting
+Կարգավորումներ և փակում
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Որոնիր "Flipside"՝ Կարգավորումների համար, կամ "Փակել Flipside-ը"՝ սովորական Windows-ը վերադարձնելու համար։
+
+This is what it looks like once you've picked one.
+Այսպես է երևում, երբ մեկն ընտրում ես։
+
+Easiest
+Ամենահեշտը
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude հավելվածը կամ ChatGPT-ի կայքը։ Հարցդ բացվում է այնտեղ՝ պատրաստ ուղարկելու։
+
+Free, right in the bar
+Անվճար, հենց գոտում
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini՝ Google-ի անվճար բանալիով, կամ Ollama, որն աշխատում է քո համակարգչում։
+
+With your own API key
+Քո API բանալիով
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT կամ Muse գոտում։ Վճարում ես նրանց այնքան, որքան օգտագործում ես։
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Ընտրելու համար սեղմիր «Ավելացնել AI» վերևի գոտում։ Սա բաց թողնելն էլ նորմալ է։
+
+Ask your AI
+Հարցրու քո AI-ին
+
+Allow user tracking?
+Թույլատրե՞լ օգտատերերի հետագծումը
+
+It shows the person who makes Flipside how many people are using it.
+Սա Flipside-ի հեղինակին ցույց է տալիս, թե քանի մարդ է օգտվում դրանից։
+
+What it sends
+Ինչ է ուղարկում
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Որ Flipside-ը միացված է, տասը րոպեն մեկ, տարբերակով և պատահական կոդով, որը փոխվում է ամեն մեկնարկին։
+
+What it never sends
+Ինչ երբեք չի ուղարկում
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Անունդ, ֆայլերդ կամ որևէ բան, որ անում ես համակարգչում։ Քո ինտերնետ հասցեն չի պահվում։
+
+Yes, allow
+Այո, թույլատրել
+
+No thanks
+Ոչ, շնորհակալություն
+
+You can change this any time in Settings, under About.
+Սա ցանկացած պահի կարող ես փոխել Կարգավորումներում, «Մասին» բաժնում։
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Սեղմիր Flipside-ի պատկերակը վերևի ձախ անկյունում՝ Կարգավորումների համար, կամ փակելու և սովորական Windows-ը վերադարձնելու համար։\nՍա նորից կարող ես տեսնել Կարգավորումներում, «Մասին» բաժնում։
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Որոնիր "Flipside"՝ Կարգավորումները բացելու համար, կամ "Փակել Flipside-ը"՝ սովորական Windows-ը վերադարձնելու համար։\nՍա նորից կարող ես տեսնել Կարգավորումներում, «Մասին» բաժնում։
+
+It didn't send. Check your internet and try again.
+Չուղարկվեց։ Ստուգիր ինտերնետը և նորից փորձիր։
+
+Your complaint
+Քո բողոքը
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Ուղարկում է գրածդ, Flipside-ի տարբերակը և Windows-ի տարբերակը։ Խնդրում ենք չգրել անուններ, գաղտնաբառեր կամ անձնական բաներ։
+
+Send
+Ուղարկել
+
+Write a few words first.
+Նախ մի քանի բառ գրիր։
+
+Sending…
+Ուղարկվում է…
+
+Something wrong?
+Ինչ-որ բան ճի՞շտ չէ
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Ասա Flipside-ի հեղինակին։ Բոլորը կարդացվում են, բայց այստեղից պատասխանել հնարավոր չէ։
+
+Complaints
+Բողոքներ
+
+Test
+Փորձարկում
+
+Server and Clients
+Սերվեր և կլիենտներ
+
+Find in All Scripts
+Գտնել բոլոր սկրիպտներում
+
+Recent places
+Վերջին տեղերը
+
+Play
+Խաղարկել
+
+Play or Stop
+Խաղարկել կամ կանգնեցնել
+
+Pause
+Դադար
+
+Next Frame
+Հաջորդ կադրը
+
+Build Settings…
+Կառուցման կարգավորումներ…
+
+Build and Run
+Կառուցել և գործարկել
+
+Recent projects
+Վերջին նախագծերը
+
+Start Debugging
+Սկսել վրիպազերծումը
+
+Run Without Debugging
+Գործարկել առանց վրիպազերծման
+
+Command Palette…
+Հրամանների ներկապնակ…
+
+Go to File…
+Անցնել ֆայլի…
+
+Find in All Files
+Գտնել բոլոր ֆայլերում
+
+Render
+Ռենդեր
+
+Render Image
+Ռենդերել պատկերը
+
+Render Animation
+Ռենդերել անիմացիան
+
+Play Animation
+Նվագարկել անիմացիան
+
+Recent files
+Վերջին ֆայլերը
+
+Speakers
+Բարձրախոսներ
+
+Not connected
+Միացված չէ
+
+Data
+Տվյալներ
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Ընդմիշտ ջնջե՞լ աղբարկղի ամբողջ պարունակությունը։ Սա հնարավոր չէ հետարկել։
+
+Restart your PC now? Save your work first.
+Վերագործարկե՞լ համակարգիչը հիմա։ Նախ պահիր աշխատանքդ։
+
+Shut down your PC now? Save your work first.
+Անջատե՞լ համակարգիչը հիմա։ Նախ պահիր աշխատանքդ։
+
+Stopped.
+Կանգնեցվեց։
+
+Choose your AI
+Ընտրիր քո AI-ը
+
+Switch AI
+Փոխել AI-ը
+
+Try again
+Նորից փորձել
+
+Settings, AI
+Կարգավորումներ, AI
+
+AI settings
+AI-ի կարգավորումներ
+
+Google gives you one free.
+Google-ը քեզ մեկն անվճար է տալիս։
+
+Making one is free, then you pay for what you use.
+Ստեղծելն անվճար է, հետո վճարում ես օգտագործածի համար։
+
+Add key
+Ավելացնել բանալի
+
+Ask, and it opens in Claude
+Հարցրու, և այն կբացվի Claude-ում
+
+Ask, and it opens in ChatGPT
+Հարցրու, և այն կբացվի ChatGPT-ում
+
+Claude app
+Claude հավելված
+
+Free, no key. Opens your question in the Claude app or website.
+Անվճար, առանց բանալու։ Հարցդ բացում է Claude-ի հավելվածում կամ կայքում։
+
+ChatGPT website
+ChatGPT-ի կայք
+
+Free, no key. Opens your question in your browser.
+Անվճար, առանց բանալու։ Հարցդ բացում է դիտարկիչում։
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Անվճար, առանց բանալու։ Աշխատում է քո համակարգչում, ուստի ոչինչ դուրս չի գալիս։
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Բանալի է պետք։ Google-ն ունի անվճար մակարդակ և կարող է այնտեղ գրածդ օգտագործել իր արտադրանքը բարելավելու համար։
+
+Get a key
+Ստանալ բանալի
+
+Needs an API key. You pay Anthropic for what you use.
+API բանալի է պետք։ Anthropic-ին վճարում ես օգտագործածի համար։
+
+Needs an API key. You pay OpenAI for what you use.
+API բանալի է պետք։ OpenAI-ին վճարում ես օգտագործածի համար։
+
+Needs an API key. You pay Meta for what you use.
+API բանալի է պետք։ Meta-ին վճարում ես օգտագործածի համար։
+
+Counting
+Հաշվարկ
+
+Count me
+Հաշվել ինձ
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Flipside-ի հեղինակին ցույց է տալիս, որ ևս մեկ օրինակ միացված է, և որ տարբերակը։ Երբեք չի ասում, թե ով ես։
+
+left
+ձախ
+
+right
+աջ
+
+bottom
+ներքևի
+
+top left
+վերևի ձախ
+
+top right
+վերևի աջ
+
+bottom left
+ներքևի ձախ
+
+bottom right
+ներքևի աջ
+
+Folder
+Պանակ
+
+Speaks your language
+Խոսում է քո լեզվով
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Ընտրիր Կարգավորումներում, «Ընդհանուր» բաժնում։ Եվ օրը մեկ անգամ փոքրիկ գրությունը ցույց է տալիս մի բան, որ դեռ չես փորձել։
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Հավաքածուները միասին փոխում են պաստառը, գույները, պատկերակները, դոկը և վիջեթները։ Դրանք Կարգավորումներում են, «Հավաքածուներ» բաժնում, և ցանկացած պահի կարող ես հետ գնալ։
+
+Make every part your own
+Ամեն մասը դարձրու քոնը
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Պատկերակների տասնմեկ ոճ, ութ ձև և առանձին ոճեր դոկի, վերևի գոտու, Կղզու, վիջեթների, ժամացույցի և տառատեսակի համար։ Կարգավորումներ, հետո Ոճեր։
+
+See your wallpapers big
+Տես պաստառներդ մեծ
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Սեղմիր Flipside-ի տարբերանշանը, հետո՝ Պաստառներ։ Wallpaper Engine-ի պաստառներն էլ այնտեղ են, եթե ունես այն։
+
+Says hello to your AirPods
+Ողջունում է քո AirPods-ը
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Երբ AirPods, iPhone կամ զուգակցված որևէ բան է միանում, Կղզին ցույց է տալիս այն՝ մարտկոցով, եթե հայտնի է։ Կարգավորումներ, հետո Կղզի։
+
+Lyrics, and wallpapers that hear music
+Երգի բառեր և պաստառներ, որոնք լսում են երաժշտությունը
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Մկնիկը պահիր Կղզու վրա՝ ամբողջական նվագարկիչի համար։ Բառերն անջատված են, մինչև միացնես։ Ութ նոր պաստառ շարժվում են քո երաժշտության հետ։
+
+Make your own widgets
+Պատրաստիր քո վիջեթները
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Ընտրիր՝ ինչ են ցույց տալիս, և յուրաքանչյուրին տուր իր գույները։ Կան նաև «Հնչում է հիմա», կենտրոնացման ժամաչափ, աշխարհի ժամացույցներ և լուսանկար։
+
+Dotted icons and folders
+Կետավոր պատկերակներ և պանակներ
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Կետավոր պատկերակները մկնիկի տակ վառվում են լրիվ գույնով։ Դոկում մի հավելվածը քաշիր մյուսի վրա՝ պանակ ստեղծելու համար։
+
+For people who make things
+Նրանց համար, ովքեր բաներ են ստեղծում
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio-ն, Unity-ն, Blender-ը և VS Code-ը վերևի գոտում ստանում են իրենց մենյուն։ Դոկում աջ սեղմիր դրանց վրա՝ վերջին նախագծերի համար։
+
+AI
+AI
+
+Search languages
+Որոնել լեզուներ
+
+No language with that name.
+Այդ անունով լեզու չկա։
+
+Choose your language
+Ընտրիր քո լեզուն
+
+You can change it later in Settings, under General.
+Հետո կարող ես փոխել Կարգավորումներում, «Ընդհանուր» բաժնում։
+
+Write a script that says hello
+Գրիր սկրիպտ, որը բարև է ասում
+
+Here's one in Python:
+Ահա մեկը Python-ով.
+
+Save it as *hello.py*, then run it.
+Պահիր որպես *hello.py*, հետո գործարկիր։
+
+Save it as hello.py, then run it.
+Պահիր որպես hello.py, հետո գործարկիր։
+
+Example, not a real answer
+Օրինակ, ոչ իրական պատասխան
+
+Got an idea for dinner tonight?
+Գաղափար ունե՞ս այս երեկոյի ընթրիքի համար
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Ինչ կասես *սխտորով և կարագով մակարոնի* մասին։ Մոտ 15 րոպե է պետք, և մեծ մասը հավանաբար արդեն ունես։
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Ինչ կասես սխտորով և կարագով մակարոնի մասին։ Մոտ 15 րոպե է պետք, և մեծ մասը հավանաբար արդեն ունես։
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Մկնիկը ցանկացած պահի հրիր {0} անկյունը՝ «{1}»։ Փոխելու համար գնա Կարգավորումներ, հետո «Աշխատասեղան և դոկ»։
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Այն հիմա էկրանի {0} կողմում է։ Շարժիր սրանք և նայիր դրան, հետո մկնիկն անցկացրու վրայով։
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Գնա մինչև էկրանի {0} եզրը և մկնիկը մի պահ պահիր այնտեղ։
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} պատրաստ է։ Սա բետա է, ուստի կարող են մի քանի սխալներ լինել։
+
+Push your mouse to the {0} edge to bring it back.
+Մկնիկը հրիր {0} եզրը՝ այն վերադարձնելու համար։
+
+{0} needs a key first. Add one in Settings, AI.
+{0}. նախ բանալի է պետք։ Ավելացրու Կարգավորումներ, AI բաժնում։
+
+{0} is ready. Your settings stay as they are.
+{0} պատրաստ է։ Կարգավորումներդ մնում են այնպես, ինչպես կան։
+
+{0}, then type an app, a file or a setting.
+{0}, հետո գրիր հավելված, ֆայլ կամ կարգավորում։
+
+{0} needs a key before it can answer here. 
+{0}. բանալի է պետք, որ այստեղ պատասխանի։ 
+
+Tap the Windows key or press {0}
+Սեղմիր Windows ստեղնը կամ {0}
+
+What should the {0} corner do?
+Ի՞նչ պետք է անի {0} անկյունը
+
+Search “{0}” on the web
+Որոնել վեբում «{0}»
+
+Windows Settings · {0}
+Windows-ի կարգավորումներ · {0}
+
+Clipboard · Copied {0}
+Սեղմատախտակ · Պատճենվեց {0}
+
+Updated to version {0}
+Թարմացվեց մինչև {0} տարբերակը
+
+You have {0} monitors.
+Դու ունես {0} մոնիտոր։
+
+Start a timer for {0}
+Սկսել ժամաչափ՝ {0}
+
+You've tried {0} of {1}
+Փորձել ես {0}-ը {1}-ից
+
+Downloading {0}… {1}%
+Ներբեռնվում է {0}… {1}%
+
+Folder · {0} items
+Պանակ · {0} տարր
+
+Ready, {0} models
+Պատրաստ է, {0} մոդել
+
+Close {0} Windows
+Փակել {0} պատուհան
+
+Downloading {0}
+Ներբեռնվում է {0}
+
+Processor {0}%
+Պրոցեսոր {0}%
+
+{0} is out now
+{0} դուրս է եկել
+
+You're on {0}
+Դու ունես {0}
+
+Storage {0}%
+Պահոց {0}%
+
+Battery {0}%
+Մարտկոց {0}%
+
+Action · {0}
+Գործողություն · {0}
+
+Starting {0}
+Մեկնարկում է {0}
+
+Version {0}
+Տարբերակ {0}
+
+Memory {0}%
+Հիշողություն {0}%
+
+{0} minutes
+{0} րոպե
+
+{0} widget
+Վիջեթ՝ {0}
+
+{0} lines
+{0} տող
+
+Press {0}
+Սեղմիր {0}
+
+Hide {0}
+Թաքցնել՝ {0}
+
+Quit {0}
+Փակել՝ {0}
+
+Line {0}
+Տող {0}
+
+{0} key
+Բանալի՝ {0}
+
+{0} of {1}
+{0}՝ {1}-ից
+
+Ask {0}
+Հարցնել՝ {0}
+
+—  {0}
+—  {0}

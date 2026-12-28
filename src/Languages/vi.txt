@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Kính
+
+Frosted
+Mờ
+
+Pills
+Viên thuốc
+
+Shade
+Bóng
+
+None
+Không
+
+Solid
+Đặc
+
+Desktop
+Màn hình nền
+
+File
+Tệp
+
+Edit
+Sửa
+
+View
+Xem
+
+Go
+Đi
+
+Window
+Cửa sổ
+
+Add AI
+Thêm AI
+
+Update Flipside…
+Cập nhật Flipside…
+
+About Flipside
+Giới thiệu Flipside
+
+About
+Giới thiệu
+
+Wallpapers…
+Hình nền…
+
+Setups…
+Bộ giao diện…
+
+Settings…
+Cài đặt…
+
+Appearance
+Giao diện
+
+Report a problem…
+Báo lỗi…
+
+Windows Settings…
+Cài đặt Windows…
+
+Task Manager
+Trình quản lý tác vụ
+
+Sleep
+Ngủ
+
+Restart…
+Khởi động lại…
+
+Shut Down…
+Tắt máy…
+
+Lock Screen
+Khóa màn hình
+
+Quit Flipside
+Thoát Flipside
+
+New Window
+Cửa sổ mới
+
+Show Desktop
+Hiện màn hình nền
+
+New
+Mới
+
+New Tab
+Thẻ mới
+
+Open…
+Mở…
+
+Save
+Lưu
+
+Print…
+In…
+
+Close Window
+Đóng cửa sổ
+
+Undo
+Hoàn tác
+
+Redo
+Làm lại
+
+Cut
+Cắt
+
+Copy
+Sao chép
+
+Paste
+Dán
+
+Select All
+Chọn tất cả
+
+Find…
+Tìm…
+
+Emoji & Symbols
+Emoji và ký hiệu
+
+Zoom In
+Phóng to
+
+Zoom Out
+Thu nhỏ
+
+Actual Size
+Kích thước thật
+
+Reload
+Tải lại
+
+Full Screen
+Toàn màn hình
+
+All Windows
+Tất cả cửa sổ
+
+Back
+Quay lại
+
+Forward
+Tiến tới
+
+Home
+Trang chủ
+
+Documents
+Tài liệu
+
+Downloads
+Tải xuống
+
+Pictures
+Ảnh
+
+This PC
+PC này
+
+Recycle Bin
+Thùng rác
+
+Minimise
+Thu nhỏ
+
+Restore Size
+Khôi phục kích thước
+
+Fill Screen
+Lấp đầy màn hình
+
+Left Half
+Nửa trái
+
+Right Half
+Nửa phải
+
+Try it
+Thử xem
+
+Wallpapers that move
+Hình nền chuyển động
+
+Twenty of them, and some dance to your music.
+Có hai mươi cái, vài cái còn nhảy theo nhạc của bạn.
+
+Pick one
+Chọn một cái
+
+Search everything
+Tìm mọi thứ
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Nhấn phím Windows rồi gõ. Ứng dụng, tệp và cài đặt đều hiện ra.
+
+Peek at open windows
+Ngó qua các cửa sổ đang mở
+
+Rest your mouse on an app in the dock to see its windows live.
+Để chuột trên một ứng dụng trong dock để xem trực tiếp cửa sổ của nó.
+
+Wi-Fi, sound and brightness
+Wi-Fi, âm thanh và độ sáng
+
+They're all behind this button, with dark mode and screenshots.
+Tất cả nằm sau nút này, cùng chế độ tối và chụp màn hình.
+
+Open it
+Mở ra
+
+A whole new look in one click
+Diện mạo hoàn toàn mới chỉ với một cú nhấp
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Một bộ giao diện đổi cùng lúc hình nền, biểu tượng, dock và tiện ích.
+
+See them
+Xem thử
+
+Setups
+Bộ giao diện
+
+Set a timer by typing
+Đặt hẹn giờ bằng cách gõ
+
+Open search and type “timer 10” for ten minutes.
+Mở tìm kiếm và gõ “timer 10” để hẹn mười phút.
+
+Put a clock on your desktop
+Đặt đồng hồ lên màn hình nền
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Hoặc lịch, ảnh, thông số máy, hay cái bạn tự làm.
+
+Choose widgets
+Chọn tiện ích
+
+Widgets
+Tiện ích
+
+Make a folder in the dock
+Tạo thư mục trong dock
+
+Drag one app onto another and hold it there for a moment.
+Kéo một ứng dụng lên ứng dụng khác và giữ một lát.
+
+Change every part
+Thay đổi từng phần
+
+Icons, dock, top bar, clock and font each have their own styles.
+Biểu tượng, dock, thanh trên, đồng hồ và phông chữ đều có kiểu riêng.
+
+Open Styles
+Mở Kiểu
+
+Styles
+Kiểu
+
+Transparent
+Trong suốt
+
+Normal
+Bình thường
+
+Classic
+Cổ điển
+
+Scroll to change the volume
+Cuộn để chỉnh âm lượng
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Đặt chuột lên loa và lăn bánh xe. Nhấp chuột phải để tắt tiếng.
+
+Hot corners
+Góc nóng
+
+Push your mouse into a corner of the screen to make something happen.
+Đẩy chuột vào góc màn hình để kích hoạt điều gì đó.
+
+Set one up
+Cài một góc
+
+Nothing
+Không làm gì
+
+Find what you copied earlier
+Tìm lại thứ bạn đã sao chép
+
+Search looks through the things you've copied too.
+Tìm kiếm cũng xem cả những thứ bạn đã sao chép.
+
+Clipboard
+Bảng tạm
+
+Keep your PC awake
+Giữ máy luôn thức
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Bật Giữ thức khi tải lâu, máy sẽ không ngủ.
+
+Show me
+Cho tôi xem
+
+The dock can go on the side
+Dock có thể nằm bên cạnh
+
+Left or right leaves more room for tall windows.
+Bên trái hoặc phải chừa thêm chỗ cho cửa sổ cao.
+
+Move it
+Di chuyển
+
+Desktop & Dock
+Màn hình nền và dock
+
+Bottom
+Dưới
+
+Do sums in search
+Làm toán trong tìm kiếm
+
+Type something like 18*24 and press Enter to copy the answer.
+Gõ thứ gì đó như 18*24 rồi nhấn Enter để sao chép kết quả.
+
+Sing along
+Hát theo
+
+The Island at the top can show the words in time with your music.
+Đảo ở phía trên có thể hiện lời đúng nhịp nhạc.
+
+Turn on lyrics
+Bật lời bài hát
+
+Island
+Đảo
+
+Right-click for more
+Nhấp chuột phải để xem thêm
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Nhấp chuột phải vào bất cứ thứ gì trong dock để ghim, đóng hoặc mở cửa sổ mới.
+
+Ask an AI from the top bar
+Hỏi AI từ thanh trên
+
+Connect the one you already use. Nothing is sent until you ask something.
+Kết nối AI bạn đang dùng. Không gửi gì cho đến khi bạn hỏi.
+
+Choose one
+Chọn một
+
+Another tip
+Mẹo khác
+
+Got it
+Đã hiểu
+
+Light
+Sáng
+
+Auto
+Tự động
+
+General
+Chung
+
+Wallpaper
+Hình nền
+
+Menu Bar
+Thanh menu
+
+Control Centre
+Trung tâm điều khiển
+
+Spotlight
+Spotlight
+
+Tips
+Mẹo
+
+Search
+Tìm kiếm
+
+Same as Windows
+Giống Windows
+
+Language
+Ngôn ngữ
+
+Flipside's own words. Apps and Windows keep theirs.
+Chỉ chữ của Flipside. Ứng dụng và Windows giữ nguyên.
+
+Open Flipside when you sign in
+Mở Flipside khi đăng nhập
+
+Starts with Windows.
+Khởi động cùng Windows.
+
+Hide the Windows taskbar
+Ẩn thanh tác vụ Windows
+
+It comes straight back when you quit Flipside.
+Nó trở lại ngay khi bạn thoát Flipside.
+
+Show Flipside on every screen
+Hiện Flipside trên mọi màn hình
+
+The dock and the bar at the top appear on all your monitors.
+Dock và thanh phía trên xuất hiện trên tất cả màn hình của bạn.
+
+Hide the Windows taskbar on my other screens too
+Ẩn cả thanh tác vụ Windows trên các màn hình khác
+
+Screenshots
+Ảnh chụp màn hình
+
+Show Flipside in screenshots and recordings
+Hiện Flipside trong ảnh chụp và bản ghi màn hình
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Khi bật, kính giữ một ảnh tĩnh của phần phía sau và làm mới khi bạn đổi cửa sổ.
+
+Puts your normal taskbar back.
+Trả lại thanh tác vụ bình thường.
+
+Quit
+Thoát
+
+Dark
+Tối
+
+Clear to frosted.
+Từ trong đến mờ.
+
+Glass opacity
+Độ đục của kính
+
+Everything else
+Mọi thứ còn lại
+
+Icons, dock, top bar, Island, widgets, clock and font
+Biểu tượng, dock, thanh trên, Đảo, tiện ích, đồng hồ và phông chữ
+
+Each one has its own styles, shapes and colours.
+Mỗi thứ có kiểu, hình dạng và màu riêng.
+
+Dock
+Dock
+
+Show the dock
+Hiện dock
+
+Size
+Kích cỡ
+
+Where it sits
+Vị trí
+
+Left
+Trái
+
+Right
+Phải
+
+Magnification
+Phóng đại
+
+Hide the dock
+Ẩn dock
+
+Never
+Không bao giờ
+
+When a window covers it
+Khi bị cửa sổ che
+
+Always
+Luôn luôn
+
+Covered
+Bị che
+
+Coloured window buttons
+Nút cửa sổ có màu
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Đỏ để đóng, vàng để thu nhỏ, xanh để phóng to. Ứng dụng giấu nút với chương trình khác sẽ giữ nút của riêng nó.
+
+Open and close animations
+Hiệu ứng mở và đóng
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Cửa sổ lớn dần từ dock và chảy ngược vào đó. Trên màn hình chính.
+
+Never used them?
+Chưa từng dùng?
+
+Try one out, it takes ten seconds.
+Thử một cái đi, chỉ mất mười giây.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Đẩy chuột vào góc màn hình và giữ một lát. Chúng nghỉ khi trò chơi hoặc video chiếm hết màn hình.
+
+Apps
+Ứng dụng
+
+Show window previews
+Hiện xem trước cửa sổ
+
+Rest the mouse on an app that's open.
+Để chuột trên một ứng dụng đang mở.
+
+Mark the apps that are open
+Đánh dấu ứng dụng đang mở
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Chấm, vạch, ánh sáng hoặc khung. Chọn trong Kiểu.
+
+Show open apps that aren't kept in the dock
+Hiện ứng dụng đang mở nhưng không giữ trong dock
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Kéo biểu tượng để sắp xếp lại. Giữ cái này trên cái kia để tạo thư mục. Kéo xa khỏi dock để bỏ, hoặc nhấp chuột phải để giữ lại.
+
+Show the menu bar
+Hiện thanh menu
+
+24-hour clock
+Đồng hồ 24 giờ
+
+Show seconds
+Hiện giây
+
+Other apps' tray icons
+Biểu tượng khay của ứng dụng khác
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Nhấp vào « trên thanh để hiện hoặc ẩn chúng. Khi tắt, thay đổi có hiệu lực ở lần Flipside khởi động tiếp theo.
+
+The Island
+Đảo
+
+Show the Island
+Hiện Đảo
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Một viên thuốc nhỏ ở đầu màn hình chính. Nó hiện ra khi có nhạc và khi chỉnh âm lượng. Để chuột lên để mở.
+
+Lyrics
+Lời bài hát
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Hiện lời đúng nhịp bài hát. Để làm vậy, nó gửi tên bài, nghệ sĩ và độ dài đến lrclib.net, một thư viện lời miễn phí. Mặc định tắt.
+
+When a device connects
+Khi có thiết bị kết nối
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad hoặc bất cứ thứ gì đã ghép đôi với PC này. Hiện tên, và pin nếu biết.
+
+Any device
+Mọi thiết bị
+
+Apple only
+Chỉ Apple
+
+Off
+Tắt
+
+Timer
+Hẹn giờ
+
+Or open search and type “timer 10”.
+Hoặc mở tìm kiếm và gõ “timer 10”.
+
+Start a timer
+Bắt đầu hẹn giờ
+
+1 minute
+1 phút
+
+5 minutes
+5 phút
+
+10 minutes
+10 phút
+
+25 minutes
+25 phút
+
+1 hour
+1 giờ
+
+Music
+Nhạc
+
+Music wallpapers
+Hình nền âm nhạc
+
+Eight that move to whatever your PC is playing.
+Tám cái chuyển động theo âm thanh máy đang phát.
+
+Browse
+Duyệt
+
+Bars and wallpapers in
+Màu của thanh nhạc và hình nền
+
+The colour of everything that moves to music.
+Màu của mọi thứ chuyển động theo nhạc.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Chúng nghe âm thanh máy đang phát, không bao giờ nghe micrô. Không ghi, lưu hay gửi gì cả.
+
+Tiles
+Ô
+
+Shortcut
+Phím tắt
+
+Opens search from anywhere.
+Mở tìm kiếm từ bất cứ đâu.
+
+Another program is using this shortcut. Try a different one.
+Chương trình khác đang dùng phím tắt này. Hãy thử phím khác.
+
+Windows key opens search
+Phím Windows mở tìm kiếm
+
+Tap it on its own. Shortcuts like Win+E still work.
+Nhấn riêng phím đó. Các phím tắt như Win+E vẫn hoạt động.
+
+Search files
+Tìm tệp
+
+Uses Windows' own index of your user folder.
+Dùng chỉ mục của Windows cho thư mục người dùng của bạn.
+
+Search clipboard history
+Tìm trong lịch sử bảng tạm
+
+Only if clipboard history is on in Windows (Win+V).
+Chỉ khi lịch sử bảng tạm đang bật trong Windows (Win+V).
+
+Web
+Web
+
+Search with
+Tìm bằng
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Dock kính, thanh menu, trung tâm điều khiển và tìm kiếm cho Windows 10 và 11.
+
+Welcome screen
+Màn hình chào mừng
+
+Set everything up again, and see how it all works.
+Thiết lập lại mọi thứ và xem cách hoạt động.
+
+Open
+Mở
+
+What's new
+Có gì mới
+
+The newest things in Flipside, in moving pictures.
+Những điều mới nhất trong Flipside, bằng hình ảnh động.
+
+Show
+Hiện
+
+Get help, hear about new versions and show off your desktop.
+Nhận trợ giúp, biết về phiên bản mới và khoe màn hình của bạn.
+
+Join
+Tham gia
+
+Its files
+Tệp của nó
+
+Your settings and a log. They stay on this PC.
+Cài đặt và nhật ký. Chúng ở lại trên PC này.
+
+Updates
+Cập nhật
+
+Newer versions
+Phiên bản mới hơn
+
+Look for new versions
+Tìm phiên bản mới
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Mỗi ngày hỏi GitHub một lần xem phiên bản nào mới nhất. Không cài gì cho đến khi bạn nhấn Cập nhật.
+
+Everything Flipside can do that's easy to miss.
+Mọi thứ Flipside làm được mà dễ bỏ sót.
+
+Point things out
+Chỉ cho tôi
+
+A small note about something you haven't used yet. One a day at most.
+Ghi chú nhỏ về điều bạn chưa dùng. Nhiều nhất mỗi ngày một cái.
+
+Not tried yet
+Chưa thử
+
+You've used these
+Bạn đã dùng những cái này
+
+Not chosen yet
+Chưa chọn
+
+Show the AI button
+Hiện nút AI
+
+In the bar at the top of the screen.
+Ở thanh phía trên màn hình.
+
+Your AI
+AI của bạn
+
+Pick who answers your questions.
+Chọn ai trả lời câu hỏi của bạn.
+
+Model
+Mô hình
+
+Bigger models answer better and use up more.
+Mô hình lớn hơn trả lời tốt hơn và tốn nhiều hơn.
+
+Checking…
+Đang kiểm tra…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Một ứng dụng miễn phí riêng. Chọn mô hình bằng cách nhấp vào tên trong cuộc trò chuyện.
+
+Don't have it?
+Chưa có?
+
+Get Ollama
+Tải Ollama
+
+Not running
+Không chạy
+
+Running, no models yet
+Đang chạy, chưa có mô hình
+
+Ready, 1 model
+Sẵn sàng, 1 mô hình
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Khóa được bảo vệ bằng mã hóa của Windows, nên chỉ tài khoản Windows của bạn trên PC này mở được. Khóa chỉ được gửi đến công ty sở hữu nó.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside không gửi gì cho đến khi bạn hỏi, và khi đó chỉ gửi đến AI bạn chọn. Nó không lưu cuộc trò chuyện, nhưng công ty đó có thể giữ những gì bạn gửi. Gói đăng ký Claude hoặc ChatGPT không kèm khóa, nên hãy chọn ứng dụng Claude hoặc trang web ChatGPT.
+
+Saved
+Đã lưu
+
+Flipside never shows it again.
+Flipside sẽ không hiện lại nó.
+
+Remove
+Xóa
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Trông không giống khóa. Hãy sao chép lại và dán toàn bộ.
+
+Windows couldn't save that key.
+Windows không lưu được khóa đó.
+
+Paste your key
+Dán khóa của bạn
+
+Google gives you a key for free
+Google cho bạn khóa miễn phí
+
+Make a key
+Tạo khóa
+
+Free use has a daily limit.
+Dùng miễn phí có giới hạn mỗi ngày.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Tạo khóa miễn phí. Bạn trả tiền cho từng câu hỏi, thường rất ít.
+
+See them big
+Xem cỡ lớn
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Duyệt mọi thứ trên toàn màn hình, cả hình của Wallpaper Engine.
+
+Browse everything on the whole screen.
+Duyệt mọi thứ trên toàn màn hình.
+
+How a new one arrives
+Hình nền mới xuất hiện thế nào
+
+Between Flipside's own wallpapers.
+Giữa các hình nền của Flipside.
+
+Circle
+Vòng tròn
+
+Wipe
+Quét
+
+Slide
+Trượt
+
+Fade
+Mờ dần
+
+Motion
+Chuyển động
+
+Turn it off to keep the picture still. That also saves power.
+Tắt để giữ ảnh đứng yên. Cũng tiết kiệm điện.
+
+Rest when you're away
+Nghỉ khi bạn vắng mặt
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Sau năm phút không dùng chuột hay bàn phím, mọi thứ ngừng chuyển động cho đến khi bạn quay lại. Trừ khi đang phát nhạc hoặc video.
+
+Flowing colours
+Màu tuôn chảy
+
+Handmade
+Làm thủ công
+
+Space
+Vũ trụ
+
+Moves to your music
+Chuyển động theo nhạc
+
+Colour of the music ones
+Màu của hình nền âm nhạc
+
+It can follow the cover of the song that's playing.
+Có thể theo ảnh bìa bài hát đang phát.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Chúng nghe âm thanh máy đang phát, không bao giờ nghe micrô. Không ghi, lưu hay gửi gì cả.
+
+Add a video
+Thêm video
+
+Choose a video
+Chọn video
+
+Your videos
+Video của bạn
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Hình nền phát không tiếng và tạm dừng khi cửa sổ hoặc trò chơi che màn hình.
+
+From your Wallpaper Engine
+Từ Wallpaper Engine của bạn
+
+Your Steam wallpapers
+Hình nền Steam của bạn
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Hiện cỡ lớn kèm tên. Wallpaper Engine phát chúng, nên công tắc Chuyển động không ảnh hưởng. Mọi thứ được đánh dấu người lớn đều bị loại.
+
+From the cover
+Theo ảnh bìa
+
+White
+Trắng
+
+Blue
+Xanh dương
+
+Green
+Xanh lá
+
+Amber
+Hổ phách
+
+Coral
+San hô
+
+Pink
+Hồng
+
+Violet
+Tím
+
+Remove from this list
+Xóa khỏi danh sách này
+
+Move them around
+Di chuyển chúng
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Chúng bị khóa tại chỗ cho đến khi bạn bật mục này. Kéo đến nơi bạn thích rồi nhấp dấu tích xanh.
+
+1 line
+1 dòng
+
+Change
+Đổi
+
+Make your own
+Tự làm
+
+Pick what it shows, how big and in which colours.
+Chọn nội dung, kích cỡ và màu sắc.
+
+New widget
+Tiện ích mới
+
+My widget
+Tiện ích của tôi
+
+Day
+Thứ
+
+Medium
+Vừa
+
+Time
+Giờ
+
+Huge
+Khổng lồ
+
+Date
+Ngày
+
+Small
+Nhỏ
+
+Yours
+Của bạn
+
+Ready-made
+Có sẵn
+
+Colours
+Màu
+
+Photo
+Ảnh
+
+No photo yet
+Chưa có ảnh
+
+Choose
+Chọn
+
+Focus timer
+Hẹn giờ tập trung
+
+Minutes
+Phút
+
+World clocks
+Đồng hồ thế giới
+
+Middle
+Giữa
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Tiện ích nằm trên hình nền, sau các cửa sổ, ở màn hình chính. Nhấp chuột phải để xem thêm.
+
+Text
+Chữ
+
+Six letters and digits, like FF8800
+Sáu chữ cái và số, như FF8800
+
+Tall
+Cao
+
+Big
+Lớn
+
+Name
+Tên
+
+Shape
+Hình dạng
+
+In the middle
+Ở giữa
+
+Or against the left side.
+Hoặc sát bên trái.
+
+Your own words
+Lời của riêng bạn
+
+Hello
+Xin chào
+
+Turn lyrics on under Island to see the words.
+Bật lời bài hát trong mục Đảo để xem lời.
+
+Line
+Dòng
+
+Up
+Lên
+
+Down
+Xuống
+
+Add a line
+Thêm dòng
+
+Add
+Thêm
+
+What it shows
+Nội dung hiển thị
+
+Pick a pair
+Chọn một cặp
+
+Or type your own.
+Hoặc tự gõ.
+
+Finished?
+Xong chưa?
+
+It's already on your desktop.
+Nó đã ở trên màn hình nền rồi.
+
+Delete
+Xóa
+
+Done
+Xong
+
+Changed your mind?
+Đổi ý?
+
+Puts everything back to how it was before the last setup.
+Đưa mọi thứ về như trước bộ giao diện gần nhất.
+
+Go back
+Quay lại
+
+Right-click one of yours to remove it.
+Nhấp chuột phải vào bộ của bạn để xóa.
+
+Keep the way it looks now
+Giữ diện mạo hiện tại
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Lưu hình nền, màu, biểu tượng, dock và tiện ích.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Bộ giao diện đổi hình nền, chế độ sáng hoặc tối, biểu tượng, dock và tiện ích. Ứng dụng và mọi thứ khác giữ nguyên.
+
+Clear
+Trong
+
+Outline
+Viền
+
+Default
+Mặc định
+
+Tinted
+Phủ màu
+
+Bold
+Đậm
+
+Pixel
+Pixel
+
+Pastel
+Phấn màu
+
+Neon
+Neon
+
+Mono
+Đơn sắc
+
+Circles
+Tròn
+
+Dotted
+Chấm
+
+Squares
+Vuông
+
+Hexagons
+Lục giác
+
+Flowers
+Hoa
+
+After hours
+Sau giờ làm
+
+Ink
+Mực
+
+Sunday paper
+Báo Chủ nhật
+
+Glass tiles
+Ô kính
+
+Paper
+Giấy
+
+Red
+Đỏ
+
+Sherbet
+Kem trái cây
+
+Butter
+Bơ
+
+Mint
+Bạc hà
+
+Rose
+Hoa hồng
+
+Lilac
+Tử đinh hương
+
+Deep end
+Vùng nước sâu
+
+Navy
+Xanh hải quân
+
+Record shop
+Tiệm đĩa nhạc
+
+Greenhouse
+Nhà kính
+
+Forest
+Rừng
+
+Arcade
+Trò chơi thùng
+
+Far out
+Xa xôi
+
+Bare
+Trần
+
+No tile
+Không có ô
+
+Late shift
+Ca đêm
+
+Glow
+Phát sáng
+
+Rings
+Vòng
+
+Black
+Đen
+
+Cartridge
+Băng game
+
+Lines
+Đường kẻ
+
+Typewriter
+Máy đánh chữ
+
+Soft play
+Mềm mại
+
+Minimal
+Tối giản
+
+Friendly
+Thân thiện
+
+Cover
+Ảnh bìa
+
+Dots
+Chấm tròn
+
+Before
+Trước đó
+
+Go back to how it was
+Trở lại như cũ
+
+Save this one…
+Lưu cái này…
+
+Drops
+Giọt nước
+
+Leaves
+Lá
+
+Frame
+Khung
+
+Roman
+La Mã
+
+Digital
+Kỹ thuật số
+
+Clean
+Gọn gàng
+
+Bookish
+Kiểu sách
+
+Handwritten
+Viết tay
+
+Comic
+Truyện tranh
+
+Style
+Kiểu
+
+Colour
+Màu
+
+No colour
+Không màu
+
+Corners
+Góc
+
+Square to round.
+Từ vuông đến tròn.
+
+Surprise me
+Làm tôi bất ngờ
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Pha trộn một diện mạo mới. Hình nền và tiện ích giữ nguyên chỗ.
+
+Back to normal
+Trở về bình thường
+
+Every style on this page, the way Flipside comes.
+Mọi kiểu trên trang này, như Flipside ban đầu.
+
+Reset
+Đặt lại
+
+Icons
+Biểu tượng
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Chấm, Viền và Đơn sắc hiện màu khi chuột ở trên.
+
+Rounded
+Bo tròn
+
+For the Tinted style.
+Cho kiểu Phủ màu.
+
+Stretch across the screen
+Kéo dài hết màn hình
+
+From one side to the other, like a taskbar.
+Từ bên này sang bên kia, như thanh tác vụ.
+
+Open apps
+Ứng dụng đang mở
+
+Mark
+Dấu
+
+Turned off right now. Picking one turns them back on.
+Hiện đang tắt. Chọn một kiểu sẽ bật lại.
+
+Black or white, whichever shows best
+Đen hoặc trắng, màu nào rõ hơn
+
+Top bar
+Thanh trên
+
+Not for Shade or None.
+Không dùng cho Bóng hoặc Không.
+
+Cover takes its colour from the song that's playing.
+Ảnh bìa lấy màu từ bài hát đang phát.
+
+Always dark enough to read.
+Luôn đủ tối để đọc.
+
+Widgets you've given their own colours keep them.
+Tiện ích bạn đã đặt màu riêng sẽ giữ màu đó.
+
+Clock
+Đồng hồ
+
+Menus, search and control centre
+Menu, tìm kiếm và trung tâm điều khiển
+
+Letters
+Chữ cái
+
+Font
+Phông chữ
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Chế độ sáng, tối và độ trong của kính nằm ở Giao diện. Lưu toàn bộ diện mạo ở Bộ giao diện.
+
+The time on a glass dial.
+Giờ trên mặt đồng hồ kính.
+
+PC stats
+Thông số máy
+
+Processor, memory and storage.
+Bộ xử lý, bộ nhớ và lưu trữ.
+
+Calendar
+Lịch
+
+Today and the month around it.
+Hôm nay và cả tháng.
+
+Now playing
+Đang phát
+
+The song, its cover and buttons, with bars that follow the sound.
+Bài hát, ảnh bìa và các nút, cùng thanh nhạc chạy theo âm thanh.
+
+The words, in time with the song.
+Lời, đúng nhịp bài hát.
+
+Visualizer
+Hiệu ứng nhạc
+
+Just the bars, moving to your music.
+Chỉ thanh nhạc, chuyển động theo nhạc của bạn.
+
+Click to start. Scroll on it to change the minutes.
+Nhấp để bắt đầu. Cuộn trên đó để đổi số phút.
+
+The time in three places.
+Giờ ở ba nơi.
+
+One of your pictures, on your desktop.
+Một tấm ảnh của bạn trên màn hình nền.
+
+Processor
+Bộ xử lý
+
+Memory
+Bộ nhớ
+
+Storage
+Lưu trữ
+
+Done editing
+Sửa xong
+
+Edit widgets
+Sửa tiện ích
+
+Hide this widget
+Ẩn tiện ích này
+
+Put widgets back in the corner
+Đưa tiện ích về góc
+
+Widget Settings…
+Cài đặt tiện ích…
+
+Sky
+Bầu trời
+
+Your own
+Của riêng bạn
+
+Square
+Vuông
+
+Wide
+Rộng
+
+Music bars
+Thanh nhạc
+
+Nothing playing
+Không phát gì
+
+Play something in any app
+Hãy phát gì đó trong bất kỳ ứng dụng nào
+
+Lyrics are off
+Lời bài hát đang tắt
+
+This player doesn't say where it is
+Trình phát này không cho biết vị trí
+
+Asks lrclib.net for the words of each song
+Hỏi lrclib.net lời của từng bài hát
+
+Turn on
+Bật
+
+Click to stop
+Nhấp để dừng
+
+min focus
+phút tập trung
+
+Tomorrow
+Ngày mai
+
+Yesterday
+Hôm qua
+
+Today
+Hôm nay
+
+Click to choose a photo
+Nhấp để chọn ảnh
+
+That photo isn't there any more
+Ảnh đó không còn nữa
+
+Choose a photo
+Chọn ảnh
+
+Time with seconds
+Giờ có giây
+
+Greeting
+Lời chào
+
+Battery
+Pin
+
+Song
+Bài hát
+
+Artist
+Nghệ sĩ
+
+Large
+To
+
+Good night
+Chúc ngủ ngon
+
+Good morning
+Chào buổi sáng
+
+Good afternoon
+Chào buổi chiều
+
+Good evening
+Chào buổi tối
+
+Plugged in
+Đang cắm sạc
+
+No timer
+Không hẹn giờ
+
+Empty
+Trống
+
+Choose a photo…
+Chọn ảnh…
+
+Change this widget…
+Đổi tiện ích này…
+
+Colour…
+Màu…
+
+Your own…
+Của riêng bạn…
+
+Bluetooth
+Bluetooth
+
+Network
+Mạng
+
+Now Playing
+Đang phát
+
+Dark Mode
+Chế độ tối
+
+Night Light
+Ánh sáng đêm
+
+Second Screen
+Màn hình thứ hai
+
+Screenshot
+Chụp màn hình
+
+Screen Recording
+Ghi màn hình
+
+Keep Awake
+Giữ thức
+
+Focus
+Tập trung
+
+Display
+Màn hình
+
+Sound
+Âm thanh
+
+Not available
+Không có sẵn
+
+On
+Bật
+
+This screen can't be dimmed from Windows
+Không thể làm mờ màn hình này từ Windows
+
+Edit Controls
+Sửa điều khiển
+
+Not Playing
+Không phát
+
+No paired devices
+Không có thiết bị ghép đôi
+
+Bluetooth is off
+Bluetooth đang tắt
+
+Bluetooth Settings…
+Cài đặt Bluetooth…
+
+Output
+Đầu ra
+
+Looking for speakers…
+Đang tìm loa…
+
+Play something and it shows up here
+Phát gì đó và nó sẽ hiện ở đây
+
+Time's up
+Hết giờ
+
+Again
+Lần nữa
+
+Stop
+Dừng
+
++1 min
++1 phút
+
+This player doesn't say where it is in the song
+Trình phát này không cho biết vị trí trong bài
+
+Stop the timer
+Dừng hẹn giờ
+
+Music wallpapers…
+Hình nền âm nhạc…
+
+Hide the Island
+Ẩn Đảo
+
+Island Settings…
+Cài đặt Đảo…
+
+Connected
+Đã kết nối
+
+Case
+Hộp sạc
+
+Empty Recycle Bin…
+Dọn sạch Thùng rác…
+
+Rename…
+Đổi tên…
+
+Take it apart
+Tháo thư mục
+
+Remove from Dock
+Bỏ khỏi dock
+
+Keep in Dock
+Giữ trong dock
+
+Put in a folder…
+Đưa vào thư mục…
+
+New folder
+Thư mục mới
+
+Show in File Explorer
+Hiện trong File Explorer
+
+Dock Settings…
+Cài đặt dock…
+
+Take out of the folder
+Lấy ra khỏi thư mục
+
+Name this folder
+Đặt tên thư mục này
+
+Cancel
+Hủy
+
+Settings
+Cài đặt
+
+Files
+Tệp
+
+Actions
+Hành động
+
+Default apps
+Ứng dụng mặc định
+
+Browser, music, player
+Trình duyệt, nhạc, trình phát
+
+Resolution, scale, HDR
+Độ phân giải, tỷ lệ, HDR
+
+Sound settings
+Cài đặt âm thanh
+
+Speakers, microphone
+Loa, micrô
+
+Wi-Fi settings
+Cài đặt Wi-Fi
+
+Networks
+Mạng
+
+Bluetooth & devices
+Bluetooth và thiết bị
+
+Headphones, mice, phones
+Tai nghe, chuột, điện thoại
+
+Background
+Nền
+
+Dark mode, accent
+Chế độ tối, màu nhấn
+
+Themes
+Chủ đề
+
+Windows themes
+Chủ đề Windows
+
+Lock screen
+Màn hình khóa
+
+Picture, status
+Ảnh, trạng thái
+
+Taskbar
+Thanh tác vụ
+
+Icons, behaviour
+Biểu tượng, hành vi
+
+Start menu
+Menu Bắt đầu
+
+Layout, folders
+Bố cục, thư mục
+
+Installed apps
+Ứng dụng đã cài
+
+Uninstall, change
+Gỡ cài đặt, thay đổi
+
+Startup apps
+Ứng dụng khởi động
+
+What opens at sign-in
+Những gì mở khi đăng nhập
+
+Windows Update
+Windows Update
+
+Get updates
+Nhận bản cập nhật
+
+Free up space
+Giải phóng dung lượng
+
+Notifications
+Thông báo
+
+Alerts, do not disturb
+Cảnh báo, không làm phiền
+
+Power
+Nguồn điện
+
+Screen and sleep times
+Thời gian màn hình và ngủ
+
+Mouse
+Chuột
+
+Speed, buttons
+Tốc độ, nút
+
+Keyboard
+Bàn phím
+
+Typing, shortcuts
+Gõ, phím tắt
+
+Date & time
+Ngày và giờ
+
+Time zone, clock
+Múi giờ, đồng hồ
+
+Region, keyboards
+Khu vực, bàn phím
+
+Accounts
+Tài khoản
+
+Your info
+Thông tin của bạn
+
+Privacy
+Quyền riêng tư
+
+Permissions
+Quyền
+
+Gaming
+Trò chơi
+
+Game mode, captures
+Chế độ chơi, ghi hình
+
+Night light settings
+Cài đặt ánh sáng đêm
+
+Warmer colours
+Màu ấm hơn
+
+Multitasking
+Đa nhiệm
+
+Snap, desktops
+Chia cửa sổ, màn hình nền
+
+About this PC
+Giới thiệu PC này
+
+Specs, name
+Cấu hình, tên
+
+Troubleshoot
+Khắc phục sự cố
+
+Fix problems
+Sửa lỗi
+
+Fonts
+Phông chữ
+
+Add and view fonts
+Thêm và xem phông chữ
+
+Accessibility
+Trợ năng
+
+Text size, contrast
+Cỡ chữ, độ tương phản
+
+Printers & scanners
+Máy in và máy quét
+
+Add a printer
+Thêm máy in
+
+Private networks
+Mạng riêng
+
+Switch light and dark
+Chuyển sáng và tối
+
+Warmer screen colours
+Màu màn hình ấm hơn
+
+Lock this PC
+Khóa PC này
+
+Put this PC to sleep
+Cho PC này ngủ
+
+Stop this PC sleeping, or let it sleep again
+Không cho PC ngủ, hoặc cho ngủ lại
+
+Restart
+Khởi động lại
+
+Asks first
+Hỏi trước
+
+Shut Down
+Tắt máy
+
+Empty Recycle Bin
+Dọn sạch Thùng rác
+
+Capture part of the screen
+Chụp một phần màn hình
+
+Record Screen
+Ghi màn hình
+
+Record a video
+Quay video
+
+Hide every window
+Ẩn mọi cửa sổ
+
+See everything that's open
+Xem mọi thứ đang mở
+
+Mute
+Tắt tiếng
+
+Turn sound on or off
+Bật hoặc tắt âm thanh
+
+Play or Pause
+Phát hoặc tạm dừng
+
+Control your music
+Điều khiển nhạc của bạn
+
+Next Track
+Bài tiếp theo
+
+Skip this song
+Bỏ qua bài này
+
+5 Minute Timer
+Hẹn giờ 5 phút
+
+Counts down at the top
+Đếm ngược ở phía trên
+
+10 Minute Timer
+Hẹn giờ 10 phút
+
+25 Minute Timer
+Hẹn giờ 25 phút
+
+Stop Timer
+Dừng hẹn giờ
+
+Ends the countdown
+Kết thúc đếm ngược
+
+Wallpapers
+Hình nền
+
+Browse them on the whole screen
+Duyệt trên toàn màn hình
+
+Change the whole look with one click
+Đổi toàn bộ diện mạo chỉ với một cú nhấp
+
+Undo Setup
+Hoàn tác bộ giao diện
+
+Go back to how your desktop was
+Trở lại màn hình nền trước đó
+
+Put things on your desktop, or make your own
+Đặt đồ lên màn hình nền, hoặc tự làm
+
+Show or hide the words of songs
+Hiện hoặc ẩn lời bài hát
+
+Focus Timer
+Hẹn giờ tập trung
+
+Starts the minutes you picked for the focus widget
+Bắt đầu số phút bạn chọn cho tiện ích tập trung
+
+Look, dock and bar
+Diện mạo, dock và thanh
+
+Bring back the normal taskbar
+Đưa thanh tác vụ bình thường trở lại
+
+Setup, changes the whole look
+Bộ giao diện, đổi toàn bộ diện mạo
+
+Calculator · Press Enter to copy
+Máy tính · Nhấn Enter để sao chép
+
+Timer · Press Enter to start
+Hẹn giờ · Nhấn Enter để bắt đầu
+
+Web · Your browser
+Web · Trình duyệt của bạn
+
+App
+Ứng dụng
+
+Search apps
+Tìm ứng dụng
+
+Run
+Chạy
+
+Moving
+Chuyển động
+
+Your Windows wallpaper
+Hình nền Windows của bạn
+
+Picture
+Ảnh
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Đang hỏi Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Hiện dần, vì Wallpaper Engine tự hiển thị hình này
+
+Next kind
+Loại tiếp theo
+
+Use it
+Dùng nó
+
+Close
+Đóng
+
+Silk
+Lụa
+
+Tide
+Thủy triều
+
+Dunes
+Cồn cát
+
+Fern
+Dương xỉ
+
+Petals
+Cánh hoa
+
+Graphite
+Than chì
+
+Cut paper
+Giấy cắt
+
+Marbled ink
+Mực vân đá
+
+Retro print
+In cổ điển
+
+Black hole
+Hố đen
+
+Galaxy
+Thiên hà
+
+Eclipse
+Nhật thực
+
+Bars
+Thanh
+
+Dot matrix
+Ma trận điểm
+
+Ring
+Vòng tròn sáng
+
+Wave
+Sóng
+
+Ridges
+Sườn núi
+
+Record
+Đĩa nhạc
+
+Ripples
+Gợn sóng
+
+Skyline
+Đường chân trời
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine không chịu hiện hình này. Hãy mở Wallpaper Engine và chọn ở đó.
+
+This wallpaper couldn't be shown.
+Không thể hiện hình nền này.
+
+That video isn't there any more.
+Video đó không còn nữa.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows không phát được video này. Hãy thử MP4 (H.264).
+
+There's no picture in this video.
+Video này không có hình.
+
+Top left
+Trên bên trái
+
+Top right
+Trên bên phải
+
+Bottom left
+Dưới bên trái
+
+Bottom right
+Dưới bên phải
+
+All apps
+Tất cả ứng dụng
+
+Show the desktop
+Hiện màn hình nền
+
+All open windows
+Tất cả cửa sổ đang mở
+
+Lock the PC
+Khóa máy
+
+Push your mouse into the glowing corner
+Đẩy chuột vào góc đang phát sáng
+
+Skip
+Bỏ qua
+
+That's a hot corner!
+Đó là góc nóng!
+
+You're all set
+Xong cả rồi
+
+Set more corners
+Cài thêm góc
+
+Looking for the lyrics…
+Đang tìm lời bài hát…
+
+No timed lyrics for this one
+Bài này không có lời theo nhịp
+
+Looking…
+Đang tìm…
+
+You have the newest version.
+Bạn đang có phiên bản mới nhất.
+
+Restarting…
+Đang khởi động lại…
+
+See if there's a newer Flipside.
+Xem có Flipside mới hơn không.
+
+Update
+Cập nhật
+
+Check
+Kiểm tra
+
+A new version
+Phiên bản mới
+
+Couldn't reach GitHub. Try again later.
+Không kết nối được GitHub. Hãy thử lại sau.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside không thể thay đổi tệp trong thư mục của nó. Hãy tải phiên bản mới từ GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Bản tải về bị hỏng nên không có gì thay đổi. Hãy thử lại.
+
+The download stopped, so nothing was changed. Try again.
+Tải về bị dừng nên không có gì thay đổi. Hãy thử lại.
+
+Flipside will be back in a moment.
+Flipside sẽ trở lại ngay.
+
+The update didn't work
+Cập nhật không thành công
+
+Would you like to update?
+Bạn có muốn cập nhật không?
+
+All your settings are just how you left them.
+Mọi cài đặt vẫn y như bạn để lại.
+
+Not now
+Để sau
+
+Yes, update
+Có, cập nhật
+
+Open GitHub
+Mở GitHub
+
+Nice
+Tuyệt
+
+What's new in Flipside
+Có gì mới trong Flipside
+
+Welcome to Flipside
+Chào mừng đến với Flipside
+
+Continue
+Tiếp tục
+
+Start using Flipside
+Bắt đầu dùng Flipside
+
+How do you want it laid out?
+Bạn muốn bố trí thế nào?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Chọn một kiểu và xem màn hình thay đổi. Bạn có thể đổi lại sau trong Cài đặt.
+
+Dock and top bar
+Dock và thanh trên
+
+The full Flipside look
+Diện mạo Flipside đầy đủ
+
+Just the dock
+Chỉ dock
+
+Nothing at the top
+Không có gì ở trên
+
+Just the top bar
+Chỉ thanh trên
+
+Keeps the Windows taskbar
+Giữ thanh tác vụ Windows
+
+Show it on
+Hiện trên
+
+Every monitor
+Mọi màn hình
+
+My main monitor only
+Chỉ màn hình chính
+
+It comes straight back if you quit Flipside.
+Nó trở lại ngay nếu bạn thoát Flipside.
+
+Your dock
+Dock của bạn
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Bạn đã chọn bố cục không có dock, nên ở đây không có gì để cài.
+
+Show the dock after all
+Vẫn hiện dock
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Nó đang ở cuối màn hình. Chỉnh những mục này và nhìn nó, rồi rê chuột qua.
+
+How much icons grow
+Biểu tượng to lên bao nhiêu
+
+When your mouse is over them.
+Khi chuột ở trên chúng.
+
+Show open windows
+Hiện cửa sổ đang mở
+
+Small live pictures when you hover over an app.
+Ảnh trực tiếp nhỏ khi bạn rê chuột lên ứng dụng.
+
+The Island and widgets
+Đảo và tiện ích
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Tiện ích nằm trên hình nền, sau các cửa sổ, nên bạn sẽ thấy chúng khi xong ở đây.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Một viên thuốc ở phía trên hiện ra cho nhạc, âm lượng và hẹn giờ. Để chuột lên để mở. Để hẹn giờ, mở tìm kiếm và gõ “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Chúng bị khóa tại chỗ. Bật mục này để kéo chúng sau khi xong ở đây, rồi nhấp dấu tích xanh để khóa lại.
+
+Pick your look
+Chọn diện mạo của bạn
+
+This changes the dock, the menus and every panel.
+Mục này đổi dock, menu và mọi bảng.
+
+Changes Windows and your apps too.
+Đổi cả Windows và các ứng dụng của bạn.
+
+Icon colour
+Màu biểu tượng
+
+Sound and everyday things
+Âm thanh và những thứ hằng ngày
+
+The volume changes as you move it.
+Âm lượng thay đổi khi bạn kéo.
+
+Volume
+Âm lượng
+
+Shortcuts like Win+E still work.
+Các phím tắt như Win+E vẫn hoạt động.
+
+Red closes, yellow minimises, green fills the screen.
+Đỏ để đóng, vàng để thu nhỏ, xanh để lấp đầy màn hình.
+
+Windows pour into the dock
+Cửa sổ chảy vào dock
+
+When you open, close or minimise them.
+Khi bạn mở, đóng hoặc thu nhỏ chúng.
+
+How to use it
+Cách sử dụng
+
+Try them now if you like. Click anywhere else to close what opens.
+Bạn có thể thử ngay. Nhấp chỗ khác để đóng thứ vừa mở.
+
+Tap the Windows key
+Nhấn phím Windows
+
+Click the magnifying glass at the top
+Nhấp vào kính lúp ở phía trên
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Nhấp ứng dụng để mở, nhấp lần nữa để thu nhỏ. Kéo để sắp xếp, nhấp chuột phải để xem thêm.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Các menu bên trái thuộc về ứng dụng bạn đang dùng. Nhạc, âm lượng và đồng hồ ở bên phải.
+
+Control centre
+Trung tâm điều khiển
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Hai công tắc nhỏ gần đồng hồ. Âm thanh, độ sáng, chế độ tối và chụp màn hình.
+
+Window buttons
+Nút cửa sổ
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Ở bên phải mỗi cửa sổ. Đỏ để đóng, vàng để thu nhỏ, xanh để lấp đầy màn hình.
+
+Ask an AI
+Hỏi AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Chọn Claude, ChatGPT, Gemini, Muse hoặc một AI chạy trên máy bạn. Không gửi gì cho đến khi bạn hỏi.
+
+Settings and quitting
+Cài đặt và thoát
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Tìm "Flipside" để thấy Cài đặt, hoặc "Thoát Flipside" để trở lại Windows bình thường.
+
+This is what it looks like once you've picked one.
+Trông như thế này sau khi bạn chọn.
+
+Easiest
+Dễ nhất
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Ứng dụng Claude hoặc trang web ChatGPT. Câu hỏi của bạn mở ở đó, sẵn sàng gửi.
+
+Free, right in the bar
+Miễn phí, ngay trên thanh
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini với khóa miễn phí từ Google, hoặc Ollama chạy trên chính máy bạn.
+
+With your own API key
+Với khóa API của riêng bạn
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT hoặc Muse trên thanh. Bạn trả tiền cho họ theo mức dùng.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Nhấp Thêm AI ở thanh trên để chọn. Bỏ qua cũng không sao.
+
+Ask your AI
+Hỏi AI của bạn
+
+Allow user tracking?
+Cho phép theo dõi người dùng?
+
+It shows the person who makes Flipside how many people are using it.
+Nó cho người làm ra Flipside biết có bao nhiêu người đang dùng.
+
+What it sends
+Nó gửi gì
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Rằng Flipside đang bật, mười phút một lần, kèm phiên bản và một mã ngẫu nhiên thay đổi mỗi lần khởi động.
+
+What it never sends
+Nó không bao giờ gửi gì
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Tên, tệp hay bất cứ điều gì bạn làm trên máy. Địa chỉ internet của bạn không được lưu.
+
+Yes, allow
+Có, cho phép
+
+No thanks
+Không, cảm ơn
+
+You can change this any time in Settings, under About.
+Bạn có thể đổi bất cứ lúc nào trong Cài đặt, mục Giới thiệu.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Nhấp biểu tượng Flipside ở góc trên bên trái để vào Cài đặt, hoặc để thoát và trở lại Windows bình thường.\nBạn có thể xem lại điều này từ Cài đặt, mục Giới thiệu.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Tìm "Flipside" để mở Cài đặt, hoặc "Thoát Flipside" để trở lại Windows bình thường.\nBạn có thể xem lại điều này từ Cài đặt, mục Giới thiệu.
+
+It didn't send. Check your internet and try again.
+Chưa gửi được. Hãy kiểm tra mạng và thử lại.
+
+Your complaint
+Góp ý của bạn
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Gửi những gì bạn viết, phiên bản Flipside và phiên bản Windows. Vui lòng không ghi tên, mật khẩu hay điều riêng tư.
+
+Send
+Gửi
+
+Write a few words first.
+Hãy viết vài chữ trước.
+
+Sending…
+Đang gửi…
+
+Something wrong?
+Có gì không ổn?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Hãy nói với người làm ra Flipside. Mọi tin đều được đọc, nhưng không thể trả lời từ đây.
+
+Complaints
+Góp ý
+
+Test
+Kiểm thử
+
+Server and Clients
+Máy chủ và máy khách
+
+Find in All Scripts
+Tìm trong mọi script
+
+Recent places
+Place gần đây
+
+Play
+Chơi
+
+Play or Stop
+Chơi hoặc dừng
+
+Pause
+Tạm dừng
+
+Next Frame
+Khung tiếp theo
+
+Build Settings…
+Cài đặt build…
+
+Build and Run
+Build và chạy
+
+Recent projects
+Dự án gần đây
+
+Start Debugging
+Bắt đầu gỡ lỗi
+
+Run Without Debugging
+Chạy không gỡ lỗi
+
+Command Palette…
+Bảng lệnh…
+
+Go to File…
+Đến tệp…
+
+Find in All Files
+Tìm trong mọi tệp
+
+Render
+Kết xuất
+
+Render Image
+Kết xuất ảnh
+
+Render Animation
+Kết xuất hoạt ảnh
+
+Play Animation
+Phát hoạt ảnh
+
+Recent files
+Tệp gần đây
+
+Speakers
+Loa
+
+Not connected
+Chưa kết nối
+
+Data
+Dữ liệu
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Xóa vĩnh viễn mọi thứ trong Thùng rác? Không thể hoàn tác.
+
+Restart your PC now? Save your work first.
+Khởi động lại máy ngay? Hãy lưu công việc trước.
+
+Shut down your PC now? Save your work first.
+Tắt máy ngay? Hãy lưu công việc trước.
+
+Stopped.
+Đã dừng.
+
+Choose your AI
+Chọn AI của bạn
+
+Switch AI
+Đổi AI
+
+Try again
+Thử lại
+
+Settings, AI
+Cài đặt, AI
+
+AI settings
+Cài đặt AI
+
+Google gives you one free.
+Google cho bạn một khóa miễn phí.
+
+Making one is free, then you pay for what you use.
+Tạo miễn phí, sau đó trả theo mức dùng.
+
+Add key
+Thêm khóa
+
+Ask, and it opens in Claude
+Hãy hỏi, nó sẽ mở trong Claude
+
+Ask, and it opens in ChatGPT
+Hãy hỏi, nó sẽ mở trong ChatGPT
+
+Claude app
+Ứng dụng Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Miễn phí, không cần khóa. Mở câu hỏi trong ứng dụng hoặc trang web Claude.
+
+ChatGPT website
+Trang web ChatGPT
+
+Free, no key. Opens your question in your browser.
+Miễn phí, không cần khóa. Mở câu hỏi trong trình duyệt.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Miễn phí, không cần khóa. Chạy trên chính máy bạn, nên không có gì ra ngoài.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Cần khóa. Google có gói miễn phí và có thể dùng những gì bạn gõ để cải thiện sản phẩm.
+
+Get a key
+Lấy khóa
+
+Needs an API key. You pay Anthropic for what you use.
+Cần khóa API. Bạn trả tiền cho Anthropic theo mức dùng.
+
+Needs an API key. You pay OpenAI for what you use.
+Cần khóa API. Bạn trả tiền cho OpenAI theo mức dùng.
+
+Needs an API key. You pay Meta for what you use.
+Cần khóa API. Bạn trả tiền cho Meta theo mức dùng.
+
+Counting
+Đếm
+
+Count me
+Tính cả tôi
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Cho người làm ra Flipside biết có thêm một bản đang chạy và phiên bản nào. Không bao giờ nói bạn là ai.
+
+left
+trái
+
+right
+phải
+
+bottom
+dưới
+
+top left
+trên bên trái
+
+top right
+trên bên phải
+
+bottom left
+dưới bên trái
+
+bottom right
+dưới bên phải
+
+Folder
+Thư mục
+
+Speaks your language
+Nói ngôn ngữ của bạn
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Chọn trong Cài đặt, mục Chung. Và mỗi ngày một lần, một ghi chú nhỏ chỉ ra điều bạn chưa thử.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Bộ giao diện đổi cùng lúc hình nền, màu, biểu tượng, dock và tiện ích. Tìm trong Cài đặt, mục Bộ giao diện, và quay lại bất cứ lúc nào.
+
+Make every part your own
+Biến từng phần thành của bạn
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Mười một kiểu biểu tượng, tám hình dạng, và kiểu riêng cho dock, thanh trên, Đảo, tiện ích, đồng hồ và phông chữ. Cài đặt, rồi Kiểu.
+
+See your wallpapers big
+Xem hình nền cỡ lớn
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Nhấp logo Flipside, rồi Hình nền. Hình từ Wallpaper Engine cũng ở đó, nếu bạn có.
+
+Says hello to your AirPods
+Chào AirPods của bạn
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Khi AirPods, iPhone hoặc thứ gì bạn đã ghép đôi kết nối, Đảo sẽ hiện nó, kèm pin nếu biết. Cài đặt, rồi Đảo.
+
+Lyrics, and wallpapers that hear music
+Lời bài hát, và hình nền biết nghe nhạc
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Để chuột trên Đảo để có trình phát đầy đủ. Lời bài hát tắt cho đến khi bạn bật. Tám hình nền mới chuyển động theo nhạc.
+
+Make your own widgets
+Tự làm tiện ích
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Chọn nội dung và đặt màu riêng cho từng cái. Còn có đang phát, hẹn giờ tập trung, đồng hồ thế giới và ảnh.
+
+Dotted icons and folders
+Biểu tượng chấm và thư mục
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Biểu tượng chấm sáng đủ màu dưới chuột. Kéo một ứng dụng lên ứng dụng khác trong dock để tạo thư mục.
+
+For people who make things
+Cho những người sáng tạo
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender và VS Code có menu riêng ở thanh trên. Nhấp chuột phải trong dock để xem dự án gần đây.
+
+AI
+AI
+
+Search languages
+Tìm ngôn ngữ
+
+No language with that name.
+Không có ngôn ngữ nào tên như vậy.
+
+Choose your language
+Chọn ngôn ngữ của bạn
+
+You can change it later in Settings, under General.
+Bạn có thể đổi sau trong Cài đặt, mục Chung.
+
+Write a script that says hello
+Viết một script nói xin chào
+
+Here's one in Python:
+Đây là một script bằng Python:
+
+Save it as *hello.py*, then run it.
+Lưu thành *hello.py*, rồi chạy.
+
+Save it as hello.py, then run it.
+Lưu thành hello.py, rồi chạy.
+
+Example, not a real answer
+Ví dụ, không phải câu trả lời thật
+
+Got an idea for dinner tonight?
+Có ý tưởng nào cho bữa tối nay không?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*Mì Ý bơ tỏi* thì sao? Mất khoảng 15 phút, và chắc bạn đã có gần đủ nguyên liệu.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Mì Ý bơ tỏi thì sao? Mất khoảng 15 phút, và chắc bạn đã có gần đủ nguyên liệu.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Đẩy vào góc {0} bất cứ lúc nào để “{1}”. Muốn đổi, vào Cài đặt, rồi Màn hình nền và dock.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Nó đang ở cạnh {0} của màn hình. Chỉnh những mục này và nhìn nó, rồi rê chuột qua.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Đi hết cỡ đến cạnh {0} của màn hình và giữ một lát.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} đã sẵn sàng. Đây là bản beta nên có thể có vài lỗi.
+
+Push your mouse to the {0} edge to bring it back.
+Đẩy chuột đến cạnh {0} để đưa nó trở lại.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} cần khóa trước. Thêm trong Cài đặt, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} đã sẵn sàng. Cài đặt của bạn giữ nguyên.
+
+{0}, then type an app, a file or a setting.
+{0}, rồi gõ ứng dụng, tệp hoặc cài đặt.
+
+{0} needs a key before it can answer here. 
+{0} cần khóa trước khi có thể trả lời ở đây. 
+
+Tap the Windows key or press {0}
+Nhấn phím Windows hoặc {0}
+
+What should the {0} corner do?
+Góc {0} sẽ làm gì?
+
+Search “{0}” on the web
+Tìm “{0}” trên web
+
+Windows Settings · {0}
+Cài đặt Windows · {0}
+
+Clipboard · Copied {0}
+Bảng tạm · Đã sao chép {0}
+
+Updated to version {0}
+Đã cập nhật lên phiên bản {0}
+
+You have {0} monitors.
+Bạn có {0} màn hình.
+
+Start a timer for {0}
+Bắt đầu hẹn giờ {0}
+
+You've tried {0} of {1}
+Bạn đã thử {0} trên {1}
+
+Downloading {0}… {1}%
+Đang tải {0}… {1}%
+
+Folder · {0} items
+Thư mục · {0} mục
+
+Ready, {0} models
+Sẵn sàng, {0} mô hình
+
+Close {0} Windows
+Đóng {0} cửa sổ
+
+Downloading {0}
+Đang tải {0}
+
+Processor {0}%
+Bộ xử lý {0}%
+
+{0} is out now
+{0} đã ra mắt
+
+You're on {0}
+Bạn đang dùng {0}
+
+Storage {0}%
+Lưu trữ {0}%
+
+Battery {0}%
+Pin {0}%
+
+Action · {0}
+Hành động · {0}
+
+Starting {0}
+Đang khởi động {0}
+
+Version {0}
+Phiên bản {0}
+
+Memory {0}%
+Bộ nhớ {0}%
+
+{0} minutes
+{0} phút
+
+{0} widget
+Tiện ích {0}
+
+{0} lines
+{0} dòng
+
+Press {0}
+Nhấn {0}
+
+Hide {0}
+Ẩn {0}
+
+Quit {0}
+Thoát {0}
+
+Line {0}
+Dòng {0}
+
+{0} key
+Khóa {0}
+
+{0} of {1}
+{0} trên {1}
+
+Ask {0}
+Hỏi {0}
+
+—  {0}
+—  {0}

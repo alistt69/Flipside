@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+זכוכית
+
+Frosted
+חלבי
+
+Pills
+גלולות
+
+Shade
+הצללה
+
+None
+ללא
+
+Solid
+אחיד
+
+Desktop
+שולחן עבודה
+
+File
+קובץ
+
+Edit
+עריכה
+
+View
+תצוגה
+
+Go
+מעבר
+
+Window
+חלון
+
+Add AI
+הוספת AI
+
+Update Flipside…
+עדכון Flipside…
+
+About Flipside
+אודות Flipside
+
+About
+אודות
+
+Wallpapers…
+טפטים…
+
+Setups…
+ערכות…
+
+Settings…
+הגדרות…
+
+Appearance
+מראה
+
+Report a problem…
+דיווח על בעיה…
+
+Windows Settings…
+הגדרות Windows…
+
+Task Manager
+מנהל המשימות
+
+Sleep
+שינה
+
+Restart…
+הפעלה מחדש…
+
+Shut Down…
+כיבוי…
+
+Lock Screen
+נעילת מסך
+
+Quit Flipside
+יציאה מ-Flipside
+
+New Window
+חלון חדש
+
+Show Desktop
+הצגת שולחן העבודה
+
+New
+חדש
+
+New Tab
+כרטיסייה חדשה
+
+Open…
+פתיחה…
+
+Save
+שמירה
+
+Print…
+הדפסה…
+
+Close Window
+סגירת חלון
+
+Undo
+ביטול פעולה
+
+Redo
+ביצוע מחדש
+
+Cut
+גזירה
+
+Copy
+העתקה
+
+Paste
+הדבקה
+
+Select All
+בחירת הכול
+
+Find…
+חיפוש…
+
+Emoji & Symbols
+אמוג'י וסמלים
+
+Zoom In
+הגדלה
+
+Zoom Out
+הקטנה
+
+Actual Size
+גודל אמיתי
+
+Reload
+טעינה מחדש
+
+Full Screen
+מסך מלא
+
+All Windows
+כל החלונות
+
+Back
+אחורה
+
+Forward
+קדימה
+
+Home
+בית
+
+Documents
+מסמכים
+
+Downloads
+הורדות
+
+Pictures
+תמונות
+
+This PC
+המחשב הזה
+
+Recycle Bin
+סל המיחזור
+
+Minimise
+מזעור
+
+Restore Size
+שחזור גודל
+
+Fill Screen
+מילוי המסך
+
+Left Half
+חצי שמאלי
+
+Right Half
+חצי ימני
+
+Try it
+לנסות
+
+Wallpapers that move
+טפטים שזזים
+
+Twenty of them, and some dance to your music.
+עשרים טפטים, וחלקם רוקדים למוזיקה שלך.
+
+Pick one
+בחירה
+
+Search everything
+לחפש הכול
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+מקישים על מקש Windows ומתחילים להקליד. אפליקציות, קבצים והגדרות יופיעו.
+
+Peek at open windows
+הצצה לחלונות פתוחים
+
+Rest your mouse on an app in the dock to see its windows live.
+משאירים את העכבר על אפליקציה בעגינה כדי לראות את החלונות שלה בזמן אמת.
+
+Wi-Fi, sound and brightness
+Wi-Fi, קול ובהירות
+
+They're all behind this button, with dark mode and screenshots.
+הכול מאחורי הכפתור הזה, יחד עם מצב כהה וצילומי מסך.
+
+Open it
+פתיחה
+
+A whole new look in one click
+מראה חדש לגמרי בלחיצה אחת
+
+A setup changes the wallpaper, icons, dock and widgets together.
+ערכה משנה יחד את הטפט, הסמלים, העגינה והווידג'טים.
+
+See them
+לראות אותן
+
+Setups
+ערכות
+
+Set a timer by typing
+הגדרת טיימר בהקלדה
+
+Open search and type “timer 10” for ten minutes.
+פותחים את החיפוש ומקלידים "timer 10" לעשר דקות.
+
+Put a clock on your desktop
+שעון על שולחן העבודה
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+או לוח שנה, תמונה, נתוני המחשב או משהו שיצרת.
+
+Choose widgets
+בחירת ווידג'טים
+
+Widgets
+ווידג'טים
+
+Make a folder in the dock
+יצירת תיקייה בעגינה
+
+Drag one app onto another and hold it there for a moment.
+גוררים אפליקציה אחת מעל אחרת ומחזיקים שם רגע.
+
+Change every part
+לשנות כל חלק
+
+Icons, dock, top bar, clock and font each have their own styles.
+לסמלים, לעגינה, לסרגל העליון, לשעון ולגופן יש סגנונות משלהם.
+
+Open Styles
+פתיחת סגנונות
+
+Styles
+סגנונות
+
+Transparent
+שקוף
+
+Normal
+רגיל
+
+Classic
+קלאסי
+
+Scroll to change the volume
+גלילה לשינוי עוצמת הקול
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+שמים את העכבר על הרמקול ומסובבים את הגלגלת. לחיצה ימנית משתיקה.
+
+Hot corners
+פינות פעילות
+
+Push your mouse into a corner of the screen to make something happen.
+דוחפים את העכבר לפינת המסך כדי שמשהו יקרה.
+
+Set one up
+הגדרת פינה
+
+Nothing
+כלום
+
+Find what you copied earlier
+למצוא מה שהעתקת קודם
+
+Search looks through the things you've copied too.
+החיפוש עובר גם על דברים שהעתקת.
+
+Clipboard
+לוח
+
+Keep your PC awake
+להשאיר את המחשב ער
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+מפעילים "להשאיר ער" בהורדה ארוכה, והמחשב לא ייכנס לשינה.
+
+Show me
+להראות לי
+
+The dock can go on the side
+העגינה יכולה להיות בצד
+
+Left or right leaves more room for tall windows.
+שמאל או ימין משאירים יותר מקום לחלונות גבוהים.
+
+Move it
+להזיז אותה
+
+Desktop & Dock
+שולחן עבודה ועגינה
+
+Bottom
+למטה
+
+Do sums in search
+חישובים בחיפוש
+
+Type something like 18*24 and press Enter to copy the answer.
+מקלידים משהו כמו 18*24 ולוחצים Enter כדי להעתיק את התשובה.
+
+Sing along
+לשיר יחד
+
+The Island at the top can show the words in time with your music.
+האי שלמעלה יכול להציג את המילים בקצב המוזיקה.
+
+Turn on lyrics
+הפעלת מילות שירים
+
+Island
+האי
+
+Right-click for more
+לחיצה ימנית לעוד
+
+Right-click anything in the dock to pin it, close it or open a new window.
+לחיצה ימנית על כל דבר בעגינה מאפשרת להצמיד, לסגור או לפתוח חלון חדש.
+
+Ask an AI from the top bar
+לשאול AI מהסרגל העליון
+
+Connect the one you already use. Nothing is sent until you ask something.
+מחברים את זה שכבר בשימוש. שום דבר לא נשלח עד ששואלים.
+
+Choose one
+בחירה
+
+Another tip
+עוד טיפ
+
+Got it
+הבנתי
+
+Light
+בהיר
+
+Auto
+אוטומטי
+
+General
+כללי
+
+Wallpaper
+טפט
+
+Menu Bar
+סרגל תפריטים
+
+Control Centre
+מרכז בקרה
+
+Spotlight
+Spotlight
+
+Tips
+טיפים
+
+Search
+חיפוש
+
+Same as Windows
+כמו ב-Windows
+
+Language
+שפה
+
+Flipside's own words. Apps and Windows keep theirs.
+רק המילים של Flipside. אפליקציות ו-Windows נשארים כמו שהם.
+
+Open Flipside when you sign in
+פתיחת Flipside בכניסה למחשב
+
+Starts with Windows.
+עולה יחד עם Windows.
+
+Hide the Windows taskbar
+הסתרת שורת המשימות של Windows
+
+It comes straight back when you quit Flipside.
+היא חוזרת מיד כשיוצאים מ-Flipside.
+
+Show Flipside on every screen
+הצגת Flipside בכל המסכים
+
+The dock and the bar at the top appear on all your monitors.
+העגינה והסרגל העליון מופיעים בכל המסכים.
+
+Hide the Windows taskbar on my other screens too
+הסתרת שורת המשימות של Windows גם במסכים האחרים
+
+Screenshots
+צילומי מסך
+
+Show Flipside in screenshots and recordings
+הצגת Flipside בצילומי מסך ובהקלטות
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+כשזה פועל, הזכוכית מציגה תמונה קפואה של מה שמאחוריה ומתרעננת כשעוברים חלון.
+
+Puts your normal taskbar back.
+מחזיר את שורת המשימות הרגילה.
+
+Quit
+יציאה
+
+Dark
+כהה
+
+Clear to frosted.
+משקוף לחלבי.
+
+Glass opacity
+אטימות הזכוכית
+
+Everything else
+כל השאר
+
+Icons, dock, top bar, Island, widgets, clock and font
+סמלים, עגינה, סרגל עליון, האי, ווידג'טים, שעון וגופן
+
+Each one has its own styles, shapes and colours.
+לכל אחד סגנונות, צורות וצבעים משלו.
+
+Dock
+עגינה
+
+Show the dock
+הצגת העגינה
+
+Size
+גודל
+
+Where it sits
+איפה היא נמצאת
+
+Left
+שמאל
+
+Right
+ימין
+
+Magnification
+הגדלה
+
+Hide the dock
+הסתרת העגינה
+
+Never
+אף פעם
+
+When a window covers it
+כשחלון מכסה אותה
+
+Always
+תמיד
+
+Covered
+מכוסה
+
+Coloured window buttons
+כפתורי חלון צבעוניים
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+אדום סוגר, צהוב ממזער, ירוק מגדיל. אפליקציות שמסתירות את הכפתורים מתוכנות אחרות שומרות על שלהן.
+
+Open and close animations
+אנימציות פתיחה וסגירה
+
+Windows grow out of the dock and pour back into it. On your main screen.
+חלונות צומחים מהעגינה וזורמים חזרה אליה. במסך הראשי.
+
+Never used them?
+עוד לא השתמשת?
+
+Try one out, it takes ten seconds.
+שווה לנסות, זה לוקח עשר שניות.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+דוחפים את העכבר לפינת המסך ומחזיקים שם רגע. הפינות נחות כשמשחק או סרטון ממלאים את המסך.
+
+Apps
+אפליקציות
+
+Show window previews
+הצגת תצוגה מקדימה של חלונות
+
+Rest the mouse on an app that's open.
+משאירים את העכבר על אפליקציה פתוחה.
+
+Mark the apps that are open
+סימון אפליקציות פתוחות
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+נקודות, קווים, זוהר או מסגרת. בוחרים בסגנונות.
+
+Show open apps that aren't kept in the dock
+הצגת אפליקציות פתוחות שאינן קבועות בעגינה
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+גוררים סמלים כדי לסדר אותם. מחזיקים אחד מעל אחר כדי ליצור תיקייה. גוררים רחוק מהעגינה כדי להסיר, או לוחצים לחיצה ימנית כדי להשאיר.
+
+Show the menu bar
+הצגת סרגל התפריטים
+
+24-hour clock
+שעון 24 שעות
+
+Show seconds
+הצגת שניות
+
+Other apps' tray icons
+סמלי מגש של אפליקציות אחרות
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+לוחצים על « בסרגל כדי להציג או להסתיר אותם. הכיבוי ייכנס לתוקף בהפעלה הבאה של Flipside.
+
+The Island
+האי
+
+Show the Island
+הצגת האי
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+גלולה קטנה בראש המסך הראשי. היא יוצאת למוזיקה ולעוצמת הקול. משאירים עליה את העכבר כדי לפתוח.
+
+Lyrics
+מילות שירים
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+מציג את המילים בקצב השיר. לשם כך נשלחים שם השיר, האמן והאורך אל lrclib.net, ספריית מילים חינמית. כבוי כברירת מחדל.
+
+When a device connects
+כשמכשיר מתחבר
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, ‏iPhone, ‏iPad או כל דבר שמשויך למחשב הזה. מציג את השם, ואת הסוללה אם היא ידועה.
+
+Any device
+כל מכשיר
+
+Apple only
+רק Apple
+
+Off
+כבוי
+
+Timer
+טיימר
+
+Or open search and type “timer 10”.
+או פותחים את החיפוש ומקלידים "timer 10".
+
+Start a timer
+הפעלת טיימר
+
+1 minute
+דקה אחת
+
+5 minutes
+5 דקות
+
+10 minutes
+10 דקות
+
+25 minutes
+25 דקות
+
+1 hour
+שעה אחת
+
+Music
+מוזיקה
+
+Music wallpapers
+טפטים מוזיקליים
+
+Eight that move to whatever your PC is playing.
+שמונה שזזים לפי מה שהמחשב מנגן.
+
+Browse
+עיון
+
+Bars and wallpapers in
+צבע העמודות והטפטים
+
+The colour of everything that moves to music.
+הצבע של כל מה שזז למוזיקה.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+הם מקשיבים לקול שהמחשב מנגן, אף פעם לא למיקרופון. שום דבר לא מוקלט, נשמר או נשלח.
+
+Tiles
+אריחים
+
+Shortcut
+קיצור דרך
+
+Opens search from anywhere.
+פותח את החיפוש מכל מקום.
+
+Another program is using this shortcut. Try a different one.
+תוכנה אחרת משתמשת בקיצור הזה. כדאי לנסות אחר.
+
+Windows key opens search
+מקש Windows פותח חיפוש
+
+Tap it on its own. Shortcuts like Win+E still work.
+מקישים עליו לבד. קיצורים כמו Win+E עדיין עובדים.
+
+Search files
+חיפוש קבצים
+
+Uses Windows' own index of your user folder.
+משתמש באינדקס של Windows לתיקיית המשתמש שלך.
+
+Search clipboard history
+חיפוש בהיסטוריית הלוח
+
+Only if clipboard history is on in Windows (Win+V).
+רק אם היסטוריית הלוח פועלת ב-Windows ‏(Win+V).
+
+Web
+אינטרנט
+
+Search with
+חיפוש באמצעות
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+עגינת זכוכית, סרגל תפריטים, מרכז בקרה וחיפוש ל-Windows 10 ו-11.
+
+Welcome screen
+מסך פתיחה
+
+Set everything up again, and see how it all works.
+להגדיר הכול מחדש ולראות איך זה עובד.
+
+Open
+פתיחה
+
+What's new
+מה חדש
+
+The newest things in Flipside, in moving pictures.
+הדברים החדשים ב-Flipside, בתמונות זזות.
+
+Show
+הצגה
+
+Get help, hear about new versions and show off your desktop.
+לקבל עזרה, לשמוע על גרסאות חדשות ולהציג את שולחן העבודה.
+
+Join
+הצטרפות
+
+Its files
+הקבצים שלו
+
+Your settings and a log. They stay on this PC.
+ההגדרות שלך ויומן. הם נשארים במחשב הזה.
+
+Updates
+עדכונים
+
+Newer versions
+גרסאות חדשות יותר
+
+Look for new versions
+חיפוש גרסאות חדשות
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+שואל את GitHub פעם ביום מהי הגרסה החדשה ביותר. שום דבר לא מותקן עד שלוחצים על עדכון.
+
+Everything Flipside can do that's easy to miss.
+כל מה ש-Flipside יודע לעשות וקל לפספס.
+
+Point things out
+להראות לי דברים
+
+A small note about something you haven't used yet. One a day at most.
+פתק קטן על משהו שעוד לא השתמשת בו. לכל היותר אחד ביום.
+
+Not tried yet
+עוד לא נוסה
+
+You've used these
+באלה כבר השתמשת
+
+Not chosen yet
+עוד לא נבחר
+
+Show the AI button
+הצגת כפתור ה-AI
+
+In the bar at the top of the screen.
+בסרגל שבראש המסך.
+
+Your AI
+ה-AI שלך
+
+Pick who answers your questions.
+בוחרים מי עונה על השאלות.
+
+Model
+מודל
+
+Bigger models answer better and use up more.
+מודלים גדולים עונים טוב יותר וצורכים יותר.
+
+Checking…
+בבדיקה…
+
+A separate free app. Pick its model by clicking the name in the chat.
+אפליקציה חינמית נפרדת. בוחרים מודל בלחיצה על השם בצ'אט.
+
+Don't have it?
+אין לך?
+
+Get Ollama
+להוריד את Ollama
+
+Not running
+לא פועל
+
+Running, no models yet
+פועל, עדיין אין מודלים
+
+Ready, 1 model
+מוכן, מודל אחד
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+המפתחות נעולים בהצפנה של Windows, כך שרק חשבון Windows שלך במחשב הזה יכול לפתוח אותם. מפתח נשלח רק לחברה שהוא שייך לה.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside לא שולח כלום עד ששואלים, ואז רק ל-AI שנבחר. הוא לא שומר צ'אטים, אבל החברה עשויה לשמור את מה שנשלח. מינוי ל-Claude או ל-ChatGPT לא כולל מפתח, ולכן כדאי לבחור את אפליקציית Claude או את אתר ChatGPT.
+
+Saved
+נשמר
+
+Flipside never shows it again.
+Flipside לא יציג אותו שוב.
+
+Remove
+הסרה
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+זה לא נראה כמו מפתח. כדאי להעתיק שוב ולהדביק את כולו.
+
+Windows couldn't save that key.
+Windows לא הצליח לשמור את המפתח.
+
+Paste your key
+הדבקת המפתח
+
+Google gives you a key for free
+Google נותנת מפתח בחינם
+
+Make a key
+יצירת מפתח
+
+Free use has a daily limit.
+לשימוש חינמי יש מגבלה יומית.
+
+Making one is free. You pay for each question, usually a tiny amount.
+היצירה בחינם. משלמים על כל שאלה, בדרך כלל סכום זעיר.
+
+See them big
+לראות אותם בגדול
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+לעיין בהכול במסך מלא, כולל אלה של Wallpaper Engine.
+
+Browse everything on the whole screen.
+לעיין בהכול במסך מלא.
+
+How a new one arrives
+איך טפט חדש מופיע
+
+Between Flipside's own wallpapers.
+בין הטפטים של Flipside.
+
+Circle
+עיגול
+
+Wipe
+ניגוב
+
+Slide
+החלקה
+
+Fade
+עמעום
+
+Motion
+תנועה
+
+Turn it off to keep the picture still. That also saves power.
+מכבים כדי שהתמונה תישאר קפואה. זה גם חוסך בחשמל.
+
+Rest when you're away
+לנוח כשאין איש
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+אחרי חמש דקות בלי עכבר או מקלדת, דברים זזים נעצרים עד שחוזרים. לא בזמן מוזיקה או סרטון.
+
+Flowing colours
+צבעים זורמים
+
+Handmade
+עבודת יד
+
+Space
+חלל
+
+Moves to your music
+זזים למוזיקה
+
+Colour of the music ones
+צבע הטפטים המוזיקליים
+
+It can follow the cover of the song that's playing.
+יכול להתאים לעטיפה של השיר שמתנגן.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+אלה מקשיבים לקול שהמחשב מנגן, אף פעם לא למיקרופון. שום דבר לא מוקלט, נשמר או נשלח.
+
+Add a video
+הוספת סרטון
+
+Choose a video
+בחירת סרטון
+
+Your videos
+הסרטונים שלך
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+הטפטים מתנגנים בלי קול ונעצרים כשחלון או משחק מכסים את המסך.
+
+From your Wallpaper Engine
+מתוך Wallpaper Engine שלך
+
+Your Steam wallpapers
+הטפטים שלך מ-Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+מוצגים בגדול, עם שמות. Wallpaper Engine מנגן אותם, ולכן מתג התנועה לא משפיע עליהם. כל מה שמסומן למבוגרים הושמט.
+
+From the cover
+מהעטיפה
+
+White
+לבן
+
+Blue
+כחול
+
+Green
+ירוק
+
+Amber
+ענבר
+
+Coral
+אלמוג
+
+Pink
+ורוד
+
+Violet
+סגול
+
+Remove from this list
+הסרה מהרשימה
+
+Move them around
+להזיז אותם
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+הם נעולים במקומם עד שמפעילים את זה. גוררים לאן שרוצים ולוחצים על הסימון הכחול.
+
+1 line
+שורה אחת
+
+Change
+שינוי
+
+Make your own
+ליצור משלך
+
+Pick what it shows, how big and in which colours.
+בוחרים מה הוא מציג, מה הגודל ובאילו צבעים.
+
+New widget
+ווידג'ט חדש
+
+My widget
+הווידג'ט שלי
+
+Day
+יום
+
+Medium
+בינוני
+
+Time
+שעה
+
+Huge
+ענק
+
+Date
+תאריך
+
+Small
+קטן
+
+Yours
+שלך
+
+Ready-made
+מוכנים
+
+Colours
+צבעים
+
+Photo
+תמונה
+
+No photo yet
+עדיין אין תמונה
+
+Choose
+בחירה
+
+Focus timer
+טיימר ריכוז
+
+Minutes
+דקות
+
+World clocks
+שעוני עולם
+
+Middle
+אמצע
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+הווידג'טים מונחים על הטפט, מאחורי החלונות, במסך הראשי. לחיצה ימנית על אחד מהם לעוד אפשרויות.
+
+Text
+טקסט
+
+Six letters and digits, like FF8800
+שש אותיות וספרות, כמו FF8800
+
+Tall
+גבוה
+
+Big
+גדול
+
+Name
+שם
+
+Shape
+צורה
+
+In the middle
+במרכז
+
+Or against the left side.
+או צמוד לצד שמאל.
+
+Your own words
+מילים משלך
+
+Hello
+שלום
+
+Turn lyrics on under Island to see the words.
+מפעילים מילות שירים תחת האי כדי לראות את המילים.
+
+Line
+שורה
+
+Up
+למעלה
+
+Down
+למטה
+
+Add a line
+הוספת שורה
+
+Add
+הוספה
+
+What it shows
+מה הוא מציג
+
+Pick a pair
+בחירת זוג
+
+Or type your own.
+או להקליד משלך.
+
+Finished?
+סיימת?
+
+It's already on your desktop.
+הוא כבר על שולחן העבודה.
+
+Delete
+מחיקה
+
+Done
+סיום
+
+Changed your mind?
+התחרטת?
+
+Puts everything back to how it was before the last setup.
+מחזיר הכול למצב שלפני הערכה האחרונה.
+
+Go back
+חזרה
+
+Right-click one of yours to remove it.
+לחיצה ימנית על ערכה שלך מאפשרת להסיר אותה.
+
+Keep the way it looks now
+לשמור את המראה הנוכחי
+
+Saves the wallpaper, colours, icons, dock and widgets.
+שומר את הטפט, הצבעים, הסמלים, העגינה והווידג'טים.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+ערכה משנה את הטפט, המצב הבהיר או הכהה, הסמלים, העגינה והווידג'טים. האפליקציות וכל השאר נשארים כמו שהם.
+
+Clear
+שקוף
+
+Outline
+קווי מתאר
+
+Default
+ברירת מחדל
+
+Tinted
+גוון
+
+Bold
+מודגש
+
+Pixel
+פיקסל
+
+Pastel
+פסטל
+
+Neon
+ניאון
+
+Mono
+מונו
+
+Circles
+עיגולים
+
+Dotted
+מנוקד
+
+Squares
+ריבועים
+
+Hexagons
+משושים
+
+Flowers
+פרחים
+
+After hours
+אחרי שעות העבודה
+
+Ink
+דיו
+
+Sunday paper
+עיתון סוף שבוע
+
+Glass tiles
+אריחי זכוכית
+
+Paper
+נייר
+
+Red
+אדום
+
+Sherbet
+סורבה
+
+Butter
+חמאה
+
+Mint
+מנטה
+
+Rose
+ורד
+
+Lilac
+לילך
+
+Deep end
+המים העמוקים
+
+Navy
+כחול כהה
+
+Record shop
+חנות תקליטים
+
+Greenhouse
+חממה
+
+Forest
+יער
+
+Arcade
+ארקייד
+
+Far out
+רחוק רחוק
+
+Bare
+חשוף
+
+No tile
+בלי אריח
+
+Late shift
+משמרת לילה
+
+Glow
+זוהר
+
+Rings
+טבעות
+
+Black
+שחור
+
+Cartridge
+קרטרידג'
+
+Lines
+קווים
+
+Typewriter
+מכונת כתיבה
+
+Soft play
+משחק רך
+
+Minimal
+מינימלי
+
+Friendly
+ידידותי
+
+Cover
+עטיפה
+
+Dots
+נקודות
+
+Before
+לפני
+
+Go back to how it was
+לחזור למה שהיה
+
+Save this one…
+לשמור את זה…
+
+Drops
+טיפות
+
+Leaves
+עלים
+
+Frame
+מסגרת
+
+Roman
+רומי
+
+Digital
+דיגיטלי
+
+Clean
+נקי
+
+Bookish
+ספרותי
+
+Handwritten
+כתב יד
+
+Comic
+קומיקס
+
+Style
+סגנון
+
+Colour
+צבע
+
+No colour
+ללא צבע
+
+Corners
+פינות
+
+Square to round.
+מרובע ועד עגול.
+
+Surprise me
+להפתיע אותי
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+מרכיב מראה חדש. הטפט והווידג'טים נשארים במקומם.
+
+Back to normal
+חזרה לרגיל
+
+Every style on this page, the way Flipside comes.
+כל הסגנונות בדף הזה, כמו ש-Flipside מגיע.
+
+Reset
+איפוס
+
+Icons
+סמלים
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+מנוקד, קווי מתאר ומונו מציגים את הצבעים כשהעכבר עליהם.
+
+Rounded
+מעוגל
+
+For the Tinted style.
+לסגנון גוון.
+
+Stretch across the screen
+למתוח לרוחב המסך
+
+From one side to the other, like a taskbar.
+מצד לצד, כמו שורת משימות.
+
+Open apps
+אפליקציות פתוחות
+
+Mark
+סימון
+
+Turned off right now. Picking one turns them back on.
+כבוי כרגע. בחירה תפעיל אותו שוב.
+
+Black or white, whichever shows best
+שחור או לבן, מה שנראה טוב יותר
+
+Top bar
+סרגל עליון
+
+Not for Shade or None.
+לא עבור הצללה או ללא.
+
+Cover takes its colour from the song that's playing.
+עטיפה לוקחת את הצבע מהשיר שמתנגן.
+
+Always dark enough to read.
+תמיד כהה מספיק לקריאה.
+
+Widgets you've given their own colours keep them.
+ווידג'טים שקיבלו צבעים משלהם שומרים עליהם.
+
+Clock
+שעון
+
+Menus, search and control centre
+תפריטים, חיפוש ומרכז בקרה
+
+Letters
+אותיות
+
+Font
+גופן
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+מצב בהיר וכהה ושקיפות הזכוכית נמצאים תחת מראה. את כל המראה אפשר לשמור תחת ערכות.
+
+The time on a glass dial.
+השעה על לוח זכוכית.
+
+PC stats
+נתוני מחשב
+
+Processor, memory and storage.
+מעבד, זיכרון ואחסון.
+
+Calendar
+לוח שנה
+
+Today and the month around it.
+היום והחודש שסביבו.
+
+Now playing
+מתנגן עכשיו
+
+The song, its cover and buttons, with bars that follow the sound.
+השיר, העטיפה והכפתורים, עם עמודות שעוקבות אחרי הקול.
+
+The words, in time with the song.
+המילים, בקצב השיר.
+
+Visualizer
+ויזואלייזר
+
+Just the bars, moving to your music.
+רק העמודות, זזות למוזיקה.
+
+Click to start. Scroll on it to change the minutes.
+לחיצה להתחלה. גלילה עליו משנה את הדקות.
+
+The time in three places.
+השעה בשלושה מקומות.
+
+One of your pictures, on your desktop.
+אחת התמונות שלך, על שולחן העבודה.
+
+Processor
+מעבד
+
+Memory
+זיכרון
+
+Storage
+אחסון
+
+Done editing
+סיום עריכה
+
+Edit widgets
+עריכת ווידג'טים
+
+Hide this widget
+הסתרת הווידג'ט הזה
+
+Put widgets back in the corner
+החזרת הווידג'טים לפינה
+
+Widget Settings…
+הגדרות ווידג'טים…
+
+Sky
+שמיים
+
+Your own
+משלך
+
+Square
+ריבוע
+
+Wide
+רחב
+
+Music bars
+עמודות מוזיקה
+
+Nothing playing
+שום דבר לא מתנגן
+
+Play something in any app
+אפשר לנגן משהו בכל אפליקציה
+
+Lyrics are off
+מילות השירים כבויות
+
+This player doesn't say where it is
+הנגן הזה לא אומר איפה הוא נמצא
+
+Asks lrclib.net for the words of each song
+מבקש מ-lrclib.net את המילים של כל שיר
+
+Turn on
+הפעלה
+
+Click to stop
+לחיצה לעצירה
+
+min focus
+דק' ריכוז
+
+Tomorrow
+מחר
+
+Yesterday
+אתמול
+
+Today
+היום
+
+Click to choose a photo
+לחיצה לבחירת תמונה
+
+That photo isn't there any more
+התמונה הזו כבר לא שם
+
+Choose a photo
+בחירת תמונה
+
+Time with seconds
+שעה עם שניות
+
+Greeting
+ברכה
+
+Battery
+סוללה
+
+Song
+שיר
+
+Artist
+אמן
+
+Large
+גדול
+
+Good night
+לילה טוב
+
+Good morning
+בוקר טוב
+
+Good afternoon
+צהריים טובים
+
+Good evening
+ערב טוב
+
+Plugged in
+מחובר לחשמל
+
+No timer
+אין טיימר
+
+Empty
+ריק
+
+Choose a photo…
+בחירת תמונה…
+
+Change this widget…
+שינוי הווידג'ט הזה…
+
+Colour…
+צבע…
+
+Your own…
+משלך…
+
+Bluetooth
+Bluetooth
+
+Network
+רשת
+
+Now Playing
+מתנגן עכשיו
+
+Dark Mode
+מצב כהה
+
+Night Light
+תאורת לילה
+
+Second Screen
+מסך שני
+
+Screenshot
+צילום מסך
+
+Screen Recording
+הקלטת מסך
+
+Keep Awake
+להשאיר ער
+
+Focus
+ריכוז
+
+Display
+תצוגה
+
+Sound
+קול
+
+Not available
+לא זמין
+
+On
+פועל
+
+This screen can't be dimmed from Windows
+אי אפשר לעמעם את המסך הזה מ-Windows
+
+Edit Controls
+עריכת הפקדים
+
+Not Playing
+לא מתנגן
+
+No paired devices
+אין מכשירים משויכים
+
+Bluetooth is off
+Bluetooth כבוי
+
+Bluetooth Settings…
+הגדרות Bluetooth…
+
+Output
+פלט
+
+Looking for speakers…
+מחפש רמקולים…
+
+Play something and it shows up here
+מנגנים משהו והוא יופיע כאן
+
+Time's up
+הזמן נגמר
+
+Again
+שוב
+
+Stop
+עצירה
+
++1 min
++1 דק'
+
+This player doesn't say where it is in the song
+הנגן הזה לא אומר איפה הוא בשיר
+
+Stop the timer
+עצירת הטיימר
+
+Music wallpapers…
+טפטים מוזיקליים…
+
+Hide the Island
+הסתרת האי
+
+Island Settings…
+הגדרות האי…
+
+Connected
+מחובר
+
+Case
+נרתיק
+
+Empty Recycle Bin…
+ריקון סל המיחזור…
+
+Rename…
+שינוי שם…
+
+Take it apart
+פירוק התיקייה
+
+Remove from Dock
+הסרה מהעגינה
+
+Keep in Dock
+להשאיר בעגינה
+
+Put in a folder…
+להכניס לתיקייה…
+
+New folder
+תיקייה חדשה
+
+Show in File Explorer
+הצגה בסייר הקבצים
+
+Dock Settings…
+הגדרות עגינה…
+
+Take out of the folder
+הוצאה מהתיקייה
+
+Name this folder
+שם לתיקייה
+
+Cancel
+ביטול
+
+Settings
+הגדרות
+
+Files
+קבצים
+
+Actions
+פעולות
+
+Default apps
+אפליקציות ברירת מחדל
+
+Browser, music, player
+דפדפן, מוזיקה, נגן
+
+Resolution, scale, HDR
+רזולוציה, קנה מידה, HDR
+
+Sound settings
+הגדרות קול
+
+Speakers, microphone
+רמקולים, מיקרופון
+
+Wi-Fi settings
+הגדרות Wi-Fi
+
+Networks
+רשתות
+
+Bluetooth & devices
+Bluetooth ומכשירים
+
+Headphones, mice, phones
+אוזניות, עכברים, טלפונים
+
+Background
+רקע
+
+Dark mode, accent
+מצב כהה, צבע הדגשה
+
+Themes
+ערכות נושא
+
+Windows themes
+ערכות נושא של Windows
+
+Lock screen
+מסך נעילה
+
+Picture, status
+תמונה, מצב
+
+Taskbar
+שורת המשימות
+
+Icons, behaviour
+סמלים, התנהגות
+
+Start menu
+תפריט התחלה
+
+Layout, folders
+פריסה, תיקיות
+
+Installed apps
+אפליקציות מותקנות
+
+Uninstall, change
+הסרת התקנה, שינוי
+
+Startup apps
+אפליקציות בהפעלה
+
+What opens at sign-in
+מה נפתח בכניסה
+
+Windows Update
+Windows Update
+
+Get updates
+קבלת עדכונים
+
+Free up space
+פינוי מקום
+
+Notifications
+התראות
+
+Alerts, do not disturb
+התראות, נא לא להפריע
+
+Power
+חשמל
+
+Screen and sleep times
+זמני מסך ושינה
+
+Mouse
+עכבר
+
+Speed, buttons
+מהירות, כפתורים
+
+Keyboard
+מקלדת
+
+Typing, shortcuts
+הקלדה, קיצורי דרך
+
+Date & time
+תאריך ושעה
+
+Time zone, clock
+אזור זמן, שעון
+
+Region, keyboards
+אזור, מקלדות
+
+Accounts
+חשבונות
+
+Your info
+הפרטים שלך
+
+Privacy
+פרטיות
+
+Permissions
+הרשאות
+
+Gaming
+משחקים
+
+Game mode, captures
+מצב משחק, לכידות
+
+Night light settings
+הגדרות תאורת לילה
+
+Warmer colours
+צבעים חמים יותר
+
+Multitasking
+ריבוי משימות
+
+Snap, desktops
+הצמדה, שולחנות עבודה
+
+About this PC
+אודות המחשב
+
+Specs, name
+מפרט, שם
+
+Troubleshoot
+פתרון בעיות
+
+Fix problems
+תיקון בעיות
+
+Fonts
+גופנים
+
+Add and view fonts
+הוספה וצפייה בגופנים
+
+Accessibility
+נגישות
+
+Text size, contrast
+גודל טקסט, ניגודיות
+
+Printers & scanners
+מדפסות וסורקים
+
+Add a printer
+הוספת מדפסת
+
+Private networks
+רשתות פרטיות
+
+Switch light and dark
+מעבר בין בהיר לכהה
+
+Warmer screen colours
+צבעי מסך חמים יותר
+
+Lock this PC
+נעילת המחשב
+
+Put this PC to sleep
+העברת המחשב לשינה
+
+Stop this PC sleeping, or let it sleep again
+למנוע מהמחשב לישון, או לאפשר שוב
+
+Restart
+הפעלה מחדש
+
+Asks first
+שואל קודם
+
+Shut Down
+כיבוי
+
+Empty Recycle Bin
+ריקון סל המיחזור
+
+Capture part of the screen
+צילום חלק מהמסך
+
+Record Screen
+הקלטת מסך
+
+Record a video
+הקלטת סרטון
+
+Hide every window
+הסתרת כל החלונות
+
+See everything that's open
+לראות את כל מה שפתוח
+
+Mute
+השתקה
+
+Turn sound on or off
+הפעלה או כיבוי של הקול
+
+Play or Pause
+ניגון או השהיה
+
+Control your music
+שליטה במוזיקה
+
+Next Track
+הרצועה הבאה
+
+Skip this song
+דילוג על השיר
+
+5 Minute Timer
+טיימר 5 דקות
+
+Counts down at the top
+סופר לאחור למעלה
+
+10 Minute Timer
+טיימר 10 דקות
+
+25 Minute Timer
+טיימר 25 דקות
+
+Stop Timer
+עצירת טיימר
+
+Ends the countdown
+מסיים את הספירה
+
+Wallpapers
+טפטים
+
+Browse them on the whole screen
+לעיין בהם במסך מלא
+
+Change the whole look with one click
+לשנות את כל המראה בלחיצה אחת
+
+Undo Setup
+ביטול הערכה
+
+Go back to how your desktop was
+לחזור לשולחן העבודה הקודם
+
+Put things on your desktop, or make your own
+לשים דברים על שולחן העבודה, או ליצור משלך
+
+Show or hide the words of songs
+הצגה או הסתרה של מילות שירים
+
+Focus Timer
+טיימר ריכוז
+
+Starts the minutes you picked for the focus widget
+מפעיל את הדקות שנבחרו לווידג'ט הריכוז
+
+Look, dock and bar
+מראה, עגינה וסרגל
+
+Bring back the normal taskbar
+להחזיר את שורת המשימות הרגילה
+
+Setup, changes the whole look
+ערכה, משנה את כל המראה
+
+Calculator · Press Enter to copy
+מחשבון · Enter להעתקה
+
+Timer · Press Enter to start
+טיימר · Enter להפעלה
+
+Web · Your browser
+אינטרנט · הדפדפן שלך
+
+App
+אפליקציה
+
+Search apps
+חיפוש אפליקציות
+
+Run
+הפעלה
+
+Moving
+זזים
+
+Your Windows wallpaper
+הטפט שלך ב-Windows
+
+Picture
+תמונה
+
+Video
+סרטון
+
+Asking Wallpaper Engine…
+שואל את Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+מופיע בהדרגה, כי Wallpaper Engine מציג אותו בעצמו
+
+Next kind
+הסוג הבא
+
+Use it
+להשתמש בו
+
+Close
+סגירה
+
+Silk
+משי
+
+Tide
+גאות
+
+Dunes
+דיונות
+
+Fern
+שרך
+
+Petals
+עלי כותרת
+
+Graphite
+גרפיט
+
+Cut paper
+גזירי נייר
+
+Marbled ink
+דיו משויש
+
+Retro print
+הדפס רטרו
+
+Black hole
+חור שחור
+
+Galaxy
+גלקסיה
+
+Eclipse
+ליקוי
+
+Bars
+עמודות
+
+Dot matrix
+מטריצת נקודות
+
+Ring
+טבעת
+
+Wave
+גל
+
+Ridges
+רכסים
+
+Record
+תקליט
+
+Ripples
+אדוות
+
+Skyline
+קו רקיע
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine לא הציג את הטפט הזה. פותחים את Wallpaper Engine ובוחרים אותו שם.
+
+This wallpaper couldn't be shown.
+לא ניתן היה להציג את הטפט הזה.
+
+That video isn't there any more.
+הסרטון הזה כבר לא שם.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows לא יכול לנגן את הסרטון הזה. כדאי לנסות MP4 ‏(H.264).
+
+There's no picture in this video.
+אין תמונה בסרטון הזה.
+
+Top left
+למעלה משמאל
+
+Top right
+למעלה מימין
+
+Bottom left
+למטה משמאל
+
+Bottom right
+למטה מימין
+
+All apps
+כל האפליקציות
+
+Show the desktop
+הצגת שולחן העבודה
+
+All open windows
+כל החלונות הפתוחים
+
+Lock the PC
+נעילת המחשב
+
+Push your mouse into the glowing corner
+דוחפים את העכבר לפינה הזוהרת
+
+Skip
+דילוג
+
+That's a hot corner!
+זאת פינה פעילה!
+
+You're all set
+הכול מוכן
+
+Set more corners
+הגדרת עוד פינות
+
+Looking for the lyrics…
+מחפש את המילים…
+
+No timed lyrics for this one
+אין מילים מתוזמנות לשיר הזה
+
+Looking…
+מחפש…
+
+You have the newest version.
+זו הגרסה החדשה ביותר.
+
+Restarting…
+מופעל מחדש…
+
+See if there's a newer Flipside.
+לבדוק אם יש Flipside חדש יותר.
+
+Update
+עדכון
+
+Check
+בדיקה
+
+A new version
+גרסה חדשה
+
+Couldn't reach GitHub. Try again later.
+לא ניתן להגיע ל-GitHub. כדאי לנסות מאוחר יותר.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside לא יכול לשנות קבצים בתיקייה שלו. אפשר להוריד את הגרסה החדשה מ-GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+ההורדה הגיעה פגומה, ולכן שום דבר לא השתנה. כדאי לנסות שוב.
+
+The download stopped, so nothing was changed. Try again.
+ההורדה נעצרה, ולכן שום דבר לא השתנה. כדאי לנסות שוב.
+
+Flipside will be back in a moment.
+Flipside יחזור עוד רגע.
+
+The update didn't work
+העדכון לא הצליח
+
+Would you like to update?
+לעדכן?
+
+All your settings are just how you left them.
+כל ההגדרות נשארו בדיוק כמו שהיו.
+
+Not now
+לא עכשיו
+
+Yes, update
+כן, לעדכן
+
+Open GitHub
+פתיחת GitHub
+
+Nice
+יופי
+
+What's new in Flipside
+מה חדש ב-Flipside
+
+Welcome to Flipside
+ברוכים הבאים ל-Flipside
+
+Continue
+המשך
+
+Start using Flipside
+להתחיל להשתמש ב-Flipside
+
+How do you want it laid out?
+איך לסדר הכול?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+בוחרים ורואים את המסך משתנה. אפשר לשנות אחר כך בהגדרות.
+
+Dock and top bar
+עגינה וסרגל עליון
+
+The full Flipside look
+המראה המלא של Flipside
+
+Just the dock
+רק העגינה
+
+Nothing at the top
+שום דבר למעלה
+
+Just the top bar
+רק הסרגל העליון
+
+Keeps the Windows taskbar
+משאיר את שורת המשימות של Windows
+
+Show it on
+להציג על
+
+Every monitor
+כל המסכים
+
+My main monitor only
+רק המסך הראשי
+
+It comes straight back if you quit Flipside.
+היא חוזרת מיד אם יוצאים מ-Flipside.
+
+Your dock
+העגינה שלך
+
+You've chosen the layout without a dock, so there's nothing to set here.
+נבחרה פריסה בלי עגינה, ולכן אין כאן מה להגדיר.
+
+Show the dock after all
+בכל זאת להציג את העגינה
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+היא עכשיו בתחתית המסך. מזיזים את אלה ומסתכלים עליה, ואז מעבירים עליה את העכבר.
+
+How much icons grow
+כמה הסמלים גדלים
+
+When your mouse is over them.
+כשהעכבר עליהם.
+
+Show open windows
+הצגת חלונות פתוחים
+
+Small live pictures when you hover over an app.
+תמונות חיות קטנות כשעוברים מעל אפליקציה.
+
+The Island and widgets
+האי והווידג'טים
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+הווידג'טים מונחים על הטפט, מאחורי החלונות, אז רואים אותם כשמסיימים כאן.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+גלולה למעלה שיוצאת למוזיקה, לעוצמת הקול ולטיימרים. משאירים עליה את העכבר כדי לפתוח. לטיימר, פותחים את החיפוש ומקלידים "timer 10".
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+הם נעולים במקומם. מפעילים את זה כדי לגרור אותם אחרי שמסיימים כאן, ואז לוחצים על הסימון הכחול כדי לנעול שוב.
+
+Pick your look
+בחירת מראה
+
+This changes the dock, the menus and every panel.
+משנה את העגינה, התפריטים וכל הלוחות.
+
+Changes Windows and your apps too.
+משנה גם את Windows ואת האפליקציות.
+
+Icon colour
+צבע הסמלים
+
+Sound and everyday things
+קול ודברים יומיומיים
+
+The volume changes as you move it.
+עוצמת הקול משתנה תוך כדי הזזה.
+
+Volume
+עוצמת קול
+
+Shortcuts like Win+E still work.
+קיצורים כמו Win+E עדיין עובדים.
+
+Red closes, yellow minimises, green fills the screen.
+אדום סוגר, צהוב ממזער, ירוק ממלא את המסך.
+
+Windows pour into the dock
+חלונות נשפכים לעגינה
+
+When you open, close or minimise them.
+כשפותחים, סוגרים או ממזערים אותם.
+
+How to use it
+איך משתמשים
+
+Try them now if you like. Click anywhere else to close what opens.
+אפשר לנסות עכשיו. לוחצים במקום אחר כדי לסגור את מה שנפתח.
+
+Tap the Windows key
+מקישים על מקש Windows
+
+Click the magnifying glass at the top
+לוחצים על זכוכית המגדלת למעלה
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+לוחצים על אפליקציה כדי לפתוח, ושוב כדי למזער. גוררים כדי לסדר, לחיצה ימנית לעוד.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+התפריטים משמאל שייכים לאפליקציה שבשימוש. מוזיקה, עוצמת קול ושעון נמצאים מימין.
+
+Control centre
+מרכז בקרה
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+שני המתגים הקטנים ליד השעון. קול, בהירות, מצב כהה וצילומי מסך.
+
+Window buttons
+כפתורי חלון
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+מימין בכל חלון. אדום סוגר אותו, צהוב ממזער, ירוק ממלא את המסך.
+
+Ask an AI
+לשאול AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+בוחרים Claude, ‏ChatGPT, ‏Gemini, ‏Muse או אחד שרץ על המחשב שלך. שום דבר לא נשלח עד ששואלים.
+
+Settings and quitting
+הגדרות ויציאה
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+מחפשים "Flipside" כדי למצוא את ההגדרות, או "יציאה מ-Flipside" כדי לקבל חזרה את Windows הרגיל.
+
+This is what it looks like once you've picked one.
+ככה זה נראה אחרי שבוחרים.
+
+Easiest
+הכי קל
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+אפליקציית Claude או אתר ChatGPT. השאלה נפתחת שם, מוכנה לשליחה.
+
+Free, right in the bar
+חינם, ישר בסרגל
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini עם מפתח חינמי מ-Google, או Ollama שרץ על המחשב שלך.
+
+With your own API key
+עם מפתח API משלך
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ‏ChatGPT או Muse בסרגל. משלמים להם על השימוש.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+לוחצים על "הוספת AI" בסרגל העליון כדי לבחור. אפשר גם לדלג.
+
+Ask your AI
+לשאול את ה-AI שלך
+
+Allow user tracking?
+לאפשר מעקב אחר משתמשים?
+
+It shows the person who makes Flipside how many people are using it.
+זה מראה ליוצר של Flipside כמה אנשים משתמשים בו.
+
+What it sends
+מה נשלח
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+ש-Flipside פועל, פעם בעשר דקות, עם הגרסה וקוד אקראי שמשתנה בכל הפעלה.
+
+What it never sends
+מה אף פעם לא נשלח
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+השם שלך, הקבצים שלך או כל מה שנעשה במחשב. כתובת האינטרנט לא נשמרת.
+
+Yes, allow
+כן, לאפשר
+
+No thanks
+לא תודה
+
+You can change this any time in Settings, under About.
+אפשר לשנות את זה בכל זמן בהגדרות, תחת אודות.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+לוחצים על סמל Flipside בפינה השמאלית העליונה להגדרות, או כדי לצאת ולקבל חזרה את Windows הרגיל.\nאפשר לראות את זה שוב מההגדרות, תחת אודות.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+מחפשים "Flipside" כדי לפתוח את ההגדרות, או "יציאה מ-Flipside" כדי לקבל חזרה את Windows הרגיל.\nאפשר לראות את זה שוב מההגדרות, תחת אודות.
+
+It didn't send. Check your internet and try again.
+זה לא נשלח. כדאי לבדוק את האינטרנט ולנסות שוב.
+
+Your complaint
+התלונה שלך
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+שולח את מה שכתבת, את גרסת Flipside ואת גרסת Windows. נא לא לכתוב שמות, סיסמאות או דברים פרטיים.
+
+Send
+שליחה
+
+Write a few words first.
+קודם לכתוב כמה מילים.
+
+Sending…
+שולח…
+
+Something wrong?
+משהו לא בסדר?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+אפשר לספר ליוצר של Flipside. כל הודעה נקראת, אבל אי אפשר להשיב מכאן.
+
+Complaints
+תלונות
+
+Test
+בדיקה
+
+Server and Clients
+שרת ולקוחות
+
+Find in All Scripts
+חיפוש בכל הסקריפטים
+
+Recent places
+מקומות אחרונים
+
+Play
+ניגון
+
+Play or Stop
+ניגון או עצירה
+
+Pause
+השהיה
+
+Next Frame
+הפריים הבא
+
+Build Settings…
+הגדרות בנייה…
+
+Build and Run
+בנייה והרצה
+
+Recent projects
+פרויקטים אחרונים
+
+Start Debugging
+התחלת ניפוי באגים
+
+Run Without Debugging
+הרצה בלי ניפוי באגים
+
+Command Palette…
+לוח פקודות…
+
+Go to File…
+מעבר לקובץ…
+
+Find in All Files
+חיפוש בכל הקבצים
+
+Render
+רינדור
+
+Render Image
+רינדור תמונה
+
+Render Animation
+רינדור אנימציה
+
+Play Animation
+ניגון אנימציה
+
+Recent files
+קבצים אחרונים
+
+Speakers
+רמקולים
+
+Not connected
+לא מחובר
+
+Data
+נתונים
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+למחוק לצמיתות את כל מה שבסל המיחזור? אי אפשר לבטל את זה.
+
+Restart your PC now? Save your work first.
+להפעיל את המחשב מחדש עכשיו? כדאי לשמור קודם את העבודה.
+
+Shut down your PC now? Save your work first.
+לכבות את המחשב עכשיו? כדאי לשמור קודם את העבודה.
+
+Stopped.
+נעצר.
+
+Choose your AI
+בחירת AI
+
+Switch AI
+החלפת AI
+
+Try again
+לנסות שוב
+
+Settings, AI
+הגדרות, AI
+
+AI settings
+הגדרות AI
+
+Google gives you one free.
+Google נותנת אחד בחינם.
+
+Making one is free, then you pay for what you use.
+היצירה בחינם, ואז משלמים על השימוש.
+
+Add key
+הוספת מפתח
+
+Ask, and it opens in Claude
+שואלים, וזה נפתח ב-Claude
+
+Ask, and it opens in ChatGPT
+שואלים, וזה נפתח ב-ChatGPT
+
+Claude app
+אפליקציית Claude
+
+Free, no key. Opens your question in the Claude app or website.
+חינם, בלי מפתח. פותח את השאלה באפליקציה או באתר של Claude.
+
+ChatGPT website
+אתר ChatGPT
+
+Free, no key. Opens your question in your browser.
+חינם, בלי מפתח. פותח את השאלה בדפדפן.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+חינם, בלי מפתח. רץ על המחשב שלך, אז שום דבר לא יוצא ממנו.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+צריך מפתח. ל-Google יש רמה חינמית, והיא עשויה להשתמש במה שמקלידים שם כדי לשפר את המוצרים שלה.
+
+Get a key
+קבלת מפתח
+
+Needs an API key. You pay Anthropic for what you use.
+צריך מפתח API. משלמים ל-Anthropic על השימוש.
+
+Needs an API key. You pay OpenAI for what you use.
+צריך מפתח API. משלמים ל-OpenAI על השימוש.
+
+Needs an API key. You pay Meta for what you use.
+צריך מפתח API. משלמים ל-Meta על השימוש.
+
+Counting
+ספירה
+
+Count me
+לספור אותי
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+מראה ליוצר של Flipside שעוד עותק פועל, ובאיזו גרסה. אף פעם לא אומר מי זה.
+
+left
+השמאלי
+
+right
+הימני
+
+bottom
+התחתון
+
+top left
+השמאלית העליונה
+
+top right
+הימנית העליונה
+
+bottom left
+השמאלית התחתונה
+
+bottom right
+הימנית התחתונה
+
+Folder
+תיקייה
+
+Speaks your language
+מדבר בשפה שלך
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+בוחרים אותה בהגדרות, תחת כללי. ופעם ביום, פתק קטן מצביע על משהו שעוד לא ניסית.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+ערכות משנות יחד את הטפט, הצבעים, הסמלים, העגינה והווידג'טים. הן בהגדרות, תחת ערכות, ואפשר לחזור בכל זמן.
+
+Make every part your own
+להפוך כל חלק לשלך
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+אחד עשר סגנונות סמלים, שמונה צורות, וסגנונות נפרדים לעגינה, לסרגל העליון, לאי, לווידג'טים, לשעון ולגופן. הגדרות, ואז סגנונות.
+
+See your wallpapers big
+לראות את הטפטים בגדול
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+לוחצים על הלוגו של Flipside ואז על טפטים. גם אלה של Wallpaper Engine שם, אם יש לך.
+
+Says hello to your AirPods
+אומר שלום ל-AirPods שלך
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+כש-AirPods, ‏iPhone או מכשיר משויך אחר מתחבר, האי מציג אותו, עם הסוללה אם היא ידועה. הגדרות, ואז האי.
+
+Lyrics, and wallpapers that hear music
+מילות שירים, וטפטים ששומעים מוזיקה
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+משאירים את העכבר על האי לנגן מלא. המילים כבויות עד שמפעילים אותן. שמונה טפטים חדשים זזים למוזיקה.
+
+Make your own widgets
+ליצור ווידג'טים משלך
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+בוחרים מה הם מציגים ונותנים לכל אחד צבעים. יש גם מתנגן עכשיו, טיימר ריכוז, שעוני עולם ותמונה.
+
+Dotted icons and folders
+סמלים מנוקדים ותיקיות
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+סמלים מנוקדים נדלקים בצבע מלא מתחת לעכבר. גוררים אפליקציה מעל אחרת בעגינה כדי ליצור תיקייה.
+
+For people who make things
+למי שיוצרים דברים
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, ‏Unity, ‏Blender ו-VS Code מקבלים תפריט משלהם בסרגל העליון. לחיצה ימנית על אחד מהם בעגינה מציגה את הפרויקטים האחרונים.
+
+AI
+AI
+
+Search languages
+חיפוש שפות
+
+No language with that name.
+אין שפה בשם הזה.
+
+Choose your language
+בחירת שפה
+
+You can change it later in Settings, under General.
+אפשר לשנות אחר כך בהגדרות, תחת כללי.
+
+Write a script that says hello
+לכתוב סקריפט שאומר שלום
+
+Here's one in Python:
+הנה אחד ב-Python:
+
+Save it as *hello.py*, then run it.
+שומרים אותו בשם *hello.py* ואז מריצים.
+
+Save it as hello.py, then run it.
+שומרים אותו בשם hello.py ואז מריצים.
+
+Example, not a real answer
+דוגמה, לא תשובה אמיתית
+
+Got an idea for dinner tonight?
+יש לך רעיון לארוחת ערב?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+מה דעתך על *פסטה בחמאת שום*? זה לוקח בערך 15 דקות, וכנראה שרוב המצרכים כבר בבית.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+מה דעתך על פסטה בחמאת שום? זה לוקח בערך 15 דקות, וכנראה שרוב המצרכים כבר בבית.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+אפשר לדחוף לפינה {0} בכל זמן בשביל "{1}". לשינוי, הגדרות ואז שולחן עבודה ועגינה.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+היא עכשיו בצד {0} של המסך. מזיזים את אלה ומסתכלים עליה, ואז מעבירים עליה את העכבר.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+מגיעים עד הקצה {0} של המסך ומחזיקים שם רגע.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} מוכנה. זו גרסת בטא, אז ייתכנו כמה באגים.
+
+Push your mouse to the {0} edge to bring it back.
+דוחפים את העכבר לקצה {0} כדי להחזיר אותה.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} צריך קודם מפתח. מוסיפים אחד בהגדרות, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} מוכנה. ההגדרות שלך נשארות כמו שהן.
+
+{0}, then type an app, a file or a setting.
+{0}, ואז מקלידים אפליקציה, קובץ או הגדרה.
+
+{0} needs a key before it can answer here. 
+{0} צריך מפתח לפני שיוכל לענות כאן. 
+
+Tap the Windows key or press {0}
+מקישים על מקש Windows או על {0}
+
+What should the {0} corner do?
+מה הפינה {0} תעשה?
+
+Search “{0}” on the web
+חיפוש "{0}" באינטרנט
+
+Windows Settings · {0}
+הגדרות Windows · {0}
+
+Clipboard · Copied {0}
+לוח · הועתק {0}
+
+Updated to version {0}
+עודכן לגרסה {0}
+
+You have {0} monitors.
+יש לך {0} מסכים.
+
+Start a timer for {0}
+הפעלת טיימר ל-{0}
+
+You've tried {0} of {1}
+ניסית {0} מתוך {1}
+
+Downloading {0}… {1}%
+מוריד {0}… {1}%
+
+Folder · {0} items
+תיקייה · {0} פריטים
+
+Ready, {0} models
+מוכן, {0} מודלים
+
+Close {0} Windows
+סגירת {0} חלונות
+
+Downloading {0}
+מוריד {0}
+
+Processor {0}%
+מעבד {0}%
+
+{0} is out now
+{0} יצאה
+
+You're on {0}
+יש לך {0}
+
+Storage {0}%
+אחסון {0}%
+
+Battery {0}%
+סוללה {0}%
+
+Action · {0}
+פעולה · {0}
+
+Starting {0}
+מפעיל את {0}
+
+Version {0}
+גרסה {0}
+
+Memory {0}%
+זיכרון {0}%
+
+{0} minutes
+{0} דקות
+
+{0} widget
+ווידג'ט {0}
+
+{0} lines
+{0} שורות
+
+Press {0}
+לחיצה על {0}
+
+Hide {0}
+הסתרת {0}
+
+Quit {0}
+יציאה מ-{0}
+
+Line {0}
+שורה {0}
+
+{0} key
+מפתח {0}
+
+{0} of {1}
+{0} מתוך {1}
+
+Ask {0}
+לשאול את {0}
+
+—  {0}
+—  {0}

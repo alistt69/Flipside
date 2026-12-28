@@ -185,7 +185,7 @@ public class Chat : Surface
         var old = Gpu.Dc.Transform; Gpu.Dc.Transform = Matrix3x2.CreateScale(r) * Matrix3x2.CreateTranslation(cx, cy) * old; Gpu.Dc.FillGeometry(star, on.BrushPublic(c)); Gpu.Dc.Transform = old;
     }
 
-    static readonly int[] tints = { 0xD97757, 0x6E6E76, 0x3DB35F, 0x3B7BF0, 0xD97757, 0x6E6E76 };
+    static readonly int[] tints = { 0xD97757, 0x6E6E76, 0x3DB35F, 0x3B7BF0, 0xD97757, 0x6E6E76, 0x8B5CF6 };
     void Scroll(float d) { float to = Math.Clamp(scr.To - d, 0, far); scr.To = to; stick = to >= far - 2; Dirty = true; } float far;
 
     protected override void Draw(float dt)
@@ -221,7 +221,7 @@ public class Chat : Surface
             Hit Spot(string id, float ax, float ay, float aw, float ah, Action a) { float t = Math.Max(ay, vt), b = Math.Min(ay + ah, vb); if (b <= t) return null; var r = Area(id, ax, t, aw, b - t, a); r.Wheel = Wheel; return r; }
             if (picking) for (int i = 0; i < Ai.All.Length; i++)
                 {
-                    var o = Ai.All[i]; float ry = vt + 5 + i * 60 - scr.V; int n = i; if (i == pick) Fill(x + 8, ry, WW - 16, 58, 13, soft); FillPublic(x + 20, ry + 12, 34, 34, 10, Rgb(tints[i], .95f), true); if (o.Id == "ollama") Sym("\uE977", x + 37, ry + 29, 17, White()); else if (o.Hand) Sym("\uE8A7", x + 37, ry + 29, 15, White()); else Star(this, x + 37, ry + 29, 10, White());
+                    var o = Ai.All[i]; float ry = vt + 5 + i * 60 - scr.V; int n = i; if (i == pick) Fill(x + 8, ry, WW - 16, 58, 13, soft); FillPublic(x + 20, ry + 12, 34, 34, 10, Rgb(tints[i % tints.Length], .95f), true); if (o.Id == "ollama") Sym("\uE977", x + 37, ry + 29, 17, White()); else if (o.Hand) Sym("\uE8A7", x + 37, ry + 29, 15, White()); else Star(this, x + 37, ry + 29, 10, White());
                     using (var sub = Lay(o.Sub, 12, WW - 112)) { float th = 20 + sub.Metrics.Height, ty = ry + (58 - th) / 2 - 1; Text(o.Name, x + 66, ty, 250, 20, 14.5f, fg, 600); Put(sub, x + 66, ty + 20, fg2); } if (o == k) Sym("\uE73E", x + WW - 28, ry + 29, 12, Theme.Blue);
                     var ar = Spot("ai" + i, x + 8, ry, WW - 16, 60, () => Choose(o.Id)); if (ar != null) ar.Enter = () => pick = n;
                 }
@@ -253,7 +253,7 @@ public class Chat : Surface
         }
         if (needKey)
         {
-            float ky = y + h - foot; Para($"{k.Name} needs a key before it can answer here. " + (k.Id == "gemini" ? "Google gives you one free." : "Making one is free, then you pay for what you use."), x + 20, ky + 12, WW - 40, 13.5f, fg2); float ax = x + 20;
+            float ky = y + h - foot; Para(L.T($"{k.Name} needs a key before it can answer here. ") + L.T(k.Id == "gemini" ? "Google gives you one free." : "Making one is free, then you pay for what you use."), x + 20, ky + 12, WW - 40, 13.5f, fg2); float ax = x + 20;
             foreach (var (id, s, a) in new (string, string, Action)[] { ("addkey", "Add key", () => App.OpenSettings("AI")), ("getkey", k.LinkText, () => N.Open(k.Link)) }) { float w = Measure(s, 13, 500) + 28; bool main = id == "addkey"; Fill(ax, ky + 64, w, 29, 9, main ? Theme.Blue : Hot == id ? White(.22f) : soft); Text(s, ax, ky + 63.5f, w, 29, 13, main ? White() : fg, 500, 1); Area(id, ax, ky + 62, w, 33, a); ax += w + 8; }
         }
         else if (typing) Box(inp, k, x, y + h - foot, inText, fg, soft);

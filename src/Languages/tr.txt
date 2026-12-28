@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Cam
+
+Frosted
+Buzlu
+
+Pills
+Haplar
+
+Shade
+Gölge
+
+None
+Yok
+
+Solid
+Düz
+
+Desktop
+Masaüstü
+
+File
+Dosya
+
+Edit
+Düzenle
+
+View
+Görünüm
+
+Go
+Git
+
+Window
+Pencere
+
+Add AI
+YZ ekle
+
+Update Flipside…
+Flipside'ı güncelle…
+
+About Flipside
+Flipside hakkında
+
+About
+Hakkında
+
+Wallpapers…
+Duvar kâğıtları…
+
+Setups…
+Düzenler…
+
+Settings…
+Ayarlar…
+
+Appearance
+Görünüş
+
+Report a problem…
+Sorun bildir…
+
+Windows Settings…
+Windows Ayarları…
+
+Task Manager
+Görev Yöneticisi
+
+Sleep
+Uyku
+
+Restart…
+Yeniden başlat…
+
+Shut Down…
+Kapat…
+
+Lock Screen
+Ekranı kilitle
+
+Quit Flipside
+Flipside'dan çık
+
+New Window
+Yeni pencere
+
+Show Desktop
+Masaüstünü göster
+
+New
+Yeni
+
+New Tab
+Yeni sekme
+
+Open…
+Aç…
+
+Save
+Kaydet
+
+Print…
+Yazdır…
+
+Close Window
+Pencereyi kapat
+
+Undo
+Geri al
+
+Redo
+Yinele
+
+Cut
+Kes
+
+Copy
+Kopyala
+
+Paste
+Yapıştır
+
+Select All
+Tümünü seç
+
+Find…
+Bul…
+
+Emoji & Symbols
+Emoji ve simgeler
+
+Zoom In
+Yakınlaştır
+
+Zoom Out
+Uzaklaştır
+
+Actual Size
+Gerçek boyut
+
+Reload
+Yenile
+
+Full Screen
+Tam ekran
+
+All Windows
+Tüm pencereler
+
+Back
+Geri
+
+Forward
+İleri
+
+Home
+Giriş
+
+Documents
+Belgeler
+
+Downloads
+İndirilenler
+
+Pictures
+Resimler
+
+This PC
+Bu bilgisayar
+
+Recycle Bin
+Geri Dönüşüm Kutusu
+
+Minimise
+Simge durumuna küçült
+
+Restore Size
+Boyutu geri yükle
+
+Fill Screen
+Ekranı doldur
+
+Left Half
+Sol yarı
+
+Right Half
+Sağ yarı
+
+Try it
+Dene
+
+Wallpapers that move
+Hareket eden duvar kâğıtları
+
+Twenty of them, and some dance to your music.
+Yirmi tane var, bazıları müziğinle dans ediyor.
+
+Pick one
+Birini seç
+
+Search everything
+Her şeyi ara
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Windows tuşuna dokun ve yazmaya başla. Uygulamalar, dosyalar ve ayarlar çıkar.
+
+Peek at open windows
+Açık pencerelere göz at
+
+Rest your mouse on an app in the dock to see its windows live.
+Pencerelerini canlı görmek için fareyi dock'taki bir uygulamada beklet.
+
+Wi-Fi, sound and brightness
+Wi-Fi, ses ve parlaklık
+
+They're all behind this button, with dark mode and screenshots.
+Hepsi bu düğmenin arkasında, koyu mod ve ekran görüntüleriyle birlikte.
+
+Open it
+Aç
+
+A whole new look in one click
+Tek tıkla yepyeni bir görünüm
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Bir düzen, duvar kâğıdını, simgeleri, dock'u ve widget'ları birlikte değiştirir.
+
+See them
+Onları gör
+
+Setups
+Düzenler
+
+Set a timer by typing
+Yazarak zamanlayıcı kur
+
+Open search and type “timer 10” for ten minutes.
+Aramayı aç ve on dakika için “timer 10” yaz.
+
+Put a clock on your desktop
+Masaüstüne bir saat koy
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Ya da bir takvim, bir fotoğraf, bilgisayarının verileri veya kendi yaptığın bir şey.
+
+Choose widgets
+Widget seç
+
+Widgets
+Widget'lar
+
+Make a folder in the dock
+Dock'ta klasör oluştur
+
+Drag one app onto another and hold it there for a moment.
+Bir uygulamayı diğerinin üstüne sürükle ve biraz orada tut.
+
+Change every part
+Her parçayı değiştir
+
+Icons, dock, top bar, clock and font each have their own styles.
+Simgelerin, dock'un, üst çubuğun, saatin ve yazı tipinin kendi stilleri var.
+
+Open Styles
+Stilleri aç
+
+Styles
+Stiller
+
+Transparent
+Saydam
+
+Normal
+Normal
+
+Classic
+Klasik
+
+Scroll to change the volume
+Sesi değiştirmek için kaydır
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Fareyi hoparlörün üstüne getir ve tekerleği çevir. Sağ tıklamak sesi kapatır.
+
+Hot corners
+Etkin köşeler
+
+Push your mouse into a corner of the screen to make something happen.
+Bir şey olması için fareyi ekranın bir köşesine it.
+
+Set one up
+Bir tane ayarla
+
+Nothing
+Hiçbir şey
+
+Find what you copied earlier
+Daha önce kopyaladığını bul
+
+Search looks through the things you've copied too.
+Arama, kopyaladığın şeylere de bakar.
+
+Clipboard
+Pano
+
+Keep your PC awake
+Bilgisayarını uyanık tut
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Uzun bir indirme için Uyanık tut'u aç, bilgisayar uykuya geçmez.
+
+Show me
+Göster bana
+
+The dock can go on the side
+Dock yanda durabilir
+
+Left or right leaves more room for tall windows.
+Sol veya sağ, uzun pencerelere daha çok yer bırakır.
+
+Move it
+Taşı
+
+Desktop & Dock
+Masaüstü ve dock
+
+Bottom
+Alt
+
+Do sums in search
+Aramada hesap yap
+
+Type something like 18*24 and press Enter to copy the answer.
+18*24 gibi bir şey yaz ve sonucu kopyalamak için Enter'a bas.
+
+Sing along
+Şarkıya eşlik et
+
+The Island at the top can show the words in time with your music.
+Üstteki Ada, sözleri müziğinle aynı anda gösterebilir.
+
+Turn on lyrics
+Şarkı sözlerini aç
+
+Island
+Ada
+
+Right-click for more
+Daha fazlası için sağ tıkla
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Sabitlemek, kapatmak veya yeni pencere açmak için dock'taki herhangi bir şeye sağ tıkla.
+
+Ask an AI from the top bar
+Üst çubuktan bir YZ'ye sor
+
+Connect the one you already use. Nothing is sent until you ask something.
+Zaten kullandığını bağla. Sen bir şey sorana kadar hiçbir şey gönderilmez.
+
+Choose one
+Birini seç
+
+Another tip
+Başka bir ipucu
+
+Got it
+Anladım
+
+Light
+Açık
+
+Auto
+Otomatik
+
+General
+Genel
+
+Wallpaper
+Duvar kâğıdı
+
+Menu Bar
+Menü çubuğu
+
+Control Centre
+Denetim Merkezi
+
+Spotlight
+Spotlight
+
+Tips
+İpuçları
+
+Search
+Arama
+
+Same as Windows
+Windows ile aynı
+
+Language
+Dil
+
+Flipside's own words. Apps and Windows keep theirs.
+Flipside'ın kendi sözcükleri. Uygulamalar ve Windows kendilerininkini korur.
+
+Open Flipside when you sign in
+Oturum açınca Flipside'ı aç
+
+Starts with Windows.
+Windows ile birlikte başlar.
+
+Hide the Windows taskbar
+Windows görev çubuğunu gizle
+
+It comes straight back when you quit Flipside.
+Flipside'dan çıkınca hemen geri gelir.
+
+Show Flipside on every screen
+Flipside'ı her ekranda göster
+
+The dock and the bar at the top appear on all your monitors.
+Dock ve üstteki çubuk tüm monitörlerinde görünür.
+
+Hide the Windows taskbar on my other screens too
+Windows görev çubuğunu diğer ekranlarımda da gizle
+
+Screenshots
+Ekran görüntüleri
+
+Show Flipside in screenshots and recordings
+Flipside'ı ekran görüntülerinde ve kayıtlarda göster
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Bu açıkken cam, arkasındakinin sabit bir resmini tutar ve pencere değiştirdiğinde yenilenir.
+
+Puts your normal taskbar back.
+Normal görev çubuğunu geri getirir.
+
+Quit
+Çık
+
+Dark
+Koyu
+
+Clear to frosted.
+Berraktan buzluya.
+
+Glass opacity
+Cam opaklığı
+
+Everything else
+Diğer her şey
+
+Icons, dock, top bar, Island, widgets, clock and font
+Simgeler, dock, üst çubuk, Ada, widget'lar, saat ve yazı tipi
+
+Each one has its own styles, shapes and colours.
+Her birinin kendi stilleri, şekilleri ve renkleri var.
+
+Dock
+Dock
+
+Show the dock
+Dock'u göster
+
+Size
+Boyut
+
+Where it sits
+Durduğu yer
+
+Left
+Sol
+
+Right
+Sağ
+
+Magnification
+Büyütme
+
+Hide the dock
+Dock'u gizle
+
+Never
+Asla
+
+When a window covers it
+Bir pencere üstünü örtünce
+
+Always
+Her zaman
+
+Covered
+Örtülü
+
+Coloured window buttons
+Renkli pencere düğmeleri
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Kırmızı kapatır, sarı küçültür, yeşil büyütür. Düğmelerini başka programlardan gizleyen uygulamalar kendilerininkini korur.
+
+Open and close animations
+Açma ve kapama animasyonları
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Pencereler dock'tan büyür ve ona geri akar. Ana ekranında.
+
+Never used them?
+Hiç kullanmadın mı?
+
+Try one out, it takes ten seconds.
+Birini dene, on saniye sürer.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Fareyi ekranın bir köşesine it ve biraz orada tut. Bir oyun veya video ekranı doldururken dinlenirler.
+
+Apps
+Uygulamalar
+
+Show window previews
+Pencere önizlemelerini göster
+
+Rest the mouse on an app that's open.
+Fareyi açık bir uygulamanın üstünde beklet.
+
+Mark the apps that are open
+Açık uygulamaları işaretle
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Noktalar, çizgiler, bir ışıltı veya çerçeve. Stiller'den seç.
+
+Show open apps that aren't kept in the dock
+Dock'ta sabit olmayan açık uygulamaları göster
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Sıralamak için simgeleri sürükle. Klasör yapmak için birini diğerinin üstünde tut. Kaldırmak için dock'tan uzağa sürükle, tutmak için sağ tıkla.
+
+Show the menu bar
+Menü çubuğunu göster
+
+24-hour clock
+24 saatlik saat
+
+Show seconds
+Saniyeleri göster
+
+Other apps' tray icons
+Diğer uygulamaların tepsi simgeleri
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Göstermek veya gizlemek için çubuktaki « işaretine tıkla. Kapatırsan Flipside'ın bir sonraki açılışında geçerli olur.
+
+The Island
+Ada
+
+Show the Island
+Ada'yı göster
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Ana ekranının üstünde küçük bir hap. Müzik ve ses için ortaya çıkar. Açmak için fareyi üstünde beklet.
+
+Lyrics
+Şarkı sözleri
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Sözleri şarkıyla aynı anda gösterir. Bunun için şarkının adını, sanatçısını ve süresini ücretsiz bir söz kitaplığı olan lrclib.net'e gönderir. Varsayılan olarak kapalıdır.
+
+When a device connects
+Bir cihaz bağlandığında
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad veya bu bilgisayarla eşleşmiş başka bir şey. Adını ve bildiriyorsa pilini gösterir.
+
+Any device
+Her cihaz
+
+Apple only
+Yalnızca Apple
+
+Off
+Kapalı
+
+Timer
+Zamanlayıcı
+
+Or open search and type “timer 10”.
+Ya da aramayı aç ve “timer 10” yaz.
+
+Start a timer
+Zamanlayıcı başlat
+
+1 minute
+1 dakika
+
+5 minutes
+5 dakika
+
+10 minutes
+10 dakika
+
+25 minutes
+25 dakika
+
+1 hour
+1 saat
+
+Music
+Müzik
+
+Music wallpapers
+Müzikli duvar kâğıtları
+
+Eight that move to whatever your PC is playing.
+Bilgisayarında çalana göre hareket eden sekiz tane.
+
+Browse
+Göz at
+
+Bars and wallpapers in
+Çubukların ve duvar kâğıtlarının rengi
+
+The colour of everything that moves to music.
+Müzikle hareket eden her şeyin rengi.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Bilgisayarının çaldığı sesi dinlerler, mikrofonunu asla. Hiçbir şey kaydedilmez, saklanmaz veya gönderilmez.
+
+Tiles
+Kutucuklar
+
+Shortcut
+Kısayol
+
+Opens search from anywhere.
+Aramayı her yerden açar.
+
+Another program is using this shortcut. Try a different one.
+Bu kısayolu başka bir program kullanıyor. Farklı birini dene.
+
+Windows key opens search
+Windows tuşu aramayı açsın
+
+Tap it on its own. Shortcuts like Win+E still work.
+Tek başına dokun. Win+E gibi kısayollar çalışmaya devam eder.
+
+Search files
+Dosyalarda ara
+
+Uses Windows' own index of your user folder.
+Kullanıcı klasörün için Windows'un kendi dizinini kullanır.
+
+Search clipboard history
+Pano geçmişinde ara
+
+Only if clipboard history is on in Windows (Win+V).
+Yalnızca Windows'ta pano geçmişi açıksa (Win+V).
+
+Web
+Web
+
+Search with
+Arama motoru
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Windows 10 ve 11 için cam bir dock, menü çubuğu, denetim merkezi ve arama.
+
+Welcome screen
+Karşılama ekranı
+
+Set everything up again, and see how it all works.
+Her şeyi yeniden ayarla ve nasıl çalıştığını gör.
+
+Open
+Aç
+
+What's new
+Yenilikler
+
+The newest things in Flipside, in moving pictures.
+Flipside'daki en yeni şeyler, hareketli resimlerle.
+
+Show
+Göster
+
+Get help, hear about new versions and show off your desktop.
+Yardım al, yeni sürümleri öğren ve masaüstünü sergile.
+
+Join
+Katıl
+
+Its files
+Dosyaları
+
+Your settings and a log. They stay on this PC.
+Ayarların ve bir günlük. Bu bilgisayarda kalırlar.
+
+Updates
+Güncellemeler
+
+Newer versions
+Daha yeni sürümler
+
+Look for new versions
+Yeni sürüm ara
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Günde bir kez GitHub'a en yeni sürümü sorar. Güncelle'ye basana kadar hiçbir şey yüklenmez.
+
+Everything Flipside can do that's easy to miss.
+Flipside'ın yapabildiği ve kolayca gözden kaçan her şey.
+
+Point things out
+Bana bir şeyler göster
+
+A small note about something you haven't used yet. One a day at most.
+Henüz kullanmadığın bir şey hakkında küçük bir not. Günde en fazla bir tane.
+
+Not tried yet
+Henüz denenmedi
+
+You've used these
+Bunları kullandın
+
+Not chosen yet
+Henüz seçilmedi
+
+Show the AI button
+YZ düğmesini göster
+
+In the bar at the top of the screen.
+Ekranın üstündeki çubukta.
+
+Your AI
+YZ'n
+
+Pick who answers your questions.
+Sorularını kimin yanıtlayacağını seç.
+
+Model
+Model
+
+Bigger models answer better and use up more.
+Büyük modeller daha iyi yanıtlar ve daha çok harcar.
+
+Checking…
+Denetleniyor…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Ayrı, ücretsiz bir uygulama. Modelini sohbetteki ada tıklayarak seç.
+
+Don't have it?
+Sende yok mu?
+
+Get Ollama
+Ollama'yı indir
+
+Not running
+Çalışmıyor
+
+Running, no models yet
+Çalışıyor, henüz model yok
+
+Ready, 1 model
+Hazır, 1 model
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Anahtarlar Windows'un kendi şifrelemesiyle kilitlenir, bu yüzden yalnızca bu bilgisayardaki Windows hesabın açabilir. Bir anahtar yalnızca ait olduğu şirkete gönderilir.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside sen bir şey sorana kadar hiçbir şey göndermez, o zaman da yalnızca seçtiğin YZ'ye gönderir. Sohbetlerini saklamaz ama o şirket gönderdiklerini saklayabilir. Claude veya ChatGPT aboneliğine anahtar dahil değildir, o durumda Claude uygulamasını veya ChatGPT sitesini seç.
+
+Saved
+Kaydedildi
+
+Flipside never shows it again.
+Flipside onu bir daha göstermez.
+
+Remove
+Kaldır
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Bu bir anahtara benzemiyor. Yeniden kopyala ve tamamını yapıştır.
+
+Windows couldn't save that key.
+Windows bu anahtarı kaydedemedi.
+
+Paste your key
+Anahtarını yapıştır
+
+Google gives you a key for free
+Google sana ücretsiz anahtar verir
+
+Make a key
+Anahtar oluştur
+
+Free use has a daily limit.
+Ücretsiz kullanımın günlük sınırı vardır.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Oluşturmak ücretsiz. Her soru için ödersin, genelde çok küçük bir tutar.
+
+See them big
+Büyük gör
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Wallpaper Engine'dekiler dahil her şeye tam ekranda göz at.
+
+Browse everything on the whole screen.
+Her şeye tam ekranda göz at.
+
+How a new one arrives
+Yenisi nasıl gelsin
+
+Between Flipside's own wallpapers.
+Flipside'ın kendi duvar kâğıtları arasında.
+
+Circle
+Daire
+
+Wipe
+Silme
+
+Slide
+Kaydırma
+
+Fade
+Solma
+
+Motion
+Hareket
+
+Turn it off to keep the picture still. That also saves power.
+Resmin sabit kalması için kapat. Güç tasarrufu da sağlar.
+
+Rest when you're away
+Sen yokken dinlen
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Fare veya klavye olmadan beş dakika geçince hareketli şeyler sen dönene kadar durur. Müzik veya video çalarken durmaz.
+
+Flowing colours
+Akan renkler
+
+Handmade
+El yapımı
+
+Space
+Uzay
+
+Moves to your music
+Müziğinle hareket eder
+
+Colour of the music ones
+Müzikli olanların rengi
+
+It can follow the cover of the song that's playing.
+Çalan şarkının kapağına uyabilir.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Bunlar bilgisayarının çaldığı sesi dinler, mikrofonunu asla. Hiçbir şey kaydedilmez, saklanmaz veya gönderilmez.
+
+Add a video
+Video ekle
+
+Choose a video
+Video seç
+
+Your videos
+Videoların
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Duvar kâğıtları sessiz oynar ve bir pencere veya oyun ekranı kapladığında duraklar.
+
+From your Wallpaper Engine
+Wallpaper Engine'inden
+
+Your Steam wallpapers
+Steam duvar kâğıtların
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Büyük ve adlarıyla. Bunları Wallpaper Engine oynatır, bu yüzden Hareket anahtarı onları değiştirmez. Yetişkin olarak işaretlenenler dışarıda bırakılır.
+
+From the cover
+Kapaktan
+
+White
+Beyaz
+
+Blue
+Mavi
+
+Green
+Yeşil
+
+Amber
+Kehribar
+
+Coral
+Mercan
+
+Pink
+Pembe
+
+Violet
+Mor
+
+Remove from this list
+Bu listeden kaldır
+
+Move them around
+Yerlerini değiştir
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Bunu açana kadar yerlerinde kilitli kalırlar. İstediğin yere sürükle, sonra mavi onay işaretine tıkla.
+
+1 line
+1 satır
+
+Change
+Değiştir
+
+Make your own
+Kendin yap
+
+Pick what it shows, how big and in which colours.
+Ne göstereceğini, boyutunu ve renklerini seç.
+
+New widget
+Yeni widget
+
+My widget
+Widget'ım
+
+Day
+Gün
+
+Medium
+Orta
+
+Time
+Saat
+
+Huge
+Dev
+
+Date
+Tarih
+
+Small
+Küçük
+
+Yours
+Seninkiler
+
+Ready-made
+Hazır
+
+Colours
+Renkler
+
+Photo
+Fotoğraf
+
+No photo yet
+Henüz fotoğraf yok
+
+Choose
+Seç
+
+Focus timer
+Odak zamanlayıcısı
+
+Minutes
+Dakika
+
+World clocks
+Dünya saatleri
+
+Middle
+Orta
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widget'lar ana ekranında, duvar kâğıdının üstünde ve pencerelerinin arkasında durur. Daha fazlası için birine sağ tıkla.
+
+Text
+Metin
+
+Six letters and digits, like FF8800
+FF8800 gibi altı harf ve rakam
+
+Tall
+Uzun
+
+Big
+Büyük
+
+Name
+Ad
+
+Shape
+Şekil
+
+In the middle
+Ortada
+
+Or against the left side.
+Ya da sol tarafa yaslı.
+
+Your own words
+Kendi sözlerin
+
+Hello
+Merhaba
+
+Turn lyrics on under Island to see the words.
+Sözleri görmek için Ada bölümünden şarkı sözlerini aç.
+
+Line
+Satır
+
+Up
+Yukarı
+
+Down
+Aşağı
+
+Add a line
+Satır ekle
+
+Add
+Ekle
+
+What it shows
+Ne gösterir
+
+Pick a pair
+Bir çift seç
+
+Or type your own.
+Ya da kendin yaz.
+
+Finished?
+Bitti mi?
+
+It's already on your desktop.
+Zaten masaüstünde.
+
+Delete
+Sil
+
+Done
+Bitti
+
+Changed your mind?
+Fikrini mi değiştirdin?
+
+Puts everything back to how it was before the last setup.
+Her şeyi son düzenden önceki haline getirir.
+
+Go back
+Geri dön
+
+Right-click one of yours to remove it.
+Kaldırmak için kendi düzenlerinden birine sağ tıkla.
+
+Keep the way it looks now
+Şimdiki görünümü sakla
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Duvar kâğıdını, renkleri, simgeleri, dock'u ve widget'ları kaydeder.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Bir düzen; duvar kâğıdını, açık veya koyu modu, simgeleri, dock'u ve widget'ları değiştirir. Uygulamaların ve geri kalan her şey olduğu gibi kalır.
+
+Clear
+Berrak
+
+Outline
+Dış çizgi
+
+Default
+Varsayılan
+
+Tinted
+Renkli ton
+
+Bold
+Kalın
+
+Pixel
+Piksel
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Daireler
+
+Dotted
+Noktalı
+
+Squares
+Kareler
+
+Hexagons
+Altıgenler
+
+Flowers
+Çiçekler
+
+After hours
+Mesai sonrası
+
+Ink
+Mürekkep
+
+Sunday paper
+Pazar gazetesi
+
+Glass tiles
+Cam karolar
+
+Paper
+Kâğıt
+
+Red
+Kırmızı
+
+Sherbet
+Şerbet
+
+Butter
+Tereyağı
+
+Mint
+Nane
+
+Rose
+Gül
+
+Lilac
+Leylak
+
+Deep end
+Derin uç
+
+Navy
+Lacivert
+
+Record shop
+Plakçı
+
+Greenhouse
+Sera
+
+Forest
+Orman
+
+Arcade
+Atari salonu
+
+Far out
+Çok uzak
+
+Bare
+Çıplak
+
+No tile
+Karosuz
+
+Late shift
+Gece vardiyası
+
+Glow
+Işıltı
+
+Rings
+Halkalar
+
+Black
+Siyah
+
+Cartridge
+Kartuş
+
+Lines
+Çizgiler
+
+Typewriter
+Daktilo
+
+Soft play
+Yumuşak oyun
+
+Minimal
+Minimal
+
+Friendly
+Cana yakın
+
+Cover
+Kapak
+
+Dots
+Noktalar
+
+Before
+Önce
+
+Go back to how it was
+Eski haline dön
+
+Save this one…
+Bunu kaydet…
+
+Drops
+Damlalar
+
+Leaves
+Yapraklar
+
+Frame
+Çerçeve
+
+Roman
+Romen
+
+Digital
+Dijital
+
+Clean
+Temiz
+
+Bookish
+Kitap gibi
+
+Handwritten
+El yazısı
+
+Comic
+Çizgi roman
+
+Style
+Stil
+
+Colour
+Renk
+
+No colour
+Renksiz
+
+Corners
+Köşeler
+
+Square to round.
+Kareden yuvarlağa.
+
+Surprise me
+Şaşırt beni
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Yeni bir görünüm karıştırır. Duvar kâğıdın ve widget'ların yerinde kalır.
+
+Back to normal
+Normale dön
+
+Every style on this page, the way Flipside comes.
+Bu sayfadaki her stil, Flipside'ın geldiği haliyle.
+
+Reset
+Sıfırla
+
+Icons
+Simgeler
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Noktalı, Dış çizgi ve Mono, fare üstlerindeyken renklerini gösterir.
+
+Rounded
+Yuvarlatılmış
+
+For the Tinted style.
+Renkli ton stili için.
+
+Stretch across the screen
+Ekran boyunca uzat
+
+From one side to the other, like a taskbar.
+Görev çubuğu gibi bir uçtan diğerine.
+
+Open apps
+Açık uygulamalar
+
+Mark
+İşaret
+
+Turned off right now. Picking one turns them back on.
+Şu an kapalı. Birini seçmek yeniden açar.
+
+Black or white, whichever shows best
+Siyah veya beyaz, hangisi daha iyi görünürse
+
+Top bar
+Üst çubuk
+
+Not for Shade or None.
+Gölge veya Yok için değil.
+
+Cover takes its colour from the song that's playing.
+Kapak, rengini çalan şarkıdan alır.
+
+Always dark enough to read.
+Her zaman okunacak kadar koyu.
+
+Widgets you've given their own colours keep them.
+Kendi rengini verdiğin widget'lar onu korur.
+
+Clock
+Saat
+
+Menus, search and control centre
+Menüler, arama ve denetim merkezi
+
+Letters
+Harfler
+
+Font
+Yazı tipi
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Açık ve koyu mod ile camın berraklığı Görünüş altında. Tüm görünümü Düzenler altında kaydet.
+
+The time on a glass dial.
+Cam bir kadranda saat.
+
+PC stats
+Bilgisayar verileri
+
+Processor, memory and storage.
+İşlemci, bellek ve depolama.
+
+Calendar
+Takvim
+
+Today and the month around it.
+Bugün ve etrafındaki ay.
+
+Now playing
+Şimdi çalıyor
+
+The song, its cover and buttons, with bars that follow the sound.
+Şarkı, kapağı ve düğmeleri, sesi izleyen çubuklarla.
+
+The words, in time with the song.
+Sözler, şarkıyla aynı anda.
+
+Visualizer
+Görselleştirici
+
+Just the bars, moving to your music.
+Yalnızca müziğinle hareket eden çubuklar.
+
+Click to start. Scroll on it to change the minutes.
+Başlatmak için tıkla. Dakikaları değiştirmek için üstünde kaydır.
+
+The time in three places.
+Üç yerde saat.
+
+One of your pictures, on your desktop.
+Fotoğraflarından biri, masaüstünde.
+
+Processor
+İşlemci
+
+Memory
+Bellek
+
+Storage
+Depolama
+
+Done editing
+Düzenleme bitti
+
+Edit widgets
+Widget'ları düzenle
+
+Hide this widget
+Bu widget'ı gizle
+
+Put widgets back in the corner
+Widget'ları köşeye geri koy
+
+Widget Settings…
+Widget ayarları…
+
+Sky
+Gökyüzü
+
+Your own
+Kendi seçimin
+
+Square
+Kare
+
+Wide
+Geniş
+
+Music bars
+Müzik çubukları
+
+Nothing playing
+Hiçbir şey çalmıyor
+
+Play something in any app
+Herhangi bir uygulamada bir şey çal
+
+Lyrics are off
+Şarkı sözleri kapalı
+
+This player doesn't say where it is
+Bu oynatıcı nerede olduğunu söylemiyor
+
+Asks lrclib.net for the words of each song
+Her şarkının sözlerini lrclib.net'ten ister
+
+Turn on
+Aç
+
+Click to stop
+Durdurmak için tıkla
+
+min focus
+dk odak
+
+Tomorrow
+Yarın
+
+Yesterday
+Dün
+
+Today
+Bugün
+
+Click to choose a photo
+Fotoğraf seçmek için tıkla
+
+That photo isn't there any more
+O fotoğraf artık yok
+
+Choose a photo
+Fotoğraf seç
+
+Time with seconds
+Saniyeli saat
+
+Greeting
+Selamlama
+
+Battery
+Pil
+
+Song
+Şarkı
+
+Artist
+Sanatçı
+
+Large
+Büyük
+
+Good night
+İyi geceler
+
+Good morning
+Günaydın
+
+Good afternoon
+İyi günler
+
+Good evening
+İyi akşamlar
+
+Plugged in
+Prize takılı
+
+No timer
+Zamanlayıcı yok
+
+Empty
+Boş
+
+Choose a photo…
+Fotoğraf seç…
+
+Change this widget…
+Bu widget'ı değiştir…
+
+Colour…
+Renk…
+
+Your own…
+Kendin seç…
+
+Bluetooth
+Bluetooth
+
+Network
+Ağ
+
+Now Playing
+Şimdi çalıyor
+
+Dark Mode
+Koyu mod
+
+Night Light
+Gece ışığı
+
+Second Screen
+İkinci ekran
+
+Screenshot
+Ekran görüntüsü
+
+Screen Recording
+Ekran kaydı
+
+Keep Awake
+Uyanık tut
+
+Focus
+Odak
+
+Display
+Ekran
+
+Sound
+Ses
+
+Not available
+Kullanılamıyor
+
+On
+Açık
+
+This screen can't be dimmed from Windows
+Bu ekran Windows'tan karartılamıyor
+
+Edit Controls
+Denetimleri düzenle
+
+Not Playing
+Çalmıyor
+
+No paired devices
+Eşleşmiş cihaz yok
+
+Bluetooth is off
+Bluetooth kapalı
+
+Bluetooth Settings…
+Bluetooth ayarları…
+
+Output
+Çıkış
+
+Looking for speakers…
+Hoparlörler aranıyor…
+
+Play something and it shows up here
+Bir şey çal, burada görünsün
+
+Time's up
+Süre doldu
+
+Again
+Yeniden
+
+Stop
+Durdur
+
++1 min
++1 dk
+
+This player doesn't say where it is in the song
+Bu oynatıcı şarkının neresinde olduğunu söylemiyor
+
+Stop the timer
+Zamanlayıcıyı durdur
+
+Music wallpapers…
+Müzikli duvar kâğıtları…
+
+Hide the Island
+Ada'yı gizle
+
+Island Settings…
+Ada ayarları…
+
+Connected
+Bağlandı
+
+Case
+Kutu
+
+Empty Recycle Bin…
+Geri Dönüşüm Kutusu'nu boşalt…
+
+Rename…
+Yeniden adlandır…
+
+Take it apart
+Dağıt
+
+Remove from Dock
+Dock'tan kaldır
+
+Keep in Dock
+Dock'ta tut
+
+Put in a folder…
+Klasöre koy…
+
+New folder
+Yeni klasör
+
+Show in File Explorer
+Dosya Gezgini'nde göster
+
+Dock Settings…
+Dock ayarları…
+
+Take out of the folder
+Klasörden çıkar
+
+Name this folder
+Bu klasöre ad ver
+
+Cancel
+İptal
+
+Settings
+Ayarlar
+
+Files
+Dosyalar
+
+Actions
+Eylemler
+
+Default apps
+Varsayılan uygulamalar
+
+Browser, music, player
+Tarayıcı, müzik, oynatıcı
+
+Resolution, scale, HDR
+Çözünürlük, ölçek, HDR
+
+Sound settings
+Ses ayarları
+
+Speakers, microphone
+Hoparlörler, mikrofon
+
+Wi-Fi settings
+Wi-Fi ayarları
+
+Networks
+Ağlar
+
+Bluetooth & devices
+Bluetooth ve cihazlar
+
+Headphones, mice, phones
+Kulaklıklar, fareler, telefonlar
+
+Background
+Arka plan
+
+Dark mode, accent
+Koyu mod, vurgu rengi
+
+Themes
+Temalar
+
+Windows themes
+Windows temaları
+
+Lock screen
+Kilit ekranı
+
+Picture, status
+Resim, durum
+
+Taskbar
+Görev çubuğu
+
+Icons, behaviour
+Simgeler, davranış
+
+Start menu
+Başlat menüsü
+
+Layout, folders
+Yerleşim, klasörler
+
+Installed apps
+Yüklü uygulamalar
+
+Uninstall, change
+Kaldır, değiştir
+
+Startup apps
+Başlangıç uygulamaları
+
+What opens at sign-in
+Oturum açınca ne açılır
+
+Windows Update
+Windows Update
+
+Get updates
+Güncellemeleri al
+
+Free up space
+Yer aç
+
+Notifications
+Bildirimler
+
+Alerts, do not disturb
+Uyarılar, rahatsız etme
+
+Power
+Güç
+
+Screen and sleep times
+Ekran ve uyku süreleri
+
+Mouse
+Fare
+
+Speed, buttons
+Hız, düğmeler
+
+Keyboard
+Klavye
+
+Typing, shortcuts
+Yazma, kısayollar
+
+Date & time
+Tarih ve saat
+
+Time zone, clock
+Saat dilimi, saat
+
+Region, keyboards
+Bölge, klavyeler
+
+Accounts
+Hesaplar
+
+Your info
+Bilgilerin
+
+Privacy
+Gizlilik
+
+Permissions
+İzinler
+
+Gaming
+Oyun
+
+Game mode, captures
+Oyun modu, yakalamalar
+
+Night light settings
+Gece ışığı ayarları
+
+Warmer colours
+Daha sıcak renkler
+
+Multitasking
+Çoklu görev
+
+Snap, desktops
+Yaslama, masaüstleri
+
+About this PC
+Bu bilgisayar hakkında
+
+Specs, name
+Özellikler, ad
+
+Troubleshoot
+Sorun giderme
+
+Fix problems
+Sorunları düzelt
+
+Fonts
+Yazı tipleri
+
+Add and view fonts
+Yazı tipi ekle ve gör
+
+Accessibility
+Erişilebilirlik
+
+Text size, contrast
+Metin boyutu, karşıtlık
+
+Printers & scanners
+Yazıcılar ve tarayıcılar
+
+Add a printer
+Yazıcı ekle
+
+Private networks
+Özel ağlar
+
+Switch light and dark
+Açık ve koyu arasında geç
+
+Warmer screen colours
+Daha sıcak ekran renkleri
+
+Lock this PC
+Bu bilgisayarı kilitle
+
+Put this PC to sleep
+Bu bilgisayarı uykuya al
+
+Stop this PC sleeping, or let it sleep again
+Bilgisayarın uyumasını durdur veya yeniden izin ver
+
+Restart
+Yeniden başlat
+
+Asks first
+Önce sorar
+
+Shut Down
+Kapat
+
+Empty Recycle Bin
+Geri Dönüşüm Kutusu'nu boşalt
+
+Capture part of the screen
+Ekranın bir bölümünü yakala
+
+Record Screen
+Ekranı kaydet
+
+Record a video
+Video kaydet
+
+Hide every window
+Tüm pencereleri gizle
+
+See everything that's open
+Açık olan her şeyi gör
+
+Mute
+Sesi kapat
+
+Turn sound on or off
+Sesi aç veya kapat
+
+Play or Pause
+Oynat veya duraklat
+
+Control your music
+Müziğini denetle
+
+Next Track
+Sonraki parça
+
+Skip this song
+Bu şarkıyı atla
+
+5 Minute Timer
+5 dakikalık zamanlayıcı
+
+Counts down at the top
+Üstte geri sayar
+
+10 Minute Timer
+10 dakikalık zamanlayıcı
+
+25 Minute Timer
+25 dakikalık zamanlayıcı
+
+Stop Timer
+Zamanlayıcıyı durdur
+
+Ends the countdown
+Geri sayımı bitirir
+
+Wallpapers
+Duvar kâğıtları
+
+Browse them on the whole screen
+Tam ekranda göz at
+
+Change the whole look with one click
+Tüm görünümü tek tıkla değiştir
+
+Undo Setup
+Düzeni geri al
+
+Go back to how your desktop was
+Masaüstünün önceki haline dön
+
+Put things on your desktop, or make your own
+Masaüstüne bir şeyler koy veya kendin yap
+
+Show or hide the words of songs
+Şarkı sözlerini göster veya gizle
+
+Focus Timer
+Odak zamanlayıcısı
+
+Starts the minutes you picked for the focus widget
+Odak widget'ı için seçtiğin dakikaları başlatır
+
+Look, dock and bar
+Görünüm, dock ve çubuk
+
+Bring back the normal taskbar
+Normal görev çubuğunu geri getir
+
+Setup, changes the whole look
+Düzen, tüm görünümü değiştirir
+
+Calculator · Press Enter to copy
+Hesap makinesi · Kopyalamak için Enter'a bas
+
+Timer · Press Enter to start
+Zamanlayıcı · Başlatmak için Enter'a bas
+
+Web · Your browser
+Web · Tarayıcın
+
+App
+Uygulama
+
+Search apps
+Uygulama ara
+
+Run
+Çalıştır
+
+Moving
+Hareketli
+
+Your Windows wallpaper
+Windows duvar kâğıdın
+
+Picture
+Resim
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Wallpaper Engine'e soruluyor…
+
+Fades in, as Wallpaper Engine shows this one itself
+Bunu Wallpaper Engine gösterdiği için yavaşça belirir
+
+Next kind
+Sonraki tür
+
+Use it
+Kullan
+
+Close
+Kapat
+
+Silk
+İpek
+
+Tide
+Gelgit
+
+Dunes
+Kumullar
+
+Fern
+Eğrelti otu
+
+Petals
+Taç yapraklar
+
+Graphite
+Grafit
+
+Cut paper
+Kesme kâğıt
+
+Marbled ink
+Ebru
+
+Retro print
+Retro baskı
+
+Black hole
+Kara delik
+
+Galaxy
+Galaksi
+
+Eclipse
+Tutulma
+
+Bars
+Çubuklar
+
+Dot matrix
+Nokta matrisi
+
+Ring
+Halka
+
+Wave
+Dalga
+
+Ridges
+Sırtlar
+
+Record
+Plak
+
+Ripples
+Dalgacıklar
+
+Skyline
+Şehir silueti
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine bunu göstermek istemedi. Wallpaper Engine'i aç ve oradan seç.
+
+This wallpaper couldn't be shown.
+Bu duvar kâğıdı gösterilemedi.
+
+That video isn't there any more.
+O video artık yok.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows bu videoyu oynatamıyor. Bir MP4 (H.264) dene.
+
+There's no picture in this video.
+Bu videoda görüntü yok.
+
+Top left
+Sol üst
+
+Top right
+Sağ üst
+
+Bottom left
+Sol alt
+
+Bottom right
+Sağ alt
+
+All apps
+Tüm uygulamalar
+
+Show the desktop
+Masaüstünü göster
+
+All open windows
+Tüm açık pencereler
+
+Lock the PC
+Bilgisayarı kilitle
+
+Push your mouse into the glowing corner
+Fareni parlayan köşeye it
+
+Skip
+Atla
+
+That's a hot corner!
+İşte etkin köşe bu!
+
+You're all set
+Her şey hazır
+
+Set more corners
+Daha fazla köşe ayarla
+
+Looking for the lyrics…
+Sözler aranıyor…
+
+No timed lyrics for this one
+Bunun için zamanlı söz yok
+
+Looking…
+Aranıyor…
+
+You have the newest version.
+En yeni sürüme sahipsin.
+
+Restarting…
+Yeniden başlatılıyor…
+
+See if there's a newer Flipside.
+Daha yeni bir Flipside var mı bak.
+
+Update
+Güncelle
+
+Check
+Denetle
+
+A new version
+Yeni bir sürüm
+
+Couldn't reach GitHub. Try again later.
+GitHub'a ulaşılamadı. Daha sonra yeniden dene.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside kendi klasöründeki dosyaları değiştiremiyor. Yeni sürümü GitHub'dan al.
+
+The download came through damaged, so nothing was changed. Try again.
+İndirme bozuk geldi, bu yüzden hiçbir şey değişmedi. Yeniden dene.
+
+The download stopped, so nothing was changed. Try again.
+İndirme durdu, bu yüzden hiçbir şey değişmedi. Yeniden dene.
+
+Flipside will be back in a moment.
+Flipside birazdan dönecek.
+
+The update didn't work
+Güncelleme başarısız oldu
+
+Would you like to update?
+Güncellemek ister misin?
+
+All your settings are just how you left them.
+Tüm ayarların bıraktığın gibi.
+
+Not now
+Şimdi değil
+
+Yes, update
+Evet, güncelle
+
+Open GitHub
+GitHub'ı aç
+
+Nice
+Güzel
+
+What's new in Flipside
+Flipside'daki yenilikler
+
+Welcome to Flipside
+Flipside'a hoş geldin
+
+Continue
+Devam
+
+Start using Flipside
+Flipside'ı kullanmaya başla
+
+How do you want it laid out?
+Nasıl yerleşsin?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Birini seç ve ekranının değişmesini izle. Sonra Ayarlar'dan fikrini değiştirebilirsin.
+
+Dock and top bar
+Dock ve üst çubuk
+
+The full Flipside look
+Tam Flipside görünümü
+
+Just the dock
+Yalnızca dock
+
+Nothing at the top
+Üstte hiçbir şey yok
+
+Just the top bar
+Yalnızca üst çubuk
+
+Keeps the Windows taskbar
+Windows görev çubuğu kalır
+
+Show it on
+Göster
+
+Every monitor
+Her monitörde
+
+My main monitor only
+Yalnızca ana monitörümde
+
+It comes straight back if you quit Flipside.
+Flipside'dan çıkarsan hemen geri gelir.
+
+Your dock
+Dock'un
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Dock'suz yerleşimi seçtin, bu yüzden burada ayarlanacak bir şey yok.
+
+Show the dock after all
+Yine de dock'u göster
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Şu an ekranın altında. Bunları oynat ve onu izle, sonra fareni üstünde gezdir.
+
+How much icons grow
+Simgeler ne kadar büyüsün
+
+When your mouse is over them.
+Fare üstlerindeyken.
+
+Show open windows
+Açık pencereleri göster
+
+Small live pictures when you hover over an app.
+Bir uygulamanın üstüne gelince küçük canlı resimler.
+
+The Island and widgets
+Ada ve widget'lar
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widget'lar duvar kâğıdının üstünde, pencerelerinin arkasında durur; burada işin bitince görürsün.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Üstte müzik, ses ve zamanlayıcılar için çıkan bir hap. Açmak için fareni üstünde beklet. Zamanlayıcı için aramayı aç ve “timer 10” yaz.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Yerlerinde kilitli kalırlar. Burada işin bitince sürüklemek için bunu aç, sonra yeniden kilitlemek için mavi onay işaretine tıkla.
+
+Pick your look
+Görünümünü seç
+
+This changes the dock, the menus and every panel.
+Dock'u, menüleri ve her paneli değiştirir.
+
+Changes Windows and your apps too.
+Windows'u ve uygulamalarını da değiştirir.
+
+Icon colour
+Simge rengi
+
+Sound and everyday things
+Ses ve günlük şeyler
+
+The volume changes as you move it.
+Ses, sen kaydırdıkça değişir.
+
+Volume
+Ses düzeyi
+
+Shortcuts like Win+E still work.
+Win+E gibi kısayollar çalışmaya devam eder.
+
+Red closes, yellow minimises, green fills the screen.
+Kırmızı kapatır, sarı küçültür, yeşil ekranı doldurur.
+
+Windows pour into the dock
+Pencereler dock'a akar
+
+When you open, close or minimise them.
+Onları açtığında, kapattığında veya küçülttüğünde.
+
+How to use it
+Nasıl kullanılır
+
+Try them now if you like. Click anywhere else to close what opens.
+İstersen şimdi dene. Açılanı kapatmak için başka bir yere tıkla.
+
+Tap the Windows key
+Windows tuşuna dokun
+
+Click the magnifying glass at the top
+Üstteki büyütece tıkla
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Açmak için bir uygulamaya tıkla, küçültmek için yeniden tıkla. Sıralamak için sürükle, daha fazlası için sağ tıkla.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Soldaki menüler kullandığın uygulamaya aittir. Müzik, ses ve saat sağdadır.
+
+Control centre
+Denetim merkezi
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Saatin yanındaki iki küçük anahtar. Ses, parlaklık, koyu mod ve ekran görüntüleri.
+
+Window buttons
+Pencere düğmeleri
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Her pencerenin sağında. Kırmızı kapatır, sarı küçültür, yeşil ekranı doldurur.
+
+Ask an AI
+Bir YZ'ye sor
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude, ChatGPT, Gemini, Muse veya bilgisayarında çalışan birini seç. Sen sorana kadar hiçbir şey gönderilmez.
+
+Settings and quitting
+Ayarlar ve çıkış
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Ayarlar için "Flipside" ara ya da normal Windows'a dönmek için "Flipside'dan çık" ara.
+
+This is what it looks like once you've picked one.
+Birini seçtiğinde böyle görünür.
+
+Easiest
+En kolayı
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude uygulaması veya ChatGPT sitesi. Sorun orada, gönderilmeye hazır açılır.
+
+Free, right in the bar
+Ücretsiz, doğrudan çubukta
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Google'ın ücretsiz anahtarıyla Gemini ya da kendi bilgisayarında çalışan Ollama.
+
+With your own API key
+Kendi API anahtarınla
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Çubukta Claude, ChatGPT veya Muse. Kullandığın kadarını onlara ödersin.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Seçmek için üst çubukta YZ ekle'ye tıkla. Atlayabilirsin de.
+
+Ask your AI
+YZ'ne sor
+
+Allow user tracking?
+Kullanıcı izlemeye izin verilsin mi?
+
+It shows the person who makes Flipside how many people are using it.
+Flipside'ı yapan kişiye kaç kişinin kullandığını gösterir.
+
+What it sends
+Ne gönderir
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Flipside'ın açık olduğunu, on dakikada bir, sürümü ve her açılışta değişen rastgele bir kodla.
+
+What it never sends
+Neyi asla göndermez
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Adını, dosyalarını veya bilgisayarında yaptığın hiçbir şeyi. İnternet adresin kaydedilmez.
+
+Yes, allow
+Evet, izin ver
+
+No thanks
+Hayır, teşekkürler
+
+You can change this any time in Settings, under About.
+Bunu istediğin zaman Ayarlar'da Hakkında bölümünden değiştirebilirsin.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Ayarlar için ya da çıkıp normal Windows'a dönmek için sol üst köşedeki Flipside simgesine tıkla.\nBunu Ayarlar'da Hakkında bölümünden yeniden görebilirsin.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Ayarlar'ı açmak için "Flipside" ara ya da normal Windows'a dönmek için "Flipside'dan çık" ara.\nBunu Ayarlar'da Hakkında bölümünden yeniden görebilirsin.
+
+It didn't send. Check your internet and try again.
+Gönderilemedi. İnternetini denetle ve yeniden dene.
+
+Your complaint
+Şikâyetin
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Yazdığını, Flipside sürümünü ve Windows sürümünü gönderir. Lütfen ad, parola veya özel bir şey yazma.
+
+Send
+Gönder
+
+Write a few words first.
+Önce birkaç sözcük yaz.
+
+Sending…
+Gönderiliyor…
+
+Something wrong?
+Bir sorun mu var?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Flipside'ı yapan kişiye söyle. Hepsini okur ama buradan yanıt yazamaz.
+
+Complaints
+Şikâyetler
+
+Test
+Test
+
+Server and Clients
+Sunucu ve istemciler
+
+Find in All Scripts
+Tüm betiklerde bul
+
+Recent places
+Son yerler
+
+Play
+Oynat
+
+Play or Stop
+Oynat veya durdur
+
+Pause
+Duraklat
+
+Next Frame
+Sonraki kare
+
+Build Settings…
+Derleme ayarları…
+
+Build and Run
+Derle ve çalıştır
+
+Recent projects
+Son projeler
+
+Start Debugging
+Hata ayıklamayı başlat
+
+Run Without Debugging
+Hata ayıklamadan çalıştır
+
+Command Palette…
+Komut paleti…
+
+Go to File…
+Dosyaya git…
+
+Find in All Files
+Tüm dosyalarda bul
+
+Render
+İşle
+
+Render Image
+Resmi işle
+
+Render Animation
+Animasyonu işle
+
+Play Animation
+Animasyonu oynat
+
+Recent files
+Son dosyalar
+
+Speakers
+Hoparlörler
+
+Not connected
+Bağlı değil
+
+Data
+Veri
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Geri Dönüşüm Kutusu'ndaki her şey kalıcı olarak silinsin mi? Bu geri alınamaz.
+
+Restart your PC now? Save your work first.
+Bilgisayarın şimdi yeniden başlatılsın mı? Önce işini kaydet.
+
+Shut down your PC now? Save your work first.
+Bilgisayarın şimdi kapatılsın mı? Önce işini kaydet.
+
+Stopped.
+Durduruldu.
+
+Choose your AI
+YZ'ni seç
+
+Switch AI
+YZ değiştir
+
+Try again
+Yeniden dene
+
+Settings, AI
+Ayarlar, YZ
+
+AI settings
+YZ ayarları
+
+Google gives you one free.
+Google sana ücretsiz bir tane verir.
+
+Making one is free, then you pay for what you use.
+Oluşturmak ücretsiz, sonra kullandığın kadar ödersin.
+
+Add key
+Anahtar ekle
+
+Ask, and it opens in Claude
+Sor, Claude'da açılsın
+
+Ask, and it opens in ChatGPT
+Sor, ChatGPT'de açılsın
+
+Claude app
+Claude uygulaması
+
+Free, no key. Opens your question in the Claude app or website.
+Ücretsiz, anahtarsız. Sorunu Claude uygulamasında veya sitesinde açar.
+
+ChatGPT website
+ChatGPT sitesi
+
+Free, no key. Opens your question in your browser.
+Ücretsiz, anahtarsız. Sorunu tarayıcında açar.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Ücretsiz, anahtarsız. Kendi bilgisayarında çalışır, dışarı hiçbir şey çıkmaz.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Anahtar gerekir. Google'ın ücretsiz katmanı vardır ve orada yazdıklarını ürünlerini geliştirmek için kullanabilir.
+
+Get a key
+Anahtar al
+
+Needs an API key. You pay Anthropic for what you use.
+API anahtarı gerekir. Kullandığın kadarını Anthropic'e ödersin.
+
+Needs an API key. You pay OpenAI for what you use.
+API anahtarı gerekir. Kullandığın kadarını OpenAI'a ödersin.
+
+Needs an API key. You pay Meta for what you use.
+API anahtarı gerekir. Kullandığın kadarını Meta'ya ödersin.
+
+Counting
+Sayım
+
+Count me
+Beni say
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Flipside'ı yapan kişiye bir kopyanın daha açık olduğunu ve sürümünü gösterir. Kim olduğunu asla söylemez.
+
+left
+sol
+
+right
+sağ
+
+bottom
+alt
+
+top left
+sol üst
+
+top right
+sağ üst
+
+bottom left
+sol alt
+
+bottom right
+sağ alt
+
+Folder
+Klasör
+
+Speaks your language
+Senin dilini konuşuyor
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Dilini Ayarlar'da Genel bölümünden seç. Ayrıca günde bir kez küçük bir not, henüz denemediğin bir şeyi gösterir.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Düzenler; duvar kâğıdını, renkleri, simgeleri, dock'u ve widget'ları birlikte değiştirir. Ayarlar'da Düzenler bölümünde bul ve istediğin zaman geri dön.
+
+Make every part your own
+Her parçayı kendine göre yap
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+On bir simge stili, sekiz şekil ve dock, üst çubuk, Ada, widget'lar, saat ve yazı tipi için ayrı stiller. Ayarlar, sonra Stiller.
+
+See your wallpapers big
+Duvar kâğıtlarını büyük gör
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Flipside logosuna, sonra Duvar kâğıtları'na tıkla. Varsa Wallpaper Engine'dekiler de orada.
+
+Says hello to your AirPods
+AirPods'una merhaba der
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods, iPhone veya eşleştirdiğin başka bir şey bağlandığında Ada bunu, bildiriyorsa piliyle birlikte gösterir. Ayarlar, sonra Ada.
+
+Lyrics, and wallpapers that hear music
+Şarkı sözleri ve müziği duyan duvar kâğıtları
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Tam oynatıcı için fareyi Ada'nın üstünde beklet. Sözler sen açana kadar kapalıdır. Sekiz yeni duvar kâğıdı müziğinle hareket eder.
+
+Make your own widgets
+Kendi widget'larını yap
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Ne göstereceklerini seç ve her birine kendi renklerini ver. Şimdi çalıyor, odak zamanlayıcısı, dünya saatleri ve fotoğraf da var.
+
+Dotted icons and folders
+Noktalı simgeler ve klasörler
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Noktalı simgeler farenin altında tam renkle parlar. Klasör yapmak için dock'ta bir uygulamayı diğerinin üstüne sürükle.
+
+For people who make things
+Bir şeyler üretenler için
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender ve VS Code üst çubukta kendi menülerini alır. Son projelerin için dock'ta birine sağ tıkla.
+
+AI
+YZ
+
+Search languages
+Dil ara
+
+No language with that name.
+Bu adda bir dil yok.
+
+Choose your language
+Dilini seç
+
+You can change it later in Settings, under General.
+Bunu sonra Ayarlar'da Genel bölümünden değiştirebilirsin.
+
+Write a script that says hello
+Merhaba diyen bir betik yaz
+
+Here's one in Python:
+İşte Python'da bir tane:
+
+Save it as *hello.py*, then run it.
+*hello.py* olarak kaydet, sonra çalıştır.
+
+Save it as hello.py, then run it.
+hello.py olarak kaydet, sonra çalıştır.
+
+Example, not a real answer
+Örnek, gerçek yanıt değil
+
+Got an idea for dinner tonight?
+Bu akşam yemeği için fikrin var mı?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*Sarımsaklı tereyağlı makarna* nasıl? Yaklaşık 15 dakika sürer ve malzemelerin çoğu muhtemelen evde vardır.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Sarımsaklı tereyağlı makarna nasıl? Yaklaşık 15 dakika sürer ve malzemelerin çoğu muhtemelen evde vardır.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+“{1}” için istediğin zaman {0} köşeye it. Değiştirmek için Ayarlar'da Masaüstü ve dock bölümüne git.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Şu an ekranın {0} kenarında. Bunları oynat ve onu izle, sonra fareni üstünde gezdir.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Ekranın {0} kenarına kadar git ve biraz orada tut.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} hazır. Bu bir beta, birkaç hatası olabilir.
+
+Push your mouse to the {0} edge to bring it back.
+Geri getirmek için fareni {0} kenara it.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} için önce bir anahtar gerekir. Ayarlar, YZ bölümünden ekle.
+
+{0} is ready. Your settings stay as they are.
+{0} hazır. Ayarların olduğu gibi kalır.
+
+{0}, then type an app, a file or a setting.
+{0}, sonra bir uygulama, dosya veya ayar yaz.
+
+{0} needs a key before it can answer here. 
+{0} burada yanıtlamadan önce bir anahtar ister. 
+
+Tap the Windows key or press {0}
+Windows tuşuna dokun veya {0} tuşlarına bas
+
+What should the {0} corner do?
+{0} köşe ne yapsın?
+
+Search “{0}” on the web
+Web'de “{0}” ara
+
+Windows Settings · {0}
+Windows Ayarları · {0}
+
+Clipboard · Copied {0}
+Pano · {0} kopyalandı
+
+Updated to version {0}
+{0} sürümüne güncellendi
+
+You have {0} monitors.
+{0} monitörün var.
+
+Start a timer for {0}
+{0} için zamanlayıcı başlat
+
+You've tried {0} of {1}
+{1} şeyden {0} tanesini denedin
+
+Downloading {0}… {1}%
+{0} indiriliyor… %{1}
+
+Folder · {0} items
+Klasör · {0} öğe
+
+Ready, {0} models
+Hazır, {0} model
+
+Close {0} Windows
+{0} pencereyi kapat
+
+Downloading {0}
+{0} indiriliyor
+
+Processor {0}%
+İşlemci %{0}
+
+{0} is out now
+{0} çıktı
+
+You're on {0}
+Sende {0} var
+
+Storage {0}%
+Depolama %{0}
+
+Battery {0}%
+Pil %{0}
+
+Action · {0}
+Eylem · {0}
+
+Starting {0}
+{0} başlatılıyor
+
+Version {0}
+Sürüm {0}
+
+Memory {0}%
+Bellek %{0}
+
+{0} minutes
+{0} dakika
+
+{0} widget
+{0} widget'ı
+
+{0} lines
+{0} satır
+
+Press {0}
+{0} tuşuna bas
+
+Hide {0}
+{0} gizle
+
+Quit {0}
+{0} uygulamasından çık
+
+Line {0}
+Satır {0}
+
+{0} key
+{0} anahtarı
+
+{0} of {1}
+{0} / {1}
+
+Ask {0}
+{0} ile konuş
+
+—  {0}
+—  {0}

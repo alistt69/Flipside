@@ -9,13 +9,17 @@ using Vortice.DXGI;
 
 namespace Flipside;
 
-public enum Kind { App, Files, Launcher, Trash }
+public enum Kind { App, Files, Launcher, Trash, Folder }
 
 public class AppItem
 {
     public Kind Kind; public string Key, Name, Exe, Aumid, Launch; public bool Pinned;
     public List<IntPtr> Wins = new(); public bool Gone;
-    public Spring Appear = new(0, 260, 26), Shift = new(0, 420, 34); public float BounceT = -1; public readonly Spring Mark = new(0, 300, 28);
+    public Spring Appear = new(0, 260, 26), Shift = new(0, 420, 34), Drop = new(0, 420, 34), Press = new(0, 900, 50); public float BounceT = -1; /* Land: come down from this hop, then one small one. Loose: let go away from the dock */ public bool Land, Settling, Loose; public readonly Spring Mark = new(0, 300, 28), Glow = new(0, 260, 28);
+    /// <summary>The apps in it, for a folder.</summary>
+    public List<AppItem> Inside;
+    /// <summary>Every picture it needs, more than one for a folder.</summary>
+    public IEnumerable<string> Pictures => Kind == Kind.Folder ? Inside.Take(4).Select(i => i.IconKey) : Kind == Kind.App ? new[] { IconKey } : Array.Empty<string>();
     public string IconKey => Aumid != null && Apps.Known.TryGetValue(Aumid, out var nm) ? Apps.Resolve(Aumid, nm).icon : Exe != null && File.Exists(Exe) ? Exe : Launch;
 }
 
@@ -23,6 +27,8 @@ public class AppItem
 public static class Apps
 {
     public static readonly List<AppItem> Items = new();
+    /// <summary>Every app on the dock, the ones in folders too.</summary>
+    public static IEnumerable<AppItem> All => Items.SelectMany(i => i.Inside ?? (IEnumerable<AppItem>)new[] { i });
     public static readonly ConcurrentDictionary<string, string> Known = new(StringComparer.OrdinalIgnoreCase); // app id -> name
     public static readonly AppItem Files = new() { Kind = Kind.Files, Key = "files", Name = "File Explorer", Pinned = true };
     public static readonly AppItem Launcher = new() { Kind = Kind.Launcher, Key = "launcher", Name = "Apps", Pinned = true };
@@ -38,13 +44,13 @@ public static class Apps
         foreach (var i in new[] { Files, Launcher, Trash }) i.Appear.Snap(1);
         Items.Add(Files); Items.Add(Launcher);
         if (Config.I.Pins == null) { Config.I.Pins = SeedPins(); Config.Save(); }
-        foreach (var p in Config.I.Pins) { var it = new AppItem { Key = p.Aumid ?? p.Exe ?? p.Launch, Name = p.Name, Exe = p.Exe, Aumid = p.Aumid, Launch = p.Launch, Pinned = true }; it.Appear.Snap(1); Items.Add(it); }
+        foreach (var p in Config.I.Pins) Items.Add(FromPin(p));
         N.SetWinEventHook(3, 3, 0, hook, 0, 0, 2);              // foreground
         N.SetWinEventHook(0x16, 0x17, 0, hook, 0, 0, 2);        // minimise
         N.SetWinEventHook(0x8000, 0x8003, 0, hook, 0, 0, 2);    // created, destroyed, shown, hidden
         N.SetWinEventHook(0x800C, 0x800C, 0, hook, 0, 0, 2);    // title
         N.SetWinEventHook(0x8017, 0x8018, 0, hook, 0, 0, 2);    // cloaked
-        Ui.Every(2500, Refresh); Ui.Every(4000, () => { var i = new SHQUERYRBINFO { cbSize = Marshal.SizeOf<SHQUERYRBINFO>() }; Task.Run(() => { if (N.SHQueryRecycleBin(null, ref i) == 0 && TrashFull != i.i64NumItems > 0) { TrashFull = i.i64NumItems > 0; Ui.Post(() => Changed?.Invoke()); } }); });
+        Ui.Every(2500, Refresh); Ui.Every(4000, () => Task.Run(Bin)); Task.Run(Bin);
         var t = new Thread(LoadKnown) { IsBackground = true, Name = "app list" }; t.SetApartmentState(ApartmentState.STA); t.Start();
         Refresh();
     }
@@ -65,12 +71,25 @@ public static class Apps
             dynamic sh = Activator.CreateInstance(Type.GetTypeFromProgID("Shell.Application"));
             dynamic items = sh.NameSpace("shell:AppsFolder").Items(); int n = items.Count;
             for (int i = 0; i < n; i++) { dynamic it = items.Item(i); string path = it.Path, name = it.Name; if (!string.IsNullOrEmpty(path)) Known[path] = name; }
-            Ui.Post(() => { foreach (var i in Items) if (i.Aumid != null && Known.TryGetValue(i.Aumid, out var nm)) i.Name = nm; Icons.Reset(); Changed?.Invoke(); App.Search.AppsLoaded(); Log.Write("apps " + Known.Count); });
+            Ui.Post(() => { foreach (var i in All) if (i.Aumid != null && Known.TryGetValue(i.Aumid, out var nm)) i.Name = nm; Icons.Reset(); Changed?.Invoke(); App.Search.AppsLoaded(); Log.Write("apps " + Known.Count); });
         }
         catch (Exception e) { Log.Write("app list: " + e.Message); }
     }
 
     // Start menu shortcuts by name: where to find the icon, and what to open. Steam games and older programs need these.
+    static string bins; static int binBusy;
+    /// <summary>Is there anything in the Recycle Bin? Counting it means Windows reads all of it, so that's only done after its folders have changed.</summary>
+    static void Bin()
+    {
+        if (Interlocked.Exchange(ref binBusy, 1) == 1) return;
+        try
+        {
+            using var me = System.Security.Principal.WindowsIdentity.GetCurrent(); var s = ""; foreach (var d in DriveInfo.GetDrives()) if (d.DriveType == DriveType.Fixed) s += Directory.GetLastWriteTimeUtc(d.Name + "$Recycle.Bin\\" + me.User.Value).Ticks + "|"; if (s == bins) return;
+            var i = new SHQUERYRBINFO { cbSize = Marshal.SizeOf<SHQUERYRBINFO>() }; if (N.SHQueryRecycleBin(null, ref i) != 0) return; bins = s; if (TrashFull != i.i64NumItems > 0) { TrashFull = i.i64NumItems > 0; Ui.Post(() => Changed?.Invoke()); }
+        }
+        catch (Exception e) { if (bins != "") { bins = ""; Log.Write("recycle bin: " + e.Message); } }
+        finally { binBusy = 0; }
+    }
     static readonly ConcurrentDictionary<string, (string icon, string open)> links = new(StringComparer.OrdinalIgnoreCase);
     static void FindLinks()
     {
@@ -157,13 +176,13 @@ public static class Apps
     public static void Refresh()
     {
         var wins = new List<IntPtr>(); N.EnumWindows((h, _) => { if (IsAppWindow(h)) wins.Add(h); return true; }, 0);
-        seen = new HashSet<IntPtr>(wins); foreach (var i in Items) i.Wins.Clear();
+        seen = new HashSet<IntPtr>(wins); foreach (var i in Items) i.Wins.Clear(); foreach (var i in All) i.Wins.Clear();
         foreach (var h in wins)
         {
             var cls = N.Class(h);
             if (cls is "CabinetWClass" or "ExploreWClass") { Files.Wins.Add(h); continue; }
             var (exe, id) = Identify(h); if (exe == null && id == null) continue;
-            var name = NameOf(exe, id); var it = Items.Find(i => Same(i, exe, id, name));
+            var name = NameOf(exe, id); var it = All.FirstOrDefault(i => Same(i, exe, id, name));
             if (it == null)
             {
                 if (!Config.I.ShowRunning) { continue; }
@@ -172,12 +191,13 @@ public static class Apps
             }
             it.Exe ??= exe; it.Gone = false; it.Appear.To = 1; it.Wins.Add(h);
         }
-        foreach (var i in Items) { if (i.Wins.Count > 0 && i.BounceT >= 0) i.BounceT = Math.Max(i.BounceT, 100); if (i.Kind == Kind.App && !i.Pinned && i.Wins.Count == 0 && !i.Gone) { i.Gone = true; i.Appear.To = 0; } }
+        foreach (var i in Items) if (i.Inside != null) i.Wins.AddRange(i.Inside.SelectMany(k => k.Wins));
+        foreach (var i in Items) { if (i.Wins.Count > 0 && i.BounceT >= 0 && !i.Settling) i.Land = true; if (i.Kind == Kind.App && !i.Pinned && i.Wins.Count == 0 && !i.Gone) { i.Gone = true; i.Appear.To = 0; } }
 
         var fg = N.GetForegroundWindow(); N.GetWindowThreadProcessId(fg, out uint fp);
         if (fp != me || N.Class(fg).StartsWith("HwndWrapper"))
         {
-            Active = fg; ActiveApp = Items.Find(i => i.Wins.Contains(fg));
+            Active = fg; ActiveApp = All.FirstOrDefault(i => i.Wins.Contains(fg));
             var c = fg == 0 ? "" : N.Class(fg);
             if (fp == me) ActiveName = "Flipside";
             else if (ActiveApp != null) ActiveName = ActiveApp.Name;
@@ -230,14 +250,34 @@ public static class Apps
     }
     public static void Start(AppItem i)
     {
-        i.BounceT = 0;
+        i.BounceT = 0; i.Land = i.Settling = false;
         if (i.Kind == Kind.Files) N.Open("explorer.exe");
         else if (i.Launch != null) N.Open(i.Launch); else if (i.Exe != null) N.Open(i.Exe);
     }
     public static void SavePins()
     {
-        Config.I.Pins = Items.Where(i => i.Kind == Kind.App && i.Pinned).Select(i => new Pin { Name = i.Name, Exe = i.Exe, Aumid = i.Aumid, Launch = i.Launch }).ToList(); Config.Save();
+        Config.I.Pins = Items.Where(i => i.Kind is Kind.App or Kind.Folder && i.Pinned).Select(ToPin).ToList(); Config.Save();
     }
+    static Pin ToPin(AppItem i) => new() { Name = i.Name, Exe = i.Exe, Aumid = i.Aumid, Launch = i.Launch, Items = i.Inside?.Select(ToPin).ToList() };
+    static AppItem FromPin(Pin p)
+    {
+        var it = p.Items != null ? new AppItem { Kind = Kind.Folder, Key = "folder:" + Guid.NewGuid().ToString("N"), Name = p.Name ?? "Folder", Inside = p.Items.Select(FromPin).ToList(), Pinned = true } : new AppItem { Key = p.Aumid ?? p.Exe ?? p.Launch, Name = p.Name, Exe = p.Exe, Aumid = p.Aumid, Launch = p.Launch, Pinned = true }; it.Appear.Snap(1); return it;
+    }
+
+    // ---------- folders ----------
+
+    /// <summary>Puts an app into a folder, or makes one out of two apps.</summary>
+    public static AppItem PutIn(AppItem it, AppItem to)
+    {
+        if (it == to || it.Kind != Kind.App || to != null && to.Kind is not (Kind.App or Kind.Folder)) return null; int at = Items.IndexOf(to ?? it); if (at < 0) return null; it.Pinned = true; it.Shift.Snap(0); it.Gone = false;
+        if (to?.Kind != Kind.Folder) { var f = new AppItem { Kind = Kind.Folder, Key = "folder:" + Guid.NewGuid().ToString("N"), Name = Free(), Inside = new(), Pinned = true }; f.Appear.Snap(1); Items[at] = f; if (to != null) { to.Pinned = true; to.Shift.Snap(0); f.Inside.Add(to); } to = f; }
+        Items.Remove(it); to.Inside.Add(it); SavePins(); Refresh(); Changed?.Invoke(); return to;
+        static string Free() { var n = "Folder"; for (int k = 2; Items.Any(i => i.Kind == Kind.Folder && i.Name == n); k++) n = "Folder " + k; return n; }
+    }
+    /// <summary>Puts an app from a folder back on the dock, next to it. A folder that's empty then goes away.</summary>
+    public static void TakeOut(AppItem f, AppItem it) { int at = Items.IndexOf(f); if (at < 0 || !f.Inside.Remove(it)) return; it.Appear.Snap(0); it.Appear.To = 1; Items.Insert(at + 1, it); if (f.Inside.Count == 0) Items.Remove(f); SavePins(); Refresh(); Changed?.Invoke(); }
+    public static void TakeApart(AppItem f) { int at = Items.IndexOf(f); if (at < 0) return; Items.RemoveAt(at); foreach (var i in f.Inside) { i.Appear.Snap(.3f); i.Appear.To = 1; } Items.InsertRange(at, f.Inside); SavePins(); Refresh(); Changed?.Invoke(); }
+    public static void Drop(AppItem f) { Items.Remove(f); SavePins(); Refresh(); Changed?.Invoke(); }
 
     static List<Pin> SeedPins()
     {
@@ -280,7 +320,7 @@ public static class Apps
 }
 
 /// <summary>Loads app icons and restyles them (colour, dark, clear glass, tinted).</summary>
-public static class Icons
+public static partial class Icons
 {
     public const int Size = 192;
     static readonly ConcurrentDictionary<string, byte[]> raw = new(); static readonly Dictionary<string, ID2D1Bitmap1> done = new();
@@ -295,11 +335,16 @@ public static class Icons
         {
             Job j = null; bool calm = false; lock (gate) while (j == null) { if (now.TryDequeue(out j) || soon.TryDequeue(out j) || spare && (calm = later.TryDequeue(out j))) { if (j.Taken) { j = null; calm = false; } else j.Taken = true; } else Monitor.Wait(gate); }
             if (calm) Thread.CurrentThread.Priority = ThreadPriority.BelowNormal;
-            byte[] px = null; try { if (j.Round == round) { var r = j.Px == Size ? raw.GetOrAdd(j.Path, Load) : raw.TryGetValue(j.Path, out var had) ? had : Load(j.Path); px = r == null ? null : Bake(r, j.Style, j.Colour, j.Shape, j.Px); } } catch (Exception e) { Log.Write("icon " + e.Message); }
+            byte[] px = null; try { if (j.Round == round) { var r = j.Px == Size ? raw.GetOrAdd(j.Path, Load) : raw.TryGetValue(j.Path, out var had) ? had : Fetch(j.Path); px = r == null ? null : Bake(r, j.Style, j.Colour, j.Shape, j.Px); } } catch (Exception e) { Log.Write("icon " + e.Message); }
             lock (Gpu.Lock) { if (j.Round == round) { done[j.Key] = px == null ? null : Upload(px, j.Px, j.Px); busy.Remove(j.Key); if (j.Shown) Ui.Post(() => { foreach (var s in Surface.All) s.Dirty = true; }); } }
             if (calm) { Thread.CurrentThread.Priority = ThreadPriority.Normal; Thread.Sleep(8); }
         }
     }
+    static byte[] Fetch(string path) { try { return Fetcher.Get(path); } catch { return Load(path); } }
+    /// <summary>Whether any icon is still being made.</summary>
+    public static bool Working { get { lock (gate) return busy.Count > 0; } }
+    /// <summary>Lets go of the untouched originals. They're read again if the style changes.</summary>
+    public static void Forget() => raw.Clear();
     static void Ask(string path, string style, int px, Queue<Job> q, bool shown)
     {
         var k = path + "|" + style + "|" + Config.I.IconShape + (style == "Tinted" ? Config.I.IconColour : 0) + "|" + px; if (done.ContainsKey(k)) return;
@@ -336,13 +381,14 @@ public static class Icons
         int n = 0; foreach (var p in File.ReadAllLines(list)) { int i = n++; byte[] r = null, b = null; try { r = Load(p); b = r == null ? null : Bake(r, style, Config.I.IconColour, shape); } catch { } if (b == null) continue; Save(b, Size, "", true); if (!File.Exists(Path.Combine(folder, "..", "raw", $"{i:000}.png"))) Save(r, 256, "../raw/", false);
             void Save(byte[] px, int s, string sub, bool pre) { var e = new System.Windows.Media.Imaging.PngBitmapEncoder(); e.Frames.Add(System.Windows.Media.Imaging.BitmapFrame.Create(System.Windows.Media.Imaging.BitmapSource.Create(s, s, 96, 96, pre ? System.Windows.Media.PixelFormats.Pbgra32 : System.Windows.Media.PixelFormats.Bgra32, null, px, s * 4))); using var f = File.Create(Path.Combine(folder, sub + $"{i:000}.png")); e.Save(f); } }
     }
-    static byte[] Load(string path)
+    static byte[] Photo(string path)
     {
-        if (path.EndsWith(".jpg", StringComparison.OrdinalIgnoreCase))
-        {
             using var s = File.OpenRead(path); System.Windows.Media.Imaging.BitmapSource b = System.Windows.Media.Imaging.BitmapDecoder.Create(s, System.Windows.Media.Imaging.BitmapCreateOptions.None, System.Windows.Media.Imaging.BitmapCacheOption.OnLoad).Frames[0];
             b = new System.Windows.Media.Imaging.FormatConvertedBitmap(new System.Windows.Media.Imaging.TransformedBitmap(b, new System.Windows.Media.ScaleTransform(256.0 / b.PixelWidth, 256.0 / b.PixelHeight)), System.Windows.Media.PixelFormats.Bgra32, null, 0); var q = new byte[256 * 256 * 4]; b.CopyPixels(new System.Windows.Int32Rect(0, 0, Math.Min(256, b.PixelWidth), Math.Min(256, b.PixelHeight)), q, 1024, 0); return q;
-        }
+    }
+    internal static byte[] Load(string path)
+    {
+        if (path.EndsWith(".jpg", StringComparison.OrdinalIgnoreCase)) return Photo(path);
         var g = typeof(IShellItemImageFactory).GUID; N.SHCreateItemFromParsingName(path, 0, ref g, out var f);
         try { if (f.GetImage(new SIZE { W = 256, H = 256 }, 0x4, out var hb) != 0) return null; try { return Bits(hb, 256); } finally { N.DeleteObject(hb); } }
         finally { Marshal.ReleaseComObject(f); }
@@ -372,8 +418,20 @@ public static class Icons
     static float Lum(float r, float g, float b) => r * .299f + g * .587f + b * .114f;
     static float Smooth(float a, float b, float x) { x = Math.Clamp((x - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); }
 
+    /// <summary>Turns an icon into a grid of dots, bigger where the picture is stronger.</summary>
+    static byte[] Dots(byte[] m, int O)
+    {
+        if (m == null) return null; const int n = 17; float cell = O / (float)n; var o = new byte[O * O * 4];
+        for (int j = 0; j < n; j++) for (int i = 0; i < n; i++)
+            {
+                int x0 = (int)(i * cell), x1 = (int)((i + 1) * cell), y0 = (int)(j * cell), y1 = (int)((j + 1) * cell); double sum = 0; for (int y = y0; y < y1; y++) for (int x = x0; x < x1; x++) sum += m[(y * O + x) * 4 + 2]; float v = (float)(sum / ((x1 - x0) * (y1 - y0) * 255.0)); if (v < .09f) continue;
+                float r = cell * Math.Min(.46f, .50f * MathF.Sqrt(v)), cx = (i + .5f) * cell, cy = (j + .5f) * cell, a = Math.Min(1, .5f + .6f * v); for (int y = y0; y < y1; y++) for (int x = x0; x < x1; x++) { float d = MathF.Sqrt((x + .5f - cx) * (x + .5f - cx) + (y + .5f - cy) * (y + .5f - cy)); byte q = (byte)(255 * a * Math.Clamp(r - d + .5f, 0, 1)); int k = (y * O + x) * 4; o[k] = o[k + 1] = o[k + 2] = o[k + 3] = q; }
+            }
+        return o;
+    }
     static byte[] Bake(byte[] src, string style, int colour, string shape, int O = Size)
     {
+        if (Extra(style)) return BakeExtra(src, style, shape, O); if (style == "Dotted") return Dots(Bake(src, "Transparent", colour, shape, O), O);
         const int N0 = 256;
         int x0 = N0, y0 = N0, x1 = -1, y1 = -1; double cover = 0;
         for (int y = 0; y < N0; y++) for (int x = 0; x < N0; x++) { int a = src[(y * N0 + x) * 4 + 3]; if (a > 20) { x0 = Math.Min(x0, x); x1 = Math.Max(x1, x); y0 = Math.Min(y0, y); y1 = Math.Max(y1, y); } cover += a / 255.0; }
@@ -443,8 +501,8 @@ public static class Icons
         // a logo without a background is made as large as it can be without touching the edge of the tile
         float Fit()
         {
-            const float most = .90f, least = .66f; bool round = shape == "Circles"; float s = most;
-            for (int y = y0; y <= y1; y += 2) for (int x = x0; x <= x1; x += 2) if (src[(y * N0 + x) * 4 + 3] > 90) while (s > least) { float k = O * s / side; if (Mask(O / 2f + (x + .5f - cx) * k, O / 2f + (y + .5f - cy) * k, O, round, O * .055f) > .5f) break; s -= .01f; }
+            const float most = .90f, least = .66f; float s = most;
+            for (int y = y0; y <= y1; y += 2) for (int x = x0; x <= x1; x += 2) if (src[(y * N0 + x) * 4 + 3] > 90) while (s > least) { float k = O * s / side; if (Mask(O / 2f + (x + .5f - cx) * k, O / 2f + (y + .5f - cy) * k, O, shape, O * .055f) > .5f) break; s -= .01f; }
             return s;
         }
 
@@ -487,16 +545,17 @@ public static class Icons
                     // solid tile behind the icon, light or dark
                     float v = y / (float)O; float t = style == "Default" && !pale ? 1 - .07f * v : .20f - .09f * v; float k = 1 - a; r += t * k; g += t * k; b += t * 1.02f * k; a = 1;
                 }
-                float m = bare ? 1 : glassTile && !(plate && picture) ? 1 : Mask(x + .5f, y + .5f, O, shape == "Circles");
-                if (!glassTile && !bare) { float rim = Mask(x + .5f, y + .5f, O, shape == "Circles") - Mask(x + .5f, y + .5f, O, shape == "Circles", 2.4f); float s = rim * (.10f + .22f * (1 - y / (float)O)); r += s * (1 - r); g += s * (1 - g); b += s * (1 - b); }
+                float m = bare ? 1 : glassTile && !(plate && picture) ? 1 : Mask(x + .5f, y + .5f, O, shape);
+                if (!glassTile && !bare) { float rim = Mask(x + .5f, y + .5f, O, shape) - Mask(x + .5f, y + .5f, O, shape, 2.4f); float s = rim * (.10f + .22f * (1 - y / (float)O)); r += s * (1 - r); g += s * (1 - g); b += s * (1 - b); }
                 o[i] = B8(b * m); o[i + 1] = B8(g * m); o[i + 2] = B8(r * m); o[i + 3] = B8(a * m);
             }
         });
         return o;
         static byte B8(float v) => (byte)(Math.Clamp(v, 0, 1) * 255 + .5f);
     }
-    static float Mask(float x, float y, int O, bool circle, float inset = 0)
+    static float Mask(float x, float y, int O, string shape, float inset = 0)
     {
+        if (Shapes.Odd(shape)) return Shapes.Mask(shape, x, y, O, inset); bool circle = shape == "Circles";
         float h = O / 2f - inset; float dx = Math.Abs(x - O / 2f), dy = Math.Abs(y - O / 2f);
         if (circle) return Math.Clamp(h - MathF.Sqrt(dx * dx + dy * dy) + .5f, 0, 1);
         float r = O * .31f; float qx = Math.Max(dx - h + r, 0), qy = Math.Max(dy - h + r, 0); const float n = 2.6f;

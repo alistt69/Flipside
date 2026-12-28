@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Vidro
+
+Frosted
+Fosco
+
+Pills
+Pílulas
+
+Shade
+Sombra
+
+None
+Nenhum
+
+Solid
+Sólido
+
+Desktop
+Área de trabalho
+
+File
+Arquivo
+
+Edit
+Editar
+
+View
+Exibir
+
+Go
+Ir
+
+Window
+Janela
+
+Add AI
+Adicionar IA
+
+Update Flipside…
+Atualizar o Flipside…
+
+About Flipside
+Sobre o Flipside
+
+About
+Sobre
+
+Wallpapers…
+Papéis de parede…
+
+Setups…
+Visuais…
+
+Settings…
+Ajustes…
+
+Appearance
+Aparência
+
+Report a problem…
+Relatar um problema…
+
+Windows Settings…
+Configurações do Windows…
+
+Task Manager
+Gerenciador de Tarefas
+
+Sleep
+Suspender
+
+Restart…
+Reiniciar…
+
+Shut Down…
+Desligar…
+
+Lock Screen
+Bloquear tela
+
+Quit Flipside
+Sair do Flipside
+
+New Window
+Nova janela
+
+Show Desktop
+Mostrar área de trabalho
+
+New
+Novo
+
+New Tab
+Nova guia
+
+Open…
+Abrir…
+
+Save
+Salvar
+
+Print…
+Imprimir…
+
+Close Window
+Fechar janela
+
+Undo
+Desfazer
+
+Redo
+Refazer
+
+Cut
+Recortar
+
+Copy
+Copiar
+
+Paste
+Colar
+
+Select All
+Selecionar tudo
+
+Find…
+Localizar…
+
+Emoji & Symbols
+Emojis e símbolos
+
+Zoom In
+Ampliar
+
+Zoom Out
+Reduzir
+
+Actual Size
+Tamanho real
+
+Reload
+Recarregar
+
+Full Screen
+Tela cheia
+
+All Windows
+Todas as janelas
+
+Back
+Voltar
+
+Forward
+Avançar
+
+Home
+Pasta pessoal
+
+Documents
+Documentos
+
+Downloads
+Downloads
+
+Pictures
+Imagens
+
+This PC
+Este computador
+
+Recycle Bin
+Lixeira
+
+Minimise
+Minimizar
+
+Restore Size
+Restaurar tamanho
+
+Fill Screen
+Preencher a tela
+
+Left Half
+Metade esquerda
+
+Right Half
+Metade direita
+
+Try it
+Experimentar
+
+Wallpapers that move
+Papéis de parede que se movem
+
+Twenty of them, and some dance to your music.
+São vinte, e alguns dançam com a sua música.
+
+Pick one
+Escolher um
+
+Search everything
+Pesquise qualquer coisa
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Aperte a tecla Windows e comece a digitar. Aparecem apps, arquivos e ajustes.
+
+Peek at open windows
+Espie as janelas abertas
+
+Rest your mouse on an app in the dock to see its windows live.
+Deixe o mouse sobre um app no dock para ver as janelas dele ao vivo.
+
+Wi-Fi, sound and brightness
+Wi-Fi, som e brilho
+
+They're all behind this button, with dark mode and screenshots.
+Tudo fica neste botão, com modo escuro e capturas de tela.
+
+Open it
+Abrir
+
+A whole new look in one click
+Um visual novo com um clique
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Um visual muda o papel de parede, os ícones, o dock e os widgets de uma vez.
+
+See them
+Ver
+
+Setups
+Visuais
+
+Set a timer by typing
+Crie um timer digitando
+
+Open search and type “timer 10” for ten minutes.
+Abra a pesquisa e digite “timer 10” para dez minutos.
+
+Put a clock on your desktop
+Ponha um relógio na área de trabalho
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Ou um calendário, uma foto, os dados do PC ou um feito por você.
+
+Choose widgets
+Escolher widgets
+
+Widgets
+Widgets
+
+Make a folder in the dock
+Crie uma pasta no dock
+
+Drag one app onto another and hold it there for a moment.
+Arraste um app sobre outro e segure por um momento.
+
+Change every part
+Mude cada parte
+
+Icons, dock, top bar, clock and font each have their own styles.
+Ícones, dock, barra superior, relógio e fonte têm seus próprios estilos.
+
+Open Styles
+Abrir Estilos
+
+Styles
+Estilos
+
+Transparent
+Transparente
+
+Normal
+Normal
+
+Classic
+Clássico
+
+Scroll to change the volume
+Mude o volume com a roda do mouse
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Ponha o mouse no alto-falante e gire a roda. O botão direito silencia.
+
+Hot corners
+Cantos ativos
+
+Push your mouse into a corner of the screen to make something happen.
+Leve o mouse até um canto da tela para algo acontecer.
+
+Set one up
+Configurar um
+
+Nothing
+Nada
+
+Find what you copied earlier
+Ache o que você copiou
+
+Search looks through the things you've copied too.
+A pesquisa também olha nas coisas que você copiou.
+
+Clipboard
+Área de transferência
+
+Keep your PC awake
+Mantenha o PC acordado
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Ligue “Manter acordado” em um download longo e o PC não vai suspender.
+
+Show me
+Mostrar
+
+The dock can go on the side
+O dock pode ficar na lateral
+
+Left or right leaves more room for tall windows.
+Na esquerda ou na direita sobra mais espaço para janelas altas.
+
+Move it
+Mover
+
+Desktop & Dock
+Área de trabalho e dock
+
+Bottom
+Embaixo
+
+Do sums in search
+Faça contas na pesquisa
+
+Type something like 18*24 and press Enter to copy the answer.
+Digite algo como 18*24 e aperte Enter para copiar o resultado.
+
+Sing along
+Cante junto
+
+The Island at the top can show the words in time with your music.
+A Ilha no topo pode mostrar a letra no ritmo da música.
+
+Turn on lyrics
+Ligar letras
+
+Island
+Ilha
+
+Right-click for more
+Mais com o botão direito
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Clique com o botão direito no dock para fixar, fechar ou abrir outra janela.
+
+Ask an AI from the top bar
+Pergunte a uma IA pela barra
+
+Connect the one you already use. Nothing is sent until you ask something.
+Conecte a que você já usa. Nada é enviado até você perguntar.
+
+Choose one
+Escolher uma
+
+Another tip
+Outra dica
+
+Got it
+Entendi
+
+Light
+Claro
+
+Auto
+Automático
+
+General
+Geral
+
+Wallpaper
+Papel de parede
+
+Menu Bar
+Barra de menus
+
+Control Centre
+Central de controle
+
+Spotlight
+Pesquisa
+
+Tips
+Dicas
+
+Search
+Pesquisar
+
+Same as Windows
+Igual ao Windows
+
+Language
+Idioma
+
+Flipside's own words. Apps and Windows keep theirs.
+Os textos do Flipside. Os apps e o Windows mantêm os deles.
+
+Open Flipside when you sign in
+Abrir o Flipside ao entrar
+
+Starts with Windows.
+Inicia com o Windows.
+
+Hide the Windows taskbar
+Ocultar a barra de tarefas do Windows
+
+It comes straight back when you quit Flipside.
+Ela volta assim que você sai do Flipside.
+
+Show Flipside on every screen
+Mostrar o Flipside em todas as telas
+
+The dock and the bar at the top appear on all your monitors.
+O dock e a barra superior aparecem em todos os monitores.
+
+Hide the Windows taskbar on my other screens too
+Ocultar também a barra de tarefas nas outras telas
+
+Screenshots
+Capturas de tela
+
+Show Flipside in screenshots and recordings
+Mostrar o Flipside em capturas e gravações
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Com isso ligado, o vidro mostra uma imagem parada do que está atrás e a renova quando você troca de janela.
+
+Puts your normal taskbar back.
+Traz de volta a barra de tarefas normal.
+
+Quit
+Sair
+
+Dark
+Escuro
+
+Clear to frosted.
+De transparente a fosco.
+
+Glass opacity
+Opacidade do vidro
+
+Everything else
+Todo o resto
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ícones, dock, barra superior, Ilha, widgets, relógio e fonte
+
+Each one has its own styles, shapes and colours.
+Cada um tem seus estilos, formas e cores.
+
+Dock
+Dock
+
+Show the dock
+Mostrar o dock
+
+Size
+Tamanho
+
+Where it sits
+Posição
+
+Left
+Esquerda
+
+Right
+Direita
+
+Magnification
+Ampliação
+
+Hide the dock
+Ocultar o dock
+
+Never
+Nunca
+
+When a window covers it
+Quando uma janela o cobre
+
+Always
+Sempre
+
+Covered
+Coberto
+
+Coloured window buttons
+Botões de janela coloridos
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+O vermelho fecha, o amarelo minimiza e o verde maximiza. Apps que escondem os botões de outros programas mantêm os deles.
+
+Open and close animations
+Animações ao abrir e fechar
+
+Windows grow out of the dock and pour back into it. On your main screen.
+As janelas saem do dock e voltam para ele. Na tela principal.
+
+Never used them?
+Nunca usou?
+
+Try one out, it takes ten seconds.
+Experimente um, leva dez segundos.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Leve o mouse até um canto da tela e segure um momento. Eles descansam quando um jogo ou vídeo ocupa a tela.
+
+Apps
+Apps
+
+Show window previews
+Mostrar prévias das janelas
+
+Rest the mouse on an app that's open.
+Deixe o mouse sobre um app aberto.
+
+Mark the apps that are open
+Marcar os apps abertos
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Pontos, linhas, um brilho ou uma moldura. Escolha em Estilos.
+
+Show open apps that aren't kept in the dock
+Mostrar apps abertos que não ficam no dock
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Arraste os ícones para mudar a ordem. Segure um sobre outro para criar uma pasta. Arraste para longe do dock para remover, ou clique com o botão direito para manter.
+
+Show the menu bar
+Mostrar a barra de menus
+
+24-hour clock
+Relógio de 24 horas
+
+Show seconds
+Mostrar segundos
+
+Other apps' tray icons
+Ícones de bandeja de outros apps
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Clique em « na barra para mostrar ou esconder. Desligar só vale na próxima vez que o Flipside abrir.
+
+The Island
+A Ilha
+
+Show the Island
+Mostrar a Ilha
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Uma pequena pílula no topo da tela principal. Aparece com música e volume. Deixe o mouse nela para abrir.
+
+Lyrics
+Letras
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Mostra a letra no ritmo da música. Para isso, envia o nome, o artista e a duração para o lrclib.net, uma biblioteca gratuita de letras. Vem desligado.
+
+When a device connects
+Quando um aparelho se conecta
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, um iPhone ou iPad, ou qualquer coisa pareada com este PC. Mostra o nome e a bateria, se ela for informada.
+
+Any device
+Qualquer aparelho
+
+Apple only
+Só Apple
+
+Off
+Desligado
+
+Timer
+Timer
+
+Or open search and type “timer 10”.
+Ou abra a pesquisa e digite “timer 10”.
+
+Start a timer
+Iniciar um timer
+
+1 minute
+1 minuto
+
+5 minutes
+5 minutos
+
+10 minutes
+10 minutos
+
+25 minutes
+25 minutos
+
+1 hour
+1 hora
+
+Music
+Música
+
+Music wallpapers
+Papéis de parede musicais
+
+Eight that move to whatever your PC is playing.
+Oito que se movem com o que estiver tocando no PC.
+
+Browse
+Explorar
+
+Bars and wallpapers in
+Barras e papéis de parede em
+
+The colour of everything that moves to music.
+A cor de tudo o que se move com a música.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Eles ouvem o som que o PC está tocando, nunca o microfone. Nada é gravado, salvo ou enviado.
+
+Tiles
+Blocos
+
+Shortcut
+Atalho
+
+Opens search from anywhere.
+Abre a pesquisa de qualquer lugar.
+
+Another program is using this shortcut. Try a different one.
+Outro programa usa este atalho. Tente outro.
+
+Windows key opens search
+A tecla Windows abre a pesquisa
+
+Tap it on its own. Shortcuts like Win+E still work.
+Aperte só ela. Atalhos como Win+E continuam funcionando.
+
+Search files
+Pesquisar arquivos
+
+Uses Windows' own index of your user folder.
+Usa o índice do Windows da sua pasta de usuário.
+
+Search clipboard history
+Pesquisar no histórico da área de transferência
+
+Only if clipboard history is on in Windows (Win+V).
+Só se o histórico estiver ligado no Windows (Win+V).
+
+Web
+Web
+
+Search with
+Pesquisar com
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Um dock de vidro, barra de menus, central de controle e pesquisa para Windows 10 e 11.
+
+Welcome screen
+Tela de boas-vindas
+
+Set everything up again, and see how it all works.
+Configure tudo de novo e veja como funciona.
+
+Open
+Abrir
+
+What's new
+Novidades
+
+The newest things in Flipside, in moving pictures.
+As novidades do Flipside, em imagens animadas.
+
+Show
+Mostrar
+
+Get help, hear about new versions and show off your desktop.
+Peça ajuda, saiba das novas versões e mostre sua área de trabalho.
+
+Join
+Entrar
+
+Its files
+Arquivos dele
+
+Your settings and a log. They stay on this PC.
+Seus ajustes e um registro. Ficam neste PC.
+
+Updates
+Atualizações
+
+Newer versions
+Versões mais novas
+
+Look for new versions
+Procurar novas versões
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Pergunta ao GitHub uma vez por dia qual é a versão mais nova. Nada é instalado até você clicar em Atualizar.
+
+Everything Flipside can do that's easy to miss.
+Tudo o que o Flipside faz e é fácil não perceber.
+
+Point things out
+Apontar coisas
+
+A small note about something you haven't used yet. One a day at most.
+Uma pequena nota sobre algo que você ainda não usou. No máximo uma por dia.
+
+Not tried yet
+Ainda não experimentou
+
+You've used these
+Você já usou
+
+Not chosen yet
+Ainda não escolhido
+
+Show the AI button
+Mostrar o botão de IA
+
+In the bar at the top of the screen.
+Na barra no topo da tela.
+
+Your AI
+Sua IA
+
+Pick who answers your questions.
+Escolha quem responde às suas perguntas.
+
+Model
+Modelo
+
+Bigger models answer better and use up more.
+Modelos maiores respondem melhor e gastam mais.
+
+Checking…
+Verificando…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Um app gratuito separado. Escolha o modelo clicando no nome dentro do chat.
+
+Don't have it?
+Não tem?
+
+Get Ollama
+Baixar o Ollama
+
+Not running
+Não está aberto
+
+Running, no models yet
+Aberto, ainda sem modelos
+
+Ready, 1 model
+Pronto, 1 modelo
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+As chaves são protegidas pela criptografia do Windows, então só a sua conta neste PC pode abri-las. Cada chave só é enviada à empresa a que pertence.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+O Flipside não envia nada até você perguntar, e só para a IA escolhida. Ele não salva suas conversas, mas a empresa pode guardar o que você envia. Uma assinatura do Claude ou ChatGPT não inclui chave: nesse caso, use o app do Claude ou o site do ChatGPT.
+
+Saved
+Salva
+
+Flipside never shows it again.
+O Flipside nunca mostra de novo.
+
+Remove
+Remover
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Isso não parece uma chave. Copie de novo e cole inteira.
+
+Windows couldn't save that key.
+O Windows não conseguiu salvar essa chave.
+
+Paste your key
+Cole sua chave
+
+Google gives you a key for free
+O Google dá uma chave de graça
+
+Make a key
+Criar uma chave
+
+Free use has a daily limit.
+O uso gratuito tem limite diário.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Criar é grátis. Você paga por pergunta, normalmente bem pouco.
+
+See them big
+Ver em tamanho grande
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Veja tudo na tela inteira, até os do Wallpaper Engine.
+
+Browse everything on the whole screen.
+Veja tudo na tela inteira.
+
+How a new one arrives
+Como um novo aparece
+
+Between Flipside's own wallpapers.
+Entre os papéis de parede do Flipside.
+
+Circle
+Círculo
+
+Wipe
+Varredura
+
+Slide
+Deslizar
+
+Fade
+Esmaecer
+
+Motion
+Movimento
+
+Turn it off to keep the picture still. That also saves power.
+Desligue para deixar a imagem parada. Também economiza energia.
+
+Rest when you're away
+Descansar quando você sai
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Depois de cinco minutos sem mouse ou teclado, tudo para até você voltar. Não enquanto toca música ou vídeo.
+
+Flowing colours
+Cores fluidas
+
+Handmade
+Feitos à mão
+
+Space
+Espaço
+
+Moves to your music
+Movem-se com a sua música
+
+Colour of the music ones
+Cor dos musicais
+
+It can follow the cover of the song that's playing.
+Pode seguir a capa da música que está tocando.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Estes ouvem o som que o PC está tocando, nunca o microfone. Nada é gravado, salvo ou enviado.
+
+Add a video
+Adicionar um vídeo
+
+Choose a video
+Escolha um vídeo
+
+Your videos
+Seus vídeos
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Os papéis de parede não têm som e pausam quando uma janela ou jogo cobre a tela.
+
+From your Wallpaper Engine
+Do seu Wallpaper Engine
+
+Your Steam wallpapers
+Seus papéis de parede do Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Grandes e com os nomes. O Wallpaper Engine os reproduz, então a opção Movimento não muda nada. Os marcados como adultos ficam de fora.
+
+From the cover
+Da capa
+
+White
+Branco
+
+Blue
+Azul
+
+Green
+Verde
+
+Amber
+Âmbar
+
+Coral
+Coral
+
+Pink
+Rosa
+
+Violet
+Violeta
+
+Remove from this list
+Remover desta lista
+
+Move them around
+Mover
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Ficam presos até você ligar isto. Arraste para onde quiser e clique no visto azul.
+
+1 line
+1 linha
+
+Change
+Alterar
+
+Make your own
+Crie o seu
+
+Pick what it shows, how big and in which colours.
+Escolha o que mostra, o tamanho e as cores.
+
+New widget
+Novo widget
+
+My widget
+Meu widget
+
+Day
+Dia
+
+Medium
+Médio
+
+Time
+Hora
+
+Huge
+Enorme
+
+Date
+Data
+
+Small
+Pequeno
+
+Yours
+Seus
+
+Ready-made
+Prontos
+
+Colours
+Cores
+
+Photo
+Foto
+
+No photo yet
+Ainda sem foto
+
+Choose
+Escolher
+
+Focus timer
+Timer de foco
+
+Minutes
+Minutos
+
+World clocks
+Relógios mundiais
+
+Middle
+Meio
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Os widgets ficam sobre o papel de parede, atrás das janelas, na tela principal. Clique com o botão direito em um para ver mais.
+
+Text
+Texto
+
+Six letters and digits, like FF8800
+Seis letras e números, como FF8800
+
+Tall
+Alto
+
+Big
+Grande
+
+Name
+Nome
+
+Shape
+Forma
+
+In the middle
+No meio
+
+Or against the left side.
+Ou encostado à esquerda.
+
+Your own words
+Suas próprias palavras
+
+Hello
+Olá
+
+Turn lyrics on under Island to see the words.
+Ligue as letras em Ilha para ver as palavras.
+
+Line
+Linha
+
+Up
+Subir
+
+Down
+Descer
+
+Add a line
+Adicionar uma linha
+
+Add
+Adicionar
+
+What it shows
+O que mostra
+
+Pick a pair
+Escolha um par
+
+Or type your own.
+Ou digite o seu.
+
+Finished?
+Terminou?
+
+It's already on your desktop.
+Já está na sua área de trabalho.
+
+Delete
+Excluir
+
+Done
+Pronto
+
+Changed your mind?
+Mudou de ideia?
+
+Puts everything back to how it was before the last setup.
+Deixa tudo como estava antes do último visual.
+
+Go back
+Voltar
+
+Right-click one of yours to remove it.
+Clique com o botão direito em um seu para remover.
+
+Keep the way it looks now
+Guardar a aparência atual
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Salva o papel de parede, as cores, os ícones, o dock e os widgets.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Um visual muda o papel de parede, o modo claro ou escuro, os ícones, o dock e os widgets. Seus apps e o resto ficam iguais.
+
+Clear
+Transparente
+
+Outline
+Contorno
+
+Default
+Padrão
+
+Tinted
+Tingido
+
+Bold
+Intenso
+
+Pixel
+Pixel
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Círculos
+
+Dotted
+Pontilhado
+
+Squares
+Quadrados
+
+Hexagons
+Hexágonos
+
+Flowers
+Flores
+
+After hours
+Depois do expediente
+
+Ink
+Tinta
+
+Sunday paper
+Jornal de domingo
+
+Glass tiles
+Blocos de vidro
+
+Paper
+Papel
+
+Red
+Vermelho
+
+Sherbet
+Sorbet
+
+Butter
+Manteiga
+
+Mint
+Menta
+
+Rose
+Rosé
+
+Lilac
+Lilás
+
+Deep end
+Águas profundas
+
+Navy
+Azul-marinho
+
+Record shop
+Loja de discos
+
+Greenhouse
+Estufa
+
+Forest
+Floresta
+
+Arcade
+Fliperama
+
+Far out
+Bem longe
+
+Bare
+Puro
+
+No tile
+Sem bloco
+
+Late shift
+Turno da noite
+
+Glow
+Brilho
+
+Rings
+Anéis
+
+Black
+Preto
+
+Cartridge
+Cartucho
+
+Lines
+Linhas
+
+Typewriter
+Máquina de escrever
+
+Soft play
+Parquinho
+
+Minimal
+Minimalista
+
+Friendly
+Amigável
+
+Cover
+Capa
+
+Dots
+Pontos
+
+Before
+Antes
+
+Go back to how it was
+Voltar a como estava
+
+Save this one…
+Salvar este…
+
+Drops
+Gotas
+
+Leaves
+Folhas
+
+Frame
+Moldura
+
+Roman
+Romano
+
+Digital
+Digital
+
+Clean
+Limpo
+
+Bookish
+De livro
+
+Handwritten
+Manuscrita
+
+Comic
+Quadrinhos
+
+Style
+Estilo
+
+Colour
+Cor
+
+No colour
+Sem cor
+
+Corners
+Cantos
+
+Square to round.
+De quadrados a redondos.
+
+Surprise me
+Surpreenda-me
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Mistura um visual novo. O papel de parede e os widgets ficam onde estão.
+
+Back to normal
+Voltar ao normal
+
+Every style on this page, the way Flipside comes.
+Todos os estilos desta página, como o Flipside vem.
+
+Reset
+Redefinir
+
+Icons
+Ícones
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Pontilhado, Contorno e Mono mostram as cores enquanto o mouse está sobre eles.
+
+Rounded
+Arredondado
+
+For the Tinted style.
+Para o estilo Tingido.
+
+Stretch across the screen
+Esticar pela tela toda
+
+From one side to the other, like a taskbar.
+De um lado ao outro, como uma barra de tarefas.
+
+Open apps
+Apps abertos
+
+Mark
+Marca
+
+Turned off right now. Picking one turns them back on.
+Desligado agora. Escolher uma liga de novo.
+
+Black or white, whichever shows best
+Preto ou branco, o que aparecer melhor
+
+Top bar
+Barra superior
+
+Not for Shade or None.
+Não vale para Sombra nem Nenhum.
+
+Cover takes its colour from the song that's playing.
+Capa usa a cor da música que está tocando.
+
+Always dark enough to read.
+Sempre escura o bastante para ler.
+
+Widgets you've given their own colours keep them.
+Widgets com cores próprias continuam com elas.
+
+Clock
+Relógio
+
+Menus, search and control centre
+Menus, pesquisa e central de controle
+
+Letters
+Letras
+
+Font
+Fonte
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+O modo claro ou escuro e a transparência do vidro ficam em Aparência. Salve o visual todo em Visuais.
+
+The time on a glass dial.
+A hora em um mostrador de vidro.
+
+PC stats
+Dados do PC
+
+Processor, memory and storage.
+Processador, memória e armazenamento.
+
+Calendar
+Calendário
+
+Today and the month around it.
+Hoje e o mês em volta.
+
+Now playing
+Tocando agora
+
+The song, its cover and buttons, with bars that follow the sound.
+A música, a capa e os botões, com barras que seguem o som.
+
+The words, in time with the song.
+A letra, no ritmo da música.
+
+Visualizer
+Visualizador
+
+Just the bars, moving to your music.
+Só as barras, no ritmo da sua música.
+
+Click to start. Scroll on it to change the minutes.
+Clique para começar. Gire a roda para mudar os minutos.
+
+The time in three places.
+A hora em três lugares.
+
+One of your pictures, on your desktop.
+Uma das suas fotos na área de trabalho.
+
+Processor
+Processador
+
+Memory
+Memória
+
+Storage
+Armazenamento
+
+Done editing
+Concluir edição
+
+Edit widgets
+Editar widgets
+
+Hide this widget
+Ocultar este widget
+
+Put widgets back in the corner
+Devolver os widgets ao canto
+
+Widget Settings…
+Ajustes dos widgets…
+
+Sky
+Céu
+
+Your own
+Personalizado
+
+Square
+Quadrado
+
+Wide
+Largo
+
+Music bars
+Barras de música
+
+Nothing playing
+Nada tocando
+
+Play something in any app
+Toque algo em qualquer app
+
+Lyrics are off
+As letras estão desligadas
+
+This player doesn't say where it is
+Este player não informa em que ponto está
+
+Asks lrclib.net for the words of each song
+Pede ao lrclib.net a letra de cada música
+
+Turn on
+Ligar
+
+Click to stop
+Clique para parar
+
+min focus
+min de foco
+
+Tomorrow
+Amanhã
+
+Yesterday
+Ontem
+
+Today
+Hoje
+
+Click to choose a photo
+Clique para escolher uma foto
+
+That photo isn't there any more
+Essa foto não existe mais
+
+Choose a photo
+Escolher uma foto
+
+Time with seconds
+Hora com segundos
+
+Greeting
+Saudação
+
+Battery
+Bateria
+
+Song
+Música
+
+Artist
+Artista
+
+Large
+Grande
+
+Good night
+Boa noite
+
+Good morning
+Bom dia
+
+Good afternoon
+Boa tarde
+
+Good evening
+Boa noite
+
+Plugged in
+Na tomada
+
+No timer
+Sem timer
+
+Empty
+Vazio
+
+Choose a photo…
+Escolher uma foto…
+
+Change this widget…
+Alterar este widget…
+
+Colour…
+Cor…
+
+Your own…
+Personalizado…
+
+Bluetooth
+Bluetooth
+
+Network
+Rede
+
+Now Playing
+Tocando agora
+
+Dark Mode
+Modo escuro
+
+Night Light
+Luz noturna
+
+Second Screen
+Segunda tela
+
+Screenshot
+Captura de tela
+
+Screen Recording
+Gravação de tela
+
+Keep Awake
+Manter acordado
+
+Focus
+Foco
+
+Display
+Tela
+
+Sound
+Som
+
+Not available
+Não disponível
+
+On
+Ligado
+
+This screen can't be dimmed from Windows
+O brilho desta tela não pode ser mudado pelo Windows
+
+Edit Controls
+Editar controles
+
+Not Playing
+Nada tocando
+
+No paired devices
+Nenhum aparelho pareado
+
+Bluetooth is off
+O Bluetooth está desligado
+
+Bluetooth Settings…
+Ajustes de Bluetooth…
+
+Output
+Saída
+
+Looking for speakers…
+Procurando alto-falantes…
+
+Play something and it shows up here
+Toque algo e aparecerá aqui
+
+Time's up
+Acabou o tempo
+
+Again
+De novo
+
+Stop
+Parar
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Este player não informa em que ponto da música está
+
+Stop the timer
+Parar o timer
+
+Music wallpapers…
+Papéis de parede musicais…
+
+Hide the Island
+Ocultar a Ilha
+
+Island Settings…
+Ajustes da Ilha…
+
+Connected
+Conectado
+
+Case
+Estojo
+
+Empty Recycle Bin…
+Esvaziar lixeira…
+
+Rename…
+Renomear…
+
+Take it apart
+Desfazer a pasta
+
+Remove from Dock
+Remover do dock
+
+Keep in Dock
+Manter no dock
+
+Put in a folder…
+Pôr em uma pasta…
+
+New folder
+Nova pasta
+
+Show in File Explorer
+Mostrar no Explorador
+
+Dock Settings…
+Ajustes do dock…
+
+Take out of the folder
+Tirar da pasta
+
+Name this folder
+Dê um nome à pasta
+
+Cancel
+Cancelar
+
+Settings
+Ajustes
+
+Files
+Arquivos
+
+Actions
+Ações
+
+Default apps
+Aplicativos padrão
+
+Browser, music, player
+Navegador, música, player
+
+Resolution, scale, HDR
+Resolução, escala, HDR
+
+Sound settings
+Ajustes de som
+
+Speakers, microphone
+Alto-falantes, microfone
+
+Wi-Fi settings
+Ajustes de Wi-Fi
+
+Networks
+Redes
+
+Bluetooth & devices
+Bluetooth e dispositivos
+
+Headphones, mice, phones
+Fones, mouses, celulares
+
+Background
+Tela de fundo
+
+Dark mode, accent
+Modo escuro, destaque
+
+Themes
+Temas
+
+Windows themes
+Temas do Windows
+
+Lock screen
+Tela de bloqueio
+
+Picture, status
+Imagem, status
+
+Taskbar
+Barra de tarefas
+
+Icons, behaviour
+Ícones, comportamento
+
+Start menu
+Menu Iniciar
+
+Layout, folders
+Layout, pastas
+
+Installed apps
+Aplicativos instalados
+
+Uninstall, change
+Desinstalar, alterar
+
+Startup apps
+Aplicativos de inicialização
+
+What opens at sign-in
+O que abre ao entrar
+
+Windows Update
+Windows Update
+
+Get updates
+Obter atualizações
+
+Free up space
+Liberar espaço
+
+Notifications
+Notificações
+
+Alerts, do not disturb
+Alertas, não perturbe
+
+Power
+Energia
+
+Screen and sleep times
+Tempo de tela e suspensão
+
+Mouse
+Mouse
+
+Speed, buttons
+Velocidade, botões
+
+Keyboard
+Teclado
+
+Typing, shortcuts
+Digitação, atalhos
+
+Date & time
+Data e hora
+
+Time zone, clock
+Fuso horário, relógio
+
+Region, keyboards
+Região, teclados
+
+Accounts
+Contas
+
+Your info
+Suas informações
+
+Privacy
+Privacidade
+
+Permissions
+Permissões
+
+Gaming
+Jogos
+
+Game mode, captures
+Modo de jogo, capturas
+
+Night light settings
+Ajustes de luz noturna
+
+Warmer colours
+Cores mais quentes
+
+Multitasking
+Multitarefas
+
+Snap, desktops
+Ajuste, áreas de trabalho
+
+About this PC
+Sobre este PC
+
+Specs, name
+Especificações, nome
+
+Troubleshoot
+Solução de problemas
+
+Fix problems
+Corrigir problemas
+
+Fonts
+Fontes
+
+Add and view fonts
+Adicionar e ver fontes
+
+Accessibility
+Acessibilidade
+
+Text size, contrast
+Tamanho do texto, contraste
+
+Printers & scanners
+Impressoras e scanners
+
+Add a printer
+Adicionar uma impressora
+
+Private networks
+Redes privadas
+
+Switch light and dark
+Alternar entre claro e escuro
+
+Warmer screen colours
+Cores de tela mais quentes
+
+Lock this PC
+Bloquear este PC
+
+Put this PC to sleep
+Suspender este PC
+
+Stop this PC sleeping, or let it sleep again
+Impedir que o PC suspenda, ou permitir de novo
+
+Restart
+Reiniciar
+
+Asks first
+Pergunta antes
+
+Shut Down
+Desligar
+
+Empty Recycle Bin
+Esvaziar lixeira
+
+Capture part of the screen
+Capturar parte da tela
+
+Record Screen
+Gravar tela
+
+Record a video
+Gravar um vídeo
+
+Hide every window
+Ocultar todas as janelas
+
+See everything that's open
+Ver tudo o que está aberto
+
+Mute
+Silenciar
+
+Turn sound on or off
+Ligar ou desligar o som
+
+Play or Pause
+Tocar ou pausar
+
+Control your music
+Controlar sua música
+
+Next Track
+Próxima música
+
+Skip this song
+Pular esta música
+
+5 Minute Timer
+Timer de 5 minutos
+
+Counts down at the top
+Contagem no topo da tela
+
+10 Minute Timer
+Timer de 10 minutos
+
+25 Minute Timer
+Timer de 25 minutos
+
+Stop Timer
+Parar timer
+
+Ends the countdown
+Encerra a contagem
+
+Wallpapers
+Papéis de parede
+
+Browse them on the whole screen
+Veja na tela inteira
+
+Change the whole look with one click
+Mude o visual todo com um clique
+
+Undo Setup
+Desfazer visual
+
+Go back to how your desktop was
+Volte à área de trabalho de antes
+
+Put things on your desktop, or make your own
+Ponha coisas na área de trabalho ou crie as suas
+
+Show or hide the words of songs
+Mostrar ou ocultar a letra das músicas
+
+Focus Timer
+Timer de foco
+
+Starts the minutes you picked for the focus widget
+Começa os minutos que você escolheu no widget de foco
+
+Look, dock and bar
+Visual, dock e barra
+
+Bring back the normal taskbar
+Traz de volta a barra de tarefas normal
+
+Setup, changes the whole look
+Visual, muda a aparência toda
+
+Calculator · Press Enter to copy
+Calculadora · Aperte Enter para copiar
+
+Timer · Press Enter to start
+Timer · Aperte Enter para começar
+
+Web · Your browser
+Web · Seu navegador
+
+App
+App
+
+Search apps
+Pesquisar apps
+
+Run
+Executar
+
+Moving
+Em movimento
+
+Your Windows wallpaper
+Seu papel de parede do Windows
+
+Picture
+Imagem
+
+Video
+Vídeo
+
+Asking Wallpaper Engine…
+Consultando o Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Aparece aos poucos, porque é o Wallpaper Engine que mostra
+
+Next kind
+Próximo tipo
+
+Use it
+Usar
+
+Close
+Fechar
+
+Silk
+Seda
+
+Tide
+Maré
+
+Dunes
+Dunas
+
+Fern
+Samambaia
+
+Petals
+Pétalas
+
+Graphite
+Grafite
+
+Cut paper
+Papel recortado
+
+Marbled ink
+Tinta marmorizada
+
+Retro print
+Estampa retrô
+
+Black hole
+Buraco negro
+
+Galaxy
+Galáxia
+
+Eclipse
+Eclipse
+
+Bars
+Barras
+
+Dot matrix
+Matriz de pontos
+
+Ring
+Anel
+
+Wave
+Onda
+
+Ridges
+Cristas
+
+Record
+Disco
+
+Ripples
+Ondulações
+
+Skyline
+Horizonte
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+O Wallpaper Engine não quis mostrar esse. Abra o Wallpaper Engine e escolha por lá.
+
+This wallpaper couldn't be shown.
+Não foi possível mostrar este papel de parede.
+
+That video isn't there any more.
+Esse vídeo não existe mais.
+
+Windows can't play this video. Try an MP4 (H.264).
+O Windows não consegue tocar este vídeo. Tente um MP4 (H.264).
+
+There's no picture in this video.
+Este vídeo não tem imagem.
+
+Top left
+Superior esquerdo
+
+Top right
+Superior direito
+
+Bottom left
+Inferior esquerdo
+
+Bottom right
+Inferior direito
+
+All apps
+Todos os apps
+
+Show the desktop
+Mostrar a área de trabalho
+
+All open windows
+Todas as janelas abertas
+
+Lock the PC
+Bloquear o PC
+
+Push your mouse into the glowing corner
+Leve o mouse até o canto que brilha
+
+Skip
+Pular
+
+That's a hot corner!
+Isso é um canto ativo!
+
+You're all set
+Tudo pronto
+
+Set more corners
+Configurar mais cantos
+
+Looking for the lyrics…
+Procurando a letra…
+
+No timed lyrics for this one
+Não há letra sincronizada para esta
+
+Looking…
+Procurando…
+
+You have the newest version.
+Você tem a versão mais nova.
+
+Restarting…
+Reiniciando…
+
+See if there's a newer Flipside.
+Veja se há um Flipside mais novo.
+
+Update
+Atualizar
+
+Check
+Verificar
+
+A new version
+Uma nova versão
+
+Couldn't reach GitHub. Try again later.
+Não foi possível acessar o GitHub. Tente mais tarde.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+O Flipside não consegue alterar os arquivos da pasta dele. Pegue a nova versão no GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+O download chegou com defeito, então nada mudou. Tente de novo.
+
+The download stopped, so nothing was changed. Try again.
+O download parou, então nada mudou. Tente de novo.
+
+Flipside will be back in a moment.
+O Flipside já volta.
+
+The update didn't work
+A atualização não funcionou
+
+Would you like to update?
+Quer atualizar?
+
+All your settings are just how you left them.
+Seus ajustes estão como você deixou.
+
+Not now
+Agora não
+
+Yes, update
+Sim, atualizar
+
+Open GitHub
+Abrir o GitHub
+
+Nice
+Legal
+
+What's new in Flipside
+Novidades do Flipside
+
+Welcome to Flipside
+Boas-vindas ao Flipside
+
+Continue
+Continuar
+
+Start using Flipside
+Começar a usar o Flipside
+
+How do you want it laid out?
+Como você quer a disposição?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Escolha uma e veja a tela mudar. Dá para trocar depois em Ajustes.
+
+Dock and top bar
+Dock e barra superior
+
+The full Flipside look
+O visual completo do Flipside
+
+Just the dock
+Só o dock
+
+Nothing at the top
+Nada no topo
+
+Just the top bar
+Só a barra superior
+
+Keeps the Windows taskbar
+Mantém a barra de tarefas do Windows
+
+Show it on
+Mostrar em
+
+Every monitor
+Todos os monitores
+
+My main monitor only
+Só no meu monitor principal
+
+It comes straight back if you quit Flipside.
+Ela volta assim que você sair do Flipside.
+
+Your dock
+Seu dock
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Você escolheu a opção sem dock, então não há nada para ajustar aqui.
+
+Show the dock after all
+Mostrar o dock mesmo assim
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Agora ele está embaixo. Mexa aqui, observe e depois passe o mouse nele.
+
+How much icons grow
+Quanto os ícones crescem
+
+When your mouse is over them.
+Quando o mouse está sobre eles.
+
+Show open windows
+Mostrar janelas abertas
+
+Small live pictures when you hover over an app.
+Pequenas imagens ao vivo quando você passa por um app.
+
+The Island and widgets
+A Ilha e os widgets
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Os widgets ficam sobre o papel de parede, atrás das janelas. Você os verá quando terminar aqui.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Uma pílula no topo para música, volume e timers. Deixe o mouse nela para abrir. Para um timer, digite “timer 10” na pesquisa.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Eles ficam presos. Ligue isto para movê-los quando terminar aqui e clique no visto azul para prendê-los de novo.
+
+Pick your look
+Escolha seu visual
+
+This changes the dock, the menus and every panel.
+Isso muda o dock, os menus e todos os painéis.
+
+Changes Windows and your apps too.
+Também muda o Windows e seus apps.
+
+Icon colour
+Cor dos ícones
+
+Sound and everyday things
+Som e coisas do dia a dia
+
+The volume changes as you move it.
+O volume muda enquanto você mexe.
+
+Volume
+Volume
+
+Shortcuts like Win+E still work.
+Atalhos como Win+E continuam funcionando.
+
+Red closes, yellow minimises, green fills the screen.
+O vermelho fecha, o amarelo minimiza e o verde preenche a tela.
+
+Windows pour into the dock
+As janelas escorrem para o dock
+
+When you open, close or minimise them.
+Ao abrir, fechar ou minimizar.
+
+How to use it
+Como usar
+
+Try them now if you like. Click anywhere else to close what opens.
+Experimente agora se quiser. Clique em outro lugar para fechar o que abrir.
+
+Tap the Windows key
+Aperte a tecla Windows
+
+Click the magnifying glass at the top
+Clique na lupa no topo
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Clique em um app para abrir e de novo para minimizar. Arraste para mudar a ordem, botão direito para mais.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Os menus da esquerda são do app em uso. Música, volume e relógio ficam à direita.
+
+Control centre
+Central de controle
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Os dois pequenos botões perto do relógio. Som, brilho, modo escuro e capturas de tela.
+
+Window buttons
+Botões da janela
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+À direita de cada janela. O vermelho fecha, o amarelo minimiza e o verde preenche a tela.
+
+Ask an AI
+Pergunte a uma IA
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Escolha Claude, ChatGPT, Gemini, Muse ou uma que rode no seu PC. Nada é enviado até você perguntar.
+
+Settings and quitting
+Ajustes e sair
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Pesquise “Flipside” para achar os Ajustes, ou “Sair do Flipside” para voltar ao Windows normal.
+
+This is what it looks like once you've picked one.
+É assim que fica depois que você escolhe uma.
+
+Easiest
+O mais fácil
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+O app do Claude ou o site do ChatGPT. Sua pergunta abre lá, pronta para enviar.
+
+Free, right in the bar
+Grátis, direto na barra
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini com uma chave grátis do Google, ou Ollama, que roda no seu PC.
+
+With your own API key
+Com sua própria chave de API
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT ou Muse na barra. Você paga a eles pelo que usar.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Clique em “Adicionar IA” na barra superior para escolher uma. Se quiser, pode pular.
+
+Ask your AI
+Pergunte à sua IA
+
+Allow user tracking?
+Permitir o rastreamento de usuários?
+
+It shows the person who makes Flipside how many people are using it.
+Mostra a quem faz o Flipside quantas pessoas estão usando.
+
+What it sends
+O que envia
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Que o Flipside está aberto, a cada dez minutos, com a versão e um código aleatório que muda a cada início.
+
+What it never sends
+O que nunca envia
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Seu nome, seus arquivos ou o que você faz no PC. Seu endereço de internet não é salvo.
+
+Yes, allow
+Sim, permitir
+
+No thanks
+Não, obrigado
+
+You can change this any time in Settings, under About.
+Você pode mudar isso quando quiser em Ajustes, em Sobre.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Clique no ícone do Flipside no canto superior esquerdo para abrir os Ajustes ou sair.\nVocê pode ver isto de novo em Ajustes, em Sobre.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Pesquise “Flipside” para abrir os Ajustes, ou “Sair do Flipside” para voltar ao Windows normal.\nVocê pode ver isto de novo em Ajustes, em Sobre.
+
+It didn't send. Check your internet and try again.
+Não foi enviado. Verifique sua internet e tente de novo.
+
+Your complaint
+Sua reclamação
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Envia o que você escreve, a versão do Flipside e a do Windows. Não inclua nomes, senhas nem nada pessoal.
+
+Send
+Enviar
+
+Write a few words first.
+Escreva algumas palavras primeiro.
+
+Sending…
+Enviando…
+
+Something wrong?
+Algo errado?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Conte a quem faz o Flipside. Todas são lidas, mas não dá para responder por aqui.
+
+Complaints
+Reclamações
+
+Test
+Teste
+
+Server and Clients
+Servidor e clientes
+
+Find in All Scripts
+Localizar em todos os scripts
+
+Recent places
+Lugares recentes
+
+Play
+Reproduzir
+
+Play or Stop
+Reproduzir ou parar
+
+Pause
+Pausar
+
+Next Frame
+Próximo quadro
+
+Build Settings…
+Ajustes de build…
+
+Build and Run
+Compilar e executar
+
+Recent projects
+Projetos recentes
+
+Start Debugging
+Iniciar depuração
+
+Run Without Debugging
+Executar sem depuração
+
+Command Palette…
+Paleta de comandos…
+
+Go to File…
+Ir para o arquivo…
+
+Find in All Files
+Localizar em todos os arquivos
+
+Render
+Renderizar
+
+Render Image
+Renderizar imagem
+
+Render Animation
+Renderizar animação
+
+Play Animation
+Reproduzir animação
+
+Recent files
+Arquivos recentes
+
+Speakers
+Alto-falantes
+
+Not connected
+Não conectado
+
+Data
+Dados
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Excluir de vez tudo o que está na lixeira? Não dá para desfazer.
+
+Restart your PC now? Save your work first.
+Reiniciar o PC agora? Salve seu trabalho antes.
+
+Shut down your PC now? Save your work first.
+Desligar o PC agora? Salve seu trabalho antes.
+
+Stopped.
+Parado.
+
+Choose your AI
+Escolha sua IA
+
+Switch AI
+Trocar de IA
+
+Try again
+Tentar de novo
+
+Settings, AI
+Ajustes, IA
+
+AI settings
+Ajustes de IA
+
+Google gives you one free.
+O Google dá uma de graça.
+
+Making one is free, then you pay for what you use.
+Criar é grátis, depois você paga pelo que usar.
+
+Add key
+Adicionar chave
+
+Ask, and it opens in Claude
+Pergunte e abre no Claude
+
+Ask, and it opens in ChatGPT
+Pergunte e abre no ChatGPT
+
+Claude app
+App do Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Grátis, sem chave. Abre sua pergunta no app ou site do Claude.
+
+ChatGPT website
+Site do ChatGPT
+
+Free, no key. Opens your question in your browser.
+Grátis, sem chave. Abre sua pergunta no navegador.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Grátis, sem chave. Roda no seu PC, então nada sai dele.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Precisa de uma chave. O Google tem um nível grátis e pode usar o que você digita para melhorar os produtos dele.
+
+Get a key
+Obter uma chave
+
+Needs an API key. You pay Anthropic for what you use.
+Precisa de uma chave de API. Você paga à Anthropic pelo que usar.
+
+Needs an API key. You pay OpenAI for what you use.
+Precisa de uma chave de API. Você paga à OpenAI pelo que usar.
+
+Needs an API key. You pay Meta for what you use.
+Precisa de uma chave de API. Você paga à Meta pelo que usar.
+
+Counting
+Contagem
+
+Count me
+Contar comigo
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Mostra a quem faz o Flipside que há mais uma cópia aberta e qual a versão. Nunca diz quem você é.
+
+left
+esquerda
+
+right
+direita
+
+bottom
+embaixo
+
+top left
+superior esquerdo
+
+top right
+superior direito
+
+bottom left
+inferior esquerdo
+
+bottom right
+inferior direito
+
+Folder
+Pasta
+
+Speaks your language
+Fala o seu idioma
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Escolha em Ajustes, Geral. E uma vez por dia, uma pequena nota aponta algo que você ainda não experimentou.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Os visuais mudam o papel de parede, as cores, os ícones, o dock e os widgets juntos. Ficam em Ajustes, Visuais, e dá para voltar quando quiser.
+
+Make every part your own
+Deixe cada parte com a sua cara
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Onze estilos de ícones, oito formas e estilos para o dock, a barra superior, a Ilha, os widgets, o relógio e a fonte. Ajustes, depois Estilos.
+
+See your wallpapers big
+Veja seus papéis de parede em tamanho grande
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Clique no logo do Flipside e depois em Papéis de parede. Os do Wallpaper Engine também estão lá, se você tiver.
+
+Says hello to your AirPods
+Dá oi para os seus AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Quando AirPods, um iPhone ou outro aparelho pareado se conecta, a Ilha mostra, com a bateria se for informada. Ajustes, depois Ilha.
+
+Lyrics, and wallpapers that hear music
+Letras, e papéis de parede que ouvem música
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Deixe o mouse na Ilha para ver o player completo. As letras vêm desligadas. Oito novos papéis de parede se movem com a sua música.
+
+Make your own widgets
+Crie seus próprios widgets
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Escolha o que mostram e dê cores próprias a cada um. Também há música, timer de foco, relógios mundiais e uma foto.
+
+Dotted icons and folders
+Ícones pontilhados e pastas
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Os ícones pontilhados acendem em cores sob o mouse. Arraste um app sobre outro no dock para criar uma pasta.
+
+For people who make things
+Para quem cria coisas
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender e VS Code têm um menu próprio na barra superior. Clique com o botão direito em um no dock para ver seus projetos recentes.
+
+AI
+IA
+
+Search languages
+Buscar idiomas
+
+No language with that name.
+Nenhum idioma com esse nome.
+
+Choose your language
+Escolha seu idioma
+
+You can change it later in Settings, under General.
+Você pode mudar depois em Ajustes, em Geral.
+
+Write a script that says hello
+Escreva um script que diga olá
+
+Here's one in Python:
+Aqui está um em Python:
+
+Save it as *hello.py*, then run it.
+Salve como *hello.py* e execute.
+
+Save it as hello.py, then run it.
+Salve como hello.py e execute.
+
+Example, not a real answer
+Exemplo, não é uma resposta real
+
+Got an idea for dinner tonight?
+Alguma ideia para o jantar de hoje?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Que tal *macarrão na manteiga com alho*? Leva uns 15 minutos, e você provavelmente já tem quase tudo.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Que tal macarrão na manteiga com alho? Leva uns 15 minutos, e você provavelmente já tem quase tudo.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Leve o mouse a este canto ({0}) quando quiser para “{1}”. Para mudar, vá em Ajustes, Área de trabalho e dock.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Agora ele está na lateral da tela ({0}). Mexa aqui, observe e depois passe o mouse nele.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Vá até a borda da tela ({0}) e segure o mouse ali um momento.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} está pronto. É uma versão beta, então pode ter alguns erros.
+
+Push your mouse to the {0} edge to bring it back.
+Leve o mouse até a borda ({0}) para trazê-lo de volta.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} precisa de uma chave. Adicione em Ajustes, IA.
+
+{0} is ready. Your settings stay as they are.
+{0} está pronto. Seus ajustes ficam como estão.
+
+{0}, then type an app, a file or a setting.
+{0} e digite um app, um arquivo ou um ajuste.
+
+{0} needs a key before it can answer here. 
+{0} precisa de uma chave para responder aqui. 
+
+Tap the Windows key or press {0}
+Aperte a tecla Windows ou {0}
+
+What should the {0} corner do?
+O que este canto deve fazer ({0})?
+
+Search “{0}” on the web
+Pesquisar “{0}” na web
+
+Windows Settings · {0}
+Configurações do Windows · {0}
+
+Clipboard · Copied {0}
+Área de transferência · Copiado às {0}
+
+Updated to version {0}
+Atualizado para a versão {0}
+
+You have {0} monitors.
+Você tem {0} monitores.
+
+Start a timer for {0}
+Iniciar um timer: {0}
+
+You've tried {0} of {1}
+Você experimentou {0} de {1}
+
+Downloading {0}… {1}%
+Baixando {0}… {1}%
+
+Folder · {0} items
+Pasta · {0} itens
+
+Ready, {0} models
+Pronto, {0} modelos
+
+Close {0} Windows
+Fechar {0} janelas
+
+Downloading {0}
+Baixando {0}
+
+Processor {0}%
+Processador {0}%
+
+{0} is out now
+{0} já saiu
+
+You're on {0}
+Você está no {0}
+
+Storage {0}%
+Armazenamento {0}%
+
+Battery {0}%
+Bateria {0}%
+
+Action · {0}
+Ação · {0}
+
+Starting {0}
+Iniciando {0}
+
+Version {0}
+Versão {0}
+
+Memory {0}%
+Memória {0}%
+
+{0} minutes
+{0} minutos
+
+{0} widget
+Widget: {0}
+
+{0} lines
+{0} linhas
+
+Press {0}
+Aperte {0}
+
+Hide {0}
+Ocultar {0}
+
+Quit {0}
+Sair de {0}
+
+Line {0}
+Linha {0}
+
+{0} key
+Chave do {0}
+
+{0} of {1}
+{0} de {1}
+
+Ask {0}
+Pergunte ao {0}
+
+—  {0}
+—  {0}

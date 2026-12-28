@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+زجاج
+
+Frosted
+مصنفر
+
+Pills
+كبسولات
+
+Shade
+ظل
+
+None
+بدون
+
+Solid
+سادة
+
+Desktop
+سطح المكتب
+
+File
+ملف
+
+Edit
+تحرير
+
+View
+عرض
+
+Go
+انتقال
+
+Window
+نافذة
+
+Add AI
+إضافة ذكاء اصطناعي
+
+Update Flipside…
+تحديث Flipside…
+
+About Flipside
+حول Flipside
+
+About
+حول
+
+Wallpapers…
+الخلفيات…
+
+Setups…
+الأطقم…
+
+Settings…
+الإعدادات…
+
+Appearance
+المظهر
+
+Report a problem…
+الإبلاغ عن مشكلة…
+
+Windows Settings…
+إعدادات Windows…
+
+Task Manager
+إدارة المهام
+
+Sleep
+سكون
+
+Restart…
+إعادة التشغيل…
+
+Shut Down…
+إيقاف التشغيل…
+
+Lock Screen
+قفل الشاشة
+
+Quit Flipside
+إنهاء Flipside
+
+New Window
+نافذة جديدة
+
+Show Desktop
+إظهار سطح المكتب
+
+New
+جديد
+
+New Tab
+علامة تبويب جديدة
+
+Open…
+فتح…
+
+Save
+حفظ
+
+Print…
+طباعة…
+
+Close Window
+إغلاق النافذة
+
+Undo
+تراجع
+
+Redo
+إعادة
+
+Cut
+قص
+
+Copy
+نسخ
+
+Paste
+لصق
+
+Select All
+تحديد الكل
+
+Find…
+بحث…
+
+Emoji & Symbols
+الرموز التعبيرية والرموز
+
+Zoom In
+تكبير
+
+Zoom Out
+تصغير
+
+Actual Size
+الحجم الفعلي
+
+Reload
+إعادة تحميل
+
+Full Screen
+ملء الشاشة
+
+All Windows
+كل النوافذ
+
+Back
+رجوع
+
+Forward
+للأمام
+
+Home
+الرئيسية
+
+Documents
+المستندات
+
+Downloads
+التنزيلات
+
+Pictures
+الصور
+
+This PC
+هذا الكمبيوتر
+
+Recycle Bin
+سلة المحذوفات
+
+Minimise
+تصغير
+
+Restore Size
+استعادة الحجم
+
+Fill Screen
+ملء الشاشة بالنافذة
+
+Left Half
+النصف الأيسر
+
+Right Half
+النصف الأيمن
+
+Try it
+جرّبه
+
+Wallpapers that move
+خلفيات متحركة
+
+Twenty of them, and some dance to your music.
+عشرون خلفية، وبعضها يرقص على موسيقاك.
+
+Pick one
+اختر واحدة
+
+Search everything
+ابحث عن أي شيء
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+اضغط مفتاح Windows وابدأ الكتابة. ستظهر التطبيقات والملفات والإعدادات.
+
+Peek at open windows
+ألقِ نظرة على النوافذ المفتوحة
+
+Rest your mouse on an app in the dock to see its windows live.
+أوقف الماوس على تطبيق في الشريط السفلي لترى نوافذه مباشرة.
+
+Wi-Fi, sound and brightness
+Wi-Fi والصوت والسطوع
+
+They're all behind this button, with dark mode and screenshots.
+كلها خلف هذا الزر، مع الوضع الداكن ولقطات الشاشة.
+
+Open it
+افتحه
+
+A whole new look in one click
+مظهر جديد كليًا بنقرة واحدة
+
+A setup changes the wallpaper, icons, dock and widgets together.
+يغيّر الطقم الخلفية والأيقونات والشريط السفلي والأدوات معًا.
+
+See them
+شاهدها
+
+Setups
+الأطقم
+
+Set a timer by typing
+اضبط مؤقتًا بالكتابة
+
+Open search and type “timer 10” for ten minutes.
+افتح البحث واكتب "timer 10" لعشر دقائق.
+
+Put a clock on your desktop
+ضع ساعة على سطح مكتبك
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+أو تقويمًا أو صورة أو بيانات جهازك أو أداة من صنعك.
+
+Choose widgets
+اختر الأدوات
+
+Widgets
+الأدوات
+
+Make a folder in the dock
+أنشئ مجلدًا في الشريط السفلي
+
+Drag one app onto another and hold it there for a moment.
+اسحب تطبيقًا فوق آخر وأبقه هناك لحظة.
+
+Change every part
+غيّر كل جزء
+
+Icons, dock, top bar, clock and font each have their own styles.
+للأيقونات والشريط السفلي والشريط العلوي والساعة والخط أنماطها الخاصة.
+
+Open Styles
+افتح الأنماط
+
+Styles
+الأنماط
+
+Transparent
+شفاف
+
+Normal
+عادي
+
+Classic
+كلاسيكي
+
+Scroll to change the volume
+مرّر لتغيير الصوت
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+ضع الماوس على مكبر الصوت وأدر العجلة. النقر بالزر الأيمن يكتم الصوت.
+
+Hot corners
+الزوايا النشطة
+
+Push your mouse into a corner of the screen to make something happen.
+ادفع الماوس إلى زاوية الشاشة ليحدث شيء ما.
+
+Set one up
+اضبط واحدة
+
+Nothing
+لا شيء
+
+Find what you copied earlier
+اعثر على ما نسخته سابقًا
+
+Search looks through the things you've copied too.
+يبحث البحث أيضًا في الأشياء التي نسختها.
+
+Clipboard
+الحافظة
+
+Keep your PC awake
+أبقِ جهازك مستيقظًا
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+شغّل "إبقاء مستيقظًا" أثناء تنزيل طويل ولن يدخل الجهاز في السكون.
+
+Show me
+أرني
+
+The dock can go on the side
+يمكن وضع الشريط السفلي على الجانب
+
+Left or right leaves more room for tall windows.
+اليسار أو اليمين يترك مساحة أكبر للنوافذ الطويلة.
+
+Move it
+انقله
+
+Desktop & Dock
+سطح المكتب والشريط السفلي
+
+Bottom
+الأسفل
+
+Do sums in search
+احسب داخل البحث
+
+Type something like 18*24 and press Enter to copy the answer.
+اكتب شيئًا مثل 18*24 واضغط Enter لنسخ الجواب.
+
+Sing along
+غنِّ مع الأغنية
+
+The Island at the top can show the words in time with your music.
+يمكن للجزيرة في الأعلى أن تعرض الكلمات متزامنة مع موسيقاك.
+
+Turn on lyrics
+شغّل كلمات الأغاني
+
+Island
+الجزيرة
+
+Right-click for more
+انقر بالزر الأيمن للمزيد
+
+Right-click anything in the dock to pin it, close it or open a new window.
+انقر بالزر الأيمن على أي شيء في الشريط السفلي لتثبيته أو إغلاقه أو فتح نافذة جديدة.
+
+Ask an AI from the top bar
+اسأل ذكاءً اصطناعيًا من الشريط العلوي
+
+Connect the one you already use. Nothing is sent until you ask something.
+اربط الذي تستخدمه أصلًا. لا يُرسل شيء حتى تسأل.
+
+Choose one
+اختر واحدًا
+
+Another tip
+نصيحة أخرى
+
+Got it
+فهمت
+
+Light
+فاتح
+
+Auto
+تلقائي
+
+General
+عام
+
+Wallpaper
+الخلفية
+
+Menu Bar
+شريط القوائم
+
+Control Centre
+مركز التحكم
+
+Spotlight
+Spotlight
+
+Tips
+نصائح
+
+Search
+البحث
+
+Same as Windows
+مثل Windows
+
+Language
+اللغة
+
+Flipside's own words. Apps and Windows keep theirs.
+كلمات Flipside فقط. تبقى التطبيقات وWindows كما هي.
+
+Open Flipside when you sign in
+افتح Flipside عند تسجيل الدخول
+
+Starts with Windows.
+يبدأ مع Windows.
+
+Hide the Windows taskbar
+إخفاء شريط مهام Windows
+
+It comes straight back when you quit Flipside.
+يعود فورًا عند إنهاء Flipside.
+
+Show Flipside on every screen
+إظهار Flipside على كل شاشة
+
+The dock and the bar at the top appear on all your monitors.
+يظهر الشريط السفلي والشريط العلوي على كل شاشاتك.
+
+Hide the Windows taskbar on my other screens too
+إخفاء شريط مهام Windows على شاشاتي الأخرى أيضًا
+
+Screenshots
+لقطات الشاشة
+
+Show Flipside in screenshots and recordings
+إظهار Flipside في لقطات الشاشة والتسجيلات
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+أثناء تشغيل هذا، يعرض الزجاج صورة ثابتة لما خلفه، وتتحدث عند تبديل النوافذ.
+
+Puts your normal taskbar back.
+يعيد شريط المهام المعتاد.
+
+Quit
+إنهاء
+
+Dark
+داكن
+
+Clear to frosted.
+من الشفاف إلى المصنفر.
+
+Glass opacity
+عتامة الزجاج
+
+Everything else
+كل شيء آخر
+
+Icons, dock, top bar, Island, widgets, clock and font
+الأيقونات والشريط السفلي والشريط العلوي والجزيرة والأدوات والساعة والخط
+
+Each one has its own styles, shapes and colours.
+لكل منها أنماطه وأشكاله وألوانه.
+
+Dock
+الشريط السفلي
+
+Show the dock
+إظهار الشريط السفلي
+
+Size
+الحجم
+
+Where it sits
+مكانه
+
+Left
+اليسار
+
+Right
+اليمين
+
+Magnification
+التكبير
+
+Hide the dock
+إخفاء الشريط السفلي
+
+Never
+أبدًا
+
+When a window covers it
+عندما تغطيه نافذة
+
+Always
+دائمًا
+
+Covered
+مغطى
+
+Coloured window buttons
+أزرار نوافذ ملونة
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+الأحمر يغلق، والأصفر يصغّر، والأخضر يكبّر. التطبيقات التي تخفي أزرارها عن البرامج الأخرى تحتفظ بأزرارها.
+
+Open and close animations
+حركات الفتح والإغلاق
+
+Windows grow out of the dock and pour back into it. On your main screen.
+تخرج النوافذ من الشريط السفلي وتنساب إليه. على شاشتك الرئيسية.
+
+Never used them?
+لم تستخدمها من قبل؟
+
+Try one out, it takes ten seconds.
+جرّب واحدة، لن تأخذ سوى عشر ثوانٍ.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+ادفع الماوس إلى زاوية الشاشة وأبقه هناك لحظة. تتوقف الزوايا عندما تملأ لعبة أو فيديو الشاشة.
+
+Apps
+التطبيقات
+
+Show window previews
+إظهار معاينات النوافذ
+
+Rest the mouse on an app that's open.
+أوقف الماوس على تطبيق مفتوح.
+
+Mark the apps that are open
+تمييز التطبيقات المفتوحة
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+نقاط أو خطوط أو توهج أو إطار. اختر من الأنماط.
+
+Show open apps that aren't kept in the dock
+إظهار التطبيقات المفتوحة غير المثبتة في الشريط السفلي
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+اسحب الأيقونات لإعادة ترتيبها. أبقِ واحدة فوق أخرى لإنشاء مجلد. اسحب أيقونة بعيدًا عن الشريط لإزالتها، أو انقر عليها بالزر الأيمن لإبقائها.
+
+Show the menu bar
+إظهار شريط القوائم
+
+24-hour clock
+ساعة 24
+
+Show seconds
+إظهار الثواني
+
+Other apps' tray icons
+أيقونات علبة النظام للتطبيقات الأخرى
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+انقر « في الشريط لإظهارها أو إخفائها. يسري إيقاف هذا عند بدء Flipside في المرة القادمة.
+
+The Island
+الجزيرة
+
+Show the Island
+إظهار الجزيرة
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+كبسولة صغيرة أعلى شاشتك الرئيسية. تظهر للموسيقى والصوت. أوقف الماوس عليها لفتحها.
+
+Lyrics
+كلمات الأغاني
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+تعرض الكلمات متزامنة مع الأغنية. لذلك تُرسل اسم الأغنية والفنان والمدة إلى lrclib.net، وهي مكتبة كلمات مجانية. متوقفة افتراضيًا.
+
+When a device connects
+عند اتصال جهاز
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods أو iPhone أو iPad أو أي شيء مقترن بهذا الكمبيوتر. يعرض اسمه وبطاريته إن أبلغ عنها.
+
+Any device
+أي جهاز
+
+Apple only
+Apple فقط
+
+Off
+إيقاف
+
+Timer
+المؤقت
+
+Or open search and type “timer 10”.
+أو افتح البحث واكتب "timer 10".
+
+Start a timer
+بدء مؤقت
+
+1 minute
+دقيقة واحدة
+
+5 minutes
+5 دقائق
+
+10 minutes
+10 دقائق
+
+25 minutes
+25 دقيقة
+
+1 hour
+ساعة واحدة
+
+Music
+الموسيقى
+
+Music wallpapers
+خلفيات موسيقية
+
+Eight that move to whatever your PC is playing.
+ثمانٍ تتحرك مع ما يشغّله جهازك.
+
+Browse
+تصفح
+
+Bars and wallpapers in
+لون الأعمدة والخلفيات
+
+The colour of everything that moves to music.
+لون كل ما يتحرك مع الموسيقى.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+تستمع إلى الصوت الذي يشغّله جهازك، وليس إلى الميكروفون أبدًا. لا يُسجَّل شيء ولا يُحفظ ولا يُرسل.
+
+Tiles
+مربعات
+
+Shortcut
+اختصار
+
+Opens search from anywhere.
+يفتح البحث من أي مكان.
+
+Another program is using this shortcut. Try a different one.
+يستخدم برنامج آخر هذا الاختصار. جرّب غيره.
+
+Windows key opens search
+مفتاح Windows يفتح البحث
+
+Tap it on its own. Shortcuts like Win+E still work.
+اضغطه وحده. اختصارات مثل Win+E تبقى تعمل.
+
+Search files
+البحث في الملفات
+
+Uses Windows' own index of your user folder.
+يستخدم فهرس Windows لمجلد المستخدم الخاص بك.
+
+Search clipboard history
+البحث في محفوظات الحافظة
+
+Only if clipboard history is on in Windows (Win+V).
+فقط إذا كانت محفوظات الحافظة مفعّلة في Windows (Win+V).
+
+Web
+الويب
+
+Search with
+البحث باستخدام
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+شريط سفلي زجاجي وشريط قوائم ومركز تحكم وبحث لنظامي Windows 10 و11.
+
+Welcome screen
+شاشة الترحيب
+
+Set everything up again, and see how it all works.
+اضبط كل شيء من جديد وشاهد كيف يعمل.
+
+Open
+فتح
+
+What's new
+الجديد
+
+The newest things in Flipside, in moving pictures.
+أحدث ما في Flipside بصور متحركة.
+
+Show
+إظهار
+
+Get help, hear about new versions and show off your desktop.
+احصل على المساعدة واعرف الإصدارات الجديدة واعرض سطح مكتبك.
+
+Join
+انضمام
+
+Its files
+ملفاته
+
+Your settings and a log. They stay on this PC.
+إعداداتك وسجل. تبقى على هذا الكمبيوتر.
+
+Updates
+التحديثات
+
+Newer versions
+إصدارات أحدث
+
+Look for new versions
+البحث عن إصدارات جديدة
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+يسأل GitHub مرة في اليوم عن أحدث إصدار. لا يُثبَّت شيء حتى تضغط تحديث.
+
+Everything Flipside can do that's easy to miss.
+كل ما يستطيع Flipside فعله ويسهل أن يفوتك.
+
+Point things out
+نبّهني إلى الأشياء
+
+A small note about something you haven't used yet. One a day at most.
+ملاحظة صغيرة عن شيء لم تستخدمه بعد. واحدة في اليوم على الأكثر.
+
+Not tried yet
+لم تُجرَّب بعد
+
+You've used these
+استخدمت هذه
+
+Not chosen yet
+لم يُختر بعد
+
+Show the AI button
+إظهار زر الذكاء الاصطناعي
+
+In the bar at the top of the screen.
+في الشريط أعلى الشاشة.
+
+Your AI
+ذكاؤك الاصطناعي
+
+Pick who answers your questions.
+اختر من يجيب عن أسئلتك.
+
+Model
+النموذج
+
+Bigger models answer better and use up more.
+النماذج الأكبر تجيب أفضل وتستهلك أكثر.
+
+Checking…
+جارٍ التحقق…
+
+A separate free app. Pick its model by clicking the name in the chat.
+تطبيق مجاني منفصل. اختر نموذجه بالنقر على الاسم في المحادثة.
+
+Don't have it?
+ليس لديك؟
+
+Get Ollama
+احصل على Ollama
+
+Not running
+لا يعمل
+
+Running, no models yet
+يعمل، لا نماذج بعد
+
+Ready, 1 model
+جاهز، نموذج واحد
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+المفاتيح مقفلة بتشفير Windows نفسه، فلا يستطيع فتحها إلا حساب Windows الخاص بك على هذا الكمبيوتر. ولا يُرسل المفتاح إلا إلى الشركة التي يخصها.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+لا يرسل Flipside شيئًا حتى تسأل، ثم إلى الذكاء الاصطناعي الذي اخترته فقط. لا يحفظ محادثاتك، لكن تلك الشركة قد تحتفظ بما ترسله. اشتراك Claude أو ChatGPT لا يتضمن مفتاحًا، فاختر عندها تطبيق Claude أو موقع ChatGPT.
+
+Saved
+تم الحفظ
+
+Flipside never shows it again.
+لن يعرضه Flipside مرة أخرى.
+
+Remove
+إزالة
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+لا يبدو هذا مفتاحًا. انسخه مجددًا والصقه كاملًا.
+
+Windows couldn't save that key.
+تعذر على Windows حفظ هذا المفتاح.
+
+Paste your key
+الصق مفتاحك
+
+Google gives you a key for free
+تمنحك Google مفتاحًا مجانًا
+
+Make a key
+إنشاء مفتاح
+
+Free use has a daily limit.
+للاستخدام المجاني حد يومي.
+
+Making one is free. You pay for each question, usually a tiny amount.
+إنشاؤه مجاني. تدفع عن كل سؤال، وعادة مبلغًا ضئيلًا جدًا.
+
+See them big
+شاهدها كبيرة
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+تصفح كل شيء على الشاشة كاملة، ومنها خلفيات Wallpaper Engine.
+
+Browse everything on the whole screen.
+تصفح كل شيء على الشاشة كاملة.
+
+How a new one arrives
+كيف تظهر الخلفية الجديدة
+
+Between Flipside's own wallpapers.
+بين خلفيات Flipside نفسها.
+
+Circle
+دائرة
+
+Wipe
+مسح
+
+Slide
+انزلاق
+
+Fade
+تلاشٍ
+
+Motion
+الحركة
+
+Turn it off to keep the picture still. That also saves power.
+أوقفها لتبقى الصورة ثابتة. هذا يوفر الطاقة أيضًا.
+
+Rest when you're away
+الراحة أثناء غيابك
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+بعد خمس دقائق دون ماوس أو لوحة مفاتيح، تتوقف الأشياء المتحركة حتى تعود. ليس أثناء تشغيل موسيقى أو فيديو.
+
+Flowing colours
+ألوان متدفقة
+
+Handmade
+مصنوعة يدويًا
+
+Space
+الفضاء
+
+Moves to your music
+تتحرك مع موسيقاك
+
+Colour of the music ones
+لون الخلفيات الموسيقية
+
+It can follow the cover of the song that's playing.
+يمكن أن يتبع غلاف الأغنية التي تعمل.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+تستمع هذه إلى الصوت الذي يشغّله جهازك، وليس إلى الميكروفون أبدًا. لا يُسجَّل شيء ولا يُحفظ ولا يُرسل.
+
+Add a video
+إضافة فيديو
+
+Choose a video
+اختيار فيديو
+
+Your videos
+فيديوهاتك
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+تعمل الخلفيات دون صوت وتتوقف عندما تغطي نافذة أو لعبة الشاشة.
+
+From your Wallpaper Engine
+من Wallpaper Engine لديك
+
+Your Steam wallpapers
+خلفيات Steam الخاصة بك
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+تُعرض كبيرة مع أسمائها. يشغّلها Wallpaper Engine، لذلك لا يغيّرها مفتاح الحركة. يُستبعد كل ما هو مصنف للبالغين.
+
+From the cover
+من الغلاف
+
+White
+أبيض
+
+Blue
+أزرق
+
+Green
+أخضر
+
+Amber
+كهرماني
+
+Coral
+مرجاني
+
+Pink
+وردي
+
+Violet
+بنفسجي
+
+Remove from this list
+إزالة من هذه القائمة
+
+Move them around
+تحريكها
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+تبقى مقفلة في مكانها حتى تشغّل هذا. اسحبها حيث تريد ثم انقر علامة الصح الزرقاء.
+
+1 line
+سطر واحد
+
+Change
+تغيير
+
+Make your own
+اصنع أداتك
+
+Pick what it shows, how big and in which colours.
+اختر ما تعرضه وحجمها وألوانها.
+
+New widget
+أداة جديدة
+
+My widget
+أداتي
+
+Day
+اليوم
+
+Medium
+متوسط
+
+Time
+الوقت
+
+Huge
+ضخم
+
+Date
+التاريخ
+
+Small
+صغير
+
+Yours
+أدواتك
+
+Ready-made
+جاهزة
+
+Colours
+الألوان
+
+Photo
+صورة
+
+No photo yet
+لا صورة بعد
+
+Choose
+اختيار
+
+Focus timer
+مؤقت التركيز
+
+Minutes
+دقائق
+
+World clocks
+ساعات العالم
+
+Middle
+الوسط
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+تستقر الأدوات على خلفيتك خلف نوافذك على شاشتك الرئيسية. انقر على إحداها بالزر الأيمن للمزيد.
+
+Text
+النص
+
+Six letters and digits, like FF8800
+ستة أحرف وأرقام، مثل FF8800
+
+Tall
+طويل
+
+Big
+كبير
+
+Name
+الاسم
+
+Shape
+الشكل
+
+In the middle
+في الوسط
+
+Or against the left side.
+أو على الجانب الأيسر.
+
+Your own words
+كلماتك أنت
+
+Hello
+مرحبا
+
+Turn lyrics on under Island to see the words.
+شغّل كلمات الأغاني من قسم الجزيرة لرؤية الكلمات.
+
+Line
+سطر
+
+Up
+أعلى
+
+Down
+أسفل
+
+Add a line
+إضافة سطر
+
+Add
+إضافة
+
+What it shows
+ما تعرضه
+
+Pick a pair
+اختر زوجًا
+
+Or type your own.
+أو اكتب ألوانك.
+
+Finished?
+انتهيت؟
+
+It's already on your desktop.
+إنها على سطح مكتبك بالفعل.
+
+Delete
+حذف
+
+Done
+تم
+
+Changed your mind?
+غيّرت رأيك؟
+
+Puts everything back to how it was before the last setup.
+يعيد كل شيء كما كان قبل آخر طقم.
+
+Go back
+الرجوع
+
+Right-click one of yours to remove it.
+انقر على أحد أطقمك بالزر الأيمن لإزالته.
+
+Keep the way it looks now
+احتفظ بالمظهر الحالي
+
+Saves the wallpaper, colours, icons, dock and widgets.
+يحفظ الخلفية والألوان والأيقونات والشريط السفلي والأدوات.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+يغيّر الطقم الخلفية والوضع الفاتح أو الداكن والأيقونات والشريط السفلي والأدوات. تبقى تطبيقاتك وكل شيء آخر كما هي.
+
+Clear
+شفاف
+
+Outline
+مخطط
+
+Default
+افتراضي
+
+Tinted
+ملوّن
+
+Bold
+عريض
+
+Pixel
+بكسل
+
+Pastel
+باستيل
+
+Neon
+نيون
+
+Mono
+أحادي
+
+Circles
+دوائر
+
+Dotted
+منقّط
+
+Squares
+مربعات
+
+Hexagons
+سداسيات
+
+Flowers
+زهور
+
+After hours
+بعد الدوام
+
+Ink
+حبر
+
+Sunday paper
+جريدة الأحد
+
+Glass tiles
+مربعات زجاجية
+
+Paper
+ورق
+
+Red
+أحمر
+
+Sherbet
+شربات
+
+Butter
+زبدة
+
+Mint
+نعناع
+
+Rose
+ورد
+
+Lilac
+ليلكي
+
+Deep end
+العمق
+
+Navy
+كحلي
+
+Record shop
+متجر أسطوانات
+
+Greenhouse
+بيت زجاجي
+
+Forest
+غابة
+
+Arcade
+صالة ألعاب
+
+Far out
+بعيد جدًا
+
+Bare
+مجرّد
+
+No tile
+بلا مربع
+
+Late shift
+نوبة ليلية
+
+Glow
+توهج
+
+Rings
+حلقات
+
+Black
+أسود
+
+Cartridge
+خرطوشة
+
+Lines
+خطوط
+
+Typewriter
+آلة كاتبة
+
+Soft play
+لعب ناعم
+
+Minimal
+بسيط
+
+Friendly
+ودود
+
+Cover
+غلاف
+
+Dots
+نقاط
+
+Before
+قبل
+
+Go back to how it was
+العودة إلى ما كان
+
+Save this one…
+احفظ هذا…
+
+Drops
+قطرات
+
+Leaves
+أوراق
+
+Frame
+إطار
+
+Roman
+روماني
+
+Digital
+رقمي
+
+Clean
+نظيف
+
+Bookish
+كتابي
+
+Handwritten
+خط اليد
+
+Comic
+قصص مصورة
+
+Style
+النمط
+
+Colour
+اللون
+
+No colour
+بلا لون
+
+Corners
+الزوايا
+
+Square to round.
+من مربعة إلى مستديرة.
+
+Surprise me
+فاجئني
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+يمزج مظهرًا جديدًا. تبقى خلفيتك وأدواتك في مكانها.
+
+Back to normal
+العودة إلى الوضع العادي
+
+Every style on this page, the way Flipside comes.
+كل الأنماط في هذه الصفحة كما يأتي بها Flipside.
+
+Reset
+إعادة تعيين
+
+Icons
+الأيقونات
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+منقّط ومخطط وأحادي تُظهر ألوانها عندما يكون الماوس فوقها.
+
+Rounded
+مستدير
+
+For the Tinted style.
+لنمط ملوّن.
+
+Stretch across the screen
+التمدد بعرض الشاشة
+
+From one side to the other, like a taskbar.
+من جانب إلى آخر، مثل شريط المهام.
+
+Open apps
+التطبيقات المفتوحة
+
+Mark
+العلامة
+
+Turned off right now. Picking one turns them back on.
+متوقفة الآن. اختيار علامة يعيد تشغيلها.
+
+Black or white, whichever shows best
+أسود أو أبيض، أيهما أوضح
+
+Top bar
+الشريط العلوي
+
+Not for Shade or None.
+ليس مع ظل أو بدون.
+
+Cover takes its colour from the song that's playing.
+يأخذ الغلاف لونه من الأغنية التي تعمل.
+
+Always dark enough to read.
+داكن دائمًا بما يكفي للقراءة.
+
+Widgets you've given their own colours keep them.
+الأدوات التي أعطيتها ألوانها تحتفظ بها.
+
+Clock
+الساعة
+
+Menus, search and control centre
+القوائم والبحث ومركز التحكم
+
+Letters
+الحروف
+
+Font
+الخط
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+الوضع الفاتح والداكن وشفافية الزجاج تجدها في المظهر. احفظ المظهر كله في الأطقم.
+
+The time on a glass dial.
+الوقت على قرص زجاجي.
+
+PC stats
+بيانات الكمبيوتر
+
+Processor, memory and storage.
+المعالج والذاكرة والتخزين.
+
+Calendar
+التقويم
+
+Today and the month around it.
+اليوم والشهر من حوله.
+
+Now playing
+يعمل الآن
+
+The song, its cover and buttons, with bars that follow the sound.
+الأغنية وغلافها وأزرارها، مع أعمدة تتبع الصوت.
+
+The words, in time with the song.
+الكلمات متزامنة مع الأغنية.
+
+Visualizer
+المرئيات
+
+Just the bars, moving to your music.
+الأعمدة فقط، تتحرك مع موسيقاك.
+
+Click to start. Scroll on it to change the minutes.
+انقر للبدء. مرّر فوقه لتغيير الدقائق.
+
+The time in three places.
+الوقت في ثلاثة أماكن.
+
+One of your pictures, on your desktop.
+إحدى صورك على سطح مكتبك.
+
+Processor
+المعالج
+
+Memory
+الذاكرة
+
+Storage
+التخزين
+
+Done editing
+إنهاء التحرير
+
+Edit widgets
+تحرير الأدوات
+
+Hide this widget
+إخفاء هذه الأداة
+
+Put widgets back in the corner
+إعادة الأدوات إلى الزاوية
+
+Widget Settings…
+إعدادات الأدوات…
+
+Sky
+السماء
+
+Your own
+من اختيارك
+
+Square
+مربع
+
+Wide
+عريض
+
+Music bars
+أعمدة موسيقية
+
+Nothing playing
+لا شيء يعمل
+
+Play something in any app
+شغّل شيئًا في أي تطبيق
+
+Lyrics are off
+كلمات الأغاني متوقفة
+
+This player doesn't say where it is
+لا يذكر هذا المشغّل موضع التشغيل
+
+Asks lrclib.net for the words of each song
+يطلب كلمات كل أغنية من lrclib.net
+
+Turn on
+تشغيل
+
+Click to stop
+انقر للإيقاف
+
+min focus
+دقيقة تركيز
+
+Tomorrow
+غدًا
+
+Yesterday
+أمس
+
+Today
+اليوم
+
+Click to choose a photo
+انقر لاختيار صورة
+
+That photo isn't there any more
+لم تعد تلك الصورة موجودة
+
+Choose a photo
+اختر صورة
+
+Time with seconds
+الوقت مع الثواني
+
+Greeting
+تحية
+
+Battery
+البطارية
+
+Song
+الأغنية
+
+Artist
+الفنان
+
+Large
+كبير
+
+Good night
+تصبح على خير
+
+Good morning
+صباح الخير
+
+Good afternoon
+طاب يومك
+
+Good evening
+مساء الخير
+
+Plugged in
+موصول بالكهرباء
+
+No timer
+لا مؤقت
+
+Empty
+فارغ
+
+Choose a photo…
+اختر صورة…
+
+Change this widget…
+تغيير هذه الأداة…
+
+Colour…
+اللون…
+
+Your own…
+من اختيارك…
+
+Bluetooth
+Bluetooth
+
+Network
+الشبكة
+
+Now Playing
+يعمل الآن
+
+Dark Mode
+الوضع الداكن
+
+Night Light
+الإضاءة الليلية
+
+Second Screen
+الشاشة الثانية
+
+Screenshot
+لقطة شاشة
+
+Screen Recording
+تسجيل الشاشة
+
+Keep Awake
+إبقاء مستيقظًا
+
+Focus
+التركيز
+
+Display
+الشاشة
+
+Sound
+الصوت
+
+Not available
+غير متاح
+
+On
+تشغيل
+
+This screen can't be dimmed from Windows
+لا يمكن تعتيم هذه الشاشة من Windows
+
+Edit Controls
+تحرير عناصر التحكم
+
+Not Playing
+لا شيء يعمل
+
+No paired devices
+لا أجهزة مقترنة
+
+Bluetooth is off
+Bluetooth متوقف
+
+Bluetooth Settings…
+إعدادات Bluetooth…
+
+Output
+الإخراج
+
+Looking for speakers…
+جارٍ البحث عن مكبرات الصوت…
+
+Play something and it shows up here
+شغّل شيئًا ليظهر هنا
+
+Time's up
+انتهى الوقت
+
+Again
+مرة أخرى
+
+Stop
+إيقاف
+
++1 min
++1 دقيقة
+
+This player doesn't say where it is in the song
+لا يذكر هذا المشغّل موضعه في الأغنية
+
+Stop the timer
+إيقاف المؤقت
+
+Music wallpapers…
+خلفيات موسيقية…
+
+Hide the Island
+إخفاء الجزيرة
+
+Island Settings…
+إعدادات الجزيرة…
+
+Connected
+متصل
+
+Case
+العلبة
+
+Empty Recycle Bin…
+إفراغ سلة المحذوفات…
+
+Rename…
+إعادة تسمية…
+
+Take it apart
+تفكيك المجلد
+
+Remove from Dock
+إزالة من الشريط السفلي
+
+Keep in Dock
+إبقاء في الشريط السفلي
+
+Put in a folder…
+وضع في مجلد…
+
+New folder
+مجلد جديد
+
+Show in File Explorer
+إظهار في مستكشف الملفات
+
+Dock Settings…
+إعدادات الشريط السفلي…
+
+Take out of the folder
+إخراج من المجلد
+
+Name this folder
+سمِّ هذا المجلد
+
+Cancel
+إلغاء
+
+Settings
+الإعدادات
+
+Files
+الملفات
+
+Actions
+الإجراءات
+
+Default apps
+التطبيقات الافتراضية
+
+Browser, music, player
+المتصفح والموسيقى والمشغّل
+
+Resolution, scale, HDR
+الدقة والتحجيم وHDR
+
+Sound settings
+إعدادات الصوت
+
+Speakers, microphone
+مكبرات الصوت والميكروفون
+
+Wi-Fi settings
+إعدادات Wi-Fi
+
+Networks
+الشبكات
+
+Bluetooth & devices
+Bluetooth والأجهزة
+
+Headphones, mice, phones
+سماعات وماوس وهواتف
+
+Background
+خلفية سطح المكتب
+
+Dark mode, accent
+الوضع الداكن ولون التمييز
+
+Themes
+السمات
+
+Windows themes
+سمات Windows
+
+Lock screen
+شاشة القفل
+
+Picture, status
+الصورة والحالة
+
+Taskbar
+شريط المهام
+
+Icons, behaviour
+الأيقونات والسلوك
+
+Start menu
+قائمة ابدأ
+
+Layout, folders
+التخطيط والمجلدات
+
+Installed apps
+التطبيقات المثبتة
+
+Uninstall, change
+إلغاء التثبيت والتغيير
+
+Startup apps
+تطبيقات بدء التشغيل
+
+What opens at sign-in
+ما يُفتح عند تسجيل الدخول
+
+Windows Update
+Windows Update
+
+Get updates
+الحصول على التحديثات
+
+Free up space
+تحرير مساحة
+
+Notifications
+الإشعارات
+
+Alerts, do not disturb
+التنبيهات وعدم الإزعاج
+
+Power
+الطاقة
+
+Screen and sleep times
+أوقات الشاشة والسكون
+
+Mouse
+الماوس
+
+Speed, buttons
+السرعة والأزرار
+
+Keyboard
+لوحة المفاتيح
+
+Typing, shortcuts
+الكتابة والاختصارات
+
+Date & time
+التاريخ والوقت
+
+Time zone, clock
+المنطقة الزمنية والساعة
+
+Region, keyboards
+المنطقة ولوحات المفاتيح
+
+Accounts
+الحسابات
+
+Your info
+معلوماتك
+
+Privacy
+الخصوصية
+
+Permissions
+الأذونات
+
+Gaming
+الألعاب
+
+Game mode, captures
+وضع الألعاب والالتقاط
+
+Night light settings
+إعدادات الإضاءة الليلية
+
+Warmer colours
+ألوان أدفأ
+
+Multitasking
+تعدد المهام
+
+Snap, desktops
+المحاذاة وأسطح المكتب
+
+About this PC
+حول هذا الكمبيوتر
+
+Specs, name
+المواصفات والاسم
+
+Troubleshoot
+استكشاف الأخطاء
+
+Fix problems
+إصلاح المشكلات
+
+Fonts
+الخطوط
+
+Add and view fonts
+إضافة الخطوط وعرضها
+
+Accessibility
+إمكانية الوصول
+
+Text size, contrast
+حجم النص والتباين
+
+Printers & scanners
+الطابعات والماسحات
+
+Add a printer
+إضافة طابعة
+
+Private networks
+الشبكات الخاصة
+
+Switch light and dark
+التبديل بين الفاتح والداكن
+
+Warmer screen colours
+ألوان شاشة أدفأ
+
+Lock this PC
+قفل هذا الكمبيوتر
+
+Put this PC to sleep
+وضع هذا الكمبيوتر في السكون
+
+Stop this PC sleeping, or let it sleep again
+منع الكمبيوتر من السكون أو السماح به ثانية
+
+Restart
+إعادة التشغيل
+
+Asks first
+يسأل أولًا
+
+Shut Down
+إيقاف التشغيل
+
+Empty Recycle Bin
+إفراغ سلة المحذوفات
+
+Capture part of the screen
+التقاط جزء من الشاشة
+
+Record Screen
+تسجيل الشاشة
+
+Record a video
+تسجيل فيديو
+
+Hide every window
+إخفاء كل النوافذ
+
+See everything that's open
+رؤية كل ما هو مفتوح
+
+Mute
+كتم الصوت
+
+Turn sound on or off
+تشغيل الصوت أو إيقافه
+
+Play or Pause
+تشغيل أو إيقاف مؤقت
+
+Control your music
+التحكم في موسيقاك
+
+Next Track
+المقطع التالي
+
+Skip this song
+تخطي هذه الأغنية
+
+5 Minute Timer
+مؤقت 5 دقائق
+
+Counts down at the top
+عد تنازلي في الأعلى
+
+10 Minute Timer
+مؤقت 10 دقائق
+
+25 Minute Timer
+مؤقت 25 دقيقة
+
+Stop Timer
+إيقاف المؤقت
+
+Ends the countdown
+ينهي العد التنازلي
+
+Wallpapers
+الخلفيات
+
+Browse them on the whole screen
+تصفحها على الشاشة كاملة
+
+Change the whole look with one click
+غيّر المظهر كله بنقرة واحدة
+
+Undo Setup
+التراجع عن الطقم
+
+Go back to how your desktop was
+العودة إلى سطح مكتبك السابق
+
+Put things on your desktop, or make your own
+ضع أشياء على سطح مكتبك أو اصنع أشياءك
+
+Show or hide the words of songs
+إظهار كلمات الأغاني أو إخفاؤها
+
+Focus Timer
+مؤقت التركيز
+
+Starts the minutes you picked for the focus widget
+يبدأ الدقائق التي اخترتها لأداة التركيز
+
+Look, dock and bar
+المظهر والشريط السفلي والعلوي
+
+Bring back the normal taskbar
+إعادة شريط المهام المعتاد
+
+Setup, changes the whole look
+طقم، يغيّر المظهر كله
+
+Calculator · Press Enter to copy
+الحاسبة · اضغط Enter للنسخ
+
+Timer · Press Enter to start
+المؤقت · اضغط Enter للبدء
+
+Web · Your browser
+الويب · متصفحك
+
+App
+تطبيق
+
+Search apps
+البحث في التطبيقات
+
+Run
+تشغيل
+
+Moving
+متحركة
+
+Your Windows wallpaper
+خلفية Windows لديك
+
+Picture
+صورة
+
+Video
+فيديو
+
+Asking Wallpaper Engine…
+جارٍ سؤال Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+تظهر تدريجيًا لأن Wallpaper Engine يعرضها بنفسه
+
+Next kind
+النوع التالي
+
+Use it
+استخدامها
+
+Close
+إغلاق
+
+Silk
+حرير
+
+Tide
+المد
+
+Dunes
+كثبان
+
+Fern
+سرخس
+
+Petals
+بتلات
+
+Graphite
+جرافيت
+
+Cut paper
+ورق مقصوص
+
+Marbled ink
+حبر رخامي
+
+Retro print
+طباعة قديمة
+
+Black hole
+ثقب أسود
+
+Galaxy
+مجرة
+
+Eclipse
+كسوف
+
+Bars
+أعمدة
+
+Dot matrix
+مصفوفة نقطية
+
+Ring
+حلقة
+
+Wave
+موجة
+
+Ridges
+تلال
+
+Record
+أسطوانة
+
+Ripples
+تموجات
+
+Skyline
+أفق المدينة
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+لم يعرض Wallpaper Engine هذه الخلفية. افتح Wallpaper Engine واخترها من هناك.
+
+This wallpaper couldn't be shown.
+تعذر عرض هذه الخلفية.
+
+That video isn't there any more.
+لم يعد ذلك الفيديو موجودًا.
+
+Windows can't play this video. Try an MP4 (H.264).
+لا يستطيع Windows تشغيل هذا الفيديو. جرّب MP4 ‏(H.264).
+
+There's no picture in this video.
+لا توجد صورة في هذا الفيديو.
+
+Top left
+أعلى اليسار
+
+Top right
+أعلى اليمين
+
+Bottom left
+أسفل اليسار
+
+Bottom right
+أسفل اليمين
+
+All apps
+كل التطبيقات
+
+Show the desktop
+إظهار سطح المكتب
+
+All open windows
+كل النوافذ المفتوحة
+
+Lock the PC
+قفل الكمبيوتر
+
+Push your mouse into the glowing corner
+ادفع الماوس إلى الزاوية المضيئة
+
+Skip
+تخطي
+
+That's a hot corner!
+هذه هي الزاوية النشطة!
+
+You're all set
+كل شيء جاهز
+
+Set more corners
+اضبط زوايا أخرى
+
+Looking for the lyrics…
+جارٍ البحث عن الكلمات…
+
+No timed lyrics for this one
+لا كلمات متزامنة لهذه الأغنية
+
+Looking…
+جارٍ البحث…
+
+You have the newest version.
+لديك أحدث إصدار.
+
+Restarting…
+جارٍ إعادة التشغيل…
+
+See if there's a newer Flipside.
+تحقق من وجود Flipside أحدث.
+
+Update
+تحديث
+
+Check
+تحقق
+
+A new version
+إصدار جديد
+
+Couldn't reach GitHub. Try again later.
+تعذر الوصول إلى GitHub. حاول لاحقًا.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+لا يستطيع Flipside تغيير الملفات في مجلده. احصل على الإصدار الجديد من GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+وصل التنزيل تالفًا، فلم يتغير شيء. حاول مجددًا.
+
+The download stopped, so nothing was changed. Try again.
+توقف التنزيل، فلم يتغير شيء. حاول مجددًا.
+
+Flipside will be back in a moment.
+سيعود Flipside بعد لحظة.
+
+The update didn't work
+لم ينجح التحديث
+
+Would you like to update?
+هل تريد التحديث؟
+
+All your settings are just how you left them.
+كل إعداداتك كما تركتها.
+
+Not now
+ليس الآن
+
+Yes, update
+نعم، حدّث
+
+Open GitHub
+فتح GitHub
+
+Nice
+رائع
+
+What's new in Flipside
+الجديد في Flipside
+
+Welcome to Flipside
+مرحبًا بك في Flipside
+
+Continue
+متابعة
+
+Start using Flipside
+ابدأ استخدام Flipside
+
+How do you want it laid out?
+كيف تريد ترتيب الأشياء؟
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+اختر وشاهد شاشتك تتغير. يمكنك تغيير رأيك لاحقًا من الإعدادات.
+
+Dock and top bar
+الشريط السفلي والعلوي
+
+The full Flipside look
+مظهر Flipside الكامل
+
+Just the dock
+الشريط السفلي فقط
+
+Nothing at the top
+لا شيء في الأعلى
+
+Just the top bar
+الشريط العلوي فقط
+
+Keeps the Windows taskbar
+يُبقي شريط مهام Windows
+
+Show it on
+أظهره على
+
+Every monitor
+كل شاشة
+
+My main monitor only
+شاشتي الرئيسية فقط
+
+It comes straight back if you quit Flipside.
+يعود فورًا إذا أنهيت Flipside.
+
+Your dock
+شريطك السفلي
+
+You've chosen the layout without a dock, so there's nothing to set here.
+اخترت ترتيبًا بلا شريط سفلي، فلا شيء لضبطه هنا.
+
+Show the dock after all
+أظهر الشريط السفلي على أي حال
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+إنه الآن أسفل الشاشة. حرّك هذه وراقبه، ثم مرّر الماوس فوقه.
+
+How much icons grow
+مقدار تكبير الأيقونات
+
+When your mouse is over them.
+عندما يكون الماوس فوقها.
+
+Show open windows
+إظهار النوافذ المفتوحة
+
+Small live pictures when you hover over an app.
+صور حية صغيرة عند المرور فوق تطبيق.
+
+The Island and widgets
+الجزيرة والأدوات
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+تستقر الأدوات على خلفيتك خلف نوافذك، فستراها عندما تنتهي هنا.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+كبسولة في الأعلى تظهر للموسيقى والصوت والمؤقتات. أوقف الماوس عليها لفتحها. للمؤقت، افتح البحث واكتب "timer 10".
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+تبقى مقفلة في مكانها. شغّل هذا لسحبها بعد أن تنتهي هنا، ثم انقر علامة الصح الزرقاء لقفلها مجددًا.
+
+Pick your look
+اختر مظهرك
+
+This changes the dock, the menus and every panel.
+يغيّر الشريط السفلي والقوائم وكل اللوحات.
+
+Changes Windows and your apps too.
+يغيّر Windows وتطبيقاتك أيضًا.
+
+Icon colour
+لون الأيقونات
+
+Sound and everyday things
+الصوت والأشياء اليومية
+
+The volume changes as you move it.
+يتغير الصوت أثناء تحريكه.
+
+Volume
+مستوى الصوت
+
+Shortcuts like Win+E still work.
+اختصارات مثل Win+E تبقى تعمل.
+
+Red closes, yellow minimises, green fills the screen.
+الأحمر يغلق، والأصفر يصغّر، والأخضر يملأ الشاشة.
+
+Windows pour into the dock
+النوافذ تنساب إلى الشريط السفلي
+
+When you open, close or minimise them.
+عند فتحها أو إغلاقها أو تصغيرها.
+
+How to use it
+كيفية الاستخدام
+
+Try them now if you like. Click anywhere else to close what opens.
+جرّبها الآن إن أردت. انقر في أي مكان آخر لإغلاق ما يُفتح.
+
+Tap the Windows key
+اضغط مفتاح Windows
+
+Click the magnifying glass at the top
+انقر العدسة المكبرة في الأعلى
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+انقر تطبيقًا لفتحه، وانقره ثانية لتصغيره. اسحب لإعادة الترتيب، وانقر بالزر الأيمن للمزيد.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+القوائم على اليسار تخص التطبيق الذي تستخدمه. الموسيقى والصوت والساعة على اليمين.
+
+Control centre
+مركز التحكم
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+المفتاحان الصغيران قرب الساعة. الصوت والسطوع والوضع الداكن ولقطات الشاشة.
+
+Window buttons
+أزرار النوافذ
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+على يمين كل نافذة. الأحمر يغلقها، والأصفر يصغّرها، والأخضر يملأ الشاشة.
+
+Ask an AI
+اسأل ذكاءً اصطناعيًا
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+اختر Claude أو ChatGPT أو Gemini أو Muse أو واحدًا يعمل على جهازك. لا يُرسل شيء حتى تسأل.
+
+Settings and quitting
+الإعدادات والإنهاء
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+ابحث عن "Flipside" للوصول إلى الإعدادات، أو "إنهاء Flipside" لاستعادة Windows العادي.
+
+This is what it looks like once you've picked one.
+هكذا يبدو بعد أن تختار واحدًا.
+
+Easiest
+الأسهل
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+تطبيق Claude أو موقع ChatGPT. يُفتح سؤالك هناك جاهزًا للإرسال.
+
+Free, right in the bar
+مجاني، في الشريط مباشرة
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini بمفتاح مجاني من Google، أو Ollama الذي يعمل على جهازك.
+
+With your own API key
+بمفتاح API الخاص بك
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude أو ChatGPT أو Muse في الشريط. تدفع لهم مقابل ما تستخدمه.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+انقر "إضافة ذكاء اصطناعي" في الشريط العلوي لاختيار واحد. لا بأس بالتخطي.
+
+Ask your AI
+اسأل ذكاءك الاصطناعي
+
+Allow user tracking?
+السماح بتتبع المستخدمين؟
+
+It shows the person who makes Flipside how many people are using it.
+يُظهر لصانع Flipside عدد الأشخاص الذين يستخدمونه.
+
+What it sends
+ما الذي يُرسل
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+أن Flipside يعمل، مرة كل عشر دقائق، مع إصداره ورمز عشوائي يتغير في كل تشغيل.
+
+What it never sends
+ما الذي لا يُرسل أبدًا
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+اسمك أو ملفاتك أو أي شيء تفعله على جهازك. لا يُحفظ عنوانك على الإنترنت.
+
+Yes, allow
+نعم، اسمح
+
+No thanks
+لا، شكرًا
+
+You can change this any time in Settings, under About.
+يمكنك تغيير هذا في أي وقت من الإعدادات، في قسم حول.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+انقر أيقونة Flipside في الزاوية العليا اليسرى لفتح الإعدادات، أو للإنهاء واستعادة Windows العادي.\nيمكنك رؤية هذا مجددًا من الإعدادات، في قسم حول.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+ابحث عن "Flipside" لفتح الإعدادات، أو "إنهاء Flipside" لاستعادة Windows العادي.\nيمكنك رؤية هذا مجددًا من الإعدادات، في قسم حول.
+
+It didn't send. Check your internet and try again.
+لم يُرسل. تحقق من الإنترنت وحاول مجددًا.
+
+Your complaint
+شكواك
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+يرسل ما تكتبه وإصدار Flipside وإصدار Windows. رجاءً لا تكتب أسماء أو كلمات مرور أو أي شيء خاص.
+
+Send
+إرسال
+
+Write a few words first.
+اكتب بضع كلمات أولًا.
+
+Sending…
+جارٍ الإرسال…
+
+Something wrong?
+هل هناك خطأ ما؟
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+أخبر صانع Flipside. تُقرأ كل رسالة، لكن لا يمكن الرد من هنا.
+
+Complaints
+الشكاوى
+
+Test
+اختبار
+
+Server and Clients
+الخادم والعملاء
+
+Find in All Scripts
+البحث في كل السكربتات
+
+Recent places
+الأماكن الأخيرة
+
+Play
+تشغيل
+
+Play or Stop
+تشغيل أو إيقاف
+
+Pause
+إيقاف مؤقت
+
+Next Frame
+الإطار التالي
+
+Build Settings…
+إعدادات البناء…
+
+Build and Run
+بناء وتشغيل
+
+Recent projects
+المشاريع الأخيرة
+
+Start Debugging
+بدء التصحيح
+
+Run Without Debugging
+تشغيل دون تصحيح
+
+Command Palette…
+لوحة الأوامر…
+
+Go to File…
+الانتقال إلى ملف…
+
+Find in All Files
+البحث في كل الملفات
+
+Render
+تصيير
+
+Render Image
+تصيير الصورة
+
+Render Animation
+تصيير الحركة
+
+Play Animation
+تشغيل الحركة
+
+Recent files
+الملفات الأخيرة
+
+Speakers
+مكبرات الصوت
+
+Not connected
+غير متصل
+
+Data
+البيانات
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+حذف كل ما في سلة المحذوفات نهائيًا؟ لا يمكن التراجع عن هذا.
+
+Restart your PC now? Save your work first.
+إعادة تشغيل الكمبيوتر الآن؟ احفظ عملك أولًا.
+
+Shut down your PC now? Save your work first.
+إيقاف تشغيل الكمبيوتر الآن؟ احفظ عملك أولًا.
+
+Stopped.
+توقف.
+
+Choose your AI
+اختر ذكاءك الاصطناعي
+
+Switch AI
+تبديل الذكاء الاصطناعي
+
+Try again
+حاول مجددًا
+
+Settings, AI
+الإعدادات، الذكاء الاصطناعي
+
+AI settings
+إعدادات الذكاء الاصطناعي
+
+Google gives you one free.
+تمنحك Google واحدًا مجانًا.
+
+Making one is free, then you pay for what you use.
+إنشاؤه مجاني، ثم تدفع مقابل ما تستخدمه.
+
+Add key
+إضافة مفتاح
+
+Ask, and it opens in Claude
+اسأل، وسيُفتح في Claude
+
+Ask, and it opens in ChatGPT
+اسأل، وسيُفتح في ChatGPT
+
+Claude app
+تطبيق Claude
+
+Free, no key. Opens your question in the Claude app or website.
+مجاني، دون مفتاح. يفتح سؤالك في تطبيق Claude أو موقعه.
+
+ChatGPT website
+موقع ChatGPT
+
+Free, no key. Opens your question in your browser.
+مجاني، دون مفتاح. يفتح سؤالك في متصفحك.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+مجاني، دون مفتاح. يعمل على جهازك، فلا يغادره شيء.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+يحتاج إلى مفتاح. لدى Google مستوى مجاني، وقد تستخدم ما تكتبه هناك لتحسين منتجاتها.
+
+Get a key
+احصل على مفتاح
+
+Needs an API key. You pay Anthropic for what you use.
+يحتاج إلى مفتاح API. تدفع لـ Anthropic مقابل ما تستخدمه.
+
+Needs an API key. You pay OpenAI for what you use.
+يحتاج إلى مفتاح API. تدفع لـ OpenAI مقابل ما تستخدمه.
+
+Needs an API key. You pay Meta for what you use.
+يحتاج إلى مفتاح API. تدفع لـ Meta مقابل ما تستخدمه.
+
+Counting
+العد
+
+Count me
+احسبني
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+يُظهر لصانع Flipside أن نسخة أخرى تعمل، وأي إصدار هي. لا يقول أبدًا من أنت.
+
+left
+الأيسر
+
+right
+الأيمن
+
+bottom
+السفلي
+
+top left
+العليا اليسرى
+
+top right
+العليا اليمنى
+
+bottom left
+السفلى اليسرى
+
+bottom right
+السفلى اليمنى
+
+Folder
+مجلد
+
+Speaks your language
+يتحدث لغتك
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+اخترها من الإعدادات، في قسم عام. ومرة في اليوم تشير ملاحظة صغيرة إلى شيء لم تجربه بعد.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+تغيّر الأطقم الخلفية والألوان والأيقونات والشريط السفلي والأدوات معًا. تجدها في الإعدادات، في قسم الأطقم، ويمكنك الرجوع في أي وقت.
+
+Make every part your own
+اجعل كل جزء لك
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+أحد عشر نمطًا للأيقونات وثمانية أشكال وأنماط منفصلة للشريط السفلي والعلوي والجزيرة والأدوات والساعة والخط. الإعدادات ثم الأنماط.
+
+See your wallpapers big
+شاهد خلفياتك كبيرة
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+انقر شعار Flipside ثم الخلفيات. خلفيات Wallpaper Engine موجودة أيضًا إن كان لديك.
+
+Says hello to your AirPods
+يرحب بسماعات AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+عند اتصال AirPods أو iPhone أو أي شيء آخر قرنته، تعرضه الجزيرة مع بطاريته إن أبلغ عنها. الإعدادات ثم الجزيرة.
+
+Lyrics, and wallpapers that hear music
+كلمات الأغاني، وخلفيات تسمع الموسيقى
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+أوقف الماوس على الجزيرة لمشغّل كامل. الكلمات متوقفة حتى تشغّلها. ثماني خلفيات جديدة تتحرك مع موسيقاك.
+
+Make your own widgets
+اصنع أدواتك
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+اختر ما تعرضه وأعطِ كلًّا منها ألوانها. هناك أيضًا يعمل الآن ومؤقت التركيز وساعات العالم وصورة.
+
+Dotted icons and folders
+أيقونات منقّطة ومجلدات
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+تضيء الأيقونات المنقّطة بألوانها تحت الماوس. اسحب تطبيقًا فوق آخر في الشريط السفلي لإنشاء مجلد.
+
+For people who make things
+لمن يصنعون الأشياء
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+يحصل Roblox Studio وUnity وBlender وVS Code على قوائمها الخاصة في الشريط العلوي. انقر على أحدها بالزر الأيمن في الشريط السفلي لمشاريعك الأخيرة.
+
+AI
+ذكاء اصطناعي
+
+Search languages
+البحث في اللغات
+
+No language with that name.
+لا توجد لغة بهذا الاسم.
+
+Choose your language
+اختر لغتك
+
+You can change it later in Settings, under General.
+يمكنك تغييرها لاحقًا من الإعدادات، في قسم عام.
+
+Write a script that says hello
+اكتب سكربتًا يقول مرحبا
+
+Here's one in Python:
+إليك واحدًا بلغة Python:
+
+Save it as *hello.py*, then run it.
+احفظه باسم *hello.py* ثم شغّله.
+
+Save it as hello.py, then run it.
+احفظه باسم hello.py ثم شغّله.
+
+Example, not a real answer
+مثال، وليس جوابًا حقيقيًا
+
+Got an idea for dinner tonight?
+هل لديك فكرة لعشاء الليلة؟
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+ما رأيك في *معكرونة بزبدة الثوم*؟ تستغرق نحو 15 دقيقة، وربما لديك معظم المكونات.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+ما رأيك في معكرونة بزبدة الثوم؟ تستغرق نحو 15 دقيقة، وربما لديك معظم المكونات.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+ادفع إلى الزاوية {0} في أي وقت من أجل "{1}". لتغييرها، اذهب إلى الإعدادات ثم سطح المكتب والشريط السفلي.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+إنه الآن على الجانب {0} من الشاشة. حرّك هذه وراقبه، ثم مرّر الماوس فوقه.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+اذهب حتى طرف الشاشة {0} وابقَ هناك لحظة.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} جاهز. إنه إصدار تجريبي، فقد تكون فيه بعض الأخطاء.
+
+Push your mouse to the {0} edge to bring it back.
+ادفع الماوس إلى الطرف {0} لإعادته.
+
+{0} needs a key first. Add one in Settings, AI.
+يحتاج {0} إلى مفتاح أولًا. أضف واحدًا من الإعدادات، الذكاء الاصطناعي.
+
+{0} is ready. Your settings stay as they are.
+{0} جاهز. تبقى إعداداتك كما هي.
+
+{0}, then type an app, a file or a setting.
+{0}، ثم اكتب تطبيقًا أو ملفًا أو إعدادًا.
+
+{0} needs a key before it can answer here. 
+يحتاج {0} إلى مفتاح قبل أن يجيب هنا. 
+
+Tap the Windows key or press {0}
+اضغط مفتاح Windows أو {0}
+
+What should the {0} corner do?
+ماذا تفعل الزاوية {0}؟
+
+Search “{0}” on the web
+ابحث عن "{0}" على الويب
+
+Windows Settings · {0}
+إعدادات Windows · {0}
+
+Clipboard · Copied {0}
+الحافظة · نُسخ {0}
+
+Updated to version {0}
+تم التحديث إلى الإصدار {0}
+
+You have {0} monitors.
+لديك {0} شاشات.
+
+Start a timer for {0}
+بدء مؤقت لمدة {0}
+
+You've tried {0} of {1}
+جرّبت {0} من {1}
+
+Downloading {0}… {1}%
+جارٍ تنزيل {0}… {1}%
+
+Folder · {0} items
+مجلد · {0} عناصر
+
+Ready, {0} models
+جاهز، {0} نماذج
+
+Close {0} Windows
+إغلاق {0} نوافذ
+
+Downloading {0}
+جارٍ تنزيل {0}
+
+Processor {0}%
+المعالج {0}%
+
+{0} is out now
+صدر {0}
+
+You're on {0}
+لديك {0}
+
+Storage {0}%
+التخزين {0}%
+
+Battery {0}%
+البطارية {0}%
+
+Action · {0}
+إجراء · {0}
+
+Starting {0}
+جارٍ تشغيل {0}
+
+Version {0}
+الإصدار {0}
+
+Memory {0}%
+الذاكرة {0}%
+
+{0} minutes
+{0} دقيقة
+
+{0} widget
+أداة {0}
+
+{0} lines
+{0} أسطر
+
+Press {0}
+اضغط {0}
+
+Hide {0}
+إخفاء {0}
+
+Quit {0}
+إنهاء {0}
+
+Line {0}
+السطر {0}
+
+{0} key
+مفتاح {0}
+
+{0} of {1}
+{0} من {1}
+
+Ask {0}
+اسأل {0}
+
+—  {0}
+—  {0}

@@ -74,7 +74,7 @@ public sealed class WinAnim : Surface
     }
 
     // ---------- the two moves ----------
-    Pic pic, before; RECT r; IntPtr target; AppItem item; bool genie, coming, waiting, zoomed, playing, keepPic; float dur; long t0, asked; float tx, ty, tw, along, deep; int side; // along and deep: the icon's place seen from the edge the dock is on
+    Pic pic, before; RECT r; IntPtr target; AppItem item; bool genie, coming, waiting, zoomed, playing, keepPic; float dur; double t0, asked; float tx, ty, tw, along, deep; int side; // along and deep: the icon's place seen from the edge the dock is on
 
     static void Leave(IntPtr h, uint time, bool genie)
     {
@@ -103,9 +103,10 @@ public sealed class WinAnim : Surface
     }
     static Pic New(int w, int h) { var p = new Pic { W = w, H = h, T = Gpu.Dev.CreateTexture2D(new Texture2DDescription(Format.B8G8R8A8_UNorm, (uint)w, (uint)h, 1, 0, BindFlags.ShaderResource | BindFlags.RenderTarget, ResourceUsage.Default, CpuAccessFlags.None, 1, 0, ResourceOptionFlags.GenerateMips)) }; p.V = Gpu.Dev.CreateShaderResourceView(p.T); return p; }
 
+    static double Fine => System.Diagnostics.Stopwatch.GetTimestamp() * 1000.0 / System.Diagnostics.Stopwatch.Frequency; // Windows' usual clock only ticks about 64 times a second, which made this stutter
     void Play(IntPtr h, AppItem it, RECT box, Pic p, Pic b, bool gen, bool come, bool z, float d, bool keep)
     {
-        End(); (target, item, r, pic, before, genie, coming, zoomed, dur, keepPic) = (h, it, box, p, b, gen, come, z, d, keep); playing = true; asked = 0; waiting = p == null; t0 = Environment.TickCount64; if (!waiting) Aim();
+        End(); (target, item, r, pic, before, genie, coming, zoomed, dur, keepPic) = (h, it, box, p, b, gen, come, z, d, keep); playing = true; asked = 0; waiting = p == null; t0 = Fine; if (!waiting) Aim();
         Render(0); Show(); if (App.Dock.Visible) N.SetWindowPos(Hwnd, App.Dock.Hwnd, 0, 0, 0, 0, N.SWP_NOMOVE | N.SWP_NOSIZE | N.SWP_NOACTIVATE); Dirty = true;
     }
     void Aim()
@@ -122,26 +123,26 @@ public sealed class WinAnim : Surface
     /// <summary>Asks the new window for its own picture, away from the drawing so a slow program can't hold anything up.</summary>
     void Ask()
     {
-        var h = target; var box = r; asked = Environment.TickCount64;
+        var h = target; var box = r; asked = Fine;
         Task.Run(() =>
         {
             if (!N.GetWindowRect(h, out var wr) || wr.W < 8 || wr.H < 8) return; var bi = new BITMAPINFOHEADER { biSize = 40, biWidth = wr.W, biHeight = -wr.H, biPlanes = 1, biBitCount = 32 }; var dc = N.CreateCompatibleDC(0); var bmp = N.CreateDIBSection(dc, ref bi, 0, out var bits, 0, 0); var old = N.SelectObject(dc, bmp);
             bool ok = PrintWindow(h, dc, 2); Pic p = null; int ox = box.L - wr.L, oy = box.T - wr.T;
             if (ok && ox >= 0 && oy >= 0 && ox + box.W <= wr.W && oy + box.H <= wr.H) lock (Gpu.Lock) { p = New(box.W, box.H); unsafe { Gpu.Ctx.UpdateSubresource(p.T, 0, null, (IntPtr)((byte*)bits + (oy * wr.W + ox) * 4), (uint)(wr.W * 4), 0); } Gpu.Ctx.GenerateMips(p.V); }
             N.SelectObject(dc, old); N.DeleteObject(bmp); N.DeleteDC(dc);
-            Ui.Post(() => { if (playing && waiting && target == h && p != null) { pic = p; keepPic = false; waiting = false; Aim(); t0 = Environment.TickCount64; Dirty = true; } else if (p != null) lock (Gpu.Lock) p.Free(); });
+            Ui.Post(() => { if (playing && waiting && target == h && p != null) { pic = p; keepPic = false; waiting = false; Aim(); t0 = Fine; Dirty = true; } else if (p != null) lock (Gpu.Lock) p.Free(); });
         });
     }
 
     protected override void Draw(float dt)
     {
-        if (!playing) return; Animating = true; long t = Environment.TickCount64 - t0;
+        if (!playing) return; Animating = true; double t = Fine - t0;
         if (waiting) { if (asked == 0 && t > 110) Ask(); if (t > 450) Ui.Post(End); } else if (t > dur * 1000) Ui.Post(End);
     }
     static float Smooth(float a, float b, float x) { x = Math.Clamp((x - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); }
     protected override bool Paint(ID3D11RenderTargetView rtv)
     {
-        if (!playing) return true; float S = Gpu.Scale, t = waiting ? 0 : Math.Clamp((Environment.TickCount64 - t0) / (dur * 1000), 0, 1);
+        if (!playing) return true; float S = Gpu.Scale, t = waiting ? 0 : Math.Clamp((float)(Fine - t0) / (dur * 1000), 0, 1);
         float rx = r.L - Gpu.Mon.L, ry = r.T - Gpu.Mon.T;
         if (before != null) { var g = Grow(r); Quad(rtv, before, new Vector4(g.L - Gpu.Mon.L, g.T - Gpu.Mon.T, g.W, g.H), 0, 1, 0, 0, 0); }
         if (waiting || pic == null) return true; float rad = zoomed ? 0 : Win.Corner * S;

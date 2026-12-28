@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Quraarad
+
+Frosted
+Ceeryaan
+
+Pills
+Kaabsal
+
+Shade
+Hoos
+
+None
+Midna
+
+Solid
+Adag
+
+Desktop
+Miiska
+
+File
+Fayl
+
+Edit
+Tafatir
+
+View
+Muuqaal
+
+Go
+Tag
+
+Window
+Daaqad
+
+Add AI
+Ku dar AI
+
+Update Flipside…
+Cusboonaysii Flipside…
+
+About Flipside
+Ku saabsan Flipside
+
+About
+Ku saabsan
+
+Wallpapers…
+Gidaarrada shaashadda…
+
+Setups…
+Diyaarinno…
+
+Settings…
+Dejinta…
+
+Appearance
+Muuqaalka
+
+Report a problem…
+Soo sheeg dhibaato…
+
+Windows Settings…
+Dejinta Windows…
+
+Task Manager
+Maareeyaha Hawlaha
+
+Sleep
+Hurdo
+
+Restart…
+Dib u kici…
+
+Shut Down…
+Dami…
+
+Lock Screen
+Quful shaashadda
+
+Quit Flipside
+Ka bax Flipside
+
+New Window
+Daaqad cusub
+
+Show Desktop
+Tus miiska
+
+New
+Cusub
+
+New Tab
+Tab cusub
+
+Open…
+Fur…
+
+Save
+Kaydi
+
+Print…
+Daabac…
+
+Close Window
+Xir daaqadda
+
+Undo
+Ka noqo
+
+Redo
+Ku celi
+
+Cut
+Goo
+
+Copy
+Koobi
+
+Paste
+Dhaji
+
+Select All
+Dooro dhammaan
+
+Find…
+Raadi…
+
+Emoji & Symbols
+Emoji iyo calaamado
+
+Zoom In
+Weynee
+
+Zoom Out
+Yaree
+
+Actual Size
+Cabbirka dhabta ah
+
+Reload
+Dib u soo raar
+
+Full Screen
+Shaashad buuxda
+
+All Windows
+Dhammaan daaqadaha
+
+Back
+Dib
+
+Forward
+Hore
+
+Home
+Hoyga
+
+Documents
+Dukumentiyo
+
+Downloads
+Soo dejisyo
+
+Pictures
+Sawirro
+
+This PC
+PC-gan
+
+Recycle Bin
+Qashinka
+
+Minimise
+Yaree daaqadda
+
+Restore Size
+Soo celi cabbirka
+
+Fill Screen
+Buuxi shaashadda
+
+Left Half
+Badhka bidix
+
+Right Half
+Badhka midig
+
+Try it
+Tijaabi
+
+Wallpapers that move
+Gidaarro dhaqaaqa
+
+Twenty of them, and some dance to your music.
+Waa labaatan, qaarna waxay la ciyaaraan muusiggaaga.
+
+Pick one
+Dooro mid
+
+Search everything
+Raadi wax kasta
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Taabo furaha Windows oo bilow qorista. Barnaamijyada, faylasha iyo dejinta dhammaan way soo baxaan.
+
+Peek at open windows
+Fiiri daaqadaha furan
+
+Rest your mouse on an app in the dock to see its windows live.
+Jiirka dul dhig barnaamij ku jira dock-ga, daaqadihiisuna toos bay u soo muuqanayaan.
+
+Wi-Fi, sound and brightness
+Wi-Fi, cod iyo iftiin
+
+They're all behind this button, with dark mode and screenshots.
+Dhammaan waxay ku jiraan badhankan gadaashiisa, oo ay la jiraan habka madow iyo sawirrada shaashadda.
+
+Open it
+Fur
+
+A whole new look in one click
+Muuqaal gebi ahaanba cusub hal gujin
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Diyaarintu waxay isla beddeshaa gidaarka, astaamaha, dock-ga iyo widget-yada.
+
+See them
+Eeg
+
+Setups
+Diyaarinno
+
+Set a timer by typing
+Saacad-tirin ku deji qoraal
+
+Open search and type “timer 10” for ten minutes.
+Fur raadinta oo qor “timer 10” toban daqiiqo.
+
+Put a clock on your desktop
+Saacad saar miiska
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Ama jadwal, sawir, xaaladda PC-ga, ama mid aad samaysay.
+
+Choose widgets
+Dooro widget-yo
+
+Widgets
+Widget-yo
+
+Make a folder in the dock
+Gal ku samee dock-ga
+
+Drag one app onto another and hold it there for a moment.
+Barnaamij ku jiid mid kale dushiisa oo wax yar hay.
+
+Change every part
+Beddel qayb kasta
+
+Icons, dock, top bar, clock and font each have their own styles.
+Astaamaha, dock-ga, baarka sare, saacadda iyo farta dhammaan waxay leeyihiin habab u gaar ah.
+
+Open Styles
+Fur hababka
+
+Styles
+Habab
+
+Transparent
+Hufan
+
+Normal
+Caadi
+
+Classic
+Hore
+
+Scroll to change the volume
+Codka ku beddel giraangirta
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Jiirka saar sameecadda oo wareeji giraangirta. Gujinta midig way aamusisaa.
+
+Hot corners
+Geesaha firfircoon
+
+Push your mouse into a corner of the screen to make something happen.
+Jiirka ku riix geeska shaashadda, wax baa dhacaya.
+
+Set one up
+Mid deji
+
+Nothing
+Waxba
+
+Find what you copied earlier
+Hel wixii aad hore u koobiyeysay
+
+Search looks through the things you've copied too.
+Raadintu waxay sidoo kale eegtaa waxyaabaha aad koobiyeysay.
+
+Clipboard
+Sabuuradda koobiga
+
+Keep your PC awake
+PC-ga soo jeed ku hay
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Daar “Soo jeed” marka ay soo dejintu dheer tahay, ma seexan doono.
+
+Show me
+I tus
+
+The dock can go on the side
+Dock-gu dhinac ayuu fadhiyi karaa
+
+Left or right leaves more room for tall windows.
+Bidix ama midig wuxuu meel badan uga tagaa daaqadaha dhaadheer.
+
+Move it
+Dhaqaaji
+
+Desktop & Dock
+Miiska iyo dock-ga
+
+Bottom
+Hoos
+
+Do sums in search
+Xisaabta ku samee raadinta
+
+Type something like 18*24 and press Enter to copy the answer.
+Qor wax sida 18*24 oo taabo Enter si aad jawaabta u koobiyeyso.
+
+Sing along
+La hees
+
+The Island at the top can show the words in time with your music.
+Jasiiradda sare waxay erayada ku tusi kartaa isla marka muusiggu socdo.
+
+Turn on lyrics
+Daar erayada heesta
+
+Island
+Jasiirad
+
+Right-click for more
+Midig u guji wax badan
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Midig u guji wax kasta oo dock-ga ku jira si aad u dhejiso, u xirto ama daaqad cusub u furto.
+
+Ask an AI from the top bar
+AI ka weydii baarka sare
+
+Connect the one you already use. Nothing is sent until you ask something.
+Ku xir midka aad hore u isticmaasho. Waxba lama diro ilaa aad weydiiso.
+
+Choose one
+Dooro mid
+
+Another tip
+Talo kale
+
+Got it
+Waan gartay
+
+Light
+Iftiin
+
+Auto
+Otomaatig
+
+General
+Guud
+
+Wallpaper
+Gidaarka shaashadda
+
+Menu Bar
+Baarka liiska
+
+Control Centre
+Xarunta kantaroolka
+
+Spotlight
+Spotlight
+
+Tips
+Talooyin
+
+Search
+Raadi
+
+Same as Windows
+La mid ah Windows
+
+Language
+Luqad
+
+Flipside's own words. Apps and Windows keep theirs.
+Kaliya erayada Flipside. Barnaamijyada iyo Windows luqaddooda ayay ku sii jiraan.
+
+Open Flipside when you sign in
+Fur Flipside markaan soo galo
+
+Starts with Windows.
+Wuxuu la bilaabmaa Windows.
+
+Hide the Windows taskbar
+Qari baarka hawlaha Windows
+
+It comes straight back when you quit Flipside.
+Isla marka aad Flipside ka baxdo ayuu soo noqdaa.
+
+Show Flipside on every screen
+Flipside ka tus shaashad kasta
+
+The dock and the bar at the top appear on all your monitors.
+Dock-ga iyo baarka sare waxay ka muuqdaan dhammaan shaashadahaaga.
+
+Hide the Windows taskbar on my other screens too
+Baarka Windows ka qari shaashadaha kalena
+
+Screenshots
+Sawirrada shaashadda
+
+Show Flipside in screenshots and recordings
+Flipside ku tus sawirrada iyo duubista shaashadda
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Marka tani daaran tahay, quraaraddu waxay haysaa sawir taagan oo waxa ka dambeeya, wayna cusboonaataa marka aad daaqad beddesho.
+
+Puts your normal taskbar back.
+Wuxuu soo celiyaa baarkaaga caadiga ah.
+
+Quit
+Ka bax
+
+Dark
+Madow
+
+Clear to frosted.
+Laga bilaabo cad ilaa ceeryaan.
+
+Glass opacity
+Dhumucda quraaradda
+
+Everything else
+Wax kasta oo kale
+
+Icons, dock, top bar, Island, widgets, clock and font
+Astaamo, dock, baarka sare, jasiirad, widget-yo, saacad iyo far
+
+Each one has its own styles, shapes and colours.
+Mid kastaa wuxuu leeyahay habab, qaabab iyo midabyo u gaar ah.
+
+Dock
+Dock
+
+Show the dock
+Tus dock-ga
+
+Size
+Cabbir
+
+Where it sits
+Halka uu fadhiyo
+
+Left
+Bidix
+
+Right
+Midig
+
+Magnification
+Weynayn
+
+Hide the dock
+Qari dock-ga
+
+Never
+Marnaba
+
+When a window covers it
+Marka daaqadi daboosho
+
+Always
+Had iyo jeer
+
+Covered
+Daboolan
+
+Coloured window buttons
+Badhamo daaqadeed oo midab leh
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Casku wuu xiraa, huruudku wuu yareeyaa, cagaarku wuu weyneeyaa. Barnaamijyada badhamadooda ka qariya kuwa kale kooda ayay haystaan.
+
+Open and close animations
+Dhaqdhaqaaqa furista iyo xiritaanka
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Daaqaduhu waxay ka soo koraan dock-ga, dibna way ugu qulqulaan. Shaashaddaada weyn.
+
+Never used them?
+Weligaa ma isticmaalin?
+
+Try one out, it takes ten seconds.
+Mid tijaabi, waa toban ilbiriqsi.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Jiirka ku riix geeska shaashadda oo wax yar ku hay. Way nastaan marka ciyaar ama muuqaal shaashadda buuxiyo.
+
+Apps
+Barnaamijyo
+
+Show window previews
+Tus horudhaca daaqadda
+
+Rest the mouse on an app that's open.
+Jiirka dul dhig barnaamij furan.
+
+Mark the apps that are open
+Calaamadee barnaamijyada furan
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Dhibco, xariiqyo, dhalaal ama xayndaab. Ka dooro Habab.
+
+Show open apps that aren't kept in the dock
+Tus barnaamijyada furan ee aan dock-ga ku jirin
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Jiid astaamaha si aad u kala hormariso. Mid dul hay mid kale si gal u noqdo. Dock-ga ka jiid si aad uga saarto, midig u guji si aad u hayso.
+
+Show the menu bar
+Tus baarka liiska
+
+24-hour clock
+Saacad 24-saac ah
+
+Show seconds
+Tus ilbiriqsiyada
+
+Other apps' tray icons
+Astaamaha barnaamijyada kale
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Guji « baarka si aad u tusto ama u qariso. Daminta tani waxay shaqaysaa marka xigta ee Flipside bilaabmo.
+
+The Island
+Jasiirad
+
+Show the Island
+Tus jasiiradda
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Kaabsal yar oo ku yaal korka shaashadda weyn. Wuxuu u soo baxaa muusigga iyo codka. Jiirka dul dhig si uu u furmo.
+
+Lyrics
+Erayada heesta
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Wuxuu erayada ku tusaa isla marka heestu socoto. Taas awgeed wuxuu magaca heesta, fannaanka iyo dhererka u diraa lrclib.net, oo ah maktabad bilaash ah oo erayo heeseed. Bilowga way damsan tahay.
+
+When a device connects
+Marka qalab ku xirmo
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad ama wax kasta oo PC-gan ku lammaan. Wuxuu tusaa magaca, iyo baytariga haddii la yaqaan.
+
+Any device
+Qalab kasta
+
+Apple only
+Apple kaliya
+
+Off
+Damsan
+
+Timer
+Saacad-tire
+
+Or open search and type “timer 10”.
+Ama fur raadinta oo qor “timer 10”.
+
+Start a timer
+Bilow saacad-tire
+
+1 minute
+1 daqiiqo
+
+5 minutes
+5 daqiiqo
+
+10 minutes
+10 daqiiqo
+
+25 minutes
+25 daqiiqo
+
+1 hour
+1 saac
+
+Music
+Muusig
+
+Music wallpapers
+Gidaarrada muusigga
+
+Eight that move to whatever your PC is playing.
+Sideed la dhaqaaqa waxa PC-gaagu ciyaarayo.
+
+Browse
+Daawo
+
+Bars and wallpapers in
+Midabka baararka iyo gidaarrada
+
+The colour of everything that moves to music.
+Midabka wax kasta oo muusigga la dhaqaaqa.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Waxay dhegaystaan codka PC-gaagu ciyaarayo, marnabase makarafoonka. Waxba lama duubo, lama kaydiyo, lamana diro.
+
+Tiles
+Leebab
+
+Shortcut
+Jidgooyo
+
+Opens search from anywhere.
+Raadinta ka furaa meel kasta.
+
+Another program is using this shortcut. Try a different one.
+Barnaamij kale ayaa isticmaalaya jidgooyadan. Mid kale tijaabi.
+
+Windows key opens search
+Furaha Windows wuxuu furaa raadinta
+
+Tap it on its own. Shortcuts like Win+E still work.
+Keligiis taabo. Jidgooyooyinka sida Win+E weli way shaqeeyaan.
+
+Search files
+Raadi faylal
+
+Uses Windows' own index of your user folder.
+Wuxuu u isticmaalaa tusmada Windows galkaaga isticmaale.
+
+Search clipboard history
+Raadi taariikhda koobiga
+
+Only if clipboard history is on in Windows (Win+V).
+Kaliya haddii taariikhda koobigu ka daaran tahay Windows (Win+V).
+
+Web
+Shabakadda
+
+Search with
+Ku raadi
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Dock quraarad ah, baar liis, xarun kantarool iyo raadin loogu talagalay Windows 10 iyo 11.
+
+Welcome screen
+Shaashadda soo dhowaynta
+
+Set everything up again, and see how it all works.
+Wax walba mar kale deji, oo arag sida uu u shaqeeyo.
+
+Open
+Fur
+
+What's new
+Maxaa cusub
+
+The newest things in Flipside, in moving pictures.
+Waxyaabaha ugu cusub Flipside, oo sawirro dhaqaaqa ah.
+
+Show
+Tus
+
+Get help, hear about new versions and show off your desktop.
+Caawimo hel, ka warqab noocyada cusub, oo tus miiskaaga.
+
+Join
+Ku biir
+
+Its files
+Faylashiisa
+
+Your settings and a log. They stay on this PC.
+Dejintaada iyo diiwaan. Waxay ku sii jiraan PC-gan.
+
+Updates
+Cusboonaysiinno
+
+Newer versions
+Noocyo cusub
+
+Look for new versions
+Raadi noocyo cusub
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Maalintii mar wuxuu GitHub weydiiyaa nooca ugu cusub. Waxba lama rakibo ilaa aad taabato Cusboonaysii.
+
+Everything Flipside can do that's easy to miss.
+Wax kasta oo Flipside qaban karo oo si fudud loo moogaan karo.
+
+Point things out
+Waxyaabo i tus
+
+A small note about something you haven't used yet. One a day at most.
+Fariin yar oo ku saabsan wax aadan weli isticmaalin. Ugu badnaan mar maalintii.
+
+Not tried yet
+Weli lama tijaabin
+
+You've used these
+Kuwan waad isticmaashay
+
+Not chosen yet
+Weli lama dooran
+
+Show the AI button
+Tus badhanka AI
+
+In the bar at the top of the screen.
+Baarka korka shaashadda.
+
+Your AI
+AI-gaaga
+
+Pick who answers your questions.
+Dooro cidda ka jawaabaysa su’aalahaaga.
+
+Model
+Moodel
+
+Bigger models answer better and use up more.
+Moodellada waaweyn si fiican bay u jawaabaan, wax badanna way isticmaalaan.
+
+Checking…
+Waa la hubinayaa…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Barnaamij gooni ah oo bilaash ah. Moodelka ku dooro gujinta magaca wada-hadalka.
+
+Don't have it?
+Ma haysatid?
+
+Get Ollama
+Hel Ollama
+
+Not running
+Ma shaqaynayo
+
+Running, no models yet
+Wuu shaqaynayaa, weli moodel ma jiro
+
+Ready, 1 model
+Diyaar, 1 moodel
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Furayaasha waxaa lagu qufulaa sirgaynta Windows, sidaas darteed kaliya akoonkaaga Windows ee PC-gan ayaa furi kara. Furaha waxaa kaliya loo diraa shirkaddiisa.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside waxba ma diro ilaa aad wax weydiiso, markaasna kaliya AI-ga aad dooratay. Ma kaydiyo wada-hadalladaada, laakiin shirkaddaasi way hayn kartaa waxaad dirto. Is-qorista Claude ama ChatGPT furaha kuma jiro, markaa kuwaas u dooro barnaamijka Claude ama bogga ChatGPT.
+
+Saved
+Waa la kaydiyay
+
+Flipside never shows it again.
+Flipside mar dambe ma tusi doono.
+
+Remove
+Ka saar
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Taasi furaha uma eka. Mar kale koobiyee oo dhammaan dhaji.
+
+Windows couldn't save that key.
+Windows ma kaydin karin furahaas.
+
+Paste your key
+Dhaji furahaaga
+
+Google gives you a key for free
+Google wuxuu ku siiyaa fure bilaash ah
+
+Make a key
+Samee fure
+
+Free use has a daily limit.
+Isticmaalka bilaashka ah wuxuu leeyahay xad maalinle ah.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Samayntu waa bilaash. Su’aal kasta waad bixinaysaa, badanaa aad u yar.
+
+See them big
+Weyni ku arag
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Dhammaan ku daawo shaashad buuxda, kuwa Wallpaper Engine-kaagana ku jiraan.
+
+Browse everything on the whole screen.
+Dhammaan ku daawo shaashad buuxda.
+
+How a new one arrives
+Sida mid cusub u soo galo
+
+Between Flipside's own wallpapers.
+Inta u dhaxaysa gidaarrada Flipside.
+
+Circle
+Goobo
+
+Wipe
+Tirtirid
+
+Slide
+Siibasho
+
+Fade
+Libdhid
+
+Motion
+Dhaqaaq
+
+Turn it off to keep the picture still. That also saves power.
+Dami si sawirku u taagnaado. Taasi korontadana way badbaadisaa.
+
+Rest when you're away
+Naso marka aan maqanahay
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Shan daqiiqo oo aan jiir ama kiiboodh lahayn kaddib, waxa dhaqaaqa way istaagaan ilaa aad soo noqoto. Maaha marka muusig ama muuqaal socdo.
+
+Flowing colours
+Midabyo qulqulaya
+
+Handmade
+Gacan lagu sameeyay
+
+Space
+Hawada sare
+
+Moves to your music
+La dhaqaaqa muusiggaaga
+
+Colour of the music ones
+Midabka kuwa muusigga
+
+It can follow the cover of the song that's playing.
+Wuu raaci karaa jaldiga heesta socota.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Kuwani waxay dhegaystaan codka PC-gaagu ciyaarayo, marnabase makarafoonka. Waxba lama duubo, lama kaydiyo, lamana diro.
+
+Add a video
+Ku dar muuqaal
+
+Choose a video
+Dooro muuqaal
+
+Your videos
+Muuqaalladaada
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Gidaarradu cod la’aan bay ku socdaan, wayna istaagaan marka daaqad ama ciyaar shaashadda daboosho.
+
+From your Wallpaper Engine
+Wallpaper Engine-kaaga
+
+Your Steam wallpapers
+Gidaarradaada Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Oo waaweyn lagu tusay magacyadooda. Waxaa ciyaara Wallpaper Engine, sidaas darteed furaha dhaqaaqu ma beddelo. Wixii dadka waaweyn loo calaamadeeyay waa laga reebay.
+
+From the cover
+Jaldiga
+
+White
+Caddaan
+
+Blue
+Buluug
+
+Green
+Cagaar
+
+Amber
+Anbar
+
+Coral
+Murjaan
+
+Pink
+Casuus
+
+Violet
+Guduud
+
+Remove from this list
+Ka saar liiskan
+
+Move them around
+Dhaqaaji
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Way qufulan yihiin ilaa aad tan daarto. U jiid meesha aad rabto, kaddib guji calaamadda buluugga ah.
+
+1 line
+1 xariiq
+
+Change
+Beddel
+
+Make your own
+Kaaga samee
+
+Pick what it shows, how big and in which colours.
+Dooro waxa uu tusayo, inta uu le’eg yahay iyo midabyada.
+
+New widget
+Widget cusub
+
+My widget
+Widget-kayga
+
+Day
+Maalin
+
+Medium
+Dhexdhexaad
+
+Time
+Waqti
+
+Huge
+Aad u weyn
+
+Date
+Taariikh
+
+Small
+Yar
+
+Yours
+Kuwaaga
+
+Ready-made
+Diyaar ah
+
+Colours
+Midabyo
+
+Photo
+Sawir
+
+No photo yet
+Weli sawir ma jiro
+
+Choose
+Dooro
+
+Focus timer
+Saacad-tiraha diiradda
+
+Minutes
+Daqiiqado
+
+World clocks
+Saacadaha adduunka
+
+Middle
+Dhexe
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widget-yadu waxay fadhiyaan gidaarka shaashadda weyn, daaqadaha gadaashooda. Midig u guji wax badan.
+
+Text
+Qoraal
+
+Six letters and digits, like FF8800
+Lix xaraf iyo tiro, sida FF8800
+
+Tall
+Dheer
+
+Big
+Weyn
+
+Name
+Magac
+
+Shape
+Qaab
+
+In the middle
+Bartamaha
+
+Or against the left side.
+Ama dhinaca bidix.
+
+Your own words
+Erayadaada
+
+Hello
+Salaan
+
+Turn lyrics on under Island to see the words.
+Erayada heesta ka daar Jasiirad si aad erayada u aragto.
+
+Line
+Xariiq
+
+Up
+Kor
+
+Down
+Hoos
+
+Add a line
+Ku dar xariiq
+
+Add
+Ku dar
+
+What it shows
+Waxa uu tusayo
+
+Pick a pair
+Dooro lammaane
+
+Or type your own.
+Ama kaaga qor.
+
+Finished?
+Ma dhammaysay?
+
+It's already on your desktop.
+Horay ayuu miiskaaga ugu jiraa.
+
+Delete
+Tirtir
+
+Done
+Dhammaad
+
+Changed your mind?
+Ma bedeshay fikirkaaga?
+
+Puts everything back to how it was before the last setup.
+Wax walba wuxuu ku celiyaa sidii ay ahaayeen diyaarintii u dambaysay ka hor.
+
+Go back
+Dib u noqo
+
+Right-click one of yours to remove it.
+Midig u guji mid kaaga ah si aad uga saarto.
+
+Keep the way it looks now
+Hay muuqaalka hadda
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Wuxuu kaydiyaa gidaarka, midabyada, astaamaha, dock-ga iyo widget-yada.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Diyaarintu waxay beddeshaa gidaarka, habka iftiinka ama madowga, astaamaha, dock-ga iyo widget-yada. Barnaamijyadaada iyo wax kasta oo kale sidooda ayay u ahaadaan.
+
+Clear
+Cad
+
+Outline
+Dulmar
+
+Default
+Caadiga ah
+
+Tinted
+Midabaysan
+
+Bold
+Buuran
+
+Pixel
+Pixel
+
+Pastel
+Midab khafiif ah
+
+Neon
+Neon
+
+Mono
+Hal midab
+
+Circles
+Goobooyin
+
+Dotted
+Dhibcaysan
+
+Squares
+Afar-geeslayaal
+
+Hexagons
+Lix-geeslayaal
+
+Flowers
+Ubaxyo
+
+After hours
+Xiritaanka kaddib
+
+Ink
+Khad
+
+Sunday paper
+Wargeyska Axadda
+
+Glass tiles
+Leebab quraarad ah
+
+Paper
+Warqad
+
+Red
+Casaan
+
+Sherbet
+Sharbeet
+
+Butter
+Subag
+
+Mint
+Reexaan
+
+Rose
+Ubax cas
+
+Lilac
+Laylak
+
+Deep end
+Biyo qoto dheer
+
+Navy
+Buluug madow
+
+Record shop
+Dukaanka rikoodhka
+
+Greenhouse
+Guriga dhirta
+
+Forest
+Kayn
+
+Arcade
+Goob ciyaareed
+
+Far out
+Aad u fog
+
+Bare
+Fudud
+
+No tile
+Leeb la’aan
+
+Late shift
+Shifiga habeenka
+
+Glow
+Dhalaal
+
+Rings
+Faraantiyo
+
+Black
+Madow
+
+Cartridge
+Kartarij
+
+Lines
+Xariiqyo
+
+Typewriter
+Makiinad qoraal
+
+Soft play
+Ciyaar jilicsan
+
+Minimal
+Ugu yar
+
+Friendly
+Saaxiibtinimo
+
+Cover
+Jaldi
+
+Dots
+Dhibco
+
+Before
+Ka hor
+
+Go back to how it was
+Ku celi sidii uu ahaa
+
+Save this one…
+Tan kaydi…
+
+Drops
+Dhibicyo
+
+Leaves
+Caleemo
+
+Frame
+Xayndaab
+
+Roman
+Roomaan
+
+Digital
+Dijitaal
+
+Clean
+Nadiif
+
+Bookish
+Buugeed
+
+Handwritten
+Gacan-qoraal
+
+Comic
+Majaajilo
+
+Style
+Hab
+
+Colour
+Midab
+
+No colour
+Midab la’aan
+
+Corners
+Geeso
+
+Square to round.
+Laga bilaabo afar-geesle ilaa wareegsan.
+
+Surprise me
+I yaabi
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Wuxuu isku daraa muuqaal cusub. Gidaarka iyo widget-yadu meeshooda ayay joogaan.
+
+Back to normal
+Ku noqo caadiga
+
+Every style on this page, the way Flipside comes.
+Hab kasta oo boggan ku jira, sida Flipside ku yimaado.
+
+Reset
+Dib u deji
+
+Icons
+Astaamo
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Dhibcaysan, Dulmar iyo Hal midab waxay midabyadooda tusaan marka jiirku dul joogo.
+
+Rounded
+Wareegsanaan
+
+For the Tinted style.
+Habka Midabaysan.
+
+Stretch across the screen
+Ku fidi shaashadda oo dhan
+
+From one side to the other, like a taskbar.
+Dhinac ilaa dhinac, sida baarka hawlaha.
+
+Open apps
+Barnaamijyada furan
+
+Mark
+Calaamad
+
+Turned off right now. Picking one turns them back on.
+Hadda way damsan tahay. Doorashadu dib bay u daartaa.
+
+Black or white, whichever shows best
+Madow ama caddaan, kii si fiican u muuqda
+
+Top bar
+Baarka sare
+
+Not for Shade or None.
+Ma aha Hoos ama Midna.
+
+Cover takes its colour from the song that's playing.
+Jaldigu midabkiisa wuxuu ka qaataa heesta socota.
+
+Always dark enough to read.
+Had iyo jeer waa madow ku filan in la akhriyo.
+
+Widgets you've given their own colours keep them.
+Widget-yada aad midabyo gaar ah siisay way haystaan.
+
+Clock
+Saacad
+
+Menus, search and control centre
+Liisaska, raadinta iyo xarunta kantaroolka
+
+Letters
+Xarfaha
+
+Font
+Farta
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Habka iftiinka iyo madowga iyo sida quraaraddu u hufan tahay waxay ku jiraan Muuqaalka. Muuqaalka oo dhan ku kaydi Diyaarinno.
+
+The time on a glass dial.
+Waqtiga oo ku yaal saacad quraarad ah.
+
+PC stats
+Xaaladda PC-ga
+
+Processor, memory and storage.
+Processor, xusuus iyo kayd.
+
+Calendar
+Jadwal
+
+Today and the month around it.
+Maanta, iyo bisheeda.
+
+Now playing
+Hadda socda
+
+The song, its cover and buttons, with bars that follow the sound.
+Heesta, jaldigeeda iyo badhamada, oo leh baarar raaca codka.
+
+The words, in time with the song.
+Erayada, isla marka heestu socoto.
+
+Visualizer
+Muujiyaha codka
+
+Just the bars, moving to your music.
+Baararka oo keliya, la dhaqaaqaya muusiggaaga.
+
+Click to start. Scroll on it to change the minutes.
+Guji si uu u bilaabmo. Giraangirta ku beddel daqiiqadaha.
+
+The time in three places.
+Waqtiga saddex meelood.
+
+One of your pictures, on your desktop.
+Mid ka mid ah sawirradaada oo miiska saaran.
+
+Processor
+Processor
+
+Memory
+Xusuus
+
+Storage
+Kayd
+
+Done editing
+Dhammee tafatirka
+
+Edit widgets
+Tafatir widget-yada
+
+Hide this widget
+Qari widget-kan
+
+Put widgets back in the corner
+Widget-yada ku celi geeska
+
+Widget Settings…
+Dejinta widget-ka…
+
+Sky
+Cir
+
+Your own
+Doorasho gaar ah
+
+Square
+Afar-gees
+
+Wide
+Ballaaran
+
+Music bars
+Baararka muusigga
+
+Nothing playing
+Waxba ma socdaan
+
+Play something in any app
+Wax ka ciyaar barnaamij kasta
+
+Lyrics are off
+Erayada heestu way damsan yihiin
+
+This player doesn't say where it is
+Ciyaariyahani ma sheego halka uu marayo
+
+Asks lrclib.net for the words of each song
+Wuxuu lrclib.net weydiiyaa erayada hees kasta
+
+Turn on
+Daar
+
+Click to stop
+Guji si aad u joojiso
+
+min focus
+daq. diirad
+
+Tomorrow
+Berri
+
+Yesterday
+Shalay
+
+Today
+Maanta
+
+Click to choose a photo
+Guji si aad sawir u doorato
+
+That photo isn't there any more
+Sawirkaasi meesha kuma jiro
+
+Choose a photo
+Dooro sawir
+
+Time with seconds
+Waqti ilbiriqsi leh
+
+Greeting
+Salaan
+
+Battery
+Baytari
+
+Song
+Hees
+
+Artist
+Fannaan
+
+Large
+Weyn oo dheeraad ah
+
+Good night
+Habeen wanaagsan
+
+Good morning
+Subax wanaagsan
+
+Good afternoon
+Galab wanaagsan
+
+Good evening
+Fiid wanaagsan
+
+Plugged in
+Way dallacaysaa
+
+No timer
+Saacad-tire ma jiro
+
+Empty
+Madhan
+
+Choose a photo…
+Dooro sawir…
+
+Change this widget…
+Beddel widget-kan…
+
+Colour…
+Midab…
+
+Your own…
+Doorasho gaar ah…
+
+Bluetooth
+Bluetooth
+
+Network
+Shabakad
+
+Now Playing
+Hadda socda
+
+Dark Mode
+Habka madow
+
+Night Light
+Iftiinka habeenka
+
+Second Screen
+Shaashadda labaad
+
+Screenshot
+Sawirka shaashadda
+
+Screen Recording
+Duubista shaashadda
+
+Keep Awake
+Soo jeed
+
+Focus
+Diirad
+
+Display
+Shaashad
+
+Sound
+Cod
+
+Not available
+Lama heli karo
+
+On
+Daaran
+
+This screen can't be dimmed from Windows
+Shaashaddan lagama yarayn karo Windows
+
+Edit Controls
+Tafatir kantaroollada
+
+Not Playing
+Ma socdo
+
+No paired devices
+Qalab lammaan ma jiro
+
+Bluetooth is off
+Bluetooth way damsan tahay
+
+Bluetooth Settings…
+Dejinta Bluetooth…
+
+Output
+Soo-saar
+
+Looking for speakers…
+Sameecado ayaa la raadinayaa…
+
+Play something and it shows up here
+Wax ciyaar, halkan ayuu ka soo muuqanayaa
+
+Time's up
+Waqtigu waa dhammaaday
+
+Again
+Mar kale
+
+Stop
+Jooji
+
++1 min
++1 daq.
+
+This player doesn't say where it is in the song
+Ciyaariyahani ma sheego halka heestu marayso
+
+Stop the timer
+Jooji saacad-tiraha
+
+Music wallpapers…
+Gidaarrada muusigga…
+
+Hide the Island
+Qari jasiiradda
+
+Island Settings…
+Dejinta jasiiradda…
+
+Connected
+Waa ku xirmay
+
+Case
+Kiis
+
+Empty Recycle Bin…
+Madhi qashinka…
+
+Rename…
+Magaca beddel…
+
+Take it apart
+Kala bixi galka
+
+Remove from Dock
+Ka saar dock-ga
+
+Keep in Dock
+Ku hay dock-ga
+
+Put in a folder…
+Gal ku rid…
+
+New folder
+Gal cusub
+
+Show in File Explorer
+Ku tus File Explorer
+
+Dock Settings…
+Dejinta dock-ga…
+
+Take out of the folder
+Galka ka saar
+
+Name this folder
+Galkan magac u bixi
+
+Cancel
+Jooji
+
+Settings
+Dejinta
+
+Files
+Faylal
+
+Actions
+Ficillo
+
+Default apps
+Barnaamijyada caadiga ah
+
+Browser, music, player
+Browser, muusig, ciyaariye
+
+Resolution, scale, HDR
+Cadaan, cabbir, HDR
+
+Sound settings
+Dejinta codka
+
+Speakers, microphone
+Sameecado, makarafoon
+
+Wi-Fi settings
+Dejinta Wi-Fi
+
+Networks
+Shabakado
+
+Bluetooth & devices
+Bluetooth iyo qalab
+
+Headphones, mice, phones
+Dhego-gashi, jiir, telefoon
+
+Background
+Gadaal
+
+Dark mode, accent
+Habka madow, midabka muhiimka ah
+
+Themes
+Mawduucyo
+
+Windows themes
+Mawduucyada Windows
+
+Lock screen
+Shaashadda qufulka
+
+Picture, status
+Sawir, xaalad
+
+Taskbar
+Baarka hawlaha
+
+Icons, behaviour
+Astaamo, dabeecad
+
+Start menu
+Liiska bilowga
+
+Layout, folders
+Qaabayn, galal
+
+Installed apps
+Barnaamijyada rakiban
+
+Uninstall, change
+Ka saar, beddel
+
+Startup apps
+Barnaamijyada bilowga
+
+What opens at sign-in
+Waxa furma markaad soo gasho
+
+Windows Update
+Windows Update
+
+Get updates
+Hel cusboonaysiinno
+
+Free up space
+Meel banee
+
+Notifications
+Ogeysiisyo
+
+Alerts, do not disturb
+Digniino, ha i carqaladayn
+
+Power
+Koronto
+
+Screen and sleep times
+Waqtiga shaashadda iyo hurdada
+
+Mouse
+Jiir
+
+Speed, buttons
+Xawaare, badhamo
+
+Keyboard
+Kiiboodh
+
+Typing, shortcuts
+Qoris, jidgooyooyin
+
+Date & time
+Taariikh iyo waqti
+
+Time zone, clock
+Aagga waqtiga, saacad
+
+Region, keyboards
+Gobol, kiiboodhyo
+
+Accounts
+Akoonno
+
+Your info
+Xogtaada
+
+Privacy
+Asturnaan
+
+Permissions
+Oggolaanshooyin
+
+Gaming
+Ciyaaro
+
+Game mode, captures
+Habka ciyaarta, duubisyo
+
+Night light settings
+Dejinta iftiinka habeenka
+
+Warmer colours
+Midabyo diirran
+
+Multitasking
+Hawlo badan
+
+Snap, desktops
+Daaqado dhejin, miisas
+
+About this PC
+Ku saabsan PC-gan
+
+Specs, name
+Faahfaahin, magac
+
+Troubleshoot
+Xallinta dhibaatooyinka
+
+Fix problems
+Hagaaji dhibaatooyin
+
+Fonts
+Faro
+
+Add and view fonts
+Ku dar oo arag faro
+
+Accessibility
+Fududaynta isticmaalka
+
+Text size, contrast
+Cabbirka qoraalka, kala duwanaan
+
+Printers & scanners
+Daabacayaal iyo iskaanarro
+
+Add a printer
+Ku dar daabace
+
+Private networks
+Shabakado gaar ah
+
+Switch light and dark
+Isku beddel iftiin iyo madow
+
+Warmer screen colours
+Midabyo shaashadeed oo diirran
+
+Lock this PC
+Quful PC-gan
+
+Put this PC to sleep
+Seexi PC-gan
+
+Stop this PC sleeping, or let it sleep again
+PC-ga ka jooji hurdada, ama mar kale u oggolow
+
+Restart
+Dib u kici
+
+Asks first
+Marka hore wuu weydiiyaa
+
+Shut Down
+Dami
+
+Empty Recycle Bin
+Madhi qashinka
+
+Capture part of the screen
+Qabo qayb shaashadda ka mid ah
+
+Record Screen
+Duub shaashadda
+
+Record a video
+Duub muuqaal
+
+Hide every window
+Qari daaqad kasta
+
+See everything that's open
+Arag wax kasta oo furan
+
+Mute
+Aamusi
+
+Turn sound on or off
+Codka daar ama dami
+
+Play or Pause
+Ciyaar ama hakin
+
+Control your music
+Maamul muusiggaaga
+
+Next Track
+Heesta xigta
+
+Skip this song
+Ka bood heestan
+
+5 Minute Timer
+Saacad-tire 5 daqiiqo ah
+
+Counts down at the top
+Korka ayuu ka tiriyaa dib
+
+10 Minute Timer
+Saacad-tire 10 daqiiqo ah
+
+25 Minute Timer
+Saacad-tire 25 daqiiqo ah
+
+Stop Timer
+Jooji saacad-tiraha
+
+Ends the countdown
+Wuxuu dhammeeyaa tirinta
+
+Wallpapers
+Gidaarrada shaashadda
+
+Browse them on the whole screen
+Ku daawo shaashad buuxda
+
+Change the whole look with one click
+Muuqaalka oo dhan ku beddel hal gujin
+
+Undo Setup
+Ka noqo diyaarinta
+
+Go back to how your desktop was
+Miiska ku celi sidii uu ahaa
+
+Put things on your desktop, or make your own
+Waxyaabo saar miiska, ama kaaga samee
+
+Show or hide the words of songs
+Tus ama qari erayada heesaha
+
+Focus Timer
+Saacad-tiraha diiradda
+
+Starts the minutes you picked for the focus widget
+Wuxuu bilaabaa daqiiqadaha aad u dooratay widget-ka diiradda
+
+Look, dock and bar
+Muuqaal, dock iyo baar
+
+Bring back the normal taskbar
+Soo celi baarka caadiga ah
+
+Setup, changes the whole look
+Diyaarin, waxay beddeshaa muuqaalka oo dhan
+
+Calculator · Press Enter to copy
+Xisaabiye · Taabo Enter si aad u koobiyeyso
+
+Timer · Press Enter to start
+Saacad-tire · Taabo Enter si uu u bilaabmo
+
+Web · Your browser
+Shabakadda · Browser-kaaga
+
+App
+Barnaamij
+
+Search apps
+Raadi barnaamijyo
+
+Run
+Socodsii
+
+Moving
+Dhaqaaqa
+
+Your Windows wallpaper
+Gidaarkaaga Windows
+
+Picture
+Sawir
+
+Video
+Muuqaal
+
+Asking Wallpaper Engine…
+Wallpaper Engine ayaa la weydiinayaa…
+
+Fades in, as Wallpaper Engine shows this one itself
+Si tartiib ah ayuu u muuqdaa, maxaa yeelay Wallpaper Engine laftiisa ayaa tusaya
+
+Next kind
+Nooca xiga
+
+Use it
+Isticmaal
+
+Close
+Xir
+
+Silk
+Xariir
+
+Tide
+Mowjad kor u kac
+
+Dunes
+Buuro ciid ah
+
+Fern
+Caleen cagaaran
+
+Petals
+Ubaxleyda
+
+Graphite
+Garafiit
+
+Cut paper
+Warqad la jaray
+
+Marbled ink
+Khad marmar
+
+Retro print
+Daabacaad hore
+
+Black hole
+God madow
+
+Galaxy
+Galaksi
+
+Eclipse
+Qorrax madoobaad
+
+Bars
+Baarar
+
+Dot matrix
+Shabag dhibco ah
+
+Ring
+Faraanti
+
+Wave
+Hir
+
+Ridges
+Dhacdiidyo
+
+Record
+Rikoodh
+
+Ripples
+Mowjado yaryar
+
+Skyline
+Muuqaalka magaalada
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine ma rabin inuu taas tuso. Fur Wallpaper Engine oo halkaas ka dooro.
+
+This wallpaper couldn't be shown.
+Gidaarkan lama tusi karin.
+
+That video isn't there any more.
+Muuqaalkaasi meesha kuma jiro.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows ma ciyaari karo muuqaalkan. Tijaabi MP4 (H.264).
+
+There's no picture in this video.
+Muuqaalkan sawir kuma jiro.
+
+Top left
+Bidixda sare
+
+Top right
+Midigta sare
+
+Bottom left
+Bidixda hoose
+
+Bottom right
+Midigta hoose
+
+All apps
+Dhammaan barnaamijyada
+
+Show the desktop
+Tus miiska
+
+All open windows
+Dhammaan daaqadaha furan
+
+Lock the PC
+Quful PC-ga
+
+Push your mouse into the glowing corner
+Jiirka ku riix geeska dhalaalaya
+
+Skip
+Ka bood
+
+That's a hot corner!
+Taasi waa geeska firfircoon!
+
+You're all set
+Diyaar
+
+Set more corners
+Deji geeso kale
+
+Looking for the lyrics…
+Erayada heesta ayaa la raadinayaa…
+
+No timed lyrics for this one
+Tan erayo waqti leh ma leh
+
+Looking…
+Waa la raadinayaa…
+
+You have the newest version.
+Waxaad haysataa nooca ugu cusub.
+
+Restarting…
+Dib ayuu u kacayaa…
+
+See if there's a newer Flipside.
+Eeg haddii uu jiro Flipside cusub.
+
+Update
+Cusboonaysii
+
+Check
+Hubi
+
+A new version
+Nooc cusub
+
+Couldn't reach GitHub. Try again later.
+GitHub lama gaari karin. Mar dambe isku day.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside ma beddeli karo faylasha galkiisa. Nooca cusub ka qaado GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Soo dejintu way xumayd, markaa waxba lama beddelin. Mar kale isku day.
+
+The download stopped, so nothing was changed. Try again.
+Soo dejintu way istaagtay, markaa waxba lama beddelin. Mar kale isku day.
+
+Flipside will be back in a moment.
+Flipside wax yar kaddib wuu soo noqonayaa.
+
+The update didn't work
+Cusboonaysiintu ma shaqayn
+
+Would you like to update?
+Ma rabtaa inaad cusboonaysiiso?
+
+All your settings are just how you left them.
+Dhammaan dejintaadu waa sidii aad uga tagtay.
+
+Not now
+Hadda maya
+
+Yes, update
+Haa, cusboonaysii
+
+Open GitHub
+Fur GitHub
+
+Nice
+Fiican
+
+What's new in Flipside
+Maxaa ku cusub Flipside
+
+Welcome to Flipside
+Ku soo dhowow Flipside
+
+Continue
+Sii wad
+
+Start using Flipside
+Bilow isticmaalka Flipside
+
+How do you want it laid out?
+Sidee baad u rabtaa in loo habeeyo?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Dooro mid oo daawo shaashaddaada oo isbeddelaysa. Mar dambe waad ka beddeli kartaa Dejinta.
+
+Dock and top bar
+Dock iyo baarka sare
+
+The full Flipside look
+Muuqaalka buuxa ee Flipside
+
+Just the dock
+Dock-ga oo keliya
+
+Nothing at the top
+Waxba korka kuma jiraan
+
+Just the top bar
+Baarka sare oo keliya
+
+Keeps the Windows taskbar
+Wuxuu hayaa baarka hawlaha Windows
+
+Show it on
+Halka lagu tusayo
+
+Every monitor
+Shaashad kasta
+
+My main monitor only
+Kaliya shaashaddayda weyn
+
+It comes straight back if you quit Flipside.
+Haddii aad ka baxdo Flipside, isla markiiba wuu soo noqdaa.
+
+Your dock
+Dock-gaaga
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Waxaad dooratay qaabayn aan dock lahayn, markaa waxba halkan laguma dejiyo.
+
+Show the dock after all
+Si kastaba tus dock-ga
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Hadda wuxuu ku yaal shaashadda hoosteeda. Kuwan dhaqaaji oo daawo, kaddib jiirka dul mari.
+
+How much icons grow
+Inta astaamuhu koraan
+
+When your mouse is over them.
+Marka jiirku dul joogo.
+
+Show open windows
+Tus daaqadaha furan
+
+Small live pictures when you hover over an app.
+Sawirro yaryar oo toos ah marka aad barnaamij tilmaanto.
+
+The Island and widgets
+Jasiiradda iyo widget-yada
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widget-yadu waxay fadhiyaan gidaarka, daaqadaha gadaashooda, markaa waxaad arki doontaa markaad halkan dhammayso.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Kaabsalka sare ee u soo baxa muusigga, codka iyo saacad-tirayaasha. Jiirka dul dhig si uu u furmo. Saacad-tire, fur raadinta oo qor “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Meeshooda ayay ku qufulan yihiin. Tan daar si aad u jiiddo markaad halkan dhammayso, kaddib guji calaamadda buluugga ah si aad mar kale u qufusho.
+
+Pick your look
+Dooro muuqaalkaaga
+
+This changes the dock, the menus and every panel.
+Tani waxay beddeshaa dock-ga, liisaska iyo guddi kasta.
+
+Changes Windows and your apps too.
+Waxay kaloo beddeshaa Windows iyo barnaamijyadaada.
+
+Icon colour
+Midabka astaanta
+
+Sound and everyday things
+Codka iyo waxyaabaha maalinlaha ah
+
+The volume changes as you move it.
+Codku wuu isbeddelaa markaad dhaqaajiso.
+
+Volume
+Heerka codka
+
+Shortcuts like Win+E still work.
+Jidgooyooyinka sida Win+E weli way shaqeeyaan.
+
+Red closes, yellow minimises, green fills the screen.
+Casku wuu xiraa, huruudku wuu yareeyaa, cagaarku shaashadda ayuu buuxiyaa.
+
+Windows pour into the dock
+Daaqaduhu waxay ku qulqulaan dock-ga
+
+When you open, close or minimise them.
+Marka aad furto, xirto ama yarayso.
+
+How to use it
+Sida loo isticmaalo
+
+Try them now if you like. Click anywhere else to close what opens.
+Hadda tijaabi haddii aad rabto. Meel kale guji si aad u xirto waxa furmay.
+
+Tap the Windows key
+Taabo furaha Windows
+
+Click the magnifying glass at the top
+Guji muraayadda weyneeya ee korka
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Guji barnaamij si uu u furmo, mar kale si uu u yaraado. Jiid si aad u habayso, midig u guji wax badan.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Liisaska bidix waxaa leh barnaamijka aad isticmaalayso. Muusigga, codka iyo saacaddu waxay ku yaalliin midig.
+
+Control centre
+Xarunta kantaroolka
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Labada fure ee yaryar ee saacadda agteeda. Cod, iftiin, habka madow iyo sawirrada shaashadda.
+
+Window buttons
+Badhamada daaqadda
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Midigta daaqad kasta. Casku wuu xiraa, huruudku wuu yareeyaa, cagaarku shaashadda ayuu buuxiyaa.
+
+Ask an AI
+AI weydii
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Dooro Claude, ChatGPT, Gemini, Muse ama mid ku shaqeeya PC-gaaga. Waxba lama diro ilaa aad weydiiso.
+
+Settings and quitting
+Dejinta iyo ka bixidda
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Raadi "Flipside" si aad dejinta u hesho, ama "Ka bax Flipside" si aad Windows caadi ah u soo celiso.
+
+This is what it looks like once you've picked one.
+Sidan ayuu u eg yahay markaad mid doorato.
+
+Easiest
+Kan ugu fudud
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Barnaamijka Claude ama bogga ChatGPT. Su’aashaadu halkaas ayay ka furantaa, diyaar u ah dirid.
+
+Free, right in the bar
+Bilaash, baarka gudihiisa
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini oo leh fure bilaash ah oo Google, ama Ollama oo ku shaqeeya PC-gaaga.
+
+With your own API key
+Furahaaga API
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT ama Muse oo baarka ku jira. Waxaad iyaga siinaysaa lacagta waxa aad isticmaasho.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Guji “Ku dar AI” ee baarka sare si aad u doorato. Inaad tan ka booddo waa caadi.
+
+Ask your AI
+AI-gaaga weydii
+
+Allow user tracking?
+Ma oggolaanaysaa la-socodka isticmaalaha?
+
+It shows the person who makes Flipside how many people are using it.
+Waxay sameeyaha Flipside tusaysaa inta qof ee isticmaalaya.
+
+What it sends
+Waxa uu diro
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+In Flipside daaran yahay, toban daqiiqoba mar, oo ay la socdaan noociisa iyo kood aan kala go’ lahayn oo isbeddela mar kasta oo uu bilaabmo.
+
+What it never sends
+Waxa aanu weligiis dirin
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Magacaaga, faylashaada ama wax kasta oo aad PC-ga ku samayso. Ciwaankaaga internetka lama kaydiyo.
+
+Yes, allow
+Haa, oggolow
+
+No thanks
+Maya, mahadsanid
+
+You can change this any time in Settings, under About.
+Tan waad ka beddeli kartaa mar kasta Dejinta, qaybta Ku saabsan.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Guji astaanta Flipside ee geeska bidix ee sare si aad dejinta u hesho, ama uga baxdo oo Windows caadi ah u soo celiso.\nTan mar kale waad ka arki kartaa Dejinta, qaybta Ku saabsan.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Raadi "Flipside" si aad dejinta u furto, ama "Ka bax Flipside" si aad Windows caadi ah u soo celiso.\nTan mar kale waad ka arki kartaa Dejinta, qaybta Ku saabsan.
+
+It didn't send. Check your internet and try again.
+Lama dirin. Hubi internetka oo mar kale isku day.
+
+Your complaint
+Cabashadaada
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Waxay diraysaa waxa aad qorto, nooca Flipside iyo nooca Windows. Fadlan ha qorin magacyo, furayaal sir ah ama wax gaar ah.
+
+Send
+Dir
+
+Write a few words first.
+Marka hore dhawr eray qor.
+
+Sending…
+Waa la dirayaa…
+
+Something wrong?
+Wax ma khaldan yihiin?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+U sheeg sameeyaha Flipside. Mid kasta waa la akhriyaa, laakiin halkan lagama jawaabi karo.
+
+Complaints
+Cabashooyin
+
+Test
+Tijaabo
+
+Server and Clients
+Server iyo macaamiil
+
+Find in All Scripts
+Ka raadi dhammaan qoraallada
+
+Recent places
+Meelaha dhowaan
+
+Play
+Ciyaar
+
+Play or Stop
+Ciyaar ama jooji
+
+Pause
+Hakin
+
+Next Frame
+Xayndaabka xiga
+
+Build Settings…
+Dejinta dhisidda…
+
+Build and Run
+Dhis oo socodsii
+
+Recent projects
+Mashaariicda dhowaan
+
+Start Debugging
+Bilow raadinta khaladka
+
+Run Without Debugging
+Socodsii iyadoon khalad la raadin
+
+Command Palette…
+Liiska amarrada…
+
+Go to File…
+Tag fayl…
+
+Find in All Files
+Ka raadi dhammaan faylasha
+
+Render
+Render
+
+Render Image
+Samee sawir
+
+Render Animation
+Samee dhaqdhaqaaq
+
+Play Animation
+Ciyaar dhaqdhaqaaqa
+
+Recent files
+Faylasha dhowaan
+
+Speakers
+Sameecado
+
+Not connected
+Kuma xirna
+
+Data
+Xog
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Ma tirtirtaa wax kasta oo qashinka ku jira si joogto ah? Tan lagama noqon karo.
+
+Restart your PC now? Save your work first.
+PC-ga hadda dib ma u kicisaa? Marka hore shaqadaada kaydi.
+
+Shut down your PC now? Save your work first.
+PC-ga hadda ma damisaa? Marka hore shaqadaada kaydi.
+
+Stopped.
+Waa istaagay.
+
+Choose your AI
+Dooro AI-gaaga
+
+Switch AI
+Beddel AI-ga
+
+Try again
+Mar kale isku day
+
+Settings, AI
+Dejinta, AI
+
+AI settings
+Dejinta AI
+
+Google gives you one free.
+Google mid bilaash ah ayuu ku siiyaa.
+
+Making one is free, then you pay for what you use.
+Samayntu waa bilaash, kaddib waxaad bixinaysaa waxa aad isticmaasho.
+
+Add key
+Ku dar fure
+
+Ask, and it opens in Claude
+Weydii, Claude ayuu ka furmayaa
+
+Ask, and it opens in ChatGPT
+Weydii, ChatGPT ayuu ka furmayaa
+
+Claude app
+Barnaamijka Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Bilaash, fure la’aan. Su’aashaada wuxuu ka furaa barnaamijka Claude ama bogga.
+
+ChatGPT website
+Bogga ChatGPT
+
+Free, no key. Opens your question in your browser.
+Bilaash, fure la’aan. Su’aashaada wuxuu ka furaa browser-kaaga.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Bilaash, fure la’aan. Wuxuu ku shaqeeyaa PC-gaaga, markaa waxba dibadda uma baxaan.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Fure ayuu u baahan yahay. Google wuxuu leeyahay heer bilaash ah, waxaana laga yaabaa inuu waxa aad halkaas ku qorto u isticmaalo hagaajinta alaabtiisa.
+
+Get a key
+Hel fure
+
+Needs an API key. You pay Anthropic for what you use.
+Fure API ayuu u baahan yahay. Anthropic ayaad siinaysaa lacagta waxa aad isticmaasho.
+
+Needs an API key. You pay OpenAI for what you use.
+Fure API ayuu u baahan yahay. OpenAI ayaad siinaysaa lacagta waxa aad isticmaasho.
+
+Needs an API key. You pay Meta for what you use.
+Fure API ayuu u baahan yahay. Meta ayaad siinaysaa lacagta waxa aad isticmaasho.
+
+Counting
+Tirin
+
+Count me
+I tiri
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Waxay sameeyaha Flipside tusaysaa in hal koobi oo kale daaran yahay, iyo nooca uu yahay. Marnaba ma sheegto cidda aad tahay.
+
+left
+bidix
+
+right
+midig
+
+bottom
+hoose
+
+top left
+bidixda sare
+
+top right
+midigta sare
+
+bottom left
+bidixda hoose
+
+bottom right
+midigta hoose
+
+Folder
+Gal
+
+Speaks your language
+Luqaddaada ayuu ku hadlaa
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Ka dooro Dejinta, qaybta Guud. Maalintiina mar fariin yar ayaa ku tusaysa wax aadan weli tijaabin.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Diyaarinnadu waxay isla beddelaan gidaarka, midabyada, astaamaha, dock-ga iyo widget-yada. Waxay ku jiraan Dejinta, qaybta Diyaarinno, mar kastana dib baad u noqon kartaa.
+
+Make every part your own
+Qayb kasta kaaga dhig
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Kow iyo toban hab oo astaameed, sideed qaab, iyo habab gooni ah oo loogu talagalay dock-ga, baarka sare, jasiiradda, widget-yada, saacadda iyo farta. Dejinta, kaddib Habab.
+
+See your wallpapers big
+Gidaarradaada weyni ku arag
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Guji calaamadda Flipside, kaddib Gidaarrada shaashadda. Haddii aad haysato Wallpaper Engine, kuwiisuna halkaas ayay ku jiraan.
+
+Says hello to your AirPods
+AirPods-kaaga ayuu salaamaa
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Marka AirPods, iPhone ama wax lammaan ku xirmaan, jasiiraddu way tustaa, oo leh baytariga haddii la yaqaan. Dejinta, kaddib Jasiirad.
+
+Lyrics, and wallpapers that hear music
+Erayo heeseed, iyo gidaarro muusigga dhegaysta
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Jiirka dul dhig jasiiradda si aad u hesho ciyaariyaha buuxa. Erayadu way damsan yihiin ilaa aad daarto. Sideed gidaar oo cusub ayaa la dhaqaaqa muusiggaaga.
+
+Make your own widgets
+Samee widget-yadaada
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Dooro waxa ay tusayaan oo mid kasta sii midabyo u gaar ah. Waxaa kaloo jira hadda socda, saacad-tiraha diiradda, saacadaha adduunka iyo sawir.
+
+Dotted icons and folders
+Astaamo dhibcaysan iyo galal
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Astaamaha dhibcaysan waxay midab buuxa ku ifaan jiirka hoostiisa. Barnaamij ku jiid mid kale dushiisa dock-ga si gal u noqdo.
+
+For people who make things
+Dadka wax sameeya
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender iyo VS Code waxay baarka sare ku helaan liis u gaar ah. Midig ugu guji dock-ga si aad u aragto mashaariicdaadii dhowaan.
+
+AI
+AI
+
+Search languages
+Raadi luqado
+
+No language with that name.
+Luqad magacaas leh ma jirto.
+
+Choose your language
+Dooro luqaddaada
+
+You can change it later in Settings, under General.
+Mar dambe waad ka beddeli kartaa Dejinta, qaybta Guud.
+
+Write a script that says hello
+Qor qoraal salaan yiraahda
+
+Here's one in Python:
+Waa kan mid Python ah:
+
+Save it as *hello.py*, then run it.
+U kaydi *hello.py*, kaddib socodsii.
+
+Save it as hello.py, then run it.
+U kaydi hello.py, kaddib socodsii.
+
+Example, not a real answer
+Tusaale, maaha jawaab dhab ah
+
+Got an idea for dinner tonight?
+Fikrad ma u haysaa cashada caawa?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Ka warran *baasto subag iyo toon leh*? Waxay qaadataa ilaa 15 daqiiqo, badankoodna waxaa laga yaabaa inaad haysato.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Ka warran baasto subag iyo toon leh? Waxay qaadataa ilaa 15 daqiiqo, badankoodna waxaa laga yaabaa inaad haysato.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Jiirka ku riix geeska {0} mar kasta si aad u hesho “{1}”. Si aad u beddesho, tag Dejinta, kaddib Miiska iyo dock-ga.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Hadda wuxuu ku yaal dhinaca {0} ee shaashadda. Kuwan dhaqaaji oo daawo, kaddib jiirka dul mari.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Tag ilaa cidhifka {0} ee shaashadda oo jiirka wax yar halkaas ku hay.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} waa diyaar. Waa beta, markaa waxaa laga yaabaa inay khaladaad yar jiraan.
+
+Push your mouse to the {0} edge to bring it back.
+Jiirka ku riix cidhifka {0} si aad u soo celiso.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} marka hore fure ayuu u baahan yahay. Ku dar Dejinta, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} waa diyaar. Dejintaadu sidooda ayay u ahaanayaan.
+
+{0}, then type an app, a file or a setting.
+{0}, kaddib qor barnaamij, fayl ama dejin.
+
+{0} needs a key before it can answer here. 
+{0} wuxuu u baahan yahay fure si uu halkan uga jawaabo. 
+
+Tap the Windows key or press {0}
+Taabo furaha Windows ama {0}
+
+What should the {0} corner do?
+Maxaa geeska {0} qabanayaa?
+
+Search “{0}” on the web
+Shabakadda ka raadi “{0}”
+
+Windows Settings · {0}
+Dejinta Windows · {0}
+
+Clipboard · Copied {0}
+Sabuuradda koobiga · La koobiyeeyay {0}
+
+Updated to version {0}
+Waxaa loo cusboonaysiiyay nooca {0}
+
+You have {0} monitors.
+Waxaad haysataa {0} shaashadood.
+
+Start a timer for {0}
+Bilow saacad-tire {0} ah
+
+You've tried {0} of {1}
+Waxaad tijaabisay {0} ka mid ah {1}
+
+Downloading {0}… {1}%
+{0} ayaa la soo dejinayaa… {1}%
+
+Folder · {0} items
+Gal · {0} shay
+
+Ready, {0} models
+Diyaar, {0} moodel
+
+Close {0} Windows
+Xir {0} daaqadood
+
+Downloading {0}
+{0} ayaa la soo dejinayaa
+
+Processor {0}%
+Processor {0}%
+
+{0} is out now
+{0} waa soo baxay
+
+You're on {0}
+Waxaad haysataa {0}
+
+Storage {0}%
+Kayd {0}%
+
+Battery {0}%
+Baytari {0}%
+
+Action · {0}
+Ficil · {0}
+
+Starting {0}
+{0} ayaa bilaabmaya
+
+Version {0}
+Nooca {0}
+
+Memory {0}%
+Xusuus {0}%
+
+{0} minutes
+{0} daqiiqo
+
+{0} widget
+Widget-ka {0}
+
+{0} lines
+{0} xariiq
+
+Press {0}
+Taabo {0}
+
+Hide {0}
+Qari {0}
+
+Quit {0}
+Ka bax {0}
+
+Line {0}
+Xariiqa {0}
+
+{0} key
+Furaha {0}
+
+{0} of {1}
+{0} ka mid ah {1}
+
+Ask {0}
+Weydii {0}
+
+—  {0}
+—  {0}

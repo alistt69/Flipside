@@ -28,6 +28,7 @@ public static class Ai
         new("gemini", "Gemini", "Needs a key. Google has a free tier, and may use what you type there to improve its products.", false, true, "https://aistudio.google.com/apikey", "Get a key", ("gemini-3.8-flash", "3.8 Flash"), ("gemini-3.5-flash-lite", "3.5 Flash-Lite, lightest")),
         new("claude", "Claude", "Needs an API key. You pay Anthropic for what you use.", false, true, "https://platform.claude.com/settings/keys", "Get a key", ("claude-opus-5-6", "Opus 5.6, smartest"), ("claude-sonnet-5-6", "Sonnet 5.6"), ("claude-haiku-5-5", "Haiku 5.5, cheapest")),
         new("openai", "ChatGPT", "Needs an API key. You pay OpenAI for what you use.", false, true, "https://platform.openai.com/api-keys", "Get a key", ("gpt-6.2-sol", "GPT-6.2 Sol, smartest"), ("gpt-6.1-terra", "GPT-6.1 Terra"), ("gpt-6-luna", "GPT-6 Luna, cheapest")),
+        new("muse", "Muse", "Needs an API key. You pay Meta for what you use.", false, true, "https://dev.meta.ai/", "Get a key", ("muse-spark-1.3", "Muse Spark 1.3"), ("muse-wonder-1.0", "Muse Wonder 1.0, smartest"), ("muse-ember-1.1", "Muse Ember 1.1, cheapest")),
     };
     public static AiKind Now => Film.On ? Film.Assistant : All.FirstOrDefault(k => k.Id == Config.I.Ai);
     public static bool Ready(AiKind k) => k != null && (!k.Key || TestHost != null || Keys.Has(k.Id));
@@ -64,6 +65,7 @@ public static class Ai
             "claude" => Claude(model, talk, key, stop),
             "openai" => OpenAi(model, talk, key, stop),
             "gemini" => Chat(k, (TestHost ?? "https://generativelanguage.googleapis.com") + "/v1beta/openai/chat/completions", model, talk, key, stop),
+            "muse" => Chat(k, (TestHost ?? "https://api.meta.ai") + "/v1/chat/completions", model, talk, key, stop),
             _ => Chat(k, Local + "/v1/chat/completions", model ?? throw new AiProblem("Ollama has no models yet. Open Ollama and download one first."), talk, null, stop),
         };
     }
@@ -122,7 +124,8 @@ public static class Ai
 
     static async IAsyncEnumerable<string> Chat(AiKind k, string url, string model, List<(bool me, string text)> talk, string key, [EnumeratorCancellation] CancellationToken stop)
     {
-        var body = new { model, stream = true, messages = talk.Select(t => new { role = t.me ? "user" : "assistant", content = t.text }).Prepend(new { role = "system", content = Rules }) }; bool any = false, done = false;
+        var body = new Dictionary<string, object> { ["model"] = model, ["stream"] = true, ["messages"] = talk.Select(t => new { role = t.me ? "user" : "assistant", content = t.text }).Prepend(new { role = "system", content = Rules }) }; bool any = false, done = false;
+        if (k.Id == "muse") body["reasoning_effort"] = "low"; // it thinks hard by default, which is slow and costs more than a small chat needs
         await foreach (var e in Events(k.Name, url, body, key, key == null ? 300 : 90, stop)) // a model on this PC can take a while to load
         {
             if (e.ValueKind == JsonValueKind.Undefined) { done = true; break; }

@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Ingilazi
+
+Frosted
+Okufiphele
+
+Pills
+Ikhapsuli
+
+Shade
+Isithunzi
+
+None
+Lutho
+
+Solid
+Okugcwele
+
+Desktop
+Ideskithophu
+
+File
+Ifayela
+
+Edit
+Hlela
+
+View
+Buka
+
+Go
+Iya
+
+Window
+Iwindi
+
+Add AI
+Engeza i-AI
+
+Update Flipside…
+Buyekeza i-Flipside…
+
+About Flipside
+Mayelana ne-Flipside
+
+About
+Mayelana
+
+Wallpapers…
+Izithombe zangemuva…
+
+Setups…
+Izilungiselelo ezigcwele…
+
+Settings…
+Amasethingi…
+
+Appearance
+Ukubukeka
+
+Report a problem…
+Bika inkinga…
+
+Windows Settings…
+Amasethingi e-Windows…
+
+Task Manager
+Umphathi Wemisebenzi
+
+Sleep
+Lala
+
+Restart…
+Qala kabusha…
+
+Shut Down…
+Cisha…
+
+Lock Screen
+Khiya isikrini
+
+Quit Flipside
+Phuma ku-Flipside
+
+New Window
+Iwindi elisha
+
+Show Desktop
+Bonisa ideskithophu
+
+New
+Okusha
+
+New Tab
+Ithebhu entsha
+
+Open…
+Vula…
+
+Save
+Londoloza
+
+Print…
+Phrinta…
+
+Close Window
+Vala iwindi
+
+Undo
+Hlehlisa
+
+Redo
+Yenza futhi
+
+Cut
+Sika
+
+Copy
+Kopisha
+
+Paste
+Namathisela
+
+Select All
+Khetha konke
+
+Find…
+Thola…
+
+Emoji & Symbols
+Ama-emoji nezimpawu
+
+Zoom In
+Sondeza
+
+Zoom Out
+Hlehlisela emuva
+
+Actual Size
+Usayizi wangempela
+
+Reload
+Layisha kabusha
+
+Full Screen
+Isikrini esigcwele
+
+All Windows
+Wonke amawindi
+
+Back
+Emuva
+
+Forward
+Phambili
+
+Home
+Ikhaya
+
+Documents
+Amadokhumenti
+
+Downloads
+Okulandiwe
+
+Pictures
+Izithombe
+
+This PC
+Le PC
+
+Recycle Bin
+Umgqomo Kadoti
+
+Minimise
+Nciphisa
+
+Restore Size
+Buyisela usayizi
+
+Fill Screen
+Gcwalisa isikrini
+
+Left Half
+Uhhafu wesobunxele
+
+Right Half
+Uhhafu wesokudla
+
+Try it
+Zama
+
+Wallpapers that move
+Izithombe zangemuva ezinyakazayo
+
+Twenty of them, and some dance to your music.
+Zingamashumi amabili, futhi ezinye zidansa nomculo wakho.
+
+Pick one
+Khetha eyodwa
+
+Search everything
+Sesha noma yini
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Cindezela ukhiye we-Windows bese uqala ukuthayipha. Ama-app, amafayela namasethingi konke kuyavela.
+
+Peek at open windows
+Lunguza amawindi avulekile
+
+Rest your mouse on an app in the dock to see its windows live.
+Beka igundane phezu kwe-app ekudokhi, amawindi ayo avela bukhoma.
+
+Wi-Fi, sound and brightness
+I-Wi-Fi, umsindo nokukhanya
+
+They're all behind this button, with dark mode and screenshots.
+Konke kungemuva kwale nkinobho, kanye nemodi emnyama nezithombe zesikrini.
+
+Open it
+Vula
+
+A whole new look in one click
+Ukubukeka okusha sha ngokuchofoza okukodwa
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Isilungiselelo sishintsha isithombe sangemuva, izithonjana, idokhi namawijethi kanyekanye.
+
+See them
+Bheka
+
+Setups
+Izilungiselelo ezigcwele
+
+Set a timer by typing
+Setha isibali-sikhathi ngokuthayipha
+
+Open search and type “timer 10” for ten minutes.
+Vula ukusesha bese uthayipha “timer 10” ukuze uthole imizuzu eyishumi.
+
+Put a clock on your desktop
+Beka iwashi kudeskithophu
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Noma ikhalenda, isithombe, isimo se-PC, noma okuzenzele kona.
+
+Choose widgets
+Khetha amawijethi
+
+Widgets
+Amawijethi
+
+Make a folder in the dock
+Yenza ifolda kudokhi
+
+Drag one app onto another and hold it there for a moment.
+Donsela i-app phezu kwenye bese uyibamba umzuzwana.
+
+Change every part
+Shintsha yonke ingxenye
+
+Icons, dock, top bar, clock and font each have their own styles.
+Izithonjana, idokhi, ibha ephezulu, iwashi nefonti konke kunezitayela zakho.
+
+Open Styles
+Vula izitayela
+
+Styles
+Izitayela
+
+Transparent
+Okubonisayo
+
+Normal
+Okuvamile
+
+Classic
+Okwakudala
+
+Scroll to change the volume
+Skrola ukuze ushintshe umsindo
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Beka igundane kusipikha bese uphendula isondo. Ukuchofoza kwesokudla kuyawuthulisa.
+
+Hot corners
+Amakhona asebenzayo
+
+Push your mouse into a corner of the screen to make something happen.
+Phusha igundane ekhoneni lesikrini, kuzokwenzeka okuthile.
+
+Set one up
+Setha elilodwa
+
+Nothing
+Lutho
+
+Find what you copied earlier
+Thola okukopishe ngaphambili
+
+Search looks through the things you've copied too.
+Ukusesha kubheka nasezintweni ozikopishile.
+
+Clipboard
+Ibhodi lokunamathisela
+
+Keep your PC awake
+Gcina i-PC iphapheme
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Vula okuthi “Hlala uphapheme” uma ulanda isikhathi eside, ngeke ilale.
+
+Show me
+Ngibonise
+
+The dock can go on the side
+Idokhi ingahlala eceleni
+
+Left or right leaves more room for tall windows.
+Uma ingakwesobunxele noma kwesokudla, amawindi amade athola indawo eyengeziwe.
+
+Move it
+Yihambise
+
+Desktop & Dock
+Ideskithophu nedokhi
+
+Bottom
+Phansi
+
+Do sums in search
+Yenza izibalo ekusesheni
+
+Type something like 18*24 and press Enter to copy the answer.
+Thayipha okufana no-18*24 bese ucindezela u-Enter ukuze ukopishe impendulo.
+
+Sing along
+Cula nawe
+
+The Island at the top can show the words in time with your music.
+Isiqhingi esiphezulu singabonisa amagama ngesikhathi esifanayo nomculo wakho.
+
+Turn on lyrics
+Vula amagama engoma
+
+Island
+Isiqhingi
+
+Right-click for more
+Chofoza kwesokudla ukuze uthole okwengeziwe
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Chofoza kwesokudla noma yini ekudokhi ukuze uyiphine, uyivale noma uvule iwindi elisha.
+
+Ask an AI from the top bar
+Buza i-AI kubha ephezulu
+
+Connect the one you already use. Nothing is sent until you ask something.
+Xhuma le osuvele uyisebenzisa. Akukho okuthunyelwayo uze ubuze.
+
+Choose one
+Khetha eyodwa
+
+Another tip
+Elinye icebiso
+
+Got it
+Ngiyezwa
+
+Light
+Okukhanyayo
+
+Auto
+Ngokuzenzakalela
+
+General
+Okujwayelekile
+
+Wallpaper
+Isithombe sangemuva
+
+Menu Bar
+Ibha yemenyu
+
+Control Centre
+Isikhungo sokulawula
+
+Spotlight
+Spotlight
+
+Tips
+Amacebiso
+
+Search
+Ukusesha
+
+Same as Windows
+Njenge-Windows
+
+Language
+Ulimi
+
+Flipside's own words. Apps and Windows keep theirs.
+Amagama e-Flipside kuphela. Ama-app ne-Windows kugcina olwakho ulimi.
+
+Open Flipside when you sign in
+Vula i-Flipside uma ngingena
+
+Starts with Windows.
+Iqala kanye ne-Windows.
+
+Hide the Windows taskbar
+Fihla ibha yemisebenzi ye-Windows
+
+It comes straight back when you quit Flipside.
+Iyabuya ngokushesha uma uphuma ku-Flipside.
+
+Show Flipside on every screen
+Bonisa i-Flipside kuzo zonke izikrini
+
+The dock and the bar at the top appear on all your monitors.
+Idokhi nebha ephezulu kuvela kuzo zonke izikrini zakho.
+
+Hide the Windows taskbar on my other screens too
+Fihla ibha ye-Windows nakwezinye izikrini
+
+Screenshots
+Izithombe zesikrini
+
+Show Flipside in screenshots and recordings
+Bonisa i-Flipside ezithombeni nasekurekhodweni kwesikrini
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Uma lokhu kuvuliwe, ingilazi igcina isithombe esimile salokho okungemuva bese ivuselela uma ushintsha iwindi.
+
+Puts your normal taskbar back.
+Kubuyisa ibha yakho evamile.
+
+Quit
+Phuma
+
+Dark
+Okumnyama
+
+Clear to frosted.
+Kusuka kokucacile kuya kokufiphele.
+
+Glass opacity
+Ubukhulu bengilazi
+
+Everything else
+Konke okunye
+
+Icons, dock, top bar, Island, widgets, clock and font
+Izithonjana, idokhi, ibha ephezulu, isiqhingi, amawijethi, iwashi nefonti
+
+Each one has its own styles, shapes and colours.
+Ngakunye kunezitayela, izimo nemibala yakho.
+
+Dock
+Idokhi
+
+Show the dock
+Bonisa idokhi
+
+Size
+Usayizi
+
+Where it sits
+Ihlala kuphi
+
+Left
+Kwesobunxele
+
+Right
+Kwesokudla
+
+Magnification
+Ukukhulisa
+
+Hide the dock
+Fihla idokhi
+
+Never
+Ungalokothi
+
+When a window covers it
+Uma iwindi liyimboza
+
+Always
+Njalo
+
+Covered
+Kumboziwe
+
+Coloured window buttons
+Izinkinobho zewindi ezinemibala
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Okubomvu kuyavala, okuphuzi kuyanciphisa, okuluhlaza kuyakhulisa. Ama-app afihla izinkinobho zawo kwezinye izinhlelo agcina ezawo.
+
+Open and close animations
+Ukunyakaza kokuvula nokuvala
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Amawindi akhula esuka kudokhi bese egelezela abuyele kuyo. Esikrinini sakho esikhulu.
+
+Never used them?
+Awukaze ukusebenzise?
+
+Try one out, it takes ten seconds.
+Zama elilodwa, kuthatha imizuzwana eyishumi.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Phusha igundane ekhoneni lesikrini bese ulibeka lapho umzuzwana. Ayaphumula uma umdlalo noma ividiyo igcwalisa isikrini.
+
+Apps
+Ama-app
+
+Show window previews
+Bonisa ukubuka kuqala kwewindi
+
+Rest the mouse on an app that's open.
+Beka igundane phezu kwe-app evulekile.
+
+Mark the apps that are open
+Maka ama-app avulekile
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Amachashazi, imigqa, ukukhanya noma uhlaka. Khetha ku-Izitayela.
+
+Show open apps that aren't kept in the dock
+Bonisa ama-app avulekile angagcinwanga kudokhi
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Donsa izithonjana ukuze uzihlele. Bamba esinye phezu kwesinye ukuze wenze ifolda. Donsela ngaphandle kwedokhi ukuze ususe, chofoza kwesokudla ukuze ugcine.
+
+Show the menu bar
+Bonisa ibha yemenyu
+
+24-hour clock
+Iwashi lamahora angu-24
+
+Show seconds
+Bonisa imizuzwana
+
+Other apps' tray icons
+Izithonjana zamanye ama-app
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Chofoza u-« kubha ukuze uzibonise noma uzifihle. Ukuvala lokhu kusebenza uma i-Flipside iqala ngokuzayo.
+
+The Island
+Isiqhingi
+
+Show the Island
+Bonisa isiqhingi
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Ikhapsuli encane phezulu esikrinini esikhulu. Iphumela umculo nomsindo. Beka igundane phezu kwayo ukuze uyivule.
+
+Lyrics
+Amagama engoma
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Ibonisa amagama ngesikhathi esifanayo nengoma. Ukuze yenze lokho ithumela igama lengoma, umculi nobude ku-lrclib.net, umtapo wamahhala wamagama ezingoma. Ivaliwe ekuqaleni.
+
+When a device connects
+Uma idivayisi ixhuma
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+I-AirPods, i-iPhone, i-iPad noma yini ebhanqwe nale PC. Ibonisa igama, nebhethri uma laziwa.
+
+Any device
+Noma iyiphi idivayisi
+
+Apple only
+I-Apple kuphela
+
+Off
+Kuvaliwe
+
+Timer
+Isibali-sikhathi
+
+Or open search and type “timer 10”.
+Noma vula ukusesha bese uthayipha “timer 10”.
+
+Start a timer
+Qala isibali-sikhathi
+
+1 minute
+Umzuzu ongu-1
+
+5 minutes
+Imizuzu engu-5
+
+10 minutes
+Imizuzu engu-10
+
+25 minutes
+Imizuzu engu-25
+
+1 hour
+Ihora elingu-1
+
+Music
+Umculo
+
+Music wallpapers
+Izithombe zangemuva zomculo
+
+Eight that move to whatever your PC is playing.
+Eziyisishiyagalombili ezinyakaza nalokho okudlalwa yi-PC yakho.
+
+Browse
+Zibuke
+
+Bars and wallpapers in
+Umbala wamabha nezithombe zangemuva
+
+The colour of everything that moves to music.
+Umbala wakho konke okunyakaza nomculo.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Zilalela umsindo odlalwa yi-PC yakho, hhayi imakrofoni. Akukho okurekhodwayo, okulondolozwayo noma okuthunyelwayo.
+
+Tiles
+Amathayela
+
+Shortcut
+Isinqamuleli
+
+Opens search from anywhere.
+Sivula ukusesha noma ngabe ukuphi.
+
+Another program is using this shortcut. Try a different one.
+Olunye uhlelo lusebenzisa lesi sinqamuleli. Zama esinye.
+
+Windows key opens search
+Ukhiye we-Windows uvula ukusesha
+
+Tap it on its own. Shortcuts like Win+E still work.
+Wucindezele wodwa. Izinqamuleli ezifana no-Win+E zisasebenza.
+
+Search files
+Sesha amafayela
+
+Uses Windows' own index of your user folder.
+Isebenzisa inkomba ye-Windows yefolda yakho yomsebenzisi.
+
+Search clipboard history
+Sesha emlandweni webhodi lokunamathisela
+
+Only if clipboard history is on in Windows (Win+V).
+Kuphela uma umlando webhodi uvuliwe ku-Windows (Win+V).
+
+Web
+Iwebhu
+
+Search with
+Sesha nge
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Idokhi yengilazi, ibha yemenyu, isikhungo sokulawula nokusesha kwe-Windows 10 no-11.
+
+Welcome screen
+Isikrini sokwamukela
+
+Set everything up again, and see how it all works.
+Setha konke futhi, ubone ukuthi kusebenza kanjani.
+
+Open
+Vula
+
+What's new
+Okusha
+
+The newest things in Flipside, in moving pictures.
+Izinto ezintsha sha ku-Flipside, ngezithombe ezinyakazayo.
+
+Show
+Bonisa
+
+Get help, hear about new versions and show off your desktop.
+Thola usizo, uzwe ngezinguqulo ezintsha, ubonise ideskithophu yakho.
+
+Join
+Joyina
+
+Its files
+Amafayela ayo
+
+Your settings and a log. They stay on this PC.
+Amasethingi akho nelogi. Kuhlala kule PC.
+
+Updates
+Izibuyekezo
+
+Newer versions
+Izinguqulo ezintsha
+
+Look for new versions
+Bheka izinguqulo ezintsha
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Ibuza i-GitHub kanye ngosuku ukuthi iyiphi entsha sha. Akukho okufakwayo uze ucindezele u-Buyekeza.
+
+Everything Flipside can do that's easy to miss.
+Konke i-Flipside engakwenza okulula ukukuphuthelwa.
+
+Point things out
+Ngiqhubeke ngiboniswa izinto
+
+A small note about something you haven't used yet. One a day at most.
+Inothi elincane mayelana nento ongakayisebenzisi. Kanye ngosuku kuphela.
+
+Not tried yet
+Okungakazanywa
+
+You've used these
+Lokhu usukusebenzisile
+
+Not chosen yet
+Akukakhethwa
+
+Show the AI button
+Bonisa inkinobho ye-AI
+
+In the bar at the top of the screen.
+Kubha ephezulu esikrinini.
+
+Your AI
+I-AI yakho
+
+Pick who answers your questions.
+Khetha ukuthi ubani ophendula imibuzo yakho.
+
+Model
+Imodeli
+
+Bigger models answer better and use up more.
+Amamodeli amakhulu aphendula kangcono futhi asebenzisa okuningi.
+
+Checking…
+Iyahlola…
+
+A separate free app. Pick its model by clicking the name in the chat.
+I-app yamahhala ehlukile. Khetha imodeli yakho ngokuchofoza igama engxoxweni.
+
+Don't have it?
+Awunayo?
+
+Get Ollama
+Thola i-Ollama
+
+Not running
+Ayisebenzi
+
+Running, no models yet
+Iyasebenza, azikabikho izimodeli
+
+Ready, 1 model
+Ilungile, imodeli engu-1
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Okhiye bakhiywa ngokubethela kwe-Windows, ngakho i-akhawunti yakho ye-Windows kule PC kuphela engabavula. Ukhiye uthunyelwa kuphela enkampanini yawo.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+I-Flipside ayithumeli lutho uze ubuze okuthile, bese ithumela kuphela ku-AI oyikhethile. Ayizilondolozi izingxoxo zakho, kodwa leyo nkampani ingagcina okuthumelayo. Okubhaliselwe kwe-Claude noma kwe-ChatGPT akunakho ukhiye, ngakho khetha i-app ye-Claude noma iwebhusayithi ye-ChatGPT.
+
+Saved
+Kulondoloziwe
+
+Flipside never shows it again.
+I-Flipside ayisoze yawubonisa futhi.
+
+Remove
+Susa
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Lokho akubukeki njengokhiye. Wukopishe futhi uwunamathisele wonke.
+
+Windows couldn't save that key.
+I-Windows ayikwazanga ukulondoloza lowo khiye.
+
+Paste your key
+Namathisela ukhiye wakho
+
+Google gives you a key for free
+I-Google ikunika ukhiye wamahhala
+
+Make a key
+Dala ukhiye
+
+Free use has a daily limit.
+Ukusetshenziswa kwamahhala kunomkhawulo wosuku.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Kumahhala ukuwudala. Ukhokhela umbuzo ngamunye, ngokuvamile imali encane kakhulu.
+
+See them big
+Zibone zinkulu
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Zibuke zonke esikrinini esigcwele, nezakho ze-Wallpaper Engine.
+
+Browse everything on the whole screen.
+Zibuke zonke esikrinini esigcwele.
+
+How a new one arrives
+Ukuthi entsha ingena kanjani
+
+Between Flipside's own wallpapers.
+Phakathi kwezithombe zangemuva ze-Flipside.
+
+Circle
+Isiyingi
+
+Wipe
+Sula
+
+Slide
+Shelela
+
+Fade
+Shabalala
+
+Motion
+Ukunyakaza
+
+Turn it off to keep the picture still. That also saves power.
+Kuvale ukuze isithombe sihlale simile. Lokho konga nogesi.
+
+Rest when you're away
+Phumula uma ungekho
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Ngemva kwemizuzu emihlanu ngaphandle kwegundane noma ikhibhodi, okunyakazayo kuyama uze ubuye. Hhayi uma kudlala umculo noma ividiyo.
+
+Flowing colours
+Imibala egelezayo
+
+Handmade
+Okwenziwe ngesandla
+
+Space
+Umkhathi
+
+Moves to your music
+Kunyakaza nomculo wakho
+
+Colour of the music ones
+Umbala wezomculo
+
+It can follow the cover of the song that's playing.
+Ungalandela ikhava yengoma edlalayo.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Lezi zilalela umsindo odlalwa yi-PC yakho, hhayi imakrofoni. Akukho okurekhodwayo, okulondolozwayo noma okuthunyelwayo.
+
+Add a video
+Engeza ividiyo
+
+Choose a video
+Khetha ividiyo
+
+Your videos
+Amavidiyo akho
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Izithombe zangemuva zidlala ngaphandle komsindo futhi ziyama uma iwindi noma umdlalo umboza isikrini.
+
+From your Wallpaper Engine
+Kusuka ku-Wallpaper Engine yakho
+
+Your Steam wallpapers
+Izithombe zakho zangemuva ze-Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Ziboniswa zinkulu namagama azo. Zidlalwa yi-Wallpaper Engine, ngakho iswishi yokunyakaza ayizishintshi. Konke okumakwe njengokwabantu abadala kushiyiwe.
+
+From the cover
+Kusuka kukhava
+
+White
+Okumhlophe
+
+Blue
+Okuluhlaza okwesibhakabhaka
+
+Green
+Okuluhlaza
+
+Amber
+I-amber
+
+Coral
+Ikhorali
+
+Pink
+Okuphinki
+
+Violet
+Okuvayolethi
+
+Remove from this list
+Susa kulolu hlu
+
+Move them around
+Zihambise
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Zikhiyiwe endaweni yazo uze uvule lokhu. Zidonsele lapho uthanda khona, bese uchofoza umaki oluhlaza okwesibhakabhaka.
+
+1 line
+Umugqa ongu-1
+
+Change
+Shintsha
+
+Make your own
+Zenzele eyakho
+
+Pick what it shows, how big and in which colours.
+Khetha ukuthi ibonisa ini, inkulu kangakanani nemibala yayo.
+
+New widget
+Iwijethi entsha
+
+My widget
+Iwijethi yami
+
+Day
+Usuku
+
+Medium
+Okumaphakathi
+
+Time
+Isikhathi
+
+Huge
+Okukhulu kakhulu
+
+Date
+Idethi
+
+Small
+Okuncane
+
+Yours
+Okwakho
+
+Ready-made
+Okulungisiwe
+
+Colours
+Imibala
+
+Photo
+Isithombe
+
+No photo yet
+Asikabikho isithombe
+
+Choose
+Khetha
+
+Focus timer
+Isibali-sikhathi sokugxila
+
+Minutes
+Imizuzu
+
+World clocks
+Amawashi omhlaba
+
+Middle
+Maphakathi
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Amawijethi ahlala phezu kwesithombe sangemuva esikrinini esikhulu, ngemuva kwamawindi. Chofoza kwesokudla ukuze uthole okwengeziwe.
+
+Text
+Umbhalo
+
+Six letters and digits, like FF8800
+Izinhlamvu nezinombolo eziyisithupha, njengo-FF8800
+
+Tall
+Okude
+
+Big
+Okukhulu
+
+Name
+Igama
+
+Shape
+Isimo
+
+In the middle
+Maphakathi nendawo
+
+Or against the left side.
+Noma ngakwesobunxele.
+
+Your own words
+Amagama akho
+
+Hello
+Sawubona
+
+Turn lyrics on under Island to see the words.
+Vula amagama engoma ngaphansi kwesiqhingi ukuze uwabone.
+
+Line
+Umugqa
+
+Up
+Phezulu
+
+Down
+Phansi
+
+Add a line
+Engeza umugqa
+
+Add
+Engeza
+
+What it shows
+Ibonisa ini
+
+Pick a pair
+Khetha ipheya
+
+Or type your own.
+Noma thayipha eyakho.
+
+Finished?
+Usuqedile?
+
+It's already on your desktop.
+Isivele ikudeskithophu yakho.
+
+Delete
+Sula unomphela
+
+Done
+Kwenziwe
+
+Changed your mind?
+Ushintshe umqondo?
+
+Puts everything back to how it was before the last setup.
+Kubuyisela konke njengoba bekunjalo ngaphambi kwesilungiselelo sokugcina.
+
+Go back
+Buyela emuva
+
+Right-click one of yours to remove it.
+Chofoza kwesokudla esinye sezakho ukuze usisuse.
+
+Keep the way it looks now
+Gcina ukubukeka kwamanje
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Kulondoloza isithombe sangemuva, imibala, izithonjana, idokhi namawijethi.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Isilungiselelo sishintsha isithombe sangemuva, imodi ekhanyayo noma emnyama, izithonjana, idokhi namawijethi. Ama-app akho nakho konke okunye kuhlala kunjalo.
+
+Clear
+Okucacile
+
+Outline
+Umugqa ongaphandle
+
+Default
+Okuzenzakalelayo
+
+Tinted
+Okunombala
+
+Bold
+Okugqamile
+
+Pixel
+Amaphikseli
+
+Pastel
+Imibala ethambile
+
+Neon
+I-neon
+
+Mono
+Umbala owodwa
+
+Circles
+Iziyingi
+
+Dotted
+Okwamachashazi
+
+Squares
+Izikwele
+
+Hexagons
+Izinhlangothi eziyisithupha
+
+Flowers
+Izimbali
+
+After hours
+Ngemva kokuvala
+
+Ink
+Uyinki
+
+Sunday paper
+Iphephandaba langeSonto
+
+Glass tiles
+Amathayela engilazi
+
+Paper
+Iphepha
+
+Red
+Okubomvu
+
+Sherbet
+Isorbet
+
+Butter
+Ibhotela
+
+Mint
+I-mint
+
+Rose
+Irozi
+
+Lilac
+I-lilac
+
+Deep end
+Amanzi ajulile
+
+Navy
+Okuluhlaza okumnyama
+
+Record shop
+Isitolo samarekhodi
+
+Greenhouse
+Indlu yezitshalo
+
+Forest
+Ihlathi
+
+Arcade
+Indawo yemidlalo
+
+Far out
+Kude kakhulu
+
+Bare
+Okulula
+
+No tile
+Alikho ithayela
+
+Late shift
+Ishifu yasebusuku
+
+Glow
+Ukukhanya
+
+Rings
+Amaringi
+
+Black
+Okumnyama tsu
+
+Cartridge
+Ikhathriji
+
+Lines
+Imigqa
+
+Typewriter
+Umshini wokubhala
+
+Soft play
+Umdlalo othambile
+
+Minimal
+Okuncane kakhulu
+
+Friendly
+Okunobungane
+
+Cover
+Ikhava
+
+Dots
+Amachashazi
+
+Before
+Ngaphambili
+
+Go back to how it was
+Kubuyisele njengakuqala
+
+Save this one…
+Londoloza lokhu…
+
+Drops
+Amaconsi
+
+Leaves
+Amaqabunga
+
+Frame
+Uhlaka
+
+Roman
+Isi-Roman
+
+Digital
+Kwedijithali
+
+Clean
+Okuhlanzekile
+
+Bookish
+Okwencwadi
+
+Handwritten
+Okubhalwe ngesandla
+
+Comic
+Amahlaya
+
+Style
+Isitayela
+
+Colour
+Umbala
+
+No colour
+Awukho umbala
+
+Corners
+Amakhona
+
+Square to round.
+Kusuka kwisikwele kuya kwisiyingi.
+
+Surprise me
+Ngimangaze
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Kuxuba ukubukeka okusha. Isithombe sangemuva namawijethi kuhlala endaweni.
+
+Back to normal
+Buyela kokuvamile
+
+Every style on this page, the way Flipside comes.
+Zonke izitayela kuleli khasi, njengoba i-Flipside ifika.
+
+Reset
+Setha kabusha
+
+Icons
+Izithonjana
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Okwamachashazi, umugqa ongaphandle nombala owodwa kubonisa imibala yako uma igundane liphezu kwako.
+
+Rounded
+Okuyindilinga
+
+For the Tinted style.
+Yesitayela esinombala.
+
+Stretch across the screen
+Yelula isikrini sonke
+
+From one side to the other, like a taskbar.
+Kusuka kolunye uhlangothi kuya kolunye, njengebha yemisebenzi.
+
+Open apps
+Ama-app avulekile
+
+Mark
+Umaki
+
+Turned off right now. Picking one turns them back on.
+Kuvaliwe okwamanje. Ukukhetha owodwa kuyakuvula futhi.
+
+Black or white, whichever shows best
+Okumnyama noma okumhlophe, noma yikuphi okubonakala kangcono
+
+Top bar
+Ibha ephezulu
+
+Not for Shade or None.
+Hhayi kwesithunzi noma lutho.
+
+Cover takes its colour from the song that's playing.
+Ikhava ithatha umbala wayo engomeni edlalayo.
+
+Always dark enough to read.
+Kuhlala kumnyama ngokwanele ukuze kufundeke.
+
+Widgets you've given their own colours keep them.
+Amawijethi owanike imibala yawo ayayigcina.
+
+Clock
+Iwashi
+
+Menus, search and control centre
+Amamenyu, ukusesha nesikhungo sokulawula
+
+Letters
+Izinhlamvu
+
+Font
+Ifonti
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Imodi ekhanyayo nemnyama nokuthi ingilazi icace kangakanani kungaphansi kokuthi Ukubukeka. Londoloza ukubukeka konke ku-Izilungiselelo ezigcwele.
+
+The time on a glass dial.
+Isikhathi ewashini lengilazi.
+
+PC stats
+Isimo se-PC
+
+Processor, memory and storage.
+Iphrosesa, imemori nesitoreji.
+
+Calendar
+Ikhalenda
+
+Today and the month around it.
+Namuhla, nenyanga yakhona.
+
+Now playing
+Okudlala manje
+
+The song, its cover and buttons, with bars that follow the sound.
+Ingoma, ikhava yayo nezinkinobho, namabha alandela umsindo.
+
+The words, in time with the song.
+Amagama ngesikhathi esifanayo nengoma.
+
+Visualizer
+Isibonisi somsindo
+
+Just the bars, moving to your music.
+Amabha kuphela, anyakaza nomculo wakho.
+
+Click to start. Scroll on it to change the minutes.
+Chofoza ukuze uqale. Skrola phezu kwaso ukuze ushintshe imizuzu.
+
+The time in three places.
+Isikhathi ezindaweni ezintathu.
+
+One of your pictures, on your desktop.
+Esinye sezithombe zakho kudeskithophu.
+
+Processor
+Iphrosesa
+
+Memory
+Imemori
+
+Storage
+Isitoreji
+
+Done editing
+Qeda ukuhlela
+
+Edit widgets
+Hlela amawijethi
+
+Hide this widget
+Fihla le wijethi
+
+Put widgets back in the corner
+Buyisela amawijethi ekhoneni
+
+Widget Settings…
+Amasethingi amawijethi…
+
+Sky
+Isibhakabhaka
+
+Your own
+Ukuzikhethela
+
+Square
+Isikwele
+
+Wide
+Okubanzi
+
+Music bars
+Amabha omculo
+
+Nothing playing
+Akukho okudlalayo
+
+Play something in any app
+Dlala okuthile kunoma iyiphi i-app
+
+Lyrics are off
+Amagama engoma avaliwe
+
+This player doesn't say where it is
+Lesi sidlali asisho ukuthi sikuphi
+
+Asks lrclib.net for the words of each song
+Icela amagama engoma ngayinye ku-lrclib.net
+
+Turn on
+Vula
+
+Click to stop
+Chofoza ukuze umise
+
+min focus
+imiz. yokugxila
+
+Tomorrow
+Kusasa
+
+Yesterday
+Izolo
+
+Today
+Namuhla
+
+Click to choose a photo
+Chofoza ukuze ukhethe isithombe
+
+That photo isn't there any more
+Leso sithombe asisekho lapho
+
+Choose a photo
+Khetha isithombe
+
+Time with seconds
+Isikhathi nemizuzwana
+
+Greeting
+Isibingelelo
+
+Battery
+Ibhethri
+
+Song
+Ingoma
+
+Artist
+Umculi
+
+Large
+Okukhudlwana
+
+Good night
+Ulale kahle
+
+Good morning
+Sawubona ekuseni
+
+Good afternoon
+Sawubona emini
+
+Good evening
+Sawubona ntambama
+
+Plugged in
+Iyashaja
+
+No timer
+Asikho isibali-sikhathi
+
+Empty
+Akunalutho
+
+Choose a photo…
+Khetha isithombe…
+
+Change this widget…
+Shintsha le wijethi…
+
+Colour…
+Umbala…
+
+Your own…
+Ukuzikhethela…
+
+Bluetooth
+Bluetooth
+
+Network
+Inethiwekhi
+
+Now Playing
+Okudlala manje
+
+Dark Mode
+Imodi emnyama
+
+Night Light
+Ukukhanya kwasebusuku
+
+Second Screen
+Isikrini sesibili
+
+Screenshot
+Isithombe sesikrini
+
+Screen Recording
+Ukurekhoda isikrini
+
+Keep Awake
+Hlala uphapheme
+
+Focus
+Ukugxila
+
+Display
+Isibonisi
+
+Sound
+Umsindo
+
+Not available
+Akutholakali
+
+On
+Kuvuliwe
+
+This screen can't be dimmed from Windows
+Lesi sikrini asikwazi ukufiphazwa nge-Windows
+
+Edit Controls
+Hlela izilawuli
+
+Not Playing
+Akudlali
+
+No paired devices
+Awekho amadivayisi abhanqiwe
+
+Bluetooth is off
+I-Bluetooth ivaliwe
+
+Bluetooth Settings…
+Amasethingi e-Bluetooth…
+
+Output
+Okuphumayo
+
+Looking for speakers…
+Ifuna izipikha…
+
+Play something and it shows up here
+Dlala okuthile, kuzovela lapha
+
+Time's up
+Isikhathi siphelile
+
+Again
+Futhi
+
+Stop
+Misa
+
++1 min
++1 umz.
+
+This player doesn't say where it is in the song
+Lesi sidlali asisho ukuthi sikuphi engomeni
+
+Stop the timer
+Misa isibali-sikhathi
+
+Music wallpapers…
+Izithombe zangemuva zomculo…
+
+Hide the Island
+Fihla isiqhingi
+
+Island Settings…
+Amasethingi esiqhingi…
+
+Connected
+Kuxhunyiwe
+
+Case
+Ibhokisi
+
+Empty Recycle Bin…
+Thulula uMgqomo Kadoti…
+
+Rename…
+Qamba kabusha…
+
+Take it apart
+Hlakaza ifolda
+
+Remove from Dock
+Susa kudokhi
+
+Keep in Dock
+Gcina kudokhi
+
+Put in a folder…
+Faka kufolda…
+
+New folder
+Ifolda entsha
+
+Show in File Explorer
+Bonisa ku-File Explorer
+
+Dock Settings…
+Amasethingi edokhi…
+
+Take out of the folder
+Khipha kufolda
+
+Name this folder
+Qamba le folda
+
+Cancel
+Khansela
+
+Settings
+Amasethingi
+
+Files
+Amafayela
+
+Actions
+Izenzo
+
+Default apps
+Ama-app azenzakalelayo
+
+Browser, music, player
+Isiphequluli, umculo, isidlali
+
+Resolution, scale, HDR
+Ukucaca, isikali, HDR
+
+Sound settings
+Amasethingi omsindo
+
+Speakers, microphone
+Izipikha, imakrofoni
+
+Wi-Fi settings
+Amasethingi e-Wi-Fi
+
+Networks
+Amanethiwekhi
+
+Bluetooth & devices
+I-Bluetooth namadivayisi
+
+Headphones, mice, phones
+Amahedifoni, igundane, ifoni
+
+Background
+Ingemuva
+
+Dark mode, accent
+Imodi emnyama, umbala ogqamile
+
+Themes
+Izindikimba
+
+Windows themes
+Izindikimba ze-Windows
+
+Lock screen
+Isikrini sokukhiya
+
+Picture, status
+Isithombe, isimo
+
+Taskbar
+Ibha yemisebenzi
+
+Icons, behaviour
+Izithonjana, ukuziphatha
+
+Start menu
+Imenyu yokuqala
+
+Layout, folders
+Isakhiwo, amafolda
+
+Installed apps
+Ama-app afakiwe
+
+Uninstall, change
+Khipha, shintsha
+
+Startup apps
+Ama-app okuqala
+
+What opens at sign-in
+Okuvulekayo uma ungena
+
+Windows Update
+Windows Update
+
+Get updates
+Thola izibuyekezo
+
+Free up space
+Khulula indawo
+
+Notifications
+Izaziso
+
+Alerts, do not disturb
+Izexwayiso, ungaphazamisi
+
+Power
+Amandla
+
+Screen and sleep times
+Izikhathi zesikrini nezokulala
+
+Mouse
+Igundane
+
+Speed, buttons
+Isivinini, izinkinobho
+
+Keyboard
+Ikhibhodi
+
+Typing, shortcuts
+Ukuthayipha, izinqamuleli
+
+Date & time
+Idethi nesikhathi
+
+Time zone, clock
+Umkhawulo wesikhathi, iwashi
+
+Region, keyboards
+Isifunda, amakhibhodi
+
+Accounts
+Ama-akhawunti
+
+Your info
+Imininingwane yakho
+
+Privacy
+Ubumfihlo
+
+Permissions
+Izimvume
+
+Gaming
+Imidlalo
+
+Game mode, captures
+Imodi yomdlalo, okuthwetshuliwe
+
+Night light settings
+Amasethingi okukhanya kwasebusuku
+
+Warmer colours
+Imibala efudumele
+
+Multitasking
+Imisebenzi eminingi
+
+Snap, desktops
+Ukunamathelisa amawindi, amadeskithophu
+
+About this PC
+Mayelana nale PC
+
+Specs, name
+Imininingwane, igama
+
+Troubleshoot
+Xazulula izinkinga
+
+Fix problems
+Lungisa izinkinga
+
+Fonts
+Amafonti
+
+Add and view fonts
+Engeza futhi ubuke amafonti
+
+Accessibility
+Ukufinyeleleka
+
+Text size, contrast
+Usayizi wombhalo, ukugqama
+
+Printers & scanners
+Amaphrinta namaskena
+
+Add a printer
+Engeza iphrinta
+
+Private networks
+Amanethiwekhi ayimfihlo
+
+Switch light and dark
+Shintsha okukhanyayo nokumnyama
+
+Warmer screen colours
+Imibala yesikrini efudumele
+
+Lock this PC
+Khiya le PC
+
+Put this PC to sleep
+Lalisa le PC
+
+Stop this PC sleeping, or let it sleep again
+Vimba i-PC ingalali, noma uyivumele futhi
+
+Restart
+Qala kabusha
+
+Asks first
+Iyabuza kuqala
+
+Shut Down
+Cisha
+
+Empty Recycle Bin
+Thulula uMgqomo Kadoti
+
+Capture part of the screen
+Thwebula ingxenye yesikrini
+
+Record Screen
+Rekhoda isikrini
+
+Record a video
+Rekhoda ividiyo
+
+Hide every window
+Fihla wonke amawindi
+
+See everything that's open
+Bona konke okuvulekile
+
+Mute
+Thulisa
+
+Turn sound on or off
+Vula noma uvale umsindo
+
+Play or Pause
+Dlala noma umise
+
+Control your music
+Lawula umculo wakho
+
+Next Track
+Ingoma elandelayo
+
+Skip this song
+Yeqa le ngoma
+
+5 Minute Timer
+Isibali semizuzu engu-5
+
+Counts down at the top
+Sibala sehle phezulu esikrinini
+
+10 Minute Timer
+Isibali semizuzu engu-10
+
+25 Minute Timer
+Isibali semizuzu engu-25
+
+Stop Timer
+Misa isibali-sikhathi
+
+Ends the countdown
+Kuqeda ukubala
+
+Wallpapers
+Izithombe zangemuva
+
+Browse them on the whole screen
+Zibuke esikrinini esigcwele
+
+Change the whole look with one click
+Shintsha konke ukubukeka ngokuchofoza okukodwa
+
+Undo Setup
+Hlehlisa isilungiselelo
+
+Go back to how your desktop was
+Buyisela ideskithophu njengoba yayinjalo
+
+Put things on your desktop, or make your own
+Beka izinto kudeskithophu, noma uzenzele ezakho
+
+Show or hide the words of songs
+Bonisa noma ufihle amagama ezingoma
+
+Focus Timer
+Isibali-sikhathi sokugxila
+
+Starts the minutes you picked for the focus widget
+Siqala imizuzu oyikhethele iwijethi yokugxila
+
+Look, dock and bar
+Ukubukeka, idokhi nebha
+
+Bring back the normal taskbar
+Buyisa ibha yemisebenzi evamile
+
+Setup, changes the whole look
+Isilungiselelo, sishintsha konke ukubukeka
+
+Calculator · Press Enter to copy
+Umshini wokubala · Cindezela u-Enter ukuze ukopishe
+
+Timer · Press Enter to start
+Isibali-sikhathi · Cindezela u-Enter ukuze uqale
+
+Web · Your browser
+Iwebhu · Isiphequluli sakho
+
+App
+I-app
+
+Search apps
+Sesha ama-app
+
+Run
+Qalisa
+
+Moving
+Okunyakazayo
+
+Your Windows wallpaper
+Isithombe sakho sangemuva se-Windows
+
+Picture
+Isithombe
+
+Video
+Ividiyo
+
+Asking Wallpaper Engine…
+Ibuza i-Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Sivela kancane, ngoba i-Wallpaper Engine isibonisa ngokwayo
+
+Next kind
+Uhlobo olulandelayo
+
+Use it
+Sebenzisa
+
+Close
+Vala
+
+Silk
+Usilika
+
+Tide
+Igagasi lolwandle
+
+Dunes
+Izindunduma zesihlabathi
+
+Fern
+Ifeni
+
+Petals
+Amacembe ezimbali
+
+Graphite
+I-graphite
+
+Cut paper
+Iphepha elisikiwe
+
+Marbled ink
+Uyinki wemabula
+
+Retro print
+Ukuphrinta kwakudala
+
+Black hole
+Umgodi omnyama
+
+Galaxy
+Umthala
+
+Eclipse
+Ukufiphala kwelanga
+
+Bars
+Amabha
+
+Dot matrix
+Igridi yamachashazi
+
+Ring
+Iringi
+
+Wave
+Igagasi
+
+Ridges
+Imiqolo yezintaba
+
+Record
+Irekhodi
+
+Ripples
+Amaza
+
+Skyline
+Umumo wedolobha
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+I-Wallpaper Engine ayifunanga ukukubonisa lokho. Vula i-Wallpaper Engine ukhethe khona.
+
+This wallpaper couldn't be shown.
+Lesi sithombe sangemuva asikwazanga ukuboniswa.
+
+That video isn't there any more.
+Leyo vidiyo ayisekho lapho.
+
+Windows can't play this video. Try an MP4 (H.264).
+I-Windows ayikwazi ukudlala le vidiyo. Zama i-MP4 (H.264).
+
+There's no picture in this video.
+Le vidiyo ayinaso isithombe.
+
+Top left
+Phezulu kwesobunxele
+
+Top right
+Phezulu kwesokudla
+
+Bottom left
+Phansi kwesobunxele
+
+Bottom right
+Phansi kwesokudla
+
+All apps
+Wonke ama-app
+
+Show the desktop
+Bonisa ideskithophu
+
+All open windows
+Wonke amawindi avulekile
+
+Lock the PC
+Khiya i-PC
+
+Push your mouse into the glowing corner
+Phusha igundane ekhoneni elikhanyayo
+
+Skip
+Yeqa
+
+That's a hot corner!
+Yilelo-ke ikhona elisebenzayo!
+
+You're all set
+Konke sekulungile
+
+Set more corners
+Setha amanye amakhona
+
+Looking for the lyrics…
+Ifuna amagama engoma…
+
+No timed lyrics for this one
+Awekho amagama anesikhathi ale ngoma
+
+Looking…
+Iyafuna…
+
+You have the newest version.
+Unenguqulo entsha sha.
+
+Restarting…
+Iqala kabusha…
+
+See if there's a newer Flipside.
+Bheka ukuthi ikhona yini i-Flipside entsha.
+
+Update
+Buyekeza
+
+Check
+Hlola
+
+A new version
+Inguqulo entsha
+
+Couldn't reach GitHub. Try again later.
+Ayikwazanga ukufinyelela ku-GitHub. Zama ngokuhamba kwesikhathi.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+I-Flipside ayikwazi ukushintsha amafayela efoldeni layo. Thola inguqulo entsha ku-GitHub esikhundleni salokho.
+
+The download came through damaged, so nothing was changed. Try again.
+Okulandiwe kufike konakele, ngakho akukho okushintshile. Zama futhi.
+
+The download stopped, so nothing was changed. Try again.
+Ukulanda kumile, ngakho akukho okushintshile. Zama futhi.
+
+Flipside will be back in a moment.
+I-Flipside izobuya maduze.
+
+The update didn't work
+Ukubuyekeza akuphumelelanga
+
+Would you like to update?
+Ufuna ukubuyekeza?
+
+All your settings are just how you left them.
+Wonke amasethingi akho anjengoba uwashiyile.
+
+Not now
+Hhayi manje
+
+Yes, update
+Yebo, buyekeza
+
+Open GitHub
+Vula i-GitHub
+
+Nice
+Kuhle
+
+What's new in Flipside
+Okusha ku-Flipside
+
+Welcome to Flipside
+Siyakwamukela ku-Flipside
+
+Continue
+Qhubeka
+
+Start using Flipside
+Qala ukusebenzisa i-Flipside
+
+How do you want it laid out?
+Uthanda kuhlelwe kanjani?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Khetha okukodwa ubuke isikrini sishintsha. Ungakushintsha kamuva kumasethingi.
+
+Dock and top bar
+Idokhi nebha ephezulu
+
+The full Flipside look
+Ukubukeka okugcwele kwe-Flipside
+
+Just the dock
+Idokhi kuphela
+
+Nothing at the top
+Akukho lutho phezulu
+
+Just the top bar
+Ibha ephezulu kuphela
+
+Keeps the Windows taskbar
+Kugcina ibha yemisebenzi ye-Windows
+
+Show it on
+Ukuthi iboniswe kuphi
+
+Every monitor
+Zonke izikrini
+
+My main monitor only
+Isikrini sami esikhulu kuphela
+
+It comes straight back if you quit Flipside.
+Uma uphuma ku-Flipside, ibuya khona manjalo.
+
+Your dock
+Idokhi yakho
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Ukhethe isakhiwo esingenayo idokhi, ngakho akukho okusethwayo lapha.
+
+Show the dock after all
+Bonisa idokhi noma kunjalo
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Iphansi esikrinini manje. Hambisa lezi uyibuke, bese uhambisa igundane phezu kwayo.
+
+How much icons grow
+Ukuthi izithonjana zikhula kangakanani
+
+When your mouse is over them.
+Uma igundane liphezu kwazo.
+
+Show open windows
+Bonisa amawindi avulekile
+
+Small live pictures when you hover over an app.
+Izithombe ezincane ezibukhoma uma ukhomba i-app.
+
+The Island and widgets
+Isiqhingi namawijethi
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Amawijethi ahlala phezu kwesithombe sangemuva, ngemuva kwamawindi, ngakho uzowabona uma usuqedile lapha.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Ikhapsuli ephezulu ephumela umculo, umsindo nezibali-sikhathi. Beka igundane phezu kwayo ukuze uyivule. Ukuze uthole isibali-sikhathi, vula ukusesha uthayiphe “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Akhiyiwe endaweni yawo. Vula lokhu ukuze uwadonse uma usuqedile lapha, bese uchofoza umaki oluhlaza okwesibhakabhaka ukuze uwakhiye futhi.
+
+Pick your look
+Khetha ukubukeka kwakho
+
+This changes the dock, the menus and every panel.
+Lokhu kushintsha idokhi, amamenyu nawo wonke amaphaneli.
+
+Changes Windows and your apps too.
+Kushintsha ne-Windows nama-app akho.
+
+Icon colour
+Umbala wezithonjana
+
+Sound and everyday things
+Umsindo nezinto zansuku zonke
+
+The volume changes as you move it.
+Umsindo uyashintsha njengoba uhambisa.
+
+Volume
+Izinga lomsindo
+
+Shortcuts like Win+E still work.
+Izinqamuleli ezifana no-Win+E zisasebenza.
+
+Red closes, yellow minimises, green fills the screen.
+Okubomvu kuyavala, okuphuzi kuyanciphisa, okuluhlaza kugcwalisa isikrini.
+
+Windows pour into the dock
+Amawindi agelezela kudokhi
+
+When you open, close or minimise them.
+Uma uwavula, uwavala noma uwanciphisa.
+
+How to use it
+Isebenza kanjani
+
+Try them now if you like. Click anywhere else to close what opens.
+Zama manje uma uthanda. Chofoza kwenye indawo ukuze uvale okuvulekile.
+
+Tap the Windows key
+Cindezela ukhiye we-Windows
+
+Click the magnifying glass at the top
+Chofoza isibonakhulu esiphezulu
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Chofoza i-app ukuze uyivule, uphinde uchofoze ukuze uyinciphise. Donsa ukuze uhlele, chofoza kwesokudla ukuze uthole okwengeziwe.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Amamenyu angakwesobunxele angawe-app oyisebenzisayo. Umculo, umsindo newashi kungakwesokudla.
+
+Control centre
+Isikhungo sokulawula
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Amaswishi amabili amancane eduze kwewashi. Umsindo, ukukhanya, imodi emnyama nezithombe zesikrini.
+
+Window buttons
+Izinkinobho zewindi
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Ngakwesokudla kwewindi ngalinye. Okubomvu kuyavala, okuphuzi kuyanciphisa, okuluhlaza kugcwalisa isikrini.
+
+Ask an AI
+Buza i-AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Khetha i-Claude, i-ChatGPT, i-Gemini, i-Muse noma esebenza ku-PC yakho. Akukho okuthunyelwayo uze ubuze.
+
+Settings and quitting
+Amasethingi nokuphuma
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Sesha u-"Flipside" ukuze uthole amasethingi, noma u-"Phuma ku-Flipside" ukuze ubuyisele i-Windows evamile.
+
+This is what it looks like once you've picked one.
+Kubukeka kanje uma usukhethe eyodwa.
+
+Easiest
+Okulula kakhulu
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+I-app ye-Claude noma iwebhusayithi ye-ChatGPT. Umbuzo wakho uvuleka khona, usulungele ukuthunyelwa.
+
+Free, right in the bar
+Mahhala, khona kubha
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+I-Gemini ngokhiye wamahhala we-Google, noma i-Ollama esebenza ku-PC yakho.
+
+With your own API key
+Ngokhiye wakho we-API
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+I-Claude, i-ChatGPT noma i-Muse kubha. Uyabakhokhela ngalokho okusebenzisayo.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Chofoza “Engeza i-AI” kubha ephezulu ukuze ukhethe. Kulungile nokukweqa lokhu.
+
+Ask your AI
+Buza i-AI yakho
+
+Allow user tracking?
+Vumela ukulandelelwa komsebenzisi?
+
+It shows the person who makes Flipside how many people are using it.
+Kubonisa umenzi we-Flipside ukuthi bangaki abayisebenzisayo.
+
+What it sends
+Okuthumelayo
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Ukuthi i-Flipside ivuliwe, kanye njalo ngemizuzu eyishumi, nenguqulo yayo nekhodi engahleliwe eshintsha njalo uma iqala.
+
+What it never sends
+Okungalokothi kukuthumele
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Igama lakho, amafayela noma yini oyenzayo ku-PC. Ikheli lakho le-inthanethi alilondolozwa.
+
+Yes, allow
+Yebo, vumela
+
+No thanks
+Cha, ngiyabonga
+
+You can change this any time in Settings, under About.
+Ungakushintsha lokhu noma nini kumasethingi, ngaphansi kokuthi Mayelana.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Chofoza isithonjana se-Flipside ekhoneni eliphezulu kwesobunxele ukuze uthole amasethingi, noma uphume ubuyisele i-Windows evamile.\nUngakubona futhi lokhu kumasethingi, ngaphansi kokuthi Mayelana.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Sesha u-"Flipside" ukuze uvule amasethingi, noma u-"Phuma ku-Flipside" ukuze ubuyisele i-Windows evamile.\nUngakubona futhi lokhu kumasethingi, ngaphansi kokuthi Mayelana.
+
+It didn't send. Check your internet and try again.
+Akuthunyelwanga. Hlola i-inthanethi uzame futhi.
+
+Your complaint
+Isikhalazo sakho
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Kuthumela okubhalayo, inguqulo yakho ye-Flipside neye-Windows. Sicela ungabhali amagama, amaphasiwedi noma okuyimfihlo.
+
+Send
+Thumela
+
+Write a few words first.
+Bhala amagama ambalwa kuqala.
+
+Sending…
+Iyathumela…
+
+Something wrong?
+Ingabe kukhona okungalungile?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Tshela umenzi we-Flipside. Sonke siyafundwa, kodwa akukho mpendulo engavela lapha.
+
+Complaints
+Izikhalazo
+
+Test
+Ukuhlola
+
+Server and Clients
+Iseva namaklayenti
+
+Find in All Scripts
+Thola kuzo zonke izikripthi
+
+Recent places
+Izindawo zakamuva
+
+Play
+Dlala
+
+Play or Stop
+Dlala noma misa
+
+Pause
+Misa kancane
+
+Next Frame
+Uhlaka olulandelayo
+
+Build Settings…
+Amasethingi okwakha…
+
+Build and Run
+Yakha uqalise
+
+Recent projects
+Amaphrojekthi akamuva
+
+Start Debugging
+Qala ukulungisa amaphutha
+
+Run Without Debugging
+Qalisa ngaphandle kokulungisa amaphutha
+
+Command Palette…
+Uhlu lwemiyalo…
+
+Go to File…
+Iya kufayela…
+
+Find in All Files
+Thola kuwo wonke amafayela
+
+Render
+Render
+
+Render Image
+Yenza isithombe
+
+Render Animation
+Yenza ukunyakaza
+
+Play Animation
+Dlala ukunyakaza
+
+Recent files
+Amafayela akamuva
+
+Speakers
+Izipikha
+
+Not connected
+Akuxhunyiwe
+
+Data
+Idatha
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Sula unomphela konke okukuMgqomo Kadoti? Lokhu akunakuhlehliswa.
+
+Restart your PC now? Save your work first.
+Qala kabusha i-PC manje? Londoloza umsebenzi wakho kuqala.
+
+Shut down your PC now? Save your work first.
+Cisha i-PC manje? Londoloza umsebenzi wakho kuqala.
+
+Stopped.
+Kumile.
+
+Choose your AI
+Khetha i-AI yakho
+
+Switch AI
+Shintsha i-AI
+
+Try again
+Zama futhi
+
+Settings, AI
+Amasethingi, AI
+
+AI settings
+Amasethingi e-AI
+
+Google gives you one free.
+I-Google ikunika owodwa mahhala.
+
+Making one is free, then you pay for what you use.
+Kumahhala ukuwudala, bese ukhokhela okusebenzisayo.
+
+Add key
+Engeza ukhiye
+
+Ask, and it opens in Claude
+Buza, kuzovuleka ku-Claude
+
+Ask, and it opens in ChatGPT
+Buza, kuzovuleka ku-ChatGPT
+
+Claude app
+I-app ye-Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Mahhala, akukho khiye. Ivula umbuzo wakho ku-app ye-Claude noma kuwebhusayithi.
+
+ChatGPT website
+Iwebhusayithi ye-ChatGPT
+
+Free, no key. Opens your question in your browser.
+Mahhala, akukho khiye. Ivula umbuzo wakho kusiphequluli.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Mahhala, akukho khiye. Isebenza ku-PC yakho, ngakho akukho okuphumayo.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Idinga ukhiye. I-Google inezinga lamahhala, futhi ingasebenzisa okuthayipha khona ukuthuthukisa imikhiqizo yayo.
+
+Get a key
+Thola ukhiye
+
+Needs an API key. You pay Anthropic for what you use.
+Idinga ukhiye we-API. Ukhokhela i-Anthropic ngalokho okusebenzisayo.
+
+Needs an API key. You pay OpenAI for what you use.
+Idinga ukhiye we-API. Ukhokhela i-OpenAI ngalokho okusebenzisayo.
+
+Needs an API key. You pay Meta for what you use.
+Idinga ukhiye we-API. Ukhokhela i-Meta ngalokho okusebenzisayo.
+
+Counting
+Ukubala
+
+Count me
+Ngibale
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Kubonisa umenzi we-Flipside ukuthi enye ikhophi ivuliwe, nokuthi iyiphi inguqulo. Akulokothi kusho ukuthi ungubani.
+
+left
+kwesobunxele
+
+right
+kwesokudla
+
+bottom
+phansi
+
+top left
+phezulu kwesobunxele
+
+top right
+phezulu kwesokudla
+
+bottom left
+phansi kwesobunxele
+
+bottom right
+phansi kwesokudla
+
+Folder
+Ifolda
+
+Speaks your language
+Ikhuluma ulimi lwakho
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Lukhethe kumasethingi, ngaphansi kokuthi Okujwayelekile. Futhi kanye ngosuku inothi elincane likubonisa into ongakayizami.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Izilungiselelo zishintsha isithombe sangemuva, imibala, izithonjana, idokhi namawijethi kanyekanye. Zikumasethingi, ngaphansi kokuthi Izilungiselelo ezigcwele, futhi ungabuyela emuva noma nini.
+
+Make every part your own
+Yenza yonke ingxenye ibe ngeyakho
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Izitayela zezithonjana eziyishumi nanye, izimo eziyisishiyagalombili, nezitayela ezihlukile zedokhi, ibha ephezulu, isiqhingi, amawijethi, iwashi nefonti. Amasethingi, bese kuba Izitayela.
+
+See your wallpapers big
+Bona izithombe zakho zangemuva zinkulu
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Chofoza ilogo ye-Flipside, bese kuba Izithombe zangemuva. Uma une-Wallpaper Engine, nezayo zikhona.
+
+Says hello to your AirPods
+Ibingelela i-AirPods yakho
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Uma i-AirPods, i-iPhone noma okubhanqiwe kuxhuma, isiqhingi siyakubonisa, nebhethri uma laziwa. Amasethingi, bese kuba Isiqhingi.
+
+Lyrics, and wallpapers that hear music
+Amagama engoma, nezithombe zangemuva ezilalela umculo
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Beka igundane phezu kwesiqhingi ukuze uthole isidlali esigcwele. Amagama avaliwe uze uwavule. Izithombe zangemuva ezintsha eziyisishiyagalombili zinyakaza nomculo wakho.
+
+Make your own widgets
+Zenzele amawijethi akho
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Khetha ukuthi abonisa ini bese unika ngalinye imibala yalo. Kukhona nokudlala manje, isibali-sikhathi sokugxila, amawashi omhlaba nesithombe.
+
+Dotted icons and folders
+Izithonjana zamachashazi namafolda
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Izithonjana zamachashazi zikhanya ngombala ogcwele ngaphansi kwegundane. Donsela i-app phezu kwenye kudokhi ukuze wenze ifolda.
+
+For people who make things
+Okwabantu abakha izinto
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+I-Roblox Studio, i-Unity, i-Blender ne-VS Code zithola imenyu yazo kubha ephezulu. Zichofoze kwesokudla kudokhi ukuze uthole amaphrojekthi akamuva.
+
+AI
+AI
+
+Search languages
+Sesha izilimi
+
+No language with that name.
+Alukho ulimi olunalelo gama.
+
+Choose your language
+Khetha ulimi lwakho
+
+You can change it later in Settings, under General.
+Ungalushintsha kamuva kumasethingi, ngaphansi kokuthi Okujwayelekile.
+
+Write a script that says hello
+Bhala isikripthi esibingelelayo
+
+Here's one in Python:
+Nasi esisodwa nge-Python:
+
+Save it as *hello.py*, then run it.
+Silondoloze njengo-*hello.py*, bese usiqalisa.
+
+Save it as hello.py, then run it.
+Silondoloze njengo-hello.py, bese usiqalisa.
+
+Example, not a real answer
+Isibonelo, hhayi impendulo yangempela
+
+Got an idea for dinner tonight?
+Unawo umbono wesidlo sakusihlwa namuhla?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Kuthiwani nge-*pasta yebhotela negalikhi*? Ithatha cishe imizuzu engu-15, futhi cishe usunakho okuningi kwakho.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Kuthiwani nge-pasta yebhotela negalikhi? Ithatha cishe imizuzu engu-15, futhi cishe usunakho okuningi kwakho.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Phusha igundane ekhoneni {0} noma nini ukuze uthole “{1}”. Ukuze ukushintshe, iya kumasethingi, bese kuba Ideskithophu nedokhi.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Manje i-{0} esikrinini. Hambisa lezi uyibuke, bese uhambisa igundane phezu kwayo.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Iya uze ufike emaphethelweni esikrini {0} bese ubeka igundane lapho umzuzwana.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+I-{0} isilungile. Iyi-beta, ngakho kungase kube namaphutha ambalwa.
+
+Push your mouse to the {0} edge to bring it back.
+Phusha igundane emaphethelweni {0} ukuze uyibuyise.
+
+{0} needs a key first. Add one in Settings, AI.
+I-{0} idinga ukhiye kuqala. Wengeze kumasethingi, AI.
+
+{0} is ready. Your settings stay as they are.
+I-{0} isilungile. Amasethingi akho ahlala enjalo.
+
+{0}, then type an app, a file or a setting.
+{0}, bese uthayipha i-app, ifayela noma isethingi.
+
+{0} needs a key before it can answer here. 
+I-{0} idinga ukhiye ukuze iphendule lapha. 
+
+Tap the Windows key or press {0}
+Cindezela ukhiye we-Windows noma u-{0}
+
+What should the {0} corner do?
+Ikhona {0} kufanele lenzeni?
+
+Search “{0}” on the web
+Sesha u-“{0}” kuwebhu
+
+Windows Settings · {0}
+Amasethingi e-Windows · {0}
+
+Clipboard · Copied {0}
+Ibhodi lokunamathisela · Kukopishwe {0}
+
+Updated to version {0}
+Kubuyekezelwe kunguqulo {0}
+
+You have {0} monitors.
+Unezikrini ezingu-{0}.
+
+Start a timer for {0}
+Qala isibali-sikhathi sika-{0}
+
+You've tried {0} of {1}
+Usuzame okungu-{0} kokungu-{1}
+
+Downloading {0}… {1}%
+Ilanda i-{0}… {1}%
+
+Folder · {0} items
+Ifolda · izinto ezingu-{0}
+
+Ready, {0} models
+Ilungile, amamodeli angu-{0}
+
+Close {0} Windows
+Vala amawindi angu-{0}
+
+Downloading {0}
+Ilanda i-{0}
+
+Processor {0}%
+Iphrosesa {0}%
+
+{0} is out now
+I-{0} isiphumile
+
+You're on {0}
+Une-{0}
+
+Storage {0}%
+Isitoreji {0}%
+
+Battery {0}%
+Ibhethri {0}%
+
+Action · {0}
+Isenzo · {0}
+
+Starting {0}
+Iqala i-{0}
+
+Version {0}
+Inguqulo {0}
+
+Memory {0}%
+Imemori {0}%
+
+{0} minutes
+Imizuzu engu-{0}
+
+{0} widget
+Iwijethi: {0}
+
+{0} lines
+Imigqa engu-{0}
+
+Press {0}
+Cindezela u-{0}
+
+Hide {0}
+Fihla: {0}
+
+Quit {0}
+Phuma: {0}
+
+Line {0}
+Umugqa {0}
+
+{0} key
+Ukhiye we-{0}
+
+{0} of {1}
+{0} kwezingu-{1}
+
+Ask {0}
+Buza i-{0}
+
+—  {0}
+—  {0}

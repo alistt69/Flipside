@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Klaas
+
+Frosted
+Matt
+
+Pills
+Kapslid
+
+Shade
+Vari
+
+None
+Puudub
+
+Solid
+Ühtlane
+
+Desktop
+Töölaud
+
+File
+Fail
+
+Edit
+Redigeeri
+
+View
+Vaade
+
+Go
+Mine
+
+Window
+Aken
+
+Add AI
+Lisa TI
+
+Update Flipside…
+Uuenda Flipside’i…
+
+About Flipside
+Teave: Flipside
+
+About
+Teave
+
+Wallpapers…
+Taustapildid…
+
+Setups…
+Komplektid…
+
+Settings…
+Sätted…
+
+Appearance
+Välimus
+
+Report a problem…
+Teata probleemist…
+
+Windows Settings…
+Windowsi sätted…
+
+Task Manager
+Tegumihaldur
+
+Sleep
+Unerežiim
+
+Restart…
+Taaskäivita…
+
+Shut Down…
+Lülita välja…
+
+Lock Screen
+Lukusta ekraan
+
+Quit Flipside
+Sulge Flipside
+
+New Window
+Uus aken
+
+Show Desktop
+Näita töölauda
+
+New
+Uus
+
+New Tab
+Uus vaheleht
+
+Open…
+Ava…
+
+Save
+Salvesta
+
+Print…
+Prindi…
+
+Close Window
+Sulge aken
+
+Undo
+Võta tagasi
+
+Redo
+Tee uuesti
+
+Cut
+Lõika
+
+Copy
+Kopeeri
+
+Paste
+Kleebi
+
+Select All
+Vali kõik
+
+Find…
+Otsi…
+
+Emoji & Symbols
+Emotikonid ja sümbolid
+
+Zoom In
+Suurenda
+
+Zoom Out
+Vähenda
+
+Actual Size
+Tegelik suurus
+
+Reload
+Laadi uuesti
+
+Full Screen
+Täisekraan
+
+All Windows
+Kõik aknad
+
+Back
+Tagasi
+
+Forward
+Edasi
+
+Home
+Avaleht
+
+Documents
+Dokumendid
+
+Downloads
+Allalaadimised
+
+Pictures
+Pildid
+
+This PC
+See arvuti
+
+Recycle Bin
+Prügikast
+
+Minimise
+Minimeeri
+
+Restore Size
+Taasta suurus
+
+Fill Screen
+Täida ekraan
+
+Left Half
+Vasak pool
+
+Right Half
+Parem pool
+
+Try it
+Proovi
+
+Wallpapers that move
+Liikuvad taustapildid
+
+Twenty of them, and some dance to your music.
+Kokku kakskümmend ja mõned tantsivad sinu muusika järgi.
+
+Pick one
+Vali üks
+
+Search everything
+Otsi mida tahes
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Vajuta Windowsi klahvi ja hakka kirjutama. Leiad rakendused, failid ja sätted.
+
+Peek at open windows
+Piilu avatud akendesse
+
+Rest your mouse on an app in the dock to see its windows live.
+Hoia hiirt dokis rakenduse peal ja näed selle aknaid otse.
+
+Wi-Fi, sound and brightness
+Wi-Fi, heli ja heledus
+
+They're all behind this button, with dark mode and screenshots.
+Kõik on selle nupu taga, koos tumeda režiimi ja ekraanipiltidega.
+
+Open it
+Ava
+
+A whole new look in one click
+Täiesti uus välimus ühe klõpsuga
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Komplekt vahetab korraga tausta, ikoonid, doki ja vidinad.
+
+See them
+Vaata neid
+
+Setups
+Komplektid
+
+Set a timer by typing
+Pane taimer käima kirjutades
+
+Open search and type “timer 10” for ten minutes.
+Ava otsing ja kirjuta „timer 10“, et saada kümme minutit.
+
+Put a clock on your desktop
+Pane töölauale kell
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Või kalender, foto, arvuti olek või midagi enda tehtut.
+
+Choose widgets
+Vali vidinad
+
+Widgets
+Vidinad
+
+Make a folder in the dock
+Tee dokki kaust
+
+Drag one app onto another and hold it there for a moment.
+Lohista üks rakendus teise peale ja hoia seal hetk.
+
+Change every part
+Muuda iga osa
+
+Icons, dock, top bar, clock and font each have their own styles.
+Ikoonidel, dokil, ülaribal, kellal ja fondil on oma stiilid.
+
+Open Styles
+Ava Stiilid
+
+Styles
+Stiilid
+
+Transparent
+Läbipaistev
+
+Normal
+Tavaline
+
+Classic
+Klassikaline
+
+Scroll to change the volume
+Keri, et muuta helitugevust
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Vii hiir kõlarile ja keera ratast. Paremklõps vaigistab.
+
+Hot corners
+Aktiivsed nurgad
+
+Push your mouse into a corner of the screen to make something happen.
+Lükka hiir ekraani nurka ja midagi juhtub.
+
+Set one up
+Määra üks
+
+Nothing
+Mitte midagi
+
+Find what you copied earlier
+Leia varem kopeeritu
+
+Search looks through the things you've copied too.
+Otsing vaatab ka seda, mida oled kopeerinud.
+
+Clipboard
+Lõikelaud
+
+Keep your PC awake
+Hoia arvuti ärkvel
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Lülita pika allalaadimise ajaks sisse Hoia ärkvel ja arvuti ei uinu.
+
+Show me
+Näita mulle
+
+The dock can go on the side
+Dokk võib olla küljel
+
+Left or right leaves more room for tall windows.
+Vasakul või paremal jääb kõrgetele akendele rohkem ruumi.
+
+Move it
+Teisalda
+
+Desktop & Dock
+Töölaud ja dokk
+
+Bottom
+All
+
+Do sums in search
+Arvuta otsingus
+
+Type something like 18*24 and press Enter to copy the answer.
+Kirjuta näiteks 18*24 ja vajuta Enter, et vastus kopeerida.
+
+Sing along
+Laula kaasa
+
+The Island at the top can show the words in time with your music.
+Ülemine Saar võib näidata sõnu muusika rütmis.
+
+Turn on lyrics
+Lülita laulusõnad sisse
+
+Island
+Saar
+
+Right-click for more
+Paremklõps annab rohkem
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Paremklõpsa dokis ükskõik millel, et see kinnitada, sulgeda või avada uus aken.
+
+Ask an AI from the top bar
+Küsi TI-lt ülaribalt
+
+Connect the one you already use. Nothing is sent until you ask something.
+Ühenda see, mida juba kasutad. Midagi ei saadeta enne, kui küsid.
+
+Choose one
+Vali üks
+
+Another tip
+Veel üks nipp
+
+Got it
+Selge
+
+Light
+Hele
+
+Auto
+Automaatne
+
+General
+Üldine
+
+Wallpaper
+Taustapilt
+
+Menu Bar
+Menüüriba
+
+Control Centre
+Juhtimiskeskus
+
+Spotlight
+Spotlight
+
+Tips
+Nipid
+
+Search
+Otsing
+
+Same as Windows
+Sama mis Windowsil
+
+Language
+Keel
+
+Flipside's own words. Apps and Windows keep theirs.
+Ainult Flipside’i enda sõnad. Rakendused ja Windows jäävad enda juurde.
+
+Open Flipside when you sign in
+Ava Flipside sisselogimisel
+
+Starts with Windows.
+Käivitub koos Windowsiga.
+
+Hide the Windows taskbar
+Peida Windowsi tegumiriba
+
+It comes straight back when you quit Flipside.
+See tuleb kohe tagasi, kui Flipside’i sulged.
+
+Show Flipside on every screen
+Näita Flipside’i kõigil ekraanidel
+
+The dock and the bar at the top appear on all your monitors.
+Dokk ja ülemine riba ilmuvad kõigile sinu ekraanidele.
+
+Hide the Windows taskbar on my other screens too
+Peida Windowsi tegumiriba ka teistel ekraanidel
+
+Screenshots
+Ekraanipildid
+
+Show Flipside in screenshots and recordings
+Näita Flipside’i ekraanipiltidel ja salvestistel
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Kui see on sees, näitab klaas liikumatut pilti sellest, mis on taga, ja värskeneb akna vahetamisel.
+
+Puts your normal taskbar back.
+Toob tavalise tegumiriba tagasi.
+
+Quit
+Sulge
+
+Dark
+Tume
+
+Clear to frosted.
+Selgest matini.
+
+Glass opacity
+Klaasi läbipaistmatus
+
+Everything else
+Kõik muu
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ikoonid, dokk, ülariba, Saar, vidinad, kell ja font
+
+Each one has its own styles, shapes and colours.
+Igaühel on oma stiilid, kujud ja värvid.
+
+Dock
+Dokk
+
+Show the dock
+Näita dokki
+
+Size
+Suurus
+
+Where it sits
+Kus see asub
+
+Left
+Vasakul
+
+Right
+Paremal
+
+Magnification
+Suurendus
+
+Hide the dock
+Peida dokk
+
+Never
+Mitte kunagi
+
+When a window covers it
+Kui aken selle katab
+
+Always
+Alati
+
+Covered
+Kaetud
+
+Coloured window buttons
+Värvilised aknanupud
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Punane sulgeb, kollane minimeerib, roheline maksimeerib. Rakendused, mis peidavad oma nupud teiste programmide eest, jätavad enda omad.
+
+Open and close animations
+Avamise ja sulgemise animatsioonid
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Aknad kasvavad dokist välja ja voolavad sinna tagasi. Põhiekraanil.
+
+Never used them?
+Pole kasutanud?
+
+Try one out, it takes ten seconds.
+Proovi üht, see võtab kümme sekundit.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Lükka hiir ekraani nurka ja hoia seal hetk. Nurgad puhkavad, kui mäng või video täidab ekraani.
+
+Apps
+Rakendused
+
+Show window previews
+Näita akende eelvaateid
+
+Rest the mouse on an app that's open.
+Hoia hiirt avatud rakendusel.
+
+Mark the apps that are open
+Märgi avatud rakendused
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Täpid, kriipsud, kuma või raam. Vali Stiilides.
+
+Show open apps that aren't kept in the dock
+Näita avatud rakendusi, mida pole dokis hoitud
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Lohista ikoone järjestuse muutmiseks. Hoia üht teise kohal, et teha kaust. Lohista dokist kaugele, et eemaldada, või paremklõpsa, et alles jätta.
+
+Show the menu bar
+Näita menüüriba
+
+24-hour clock
+24-tunnine kell
+
+Show seconds
+Näita sekundeid
+
+Other apps' tray icons
+Teiste rakenduste salveikoonid
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Klõpsa ribal «, et neid näidata või peita. Väljalülitamine jõustub, kui Flipside järgmine kord käivitub.
+
+The Island
+Saar
+
+Show the Island
+Näita Saart
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Väike kapsel põhiekraani ülaosas. See ilmub muusika ja helitugevuse puhul. Hoia hiirt sellel, et avada.
+
+Lyrics
+Laulusõnad
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Näitab sõnu laulu rütmis. Selleks saadetakse laulu nimi, esitaja ja pikkus tasuta sõnakogusse lrclib.net. Alguses väljas.
+
+When a device connects
+Kui seade ühendub
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad või muu selle arvutiga seotud seade. Näitab nime ja akut, kui see on teada.
+
+Any device
+Iga seade
+
+Apple only
+Ainult Apple
+
+Off
+Väljas
+
+Timer
+Taimer
+
+Or open search and type “timer 10”.
+Või ava otsing ja kirjuta „timer 10“.
+
+Start a timer
+Käivita taimer
+
+1 minute
+1 minut
+
+5 minutes
+5 minutit
+
+10 minutes
+10 minutit
+
+25 minutes
+25 minutit
+
+1 hour
+1 tund
+
+Music
+Muusika
+
+Music wallpapers
+Muusikataustad
+
+Eight that move to whatever your PC is playing.
+Kaheksa, mis liiguvad selle järgi, mida arvuti mängib.
+
+Browse
+Sirvi
+
+Bars and wallpapers in
+Tulpade ja taustade värv
+
+The colour of everything that moves to music.
+Kõige muusika järgi liikuva värv.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Need kuulavad heli, mida arvuti mängib, mitte kunagi mikrofoni. Midagi ei salvestata ega saadeta.
+
+Tiles
+Paanid
+
+Shortcut
+Otsetee
+
+Opens search from anywhere.
+Avab otsingu kõikjalt.
+
+Another program is using this shortcut. Try a different one.
+Seda otseteed kasutab teine programm. Proovi muud.
+
+Windows key opens search
+Windowsi klahv avab otsingu
+
+Tap it on its own. Shortcuts like Win+E still work.
+Vajuta seda üksi. Otseteed nagu Win+E töötavad edasi.
+
+Search files
+Otsi faile
+
+Uses Windows' own index of your user folder.
+Kasutab Windowsi enda registrit sinu kasutajakausta kohta.
+
+Search clipboard history
+Otsi lõikelaua ajaloost
+
+Only if clipboard history is on in Windows (Win+V).
+Ainult siis, kui lõikelaua ajalugu on Windowsis sees (Win+V).
+
+Web
+Veeb
+
+Search with
+Otsingumootor
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Klaasist dokk, menüüriba, juhtimiskeskus ja otsing Windows 10 ja 11 jaoks.
+
+Welcome screen
+Tervituskuva
+
+Set everything up again, and see how it all works.
+Seadista kõik uuesti ja vaata, kuidas see töötab.
+
+Open
+Ava
+
+What's new
+Mis on uut
+
+The newest things in Flipside, in moving pictures.
+Uusim Flipside’is, liikuvates piltides.
+
+Show
+Näita
+
+Get help, hear about new versions and show off your desktop.
+Saa abi, kuule uutest versioonidest ja näita oma töölauda.
+
+Join
+Liitu
+
+Its files
+Selle failid
+
+Your settings and a log. They stay on this PC.
+Sinu sätted ja logi. Need jäävad siia arvutisse.
+
+Updates
+Uuendused
+
+Newer versions
+Uuemad versioonid
+
+Look for new versions
+Otsi uusi versioone
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Küsib GitHubilt kord päevas, milline versioon on uusim. Midagi ei paigaldata enne, kui vajutad Uuenda.
+
+Everything Flipside can do that's easy to miss.
+Kõik, mida Flipside oskab ja mis jääb kergesti märkamata.
+
+Point things out
+Juhi mu tähelepanu asjadele
+
+A small note about something you haven't used yet. One a day at most.
+Väike märkus millegi kohta, mida sa pole veel kasutanud. Kõige rohkem üks päevas.
+
+Not tried yet
+Veel proovimata
+
+You've used these
+Neid oled kasutanud
+
+Not chosen yet
+Veel valimata
+
+Show the AI button
+Näita TI nuppu
+
+In the bar at the top of the screen.
+Ekraani ülaosa ribal.
+
+Your AI
+Sinu TI
+
+Pick who answers your questions.
+Vali, kes sinu küsimustele vastab.
+
+Model
+Mudel
+
+Bigger models answer better and use up more.
+Suuremad mudelid vastavad paremini ja kulutavad rohkem.
+
+Checking…
+Kontrollin…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Eraldi tasuta rakendus. Mudeli valid, klõpsates vestluses nimel.
+
+Don't have it?
+Pole seda?
+
+Get Ollama
+Hangi Ollama
+
+Not running
+Ei tööta
+
+Running, no models yet
+Töötab, mudeleid veel pole
+
+Ready, 1 model
+Valmis, 1 mudel
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Võtmed on lukus Windowsi enda krüptimisega, nii et neid saab avada ainult sinu Windowsi konto selles arvutis. Võti saadetakse ainult ettevõttele, kellele see kuulub.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside ei saada midagi enne, kui küsid, ja siis ainult valitud TI-le. Vestlusi see ei salvesta, kuid ettevõte võib saadetu alles jätta. Claude’i või ChatGPT tellimus ei sisalda võtit, nii et vali nende jaoks Claude’i rakendus või ChatGPT veebileht.
+
+Saved
+Salvestatud
+
+Flipside never shows it again.
+Flipside ei näita seda enam kunagi.
+
+Remove
+Eemalda
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+See ei näe välja nagu võti. Kopeeri uuesti ja kleebi kogu tekst.
+
+Windows couldn't save that key.
+Windows ei saanud võtit salvestada.
+
+Paste your key
+Kleebi oma võti
+
+Google gives you a key for free
+Google annab võtme tasuta
+
+Make a key
+Loo võti
+
+Free use has a daily limit.
+Tasuta kasutusel on päevapiirang.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Loomine on tasuta. Maksad iga küsimuse eest, tavaliselt väga vähe.
+
+See them big
+Vaata neid suurelt
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Sirvi kõiki täisekraanil, ka Wallpaper Engine’i omi.
+
+Browse everything on the whole screen.
+Sirvi kõiki täisekraanil.
+
+How a new one arrives
+Kuidas uus ilmub
+
+Between Flipside's own wallpapers.
+Flipside’i enda taustade vahel.
+
+Circle
+Ring
+
+Wipe
+Pühkimine
+
+Slide
+Libisemine
+
+Fade
+Hajumine
+
+Motion
+Liikumine
+
+Turn it off to keep the picture still. That also saves power.
+Lülita välja, et pilt seisaks paigal. See säästab ka energiat.
+
+Rest when you're away
+Puhka, kui mind pole
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Pärast viit minutit hiire ja klaviatuurita liikumine peatub, kuni tagasi tuled. Mitte muusika või video ajal.
+
+Flowing colours
+Voolavad värvid
+
+Handmade
+Käsitsi tehtud
+
+Space
+Kosmos
+
+Moves to your music
+Liiguvad sinu muusika järgi
+
+Colour of the music ones
+Muusikataustade värv
+
+It can follow the cover of the song that's playing.
+See võib järgida mängiva laulu kaanepilti.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Need kuulavad heli, mida arvuti mängib, mitte kunagi mikrofoni. Midagi ei salvestata ega saadeta.
+
+Add a video
+Lisa video
+
+Choose a video
+Vali video
+
+Your videos
+Sinu videod
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Taustad mängivad helita ja peatuvad, kui aken või mäng ekraani katab.
+
+From your Wallpaper Engine
+Sinu Wallpaper Engine’ist
+
+Your Steam wallpapers
+Sinu Steami taustad
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Näidatud suurelt, koos nimedega. Neid mängib Wallpaper Engine, seega lüliti Liikumine neid ei muuda. Täiskasvanutele märgitud on välja jäetud.
+
+From the cover
+Kaanepildilt
+
+White
+Valge
+
+Blue
+Sinine
+
+Green
+Roheline
+
+Amber
+Merevaik
+
+Coral
+Korall
+
+Pink
+Roosa
+
+Violet
+Violetne
+
+Remove from this list
+Eemalda loendist
+
+Move them around
+Liiguta neid
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Need on paigas lukus, kuni selle sisse lülitad. Lohista need soovitud kohta ja klõpsa sinisel linnukesel.
+
+1 line
+1 rida
+
+Change
+Muuda
+
+Make your own
+Tee enda oma
+
+Pick what it shows, how big and in which colours.
+Vali, mida see näitab, kui suur see on ja mis värvides.
+
+New widget
+Uus vidin
+
+My widget
+Minu vidin
+
+Day
+Päev
+
+Medium
+Keskmine
+
+Time
+Aeg
+
+Huge
+Hiiglaslik
+
+Date
+Kuupäev
+
+Small
+Väike
+
+Yours
+Sinu omad
+
+Ready-made
+Valmis
+
+Colours
+Värvid
+
+Photo
+Foto
+
+No photo yet
+Fotot veel pole
+
+Choose
+Vali
+
+Focus timer
+Keskendumistaimer
+
+Minutes
+Minutid
+
+World clocks
+Maailmakellad
+
+Middle
+Keskel
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Vidinad on taustapildil, akende taga, põhiekraanil. Paremklõpsa mõnel, et näha rohkem.
+
+Text
+Tekst
+
+Six letters and digits, like FF8800
+Kuus tähte ja numbrit, näiteks FF8800
+
+Tall
+Kõrge
+
+Big
+Suur
+
+Name
+Nimi
+
+Shape
+Kuju
+
+In the middle
+Keskel
+
+Or against the left side.
+Või vasakus servas.
+
+Your own words
+Sinu sõnad
+
+Hello
+Tere
+
+Turn lyrics on under Island to see the words.
+Sõnade nägemiseks lülita laulusõnad jaotises Saar sisse.
+
+Line
+Rida
+
+Up
+Üles
+
+Down
+Alla
+
+Add a line
+Lisa rida
+
+Add
+Lisa
+
+What it shows
+Mida see näitab
+
+Pick a pair
+Vali paar
+
+Or type your own.
+Või kirjuta enda omad.
+
+Finished?
+Valmis?
+
+It's already on your desktop.
+See on juba sinu töölaual.
+
+Delete
+Kustuta
+
+Done
+Valmis
+
+Changed your mind?
+Mõtlesid ümber?
+
+Puts everything back to how it was before the last setup.
+Toob tagasi kõik, mis oli enne viimast komplekti.
+
+Go back
+Mine tagasi
+
+Right-click one of yours to remove it.
+Enda oma eemaldamiseks paremklõpsa sellel.
+
+Keep the way it looks now
+Jäta praegune välimus alles
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Salvestab tausta, värvid, ikoonid, doki ja vidinad.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Komplekt vahetab tausta, heleda või tumeda režiimi, ikoonid, doki ja vidinad. Sinu rakendused ja kõik muu jäävad samaks.
+
+Clear
+Selge
+
+Outline
+Kontuur
+
+Default
+Vaikimisi
+
+Tinted
+Toonitud
+
+Bold
+Paks
+
+Pixel
+Piksel
+
+Pastel
+Pastell
+
+Neon
+Neoon
+
+Mono
+Mono
+
+Circles
+Ringid
+
+Dotted
+Täpiline
+
+Squares
+Ruudud
+
+Hexagons
+Kuusnurgad
+
+Flowers
+Lilled
+
+After hours
+Pärast sulgemist
+
+Ink
+Tint
+
+Sunday paper
+Pühapäevaleht
+
+Glass tiles
+Klaaspaanid
+
+Paper
+Paber
+
+Red
+Punane
+
+Sherbet
+Šerbett
+
+Butter
+Või
+
+Mint
+Münt
+
+Rose
+Roos
+
+Lilac
+Sirel
+
+Deep end
+Sügav vesi
+
+Navy
+Meresinine
+
+Record shop
+Plaadipood
+
+Greenhouse
+Kasvuhoone
+
+Forest
+Mets
+
+Arcade
+Mängusaal
+
+Far out
+Väga kaugel
+
+Bare
+Paljas
+
+No tile
+Paanita
+
+Late shift
+Öövahetus
+
+Glow
+Kuma
+
+Rings
+Rõngad
+
+Black
+Must
+
+Cartridge
+Kassett
+
+Lines
+Jooned
+
+Typewriter
+Kirjutusmasin
+
+Soft play
+Pehme mäng
+
+Minimal
+Minimaalne
+
+Friendly
+Sõbralik
+
+Cover
+Kaanepilt
+
+Dots
+Täpid
+
+Before
+Enne
+
+Go back to how it was
+Mine tagasi endise juurde
+
+Save this one…
+Salvesta see…
+
+Drops
+Tilgad
+
+Leaves
+Lehed
+
+Frame
+Raam
+
+Roman
+Rooma
+
+Digital
+Digitaalne
+
+Clean
+Puhas
+
+Bookish
+Raamatulik
+
+Handwritten
+Käsikirjaline
+
+Comic
+Koomiks
+
+Style
+Stiil
+
+Colour
+Värv
+
+No colour
+Värvita
+
+Corners
+Nurgad
+
+Square to round.
+Kandilisest ümarani.
+
+Surprise me
+Üllata mind
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Segab uue välimuse. Taust ja vidinad jäävad oma kohale.
+
+Back to normal
+Tagasi tavaliseks
+
+Every style on this page, the way Flipside comes.
+Kõik selle lehe stiilid nii, nagu Flipside tuleb.
+
+Reset
+Lähtesta
+
+Icons
+Ikoonid
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Täpiline, Kontuur ja Mono näitavad värve, kui hiir on nende peal.
+
+Rounded
+Ümardatud
+
+For the Tinted style.
+Stiilile Toonitud.
+
+Stretch across the screen
+Venita üle kogu ekraani
+
+From one side to the other, like a taskbar.
+Ühest servast teise nagu tegumiriba.
+
+Open apps
+Avatud rakendused
+
+Mark
+Märk
+
+Turned off right now. Picking one turns them back on.
+Praegu väljas. Kui ühe valid, lülitub see uuesti sisse.
+
+Black or white, whichever shows best
+Must või valge, kumb paremini paistab
+
+Top bar
+Ülariba
+
+Not for Shade or None.
+Mitte stiilidele Vari või Puudub.
+
+Cover takes its colour from the song that's playing.
+Kaanepilt võtab värvi mängivast laulust.
+
+Always dark enough to read.
+Alati lugemiseks piisavalt tume.
+
+Widgets you've given their own colours keep them.
+Vidinad, millele andsid oma värvid, jätavad need alles.
+
+Clock
+Kell
+
+Menus, search and control centre
+Menüüd, otsing ja juhtimiskeskus
+
+Letters
+Tähed
+
+Font
+Font
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Hele ja tume režiim ning klaasi selgus on jaotises Välimus. Kogu välimuse saad salvestada jaotises Komplektid.
+
+The time on a glass dial.
+Aeg klaasist sihverplaadil.
+
+PC stats
+Arvuti olek
+
+Processor, memory and storage.
+Protsessor, mälu ja salvestusruum.
+
+Calendar
+Kalender
+
+Today and the month around it.
+Tänane päev ja kuu selle ümber.
+
+Now playing
+Praegu mängib
+
+The song, its cover and buttons, with bars that follow the sound.
+Laul, kaanepilt ja nupud koos heli järgivate tulpadega.
+
+The words, in time with the song.
+Sõnad laulu rütmis.
+
+Visualizer
+Visualiseerija
+
+Just the bars, moving to your music.
+Ainult tulbad, mis liiguvad sinu muusika järgi.
+
+Click to start. Scroll on it to change the minutes.
+Klõpsa alustamiseks. Keri sellel minutite muutmiseks.
+
+The time in three places.
+Aeg kolmes kohas.
+
+One of your pictures, on your desktop.
+Üks sinu piltidest töölaual.
+
+Processor
+Protsessor
+
+Memory
+Mälu
+
+Storage
+Salvestusruum
+
+Done editing
+Lõpeta muutmine
+
+Edit widgets
+Muuda vidinaid
+
+Hide this widget
+Peida see vidin
+
+Put widgets back in the corner
+Pane vidinad nurka tagasi
+
+Widget Settings…
+Vidinate sätted…
+
+Sky
+Taevas
+
+Your own
+Oma
+
+Square
+Ruut
+
+Wide
+Lai
+
+Music bars
+Muusikatulbad
+
+Nothing playing
+Midagi ei mängi
+
+Play something in any app
+Pane mõnes rakenduses midagi mängima
+
+Lyrics are off
+Laulusõnad on väljas
+
+This player doesn't say where it is
+See mängija ei ütle, kus ta on
+
+Asks lrclib.net for the words of each song
+Küsib lehelt lrclib.net iga laulu sõnu
+
+Turn on
+Lülita sisse
+
+Click to stop
+Klõpsa peatamiseks
+
+min focus
+min keskendumist
+
+Tomorrow
+Homme
+
+Yesterday
+Eile
+
+Today
+Täna
+
+Click to choose a photo
+Klõpsa foto valimiseks
+
+That photo isn't there any more
+Seda fotot enam pole
+
+Choose a photo
+Vali foto
+
+Time with seconds
+Aeg sekunditega
+
+Greeting
+Tervitus
+
+Battery
+Aku
+
+Song
+Laul
+
+Artist
+Esitaja
+
+Large
+Suur
+
+Good night
+Head ööd
+
+Good morning
+Tere hommikust
+
+Good afternoon
+Tere päevast
+
+Good evening
+Tere õhtust
+
+Plugged in
+Laadimas
+
+No timer
+Taimerit pole
+
+Empty
+Tühi
+
+Choose a photo…
+Vali foto…
+
+Change this widget…
+Muuda seda vidinat…
+
+Colour…
+Värv…
+
+Your own…
+Oma…
+
+Bluetooth
+Bluetooth
+
+Network
+Võrk
+
+Now Playing
+Praegu mängib
+
+Dark Mode
+Tume režiim
+
+Night Light
+Öövalgus
+
+Second Screen
+Teine ekraan
+
+Screenshot
+Ekraanipilt
+
+Screen Recording
+Ekraanisalvestus
+
+Keep Awake
+Hoia ärkvel
+
+Focus
+Keskendumine
+
+Display
+Ekraan
+
+Sound
+Heli
+
+Not available
+Pole saadaval
+
+On
+Sees
+
+This screen can't be dimmed from Windows
+Seda ekraani ei saa Windowsist tumendada
+
+Edit Controls
+Muuda juhtnuppe
+
+Not Playing
+Ei mängi
+
+No paired devices
+Seotud seadmeid pole
+
+Bluetooth is off
+Bluetooth on väljas
+
+Bluetooth Settings…
+Bluetoothi sätted…
+
+Output
+Väljund
+
+Looking for speakers…
+Otsin kõlareid…
+
+Play something and it shows up here
+Pane midagi mängima ja see ilmub siia
+
+Time's up
+Aeg on läbi
+
+Again
+Uuesti
+
+Stop
+Peata
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+See mängija ei ütle, kus laulus ta on
+
+Stop the timer
+Peata taimer
+
+Music wallpapers…
+Muusikataustad…
+
+Hide the Island
+Peida Saar
+
+Island Settings…
+Saare sätted…
+
+Connected
+Ühendatud
+
+Case
+Karp
+
+Empty Recycle Bin…
+Tühjenda prügikast…
+
+Rename…
+Nimeta ümber…
+
+Take it apart
+Võta kaust lahti
+
+Remove from Dock
+Eemalda dokist
+
+Keep in Dock
+Hoia dokis
+
+Put in a folder…
+Pane kausta…
+
+New folder
+Uus kaust
+
+Show in File Explorer
+Näita File Exploreris
+
+Dock Settings…
+Doki sätted…
+
+Take out of the folder
+Võta kaustast välja
+
+Name this folder
+Pane kaustale nimi
+
+Cancel
+Tühista
+
+Settings
+Sätted
+
+Files
+Failid
+
+Actions
+Toimingud
+
+Default apps
+Vaikerakendused
+
+Browser, music, player
+Brauser, muusika, mängija
+
+Resolution, scale, HDR
+Eraldusvõime, mastaap, HDR
+
+Sound settings
+Helisätted
+
+Speakers, microphone
+Kõlarid, mikrofon
+
+Wi-Fi settings
+Wi-Fi sätted
+
+Networks
+Võrgud
+
+Bluetooth & devices
+Bluetooth ja seadmed
+
+Headphones, mice, phones
+Kõrvaklapid, hiired, telefonid
+
+Background
+Taust
+
+Dark mode, accent
+Tume režiim, rõhuvärv
+
+Themes
+Kujundused
+
+Windows themes
+Windowsi kujundused
+
+Lock screen
+Lukustuskuva
+
+Picture, status
+Pilt, olek
+
+Taskbar
+Tegumiriba
+
+Icons, behaviour
+Ikoonid, käitumine
+
+Start menu
+Menüü Start
+
+Layout, folders
+Paigutus, kaustad
+
+Installed apps
+Installitud rakendused
+
+Uninstall, change
+Desinstalli, muuda
+
+Startup apps
+Käivitusrakendused
+
+What opens at sign-in
+Mis avaneb sisselogimisel
+
+Windows Update
+Windows Update
+
+Get updates
+Hangi uuendused
+
+Free up space
+Vabasta ruumi
+
+Notifications
+Teatised
+
+Alerts, do not disturb
+Märguanded, ära sega
+
+Power
+Toide
+
+Screen and sleep times
+Ekraani ja unerežiimi ajad
+
+Mouse
+Hiir
+
+Speed, buttons
+Kiirus, nupud
+
+Keyboard
+Klaviatuur
+
+Typing, shortcuts
+Kirjutamine, otseteed
+
+Date & time
+Kuupäev ja kellaaeg
+
+Time zone, clock
+Ajavöönd, kell
+
+Region, keyboards
+Piirkond, klaviatuurid
+
+Accounts
+Kontod
+
+Your info
+Sinu andmed
+
+Privacy
+Privaatsus
+
+Permissions
+Õigused
+
+Gaming
+Mängimine
+
+Game mode, captures
+Mängurežiim, salvestised
+
+Night light settings
+Öövalguse sätted
+
+Warmer colours
+Soojemad värvid
+
+Multitasking
+Multitegumtöö
+
+Snap, desktops
+Akende joondamine, töölauad
+
+About this PC
+Teave selle arvuti kohta
+
+Specs, name
+Andmed, nimi
+
+Troubleshoot
+Tõrkeotsing
+
+Fix problems
+Paranda probleeme
+
+Fonts
+Fondid
+
+Add and view fonts
+Lisa ja vaata fonte
+
+Accessibility
+Hõlbustus
+
+Text size, contrast
+Teksti suurus, kontrast
+
+Printers & scanners
+Printerid ja skannerid
+
+Add a printer
+Lisa printer
+
+Private networks
+Privaatvõrgud
+
+Switch light and dark
+Vaheta heleda ja tumeda vahel
+
+Warmer screen colours
+Soojemad ekraanivärvid
+
+Lock this PC
+Lukusta see arvuti
+
+Put this PC to sleep
+Pane arvuti magama
+
+Stop this PC sleeping, or let it sleep again
+Ära lase arvutil uinuda või luba see uuesti
+
+Restart
+Taaskäivita
+
+Asks first
+Küsib enne
+
+Shut Down
+Lülita välja
+
+Empty Recycle Bin
+Tühjenda prügikast
+
+Capture part of the screen
+Jäädvusta osa ekraanist
+
+Record Screen
+Salvesta ekraan
+
+Record a video
+Salvesta video
+
+Hide every window
+Peida kõik aknad
+
+See everything that's open
+Näe kõike, mis on avatud
+
+Mute
+Vaigista
+
+Turn sound on or off
+Lülita heli sisse või välja
+
+Play or Pause
+Esita või peata
+
+Control your music
+Juhi oma muusikat
+
+Next Track
+Järgmine lugu
+
+Skip this song
+Jäta see laul vahele
+
+5 Minute Timer
+5-minutiline taimer
+
+Counts down at the top
+Loeb üleval maha
+
+10 Minute Timer
+10-minutiline taimer
+
+25 Minute Timer
+25-minutiline taimer
+
+Stop Timer
+Peata taimer
+
+Ends the countdown
+Lõpetab mahalugemise
+
+Wallpapers
+Taustapildid
+
+Browse them on the whole screen
+Sirvi neid täisekraanil
+
+Change the whole look with one click
+Vaheta kogu välimus ühe klõpsuga
+
+Undo Setup
+Võta komplekt tagasi
+
+Go back to how your desktop was
+Mine tagasi endise töölaua juurde
+
+Put things on your desktop, or make your own
+Pane asju töölauale või tee enda omi
+
+Show or hide the words of songs
+Näita või peida laulusõnad
+
+Focus Timer
+Keskendumistaimer
+
+Starts the minutes you picked for the focus widget
+Käivitab keskendumisvidinale valitud minutid
+
+Look, dock and bar
+Välimus, dokk ja riba
+
+Bring back the normal taskbar
+Too tavaline tegumiriba tagasi
+
+Setup, changes the whole look
+Komplekt, vahetab kogu välimuse
+
+Calculator · Press Enter to copy
+Kalkulaator · Kopeerimiseks vajuta Enter
+
+Timer · Press Enter to start
+Taimer · Alustamiseks vajuta Enter
+
+Web · Your browser
+Veeb · Sinu brauser
+
+App
+Rakendus
+
+Search apps
+Otsi rakendusi
+
+Run
+Käivita
+
+Moving
+Liikuvad
+
+Your Windows wallpaper
+Sinu Windowsi taust
+
+Picture
+Pilt
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Küsin Wallpaper Engine’ilt…
+
+Fades in, as Wallpaper Engine shows this one itself
+Ilmub sujuvalt, sest seda näitab Wallpaper Engine ise
+
+Next kind
+Järgmine liik
+
+Use it
+Kasuta
+
+Close
+Sulge
+
+Silk
+Siid
+
+Tide
+Tõusulaine
+
+Dunes
+Luited
+
+Fern
+Sõnajalg
+
+Petals
+Kroonlehed
+
+Graphite
+Grafiit
+
+Cut paper
+Lõigatud paber
+
+Marbled ink
+Marmoritint
+
+Retro print
+Retrotrükk
+
+Black hole
+Must auk
+
+Galaxy
+Galaktika
+
+Eclipse
+Varjutus
+
+Bars
+Tulbad
+
+Dot matrix
+Punktmaatriks
+
+Ring
+Rõngas
+
+Wave
+Laine
+
+Ridges
+Mäeharjad
+
+Record
+Plaat
+
+Ripples
+Virvendus
+
+Skyline
+Linnasiluett
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine ei tahtnud seda näidata. Ava Wallpaper Engine ja vali see seal.
+
+This wallpaper couldn't be shown.
+Seda tausta ei saanud näidata.
+
+That video isn't there any more.
+Seda videot enam pole.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows ei saa seda videot mängida. Proovi MP4 (H.264).
+
+There's no picture in this video.
+Selles videos pole pilti.
+
+Top left
+Üleval vasakul
+
+Top right
+Üleval paremal
+
+Bottom left
+All vasakul
+
+Bottom right
+All paremal
+
+All apps
+Kõik rakendused
+
+Show the desktop
+Näita töölauda
+
+All open windows
+Kõik avatud aknad
+
+Lock the PC
+Lukusta arvuti
+
+Push your mouse into the glowing corner
+Lükka hiir helendavasse nurka
+
+Skip
+Jäta vahele
+
+That's a hot corner!
+See ongi aktiivne nurk!
+
+You're all set
+Kõik valmis
+
+Set more corners
+Määra veel nurki
+
+Looking for the lyrics…
+Otsin sõnu…
+
+No timed lyrics for this one
+Sellel pole ajastatud sõnu
+
+Looking…
+Otsin…
+
+You have the newest version.
+Sul on uusim versioon.
+
+Restarting…
+Taaskäivitan…
+
+See if there's a newer Flipside.
+Vaata, kas on uuem Flipside.
+
+Update
+Uuenda
+
+Check
+Kontrolli
+
+A new version
+Uus versioon
+
+Couldn't reach GitHub. Try again later.
+GitHubiga ei saanud ühendust. Proovi hiljem uuesti.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside ei saa oma kausta faile muuta. Hangi uus versioon GitHubist.
+
+The download came through damaged, so nothing was changed. Try again.
+Allalaaditu oli vigane, nii et midagi ei muudetud. Proovi uuesti.
+
+The download stopped, so nothing was changed. Try again.
+Allalaadimine peatus, nii et midagi ei muudetud. Proovi uuesti.
+
+Flipside will be back in a moment.
+Flipside on hetke pärast tagasi.
+
+The update didn't work
+Uuendamine ei õnnestunud
+
+Would you like to update?
+Kas soovid uuendada?
+
+All your settings are just how you left them.
+Kõik sätted on täpselt nii, nagu need jätsid.
+
+Not now
+Mitte praegu
+
+Yes, update
+Jah, uuenda
+
+Open GitHub
+Ava GitHub
+
+Nice
+Tore
+
+What's new in Flipside
+Mis on Flipside’is uut
+
+Welcome to Flipside
+Tere tulemast Flipside’i
+
+Continue
+Jätka
+
+Start using Flipside
+Hakka Flipside’i kasutama
+
+How do you want it laid out?
+Kuidas soovid, et see oleks paigutatud?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Vali üks ja vaata, kuidas ekraan muutub. Hiljem saad seda Sätetes muuta.
+
+Dock and top bar
+Dokk ja ülariba
+
+The full Flipside look
+Täielik Flipside’i välimus
+
+Just the dock
+Ainult dokk
+
+Nothing at the top
+Üleval pole midagi
+
+Just the top bar
+Ainult ülariba
+
+Keeps the Windows taskbar
+Jätab Windowsi tegumiriba alles
+
+Show it on
+Näita
+
+Every monitor
+Kõigil ekraanidel
+
+My main monitor only
+Ainult põhiekraanil
+
+It comes straight back if you quit Flipside.
+See tuleb kohe tagasi, kui Flipside’i sulged.
+
+Your dock
+Sinu dokk
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Valisid dokita paigutuse, nii et siin pole midagi seadistada.
+
+Show the dock after all
+Näita dokki siiski
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Praegu on see ekraani allosas. Liiguta neid ja jälgi seda, siis vii hiir üle doki.
+
+How much icons grow
+Kui palju ikoonid kasvavad
+
+When your mouse is over them.
+Kui hiir on nende kohal.
+
+Show open windows
+Näita avatud aknaid
+
+Small live pictures when you hover over an app.
+Väikesed otsepildid, kui vied hiire rakendusele.
+
+The Island and widgets
+Saar ja vidinad
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Vidinad on taustapildil, akende taga, nii et näed neid, kui siin lõpetad.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Kapsel üleval, mis ilmub muusika, helitugevuse ja taimerite puhul. Hoia hiirt sellel, et avada. Taimeri jaoks ava otsing ja kirjuta „timer 10“.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Need on paigas lukus. Lülita see sisse, et neid pärast lõpetamist lohistada, ja klõpsa siis sinisel linnukesel, et need uuesti lukustada.
+
+Pick your look
+Vali oma välimus
+
+This changes the dock, the menus and every panel.
+See muudab dokki, menüüsid ja kõiki paneele.
+
+Changes Windows and your apps too.
+Muudab ka Windowsi ja sinu rakendusi.
+
+Icon colour
+Ikoonide värv
+
+Sound and everyday things
+Heli ja igapäevased asjad
+
+The volume changes as you move it.
+Helitugevus muutub lohistades.
+
+Volume
+Helitugevus
+
+Shortcuts like Win+E still work.
+Otseteed nagu Win+E töötavad edasi.
+
+Red closes, yellow minimises, green fills the screen.
+Punane sulgeb, kollane minimeerib, roheline täidab ekraani.
+
+Windows pour into the dock
+Aknad voolavad dokki
+
+When you open, close or minimise them.
+Kui neid avad, sulged või minimeerid.
+
+How to use it
+Kuidas seda kasutada
+
+Try them now if you like. Click anywhere else to close what opens.
+Proovi kohe, kui soovid. Klõpsa mujal, et avanenu sulgeda.
+
+Tap the Windows key
+Vajuta Windowsi klahvi
+
+Click the magnifying glass at the top
+Klõpsa ülal luubil
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Klõpsa rakendusel avamiseks, uuesti minimeerimiseks. Lohista ümberjärjestamiseks, paremklõps annab rohkem.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Vasakul olevad menüüd kuuluvad kasutatavale rakendusele. Muusika, helitugevus ja kell on paremal.
+
+Control centre
+Juhtimiskeskus
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Kaks väikest lülitit kella juures. Heli, heledus, tume režiim ja ekraanipildid.
+
+Window buttons
+Aknanupud
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Iga akna paremal pool. Punane sulgeb, kollane minimeerib, roheline täidab ekraani.
+
+Ask an AI
+Küsi TI-lt
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Vali Claude, ChatGPT, Gemini, Muse või selline, mis töötab sinu arvutis. Midagi ei saadeta enne, kui küsid.
+
+Settings and quitting
+Sätted ja sulgemine
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Otsi "Flipside", et leida Sätted, või "Sulge Flipside", et saada tavaline Windows tagasi.
+
+This is what it looks like once you've picked one.
+Selline näeb see välja, kui oled valinud.
+
+Easiest
+Kõige lihtsam
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude’i rakendus või ChatGPT veebileht. Küsimus avaneb seal, saatmiseks valmis.
+
+Free, right in the bar
+Tasuta, otse ribal
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini Google’i tasuta võtmega või Ollama, mis töötab sinu enda arvutis.
+
+With your own API key
+Oma API-võtmega
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT või Muse ribal. Maksad neile kasutatu eest.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Klõpsa ülaribal Lisa TI, et valida. Selle võib ka vahele jätta.
+
+Ask your AI
+Küsi oma TI-lt
+
+Allow user tracking?
+Kas lubada kasutajate jälgimine?
+
+It shows the person who makes Flipside how many people are using it.
+See näitab Flipside’i tegijale, mitu inimest seda kasutab.
+
+What it sends
+Mida see saadab
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Et Flipside on sees, kord kümne minuti jooksul, koos versiooni ja juhusliku koodiga, mis igal käivitusel muutub.
+
+What it never sends
+Mida see kunagi ei saada
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Sinu nime, faile ega midagi, mida arvutis teed. Sinu internetiaadressi ei salvestata.
+
+Yes, allow
+Jah, luba
+
+No thanks
+Ei, aitäh
+
+You can change this any time in Settings, under About.
+Seda saad alati muuta Sätetes, jaotises Teave.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Klõpsa üleval vasakul Flipside’i ikoonil, et avada Sätted või sulgeda ja saada tavaline Windows tagasi.\nSeda näed uuesti Sätetes, jaotises Teave.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Otsi "Flipside", et avada Sätted, või "Sulge Flipside", et saada tavaline Windows tagasi.\nSeda näed uuesti Sätetes, jaotises Teave.
+
+It didn't send. Check your internet and try again.
+Seda ei saadetud. Kontrolli internetti ja proovi uuesti.
+
+Your complaint
+Sinu kaebus
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Saadab sinu kirjutatu, Flipside’i versiooni ja Windowsi versiooni. Palun ära kirjuta nimesid, paroole ega midagi isiklikku.
+
+Send
+Saada
+
+Write a few words first.
+Kirjuta enne mõni sõna.
+
+Sending…
+Saadan…
+
+Something wrong?
+Kas midagi on valesti?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Räägi Flipside’i tegijale. Kõik loetakse läbi, kuid siit ei saa vastata.
+
+Complaints
+Kaebused
+
+Test
+Test
+
+Server and Clients
+Server ja kliendid
+
+Find in All Scripts
+Otsi kõigist skriptidest
+
+Recent places
+Viimased kohad
+
+Play
+Esita
+
+Play or Stop
+Esita või peata
+
+Pause
+Paus
+
+Next Frame
+Järgmine kaader
+
+Build Settings…
+Koostamise sätted…
+
+Build and Run
+Koosta ja käivita
+
+Recent projects
+Viimased projektid
+
+Start Debugging
+Alusta silumist
+
+Run Without Debugging
+Käivita ilma silumiseta
+
+Command Palette…
+Käsupalett…
+
+Go to File…
+Mine failile…
+
+Find in All Files
+Otsi kõigist failidest
+
+Render
+Renderda
+
+Render Image
+Renderda pilt
+
+Render Animation
+Renderda animatsioon
+
+Play Animation
+Esita animatsioon
+
+Recent files
+Viimased failid
+
+Speakers
+Kõlarid
+
+Not connected
+Pole ühendatud
+
+Data
+Andmed
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Kas kustutada kõik prügikastist jäädavalt? Seda ei saa tagasi võtta.
+
+Restart your PC now? Save your work first.
+Kas taaskäivitada arvuti kohe? Salvesta enne oma töö.
+
+Shut down your PC now? Save your work first.
+Kas lülitada arvuti kohe välja? Salvesta enne oma töö.
+
+Stopped.
+Peatatud.
+
+Choose your AI
+Vali oma TI
+
+Switch AI
+Vaheta TI-d
+
+Try again
+Proovi uuesti
+
+Settings, AI
+Sätted, TI
+
+AI settings
+TI sätted
+
+Google gives you one free.
+Google annab ühe tasuta.
+
+Making one is free, then you pay for what you use.
+Loomine on tasuta, seejärel maksad kasutatu eest.
+
+Add key
+Lisa võti
+
+Ask, and it opens in Claude
+Küsi ja see avaneb Claude’is
+
+Ask, and it opens in ChatGPT
+Küsi ja see avaneb ChatGPT-s
+
+Claude app
+Claude’i rakendus
+
+Free, no key. Opens your question in the Claude app or website.
+Tasuta, võtmeta. Avab sinu küsimuse Claude’i rakenduses või veebilehel.
+
+ChatGPT website
+ChatGPT veebileht
+
+Free, no key. Opens your question in your browser.
+Tasuta, võtmeta. Avab sinu küsimuse brauseris.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Tasuta, võtmeta. Töötab sinu enda arvutis, nii et sealt ei lahku midagi.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Vajab võtit. Google’il on tasuta tase ja ta võib seal kirjutatut kasutada oma toodete parandamiseks.
+
+Get a key
+Hangi võti
+
+Needs an API key. You pay Anthropic for what you use.
+Vajab API-võtit. Maksad Anthropicule kasutatu eest.
+
+Needs an API key. You pay OpenAI for what you use.
+Vajab API-võtit. Maksad OpenAI-le kasutatu eest.
+
+Needs an API key. You pay Meta for what you use.
+Vajab API-võtit. Maksad Metale kasutatu eest.
+
+Counting
+Loendamine
+
+Count me
+Loenda mind ka
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Näitab Flipside’i tegijale, et veel üks koopia on sees ja milline versioon. See ei ütle kunagi, kes sa oled.
+
+left
+vasakul
+
+right
+paremal
+
+bottom
+all
+
+top left
+üleval vasakul
+
+top right
+üleval paremal
+
+bottom left
+all vasakul
+
+bottom right
+all paremal
+
+Folder
+Kaust
+
+Speaks your language
+Räägib sinu keelt
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Vali see Sätetes, jaotises Üldine. Ja kord päevas osutab väike märkus millelegi, mida sa pole veel proovinud.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Komplektid vahetavad korraga tausta, värvid, ikoonid, doki ja vidinad. Leiad need Sätetest, jaotisest Komplektid, ja saad alati tagasi minna.
+
+Make every part your own
+Tee iga osa enda omaks
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Üksteist ikoonistiili, kaheksa kuju ja eraldi stiilid dokile, ülaribale, Saarele, vidinatele, kellale ja fondile. Sätted, siis Stiilid.
+
+See your wallpapers big
+Vaata oma taustu suurelt
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Klõpsa Flipside’i logol, siis Taustapildid. Seal on ka Wallpaper Engine’i omad, kui sul see on.
+
+Says hello to your AirPods
+Tervitab sinu AirPodse
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Kui ühendub AirPods, iPhone või muu seotud seade, näitab Saar seda koos akuga, kui see on teada. Sätted, siis Saar.
+
+Lyrics, and wallpapers that hear music
+Laulusõnad ja taustad, mis kuulevad muusikat
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Hoia hiirt Saarel, et näha tervet mängijat. Sõnad on väljas, kuni need sisse lülitad. Kaheksa uut tausta liigub sinu muusika järgi.
+
+Make your own widgets
+Tee oma vidinaid
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Vali, mida need näitavad, ja anna igaühele oma värvid. On ka Praegu mängib, keskendumistaimer, maailmakellad ja foto.
+
+Dotted icons and folders
+Täpilised ikoonid ja kaustad
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Täpilised ikoonid löövad hiire all täies värvis särama. Lohista dokis üks rakendus teise peale, et teha kaust.
+
+For people who make things
+Neile, kes midagi loovad
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender ja VS Code saavad ülaribale oma menüü. Paremklõpsa neil dokis, et näha viimaseid projekte.
+
+AI
+TI
+
+Search languages
+Otsi keeli
+
+No language with that name.
+Sellise nimega keelt pole.
+
+Choose your language
+Vali oma keel
+
+You can change it later in Settings, under General.
+Hiljem saad seda muuta Sätetes, jaotises Üldine.
+
+Write a script that says hello
+Kirjuta skript, mis ütleb tere
+
+Here's one in Python:
+Siin on üks Pythonis:
+
+Save it as *hello.py*, then run it.
+Salvesta see nimega *hello.py* ja käivita.
+
+Save it as hello.py, then run it.
+Salvesta see nimega hello.py ja käivita.
+
+Example, not a real answer
+Näide, mitte päris vastus
+
+Got an idea for dinner tonight?
+On sul õhtusöögiks mõni idee?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Kuidas oleks *küüslauguvõi-pastaga*? See võtab umbes 15 minutit ja enamik aineid on sul ilmselt juba olemas.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Kuidas oleks küüslauguvõi-pastaga? See võtab umbes 15 minutit ja enamik aineid on sul ilmselt juba olemas.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Lükka hiir millal tahes nurka {0}, et juhtuks „{1}“. Muuda seda Sätetes, jaotises Töölaud ja dokk.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Praegu on see ekraanil {0}. Liiguta neid ja jälgi seda, siis vii hiir üle doki.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Mine päris ekraani servani {0} ja hoia hiirt seal hetk.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} on valmis. See on beeta, nii et selles võib olla mõni viga.
+
+Push your mouse to the {0} edge to bring it back.
+Lükka hiir serva {0}, et see tagasi tuua.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} vajab enne võtit. Lisa see: Sätted, TI.
+
+{0} is ready. Your settings stay as they are.
+{0} on valmis. Sinu sätted jäävad samaks.
+
+{0}, then type an app, a file or a setting.
+{0}, siis kirjuta rakendus, fail või säte.
+
+{0} needs a key before it can answer here. 
+{0} vajab võtit, enne kui saab siin vastata. 
+
+Tap the Windows key or press {0}
+Vajuta Windowsi klahvi või {0}
+
+What should the {0} corner do?
+Mida teeb nurk {0}?
+
+Search “{0}” on the web
+Otsi veebist „{0}“
+
+Windows Settings · {0}
+Windowsi sätted · {0}
+
+Clipboard · Copied {0}
+Lõikelaud · Kopeeritud {0}
+
+Updated to version {0}
+Uuendatud versioonile {0}
+
+You have {0} monitors.
+Sul on {0} ekraani.
+
+Start a timer for {0}
+Käivita taimer: {0}
+
+You've tried {0} of {1}
+Oled proovinud {0}/{1}
+
+Downloading {0}… {1}%
+Laadin alla {0}… {1}%
+
+Folder · {0} items
+Kaust · {0} üksust
+
+Ready, {0} models
+Valmis, {0} mudelit
+
+Close {0} Windows
+Sulge {0} akent
+
+Downloading {0}
+Laadin alla {0}
+
+Processor {0}%
+Protsessor {0}%
+
+{0} is out now
+{0} on väljas
+
+You're on {0}
+Sul on {0}
+
+Storage {0}%
+Salvestusruum {0}%
+
+Battery {0}%
+Aku {0}%
+
+Action · {0}
+Toiming · {0}
+
+Starting {0}
+Käivitan {0}
+
+Version {0}
+Versioon {0}
+
+Memory {0}%
+Mälu {0}%
+
+{0} minutes
+{0} minutit
+
+{0} widget
+Vidin {0}
+
+{0} lines
+{0} rida
+
+Press {0}
+Vajuta {0}
+
+Hide {0}
+Peida {0}
+
+Quit {0}
+Sulge {0}
+
+Line {0}
+Rida {0}
+
+{0} key
+Võti: {0}
+
+{0} of {1}
+{0}/{1}
+
+Ask {0}
+Küsi: {0}
+
+—  {0}
+—  {0}

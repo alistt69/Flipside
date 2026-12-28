@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+काँच
+
+Frosted
+धुंधला
+
+Pills
+कैप्सूल
+
+Shade
+छाया
+
+None
+कोई नहीं
+
+Solid
+ठोस
+
+Desktop
+डेस्कटॉप
+
+File
+फ़ाइल
+
+Edit
+संपादन
+
+View
+दृश्य
+
+Go
+जाएँ
+
+Window
+विंडो
+
+Add AI
+AI जोड़ें
+
+Update Flipside…
+Flipside अपडेट करें…
+
+About Flipside
+Flipside के बारे में
+
+About
+परिचय
+
+Wallpapers…
+वॉलपेपर…
+
+Setups…
+सेटअप…
+
+Settings…
+सेटिंग…
+
+Appearance
+रंग-रूप
+
+Report a problem…
+समस्या बताएँ…
+
+Windows Settings…
+Windows सेटिंग…
+
+Task Manager
+टास्क मैनेजर
+
+Sleep
+स्लीप
+
+Restart…
+रीस्टार्ट…
+
+Shut Down…
+शट डाउन…
+
+Lock Screen
+स्क्रीन लॉक करें
+
+Quit Flipside
+Flipside बंद करें
+
+New Window
+नई विंडो
+
+Show Desktop
+डेस्कटॉप दिखाएँ
+
+New
+नया
+
+New Tab
+नया टैब
+
+Open…
+खोलें…
+
+Save
+सेव करें
+
+Print…
+प्रिंट…
+
+Close Window
+विंडो बंद करें
+
+Undo
+पहले जैसा करें
+
+Redo
+फिर से करें
+
+Cut
+काटें
+
+Copy
+कॉपी करें
+
+Paste
+पेस्ट करें
+
+Select All
+सब चुनें
+
+Find…
+ढूँढें…
+
+Emoji & Symbols
+इमोजी और चिह्न
+
+Zoom In
+ज़ूम इन
+
+Zoom Out
+ज़ूम आउट
+
+Actual Size
+असली आकार
+
+Reload
+फिर से लोड करें
+
+Full Screen
+फ़ुल स्क्रीन
+
+All Windows
+सभी विंडो
+
+Back
+पीछे
+
+Forward
+आगे
+
+Home
+होम
+
+Documents
+दस्तावेज़
+
+Downloads
+डाउनलोड
+
+Pictures
+तस्वीरें
+
+This PC
+यह PC
+
+Recycle Bin
+रीसायकल बिन
+
+Minimise
+छोटा करें
+
+Restore Size
+आकार वापस लाएँ
+
+Fill Screen
+स्क्रीन भरें
+
+Left Half
+बायाँ आधा
+
+Right Half
+दायाँ आधा
+
+Try it
+आज़माएँ
+
+Wallpapers that move
+चलते-फिरते वॉलपेपर
+
+Twenty of them, and some dance to your music.
+कुल बीस हैं, और कुछ आपके संगीत पर नाचते हैं।
+
+Pick one
+एक चुनें
+
+Search everything
+कुछ भी खोजें
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Windows कुंजी दबाएँ और टाइप करना शुरू करें। ऐप, फ़ाइलें और सेटिंग सब मिल जाएँगी।
+
+Peek at open windows
+खुली विंडो पर एक नज़र
+
+Rest your mouse on an app in the dock to see its windows live.
+डॉक में किसी ऐप पर माउस रोकें और उसकी विंडो लाइव देखें।
+
+Wi-Fi, sound and brightness
+Wi-Fi, आवाज़ और चमक
+
+They're all behind this button, with dark mode and screenshots.
+सब इसी बटन के पीछे हैं, डार्क मोड और स्क्रीनशॉट के साथ।
+
+Open it
+खोलें
+
+A whole new look in one click
+एक क्लिक में बिल्कुल नया रूप
+
+A setup changes the wallpaper, icons, dock and widgets together.
+सेटअप वॉलपेपर, आइकॉन, डॉक और विजेट एक साथ बदल देता है।
+
+See them
+देखें
+
+Setups
+सेटअप
+
+Set a timer by typing
+टाइप करके टाइमर लगाएँ
+
+Open search and type “timer 10” for ten minutes.
+खोज खोलें और दस मिनट के लिए “timer 10” लिखें।
+
+Put a clock on your desktop
+डेस्कटॉप पर घड़ी लगाएँ
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+या कैलेंडर, फ़ोटो, PC के आँकड़े, या आपका अपना बनाया कुछ।
+
+Choose widgets
+विजेट चुनें
+
+Widgets
+विजेट
+
+Make a folder in the dock
+डॉक में फ़ोल्डर बनाएँ
+
+Drag one app onto another and hold it there for a moment.
+एक ऐप को दूसरे पर खींचें और पल भर वहीं रोकें।
+
+Change every part
+हर हिस्सा बदलें
+
+Icons, dock, top bar, clock and font each have their own styles.
+आइकॉन, डॉक, ऊपरी पट्टी, घड़ी और फ़ॉन्ट, सबकी अपनी शैलियाँ हैं।
+
+Open Styles
+शैलियाँ खोलें
+
+Styles
+शैलियाँ
+
+Transparent
+पारदर्शी
+
+Normal
+सामान्य
+
+Classic
+क्लासिक
+
+Scroll to change the volume
+स्क्रॉल से आवाज़ बदलें
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+माउस को स्पीकर पर रखें और पहिया घुमाएँ। राइट-क्लिक से आवाज़ बंद होती है।
+
+Hot corners
+हॉट कॉर्नर
+
+Push your mouse into a corner of the screen to make something happen.
+माउस को स्क्रीन के कोने में ले जाएँ और कुछ हो जाएगा।
+
+Set one up
+एक सेट करें
+
+Nothing
+कुछ नहीं
+
+Find what you copied earlier
+पहले कॉपी की गई चीज़ ढूँढें
+
+Search looks through the things you've copied too.
+खोज आपकी कॉपी की हुई चीज़ों में भी देखती है।
+
+Clipboard
+क्लिपबोर्ड
+
+Keep your PC awake
+PC को जगाए रखें
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+लंबे डाउनलोड के लिए “जगाए रखें” चालू करें, PC सोएगा नहीं।
+
+Show me
+दिखाएँ
+
+The dock can go on the side
+डॉक किनारे पर भी लग सकता है
+
+Left or right leaves more room for tall windows.
+बाएँ या दाएँ रखने से लंबी विंडो को ज़्यादा जगह मिलती है।
+
+Move it
+इसे हटाकर रखें
+
+Desktop & Dock
+डेस्कटॉप और डॉक
+
+Bottom
+नीचे
+
+Do sums in search
+खोज में हिसाब करें
+
+Type something like 18*24 and press Enter to copy the answer.
+18*24 जैसा कुछ लिखें और जवाब कॉपी करने के लिए Enter दबाएँ।
+
+Sing along
+साथ में गाएँ
+
+The Island at the top can show the words in time with your music.
+ऊपर का आइलैंड आपके संगीत के साथ-साथ बोल दिखा सकता है।
+
+Turn on lyrics
+बोल चालू करें
+
+Island
+आइलैंड
+
+Right-click for more
+और विकल्पों के लिए राइट-क्लिक
+
+Right-click anything in the dock to pin it, close it or open a new window.
+डॉक में किसी भी चीज़ पर राइट-क्लिक करके उसे पिन करें, बंद करें या नई विंडो खोलें।
+
+Ask an AI from the top bar
+ऊपरी पट्टी से AI से पूछें
+
+Connect the one you already use. Nothing is sent until you ask something.
+जो आप पहले से इस्तेमाल करते हैं उसे जोड़ें। आपके पूछने तक कुछ नहीं भेजा जाता।
+
+Choose one
+एक चुनें
+
+Another tip
+एक और सुझाव
+
+Got it
+समझ गए
+
+Light
+हल्का
+
+Auto
+अपने-आप
+
+General
+सामान्य
+
+Wallpaper
+वॉलपेपर
+
+Menu Bar
+मेन्यू बार
+
+Control Centre
+कंट्रोल सेंटर
+
+Spotlight
+Spotlight
+
+Tips
+सुझाव
+
+Search
+खोज
+
+Same as Windows
+Windows जैसा
+
+Language
+भाषा
+
+Flipside's own words. Apps and Windows keep theirs.
+सिर्फ़ Flipside के शब्द। ऐप और Windows अपनी भाषा में रहते हैं।
+
+Open Flipside when you sign in
+साइन इन करने पर Flipside खोलें
+
+Starts with Windows.
+Windows के साथ शुरू होता है।
+
+Hide the Windows taskbar
+Windows टास्कबार छिपाएँ
+
+It comes straight back when you quit Flipside.
+Flipside बंद करते ही वह वापस आ जाता है।
+
+Show Flipside on every screen
+हर स्क्रीन पर Flipside दिखाएँ
+
+The dock and the bar at the top appear on all your monitors.
+डॉक और ऊपर की पट्टी आपके सभी मॉनिटर पर दिखती हैं।
+
+Hide the Windows taskbar on my other screens too
+मेरी दूसरी स्क्रीन पर भी Windows टास्कबार छिपाएँ
+
+Screenshots
+स्क्रीनशॉट
+
+Show Flipside in screenshots and recordings
+स्क्रीनशॉट और रिकॉर्डिंग में Flipside दिखाएँ
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+इसके चालू रहने पर काँच पीछे की स्थिर तस्वीर रखता है और विंडो बदलने पर ताज़ा होता है।
+
+Puts your normal taskbar back.
+आपका सामान्य टास्कबार वापस लाता है।
+
+Quit
+बंद करें
+
+Dark
+गहरा
+
+Clear to frosted.
+साफ़ से धुंधले तक।
+
+Glass opacity
+काँच का गाढ़ापन
+
+Everything else
+बाकी सब
+
+Icons, dock, top bar, Island, widgets, clock and font
+आइकॉन, डॉक, ऊपरी पट्टी, आइलैंड, विजेट, घड़ी और फ़ॉन्ट
+
+Each one has its own styles, shapes and colours.
+हर एक की अपनी शैलियाँ, आकृतियाँ और रंग हैं।
+
+Dock
+डॉक
+
+Show the dock
+डॉक दिखाएँ
+
+Size
+आकार
+
+Where it sits
+यह कहाँ रहे
+
+Left
+बाएँ
+
+Right
+दाएँ
+
+Magnification
+बड़ा होना
+
+Hide the dock
+डॉक छिपाएँ
+
+Never
+कभी नहीं
+
+When a window covers it
+जब कोई विंडो इसे ढके
+
+Always
+हमेशा
+
+Covered
+ढका हुआ
+
+Coloured window buttons
+रंगीन विंडो बटन
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+लाल बंद करता है, पीला छोटा करता है, हरा बड़ा करता है। जो ऐप अपने बटन दूसरे प्रोग्राम से छिपाते हैं, वे अपने ही बटन रखते हैं।
+
+Open and close animations
+खुलने और बंद होने के ऐनिमेशन
+
+Windows grow out of the dock and pour back into it. On your main screen.
+विंडो डॉक से निकलकर बड़ी होती हैं और वापस उसी में समा जाती हैं। आपकी मुख्य स्क्रीन पर।
+
+Never used them?
+कभी इस्तेमाल नहीं किया?
+
+Try one out, it takes ten seconds.
+एक आज़माएँ, बस दस सेकंड लगते हैं।
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+माउस को स्क्रीन के कोने में ले जाकर पल भर रोकें। गेम या वीडियो पूरी स्क्रीन पर हो तो ये आराम करते हैं।
+
+Apps
+ऐप
+
+Show window previews
+विंडो की झलक दिखाएँ
+
+Rest the mouse on an app that's open.
+किसी खुले ऐप पर माउस रोकें।
+
+Mark the apps that are open
+खुले ऐप पर निशान लगाएँ
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+बिंदु, रेखा, चमक या फ़्रेम। शैलियाँ में चुनें।
+
+Show open apps that aren't kept in the dock
+वे खुले ऐप भी दिखाएँ जो डॉक में नहीं रखे हैं
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+क्रम बदलने के लिए आइकॉन खींचें। फ़ोल्डर बनाने के लिए एक को दूसरे पर रोकें। हटाने के लिए डॉक से दूर खींचें, या रखने के लिए राइट-क्लिक करें।
+
+Show the menu bar
+मेन्यू बार दिखाएँ
+
+24-hour clock
+24 घंटे की घड़ी
+
+Show seconds
+सेकंड दिखाएँ
+
+Other apps' tray icons
+दूसरे ऐप के ट्रे आइकॉन
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+इन्हें दिखाने या छिपाने के लिए पट्टी में « पर क्लिक करें। इसे बंद करने का असर Flipside के अगली बार शुरू होने पर होगा।
+
+The Island
+आइलैंड
+
+Show the Island
+आइलैंड दिखाएँ
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+मुख्य स्क्रीन के ऊपर एक छोटा कैप्सूल। संगीत और आवाज़ के लिए बाहर आता है। खोलने के लिए इस पर माउस रोकें।
+
+Lyrics
+गीत के बोल
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+गाने के साथ-साथ बोल दिखाता है। इसके लिए गाने का नाम, कलाकार और लंबाई मुफ़्त बोल-संग्रह lrclib.net को भेजता है। शुरू में बंद रहता है।
+
+When a device connects
+जब कोई डिवाइस जुड़े
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad या इस PC से जुड़ी कोई भी चीज़। उसका नाम दिखाता है, और पता हो तो बैटरी भी।
+
+Any device
+कोई भी डिवाइस
+
+Apple only
+सिर्फ़ Apple
+
+Off
+बंद
+
+Timer
+टाइमर
+
+Or open search and type “timer 10”.
+या खोज खोलें और “timer 10” लिखें।
+
+Start a timer
+टाइमर शुरू करें
+
+1 minute
+1 मिनट
+
+5 minutes
+5 मिनट
+
+10 minutes
+10 मिनट
+
+25 minutes
+25 मिनट
+
+1 hour
+1 घंटा
+
+Music
+संगीत
+
+Music wallpapers
+संगीत वाले वॉलपेपर
+
+Eight that move to whatever your PC is playing.
+आठ, जो PC पर बज रही आवाज़ के साथ हिलते हैं।
+
+Browse
+देखें
+
+Bars and wallpapers in
+पट्टियों और वॉलपेपर का रंग
+
+The colour of everything that moves to music.
+संगीत पर हिलने वाली हर चीज़ का रंग।
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+ये सिर्फ़ PC पर बजने वाली आवाज़ सुनते हैं, माइक्रोफ़ोन कभी नहीं। कुछ भी रिकॉर्ड, सेव या भेजा नहीं जाता।
+
+Tiles
+टाइलें
+
+Shortcut
+शॉर्टकट
+
+Opens search from anywhere.
+कहीं से भी खोज खोलता है।
+
+Another program is using this shortcut. Try a different one.
+यह शॉर्टकट कोई और प्रोग्राम इस्तेमाल कर रहा है। दूसरा आज़माएँ।
+
+Windows key opens search
+Windows कुंजी से खोज खुले
+
+Tap it on its own. Shortcuts like Win+E still work.
+इसे अकेले दबाएँ। Win+E जैसे शॉर्टकट चलते रहेंगे।
+
+Search files
+फ़ाइलें खोजें
+
+Uses Windows' own index of your user folder.
+आपके यूज़र फ़ोल्डर के लिए Windows की अपनी सूची इस्तेमाल करता है।
+
+Search clipboard history
+क्लिपबोर्ड इतिहास में खोजें
+
+Only if clipboard history is on in Windows (Win+V).
+तभी जब Windows में क्लिपबोर्ड इतिहास चालू हो (Win+V)।
+
+Web
+वेब
+
+Search with
+इससे खोजें
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Windows 10 और 11 के लिए काँच का डॉक, मेन्यू बार, कंट्रोल सेंटर और खोज।
+
+Welcome screen
+स्वागत स्क्रीन
+
+Set everything up again, and see how it all works.
+सब कुछ फिर से सेट करें और देखें यह कैसे चलता है।
+
+Open
+खोलें
+
+What's new
+नया क्या है
+
+The newest things in Flipside, in moving pictures.
+Flipside की सबसे नई चीज़ें, चलती तस्वीरों में।
+
+Show
+दिखाएँ
+
+Get help, hear about new versions and show off your desktop.
+मदद लें, नए वर्शन के बारे में जानें और अपना डेस्कटॉप दिखाएँ।
+
+Join
+जुड़ें
+
+Its files
+इसकी फ़ाइलें
+
+Your settings and a log. They stay on this PC.
+आपकी सेटिंग और एक लॉग। ये इसी PC पर रहते हैं।
+
+Updates
+अपडेट
+
+Newer versions
+नए वर्शन
+
+Look for new versions
+नए वर्शन देखें
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+दिन में एक बार GitHub से पूछता है कि सबसे नया वर्शन कौन-सा है। “अपडेट करें” दबाने तक कुछ इंस्टॉल नहीं होता।
+
+Everything Flipside can do that's easy to miss.
+Flipside जो कुछ कर सकता है और जो आसानी से नज़र से छूट जाता है।
+
+Point things out
+मुझे चीज़ें बताएँ
+
+A small note about something you haven't used yet. One a day at most.
+किसी ऐसी चीज़ पर छोटी-सी सूचना जो आपने अभी इस्तेमाल नहीं की। दिन में ज़्यादा से ज़्यादा एक।
+
+Not tried yet
+अभी नहीं आज़माया
+
+You've used these
+ये आप इस्तेमाल कर चुके हैं
+
+Not chosen yet
+अभी नहीं चुना
+
+Show the AI button
+AI बटन दिखाएँ
+
+In the bar at the top of the screen.
+स्क्रीन के ऊपर की पट्टी में।
+
+Your AI
+आपका AI
+
+Pick who answers your questions.
+चुनें कि आपके सवालों के जवाब कौन दे।
+
+Model
+मॉडल
+
+Bigger models answer better and use up more.
+बड़े मॉडल बेहतर जवाब देते हैं और ज़्यादा ख़र्च करते हैं।
+
+Checking…
+जाँच हो रही है…
+
+A separate free app. Pick its model by clicking the name in the chat.
+एक अलग मुफ़्त ऐप। चैट में नाम पर क्लिक करके मॉडल चुनें।
+
+Don't have it?
+आपके पास नहीं है?
+
+Get Ollama
+Ollama लें
+
+Not running
+चालू नहीं है
+
+Running, no models yet
+चालू है, अभी कोई मॉडल नहीं
+
+Ready, 1 model
+तैयार, 1 मॉडल
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+कुंजियाँ Windows के अपने एन्क्रिप्शन से लॉक रहती हैं, इसलिए इस PC पर सिर्फ़ आपका Windows खाता उन्हें खोल सकता है। कुंजी सिर्फ़ उसी कंपनी को भेजी जाती है जिसकी वह है।
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside आपके पूछने तक कुछ नहीं भेजता, और तब भी सिर्फ़ आपके चुने AI को। यह आपकी चैट सेव नहीं करता, पर वह कंपनी आपका भेजा हुआ रख सकती है। Claude या ChatGPT की सदस्यता में कुंजी नहीं मिलती, इसलिए तब Claude ऐप या ChatGPT वेबसाइट चुनें।
+
+Saved
+सेव हो गया
+
+Flipside never shows it again.
+Flipside इसे फिर कभी नहीं दिखाएगा।
+
+Remove
+हटाएँ
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+यह कुंजी जैसी नहीं लगती। इसे फिर से कॉपी करके पूरा पेस्ट करें।
+
+Windows couldn't save that key.
+Windows वह कुंजी सेव नहीं कर सका।
+
+Paste your key
+अपनी कुंजी पेस्ट करें
+
+Google gives you a key for free
+Google मुफ़्त में कुंजी देता है
+
+Make a key
+कुंजी बनाएँ
+
+Free use has a daily limit.
+मुफ़्त इस्तेमाल की रोज़ की सीमा है।
+
+Making one is free. You pay for each question, usually a tiny amount.
+बनाना मुफ़्त है। हर सवाल का पैसा लगता है, आम तौर पर बहुत कम।
+
+See them big
+बड़े आकार में देखें
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+सब कुछ पूरी स्क्रीन पर देखें, आपके Wallpaper Engine वाले भी।
+
+Browse everything on the whole screen.
+सब कुछ पूरी स्क्रीन पर देखें।
+
+How a new one arrives
+नया वॉलपेपर कैसे आए
+
+Between Flipside's own wallpapers.
+Flipside के अपने वॉलपेपर के बीच।
+
+Circle
+गोला
+
+Wipe
+पोंछना
+
+Slide
+सरकना
+
+Fade
+घुलना
+
+Motion
+हरकत
+
+Turn it off to keep the picture still. That also saves power.
+तस्वीर स्थिर रखने के लिए बंद करें। इससे बिजली भी बचती है।
+
+Rest when you're away
+आपके दूर होने पर आराम
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+पाँच मिनट तक माउस या कीबोर्ड न चले तो आपके लौटने तक हरकत रुक जाती है। संगीत या वीडियो चलते समय नहीं।
+
+Flowing colours
+बहते रंग
+
+Handmade
+हाथ से बने
+
+Space
+अंतरिक्ष
+
+Moves to your music
+आपके संगीत पर हिलते हैं
+
+Colour of the music ones
+संगीत वालों का रंग
+
+It can follow the cover of the song that's playing.
+यह चल रहे गाने के कवर के अनुसार हो सकता है।
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+ये सिर्फ़ PC पर बजने वाली आवाज़ सुनते हैं, माइक्रोफ़ोन कभी नहीं। कुछ भी रिकॉर्ड, सेव या भेजा नहीं जाता।
+
+Add a video
+वीडियो जोड़ें
+
+Choose a video
+वीडियो चुनें
+
+Your videos
+आपके वीडियो
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+वॉलपेपर बिना आवाज़ चलते हैं और विंडो या गेम स्क्रीन ढक ले तो रुक जाते हैं।
+
+From your Wallpaper Engine
+आपके Wallpaper Engine से
+
+Your Steam wallpapers
+आपके Steam वॉलपेपर
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+नाम के साथ बड़े दिखते हैं। इन्हें Wallpaper Engine चलाता है, इसलिए “हरकत” का स्विच इन पर असर नहीं करता। वयस्क के रूप में चिह्नित चीज़ें छोड़ दी गई हैं।
+
+From the cover
+कवर से
+
+White
+सफ़ेद
+
+Blue
+नीला
+
+Green
+हरा
+
+Amber
+अंबर
+
+Coral
+कोरल
+
+Pink
+गुलाबी
+
+Violet
+बैंगनी
+
+Remove from this list
+इस सूची से हटाएँ
+
+Move them around
+इन्हें खिसकाएँ
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+जब तक आप इसे चालू न करें, ये अपनी जगह लॉक रहते हैं। जहाँ चाहें खींचें, फिर नीले सही निशान पर क्लिक करें।
+
+1 line
+1 लाइन
+
+Change
+बदलें
+
+Make your own
+अपना बनाएँ
+
+Pick what it shows, how big and in which colours.
+चुनें कि यह क्या दिखाए, कितना बड़ा हो और किन रंगों में।
+
+New widget
+नया विजेट
+
+My widget
+मेरा विजेट
+
+Day
+दिन
+
+Medium
+मध्यम
+
+Time
+समय
+
+Huge
+बहुत बड़ा
+
+Date
+तारीख़
+
+Small
+छोटा
+
+Yours
+आपके
+
+Ready-made
+तैयार
+
+Colours
+रंग
+
+Photo
+फ़ोटो
+
+No photo yet
+अभी कोई फ़ोटो नहीं
+
+Choose
+चुनें
+
+Focus timer
+फ़ोकस टाइमर
+
+Minutes
+मिनट
+
+World clocks
+विश्व घड़ियाँ
+
+Middle
+बीच
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+विजेट आपकी मुख्य स्क्रीन पर, वॉलपेपर के ऊपर और विंडो के पीछे रहते हैं। और विकल्पों के लिए किसी पर राइट-क्लिक करें।
+
+Text
+पाठ
+
+Six letters and digits, like FF8800
+छह अक्षर और अंक, जैसे FF8800
+
+Tall
+लंबा
+
+Big
+बड़ा
+
+Name
+नाम
+
+Shape
+आकृति
+
+In the middle
+बीच में
+
+Or against the left side.
+या बाईं ओर सटाकर।
+
+Your own words
+आपके अपने शब्द
+
+Hello
+नमस्ते
+
+Turn lyrics on under Island to see the words.
+बोल देखने के लिए आइलैंड में बोल चालू करें।
+
+Line
+लाइन
+
+Up
+ऊपर
+
+Down
+नीचे
+
+Add a line
+लाइन जोड़ें
+
+Add
+जोड़ें
+
+What it shows
+यह क्या दिखाए
+
+Pick a pair
+एक जोड़ी चुनें
+
+Or type your own.
+या अपना लिखें।
+
+Finished?
+हो गया?
+
+It's already on your desktop.
+यह पहले से आपके डेस्कटॉप पर है।
+
+Delete
+मिटाएँ
+
+Done
+हो गया
+
+Changed your mind?
+मन बदल गया?
+
+Puts everything back to how it was before the last setup.
+सब कुछ पिछले सेटअप से पहले जैसा कर देता है।
+
+Go back
+वापस जाएँ
+
+Right-click one of yours to remove it.
+हटाने के लिए अपने किसी सेटअप पर राइट-क्लिक करें।
+
+Keep the way it looks now
+अभी का रूप रखें
+
+Saves the wallpaper, colours, icons, dock and widgets.
+वॉलपेपर, रंग, आइकॉन, डॉक और विजेट सेव करता है।
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+सेटअप वॉलपेपर, हल्का या डार्क मोड, आइकॉन, डॉक और विजेट बदलता है। आपके ऐप और बाकी सब वैसे ही रहते हैं।
+
+Clear
+साफ़
+
+Outline
+रूपरेखा
+
+Default
+डिफ़ॉल्ट
+
+Tinted
+रंगत वाला
+
+Bold
+मोटा
+
+Pixel
+पिक्सेल
+
+Pastel
+पेस्टल
+
+Neon
+नियॉन
+
+Mono
+मोनो
+
+Circles
+गोले
+
+Dotted
+बिंदुदार
+
+Squares
+चौकोर
+
+Hexagons
+षट्कोण
+
+Flowers
+फूल
+
+After hours
+दफ़्तर के बाद
+
+Ink
+स्याही
+
+Sunday paper
+रविवार का अख़बार
+
+Glass tiles
+काँच की टाइलें
+
+Paper
+काग़ज़
+
+Red
+लाल
+
+Sherbet
+शरबत
+
+Butter
+मक्खन
+
+Mint
+पुदीना
+
+Rose
+गुलाब
+
+Lilac
+लाइलैक
+
+Deep end
+गहरा पानी
+
+Navy
+गहरा नीला
+
+Record shop
+रिकॉर्ड की दुकान
+
+Greenhouse
+ग्रीनहाउस
+
+Forest
+जंगल
+
+Arcade
+आर्केड
+
+Far out
+बहुत दूर
+
+Bare
+बिना सजावट
+
+No tile
+बिना टाइल
+
+Late shift
+रात की पाली
+
+Glow
+चमक
+
+Rings
+छल्ले
+
+Black
+काला
+
+Cartridge
+कार्ट्रिज
+
+Lines
+रेखाएँ
+
+Typewriter
+टाइपराइटर
+
+Soft play
+नरम खेल
+
+Minimal
+सादा
+
+Friendly
+दोस्ताना
+
+Cover
+कवर
+
+Dots
+बिंदु
+
+Before
+पहले
+
+Go back to how it was
+पहले जैसा कर दें
+
+Save this one…
+इसे सेव करें…
+
+Drops
+बूँदें
+
+Leaves
+पत्तियाँ
+
+Frame
+फ़्रेम
+
+Roman
+रोमन
+
+Digital
+डिजिटल
+
+Clean
+साफ़-सुथरा
+
+Bookish
+किताबी
+
+Handwritten
+हाथ की लिखावट
+
+Comic
+कॉमिक
+
+Style
+शैली
+
+Colour
+रंग
+
+No colour
+कोई रंग नहीं
+
+Corners
+कोने
+
+Square to round.
+चौकोर से गोल तक।
+
+Surprise me
+मुझे चौंकाएँ
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+नया रूप मिलाकर बनाता है। आपका वॉलपेपर और विजेट अपनी जगह रहते हैं।
+
+Back to normal
+सामान्य पर लौटें
+
+Every style on this page, the way Flipside comes.
+इस पेज की हर शैली, जैसी Flipside के साथ आती है।
+
+Reset
+रीसेट करें
+
+Icons
+आइकॉन
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+बिंदुदार, रूपरेखा और मोनो पर माउस हो तो उनके रंग दिखते हैं।
+
+Rounded
+गोल कोने
+
+For the Tinted style.
+“रंगत वाला” शैली के लिए।
+
+Stretch across the screen
+पूरी स्क्रीन पर फैलाएँ
+
+From one side to the other, like a taskbar.
+टास्कबार की तरह एक छोर से दूसरे तक।
+
+Open apps
+खुले ऐप
+
+Mark
+निशान
+
+Turned off right now. Picking one turns them back on.
+अभी बंद है। कोई चुनने पर फिर चालू हो जाएगा।
+
+Black or white, whichever shows best
+काला या सफ़ेद, जो बेहतर दिखे
+
+Top bar
+ऊपरी पट्टी
+
+Not for Shade or None.
+“छाया” या “कोई नहीं” के लिए नहीं।
+
+Cover takes its colour from the song that's playing.
+“कवर” अपना रंग चल रहे गाने से लेता है।
+
+Always dark enough to read.
+हमेशा पढ़ने लायक गहरा।
+
+Widgets you've given their own colours keep them.
+जिन विजेट को आपने अपने रंग दिए हैं, वे उन्हें रखते हैं।
+
+Clock
+घड़ी
+
+Menus, search and control centre
+मेन्यू, खोज और कंट्रोल सेंटर
+
+Letters
+अक्षर
+
+Font
+फ़ॉन्ट
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+हल्का और डार्क मोड तथा काँच की पारदर्शिता “रंग-रूप” में हैं। पूरा रूप “सेटअप” में सेव करें।
+
+The time on a glass dial.
+काँच के डायल पर समय।
+
+PC stats
+PC के आँकड़े
+
+Processor, memory and storage.
+प्रोसेसर, मेमोरी और स्टोरेज।
+
+Calendar
+कैलेंडर
+
+Today and the month around it.
+आज और उसके आसपास का महीना।
+
+Now playing
+अभी चल रहा है
+
+The song, its cover and buttons, with bars that follow the sound.
+गाना, उसका कवर और बटन, आवाज़ के साथ चलती पट्टियों सहित।
+
+The words, in time with the song.
+गाने के साथ-साथ बोल।
+
+Visualizer
+विज़ुअलाइज़र
+
+Just the bars, moving to your music.
+सिर्फ़ पट्टियाँ, आपके संगीत पर चलती हुई।
+
+Click to start. Scroll on it to change the minutes.
+शुरू करने के लिए क्लिक करें। मिनट बदलने के लिए इस पर स्क्रॉल करें।
+
+The time in three places.
+तीन जगहों का समय।
+
+One of your pictures, on your desktop.
+आपकी एक तस्वीर, आपके डेस्कटॉप पर।
+
+Processor
+प्रोसेसर
+
+Memory
+मेमोरी
+
+Storage
+स्टोरेज
+
+Done editing
+संपादन पूरा
+
+Edit widgets
+विजेट संपादित करें
+
+Hide this widget
+यह विजेट छिपाएँ
+
+Put widgets back in the corner
+विजेट वापस कोने में रखें
+
+Widget Settings…
+विजेट सेटिंग…
+
+Sky
+आसमान
+
+Your own
+आपका अपना
+
+Square
+वर्गाकार
+
+Wide
+चौड़ा
+
+Music bars
+संगीत पट्टियाँ
+
+Nothing playing
+कुछ नहीं चल रहा
+
+Play something in any app
+किसी भी ऐप में कुछ चलाएँ
+
+Lyrics are off
+बोल बंद हैं
+
+This player doesn't say where it is
+यह प्लेयर नहीं बताता कि वह कहाँ है
+
+Asks lrclib.net for the words of each song
+हर गाने के बोल lrclib.net से माँगता है
+
+Turn on
+चालू करें
+
+Click to stop
+रोकने के लिए क्लिक करें
+
+min focus
+मिनट फ़ोकस
+
+Tomorrow
+कल (आने वाला)
+
+Yesterday
+कल (बीता)
+
+Today
+आज
+
+Click to choose a photo
+फ़ोटो चुनने के लिए क्लिक करें
+
+That photo isn't there any more
+वह फ़ोटो अब वहाँ नहीं है
+
+Choose a photo
+फ़ोटो चुनें
+
+Time with seconds
+सेकंड के साथ समय
+
+Greeting
+अभिवादन
+
+Battery
+बैटरी
+
+Song
+गाना
+
+Artist
+कलाकार
+
+Large
+बड़ा
+
+Good night
+शुभ रात्रि
+
+Good morning
+सुप्रभात
+
+Good afternoon
+शुभ दोपहर
+
+Good evening
+शुभ संध्या
+
+Plugged in
+चार्जर लगा है
+
+No timer
+कोई टाइमर नहीं
+
+Empty
+खाली
+
+Choose a photo…
+फ़ोटो चुनें…
+
+Change this widget…
+यह विजेट बदलें…
+
+Colour…
+रंग…
+
+Your own…
+आपका अपना…
+
+Bluetooth
+Bluetooth
+
+Network
+नेटवर्क
+
+Now Playing
+अभी चल रहा है
+
+Dark Mode
+डार्क मोड
+
+Night Light
+नाइट लाइट
+
+Second Screen
+दूसरी स्क्रीन
+
+Screenshot
+स्क्रीनशॉट
+
+Screen Recording
+स्क्रीन रिकॉर्डिंग
+
+Keep Awake
+जगाए रखें
+
+Focus
+फ़ोकस
+
+Display
+डिस्प्ले
+
+Sound
+आवाज़
+
+Not available
+उपलब्ध नहीं
+
+On
+चालू
+
+This screen can't be dimmed from Windows
+इस स्क्रीन को Windows से मंद नहीं किया जा सकता
+
+Edit Controls
+कंट्रोल संपादित करें
+
+Not Playing
+नहीं चल रहा
+
+No paired devices
+कोई जोड़ा हुआ डिवाइस नहीं
+
+Bluetooth is off
+Bluetooth बंद है
+
+Bluetooth Settings…
+Bluetooth सेटिंग…
+
+Output
+आउटपुट
+
+Looking for speakers…
+स्पीकर ढूँढे जा रहे हैं…
+
+Play something and it shows up here
+कुछ चलाएँ, वह यहाँ दिखेगा
+
+Time's up
+समय पूरा
+
+Again
+फिर से
+
+Stop
+रोकें
+
++1 min
++1 मिनट
+
+This player doesn't say where it is in the song
+यह प्लेयर नहीं बताता कि गाना कहाँ तक पहुँचा
+
+Stop the timer
+टाइमर रोकें
+
+Music wallpapers…
+संगीत वाले वॉलपेपर…
+
+Hide the Island
+आइलैंड छिपाएँ
+
+Island Settings…
+आइलैंड सेटिंग…
+
+Connected
+जुड़ गया
+
+Case
+केस
+
+Empty Recycle Bin…
+रीसायकल बिन खाली करें…
+
+Rename…
+नाम बदलें…
+
+Take it apart
+फ़ोल्डर खोल दें
+
+Remove from Dock
+डॉक से हटाएँ
+
+Keep in Dock
+डॉक में रखें
+
+Put in a folder…
+फ़ोल्डर में डालें…
+
+New folder
+नया फ़ोल्डर
+
+Show in File Explorer
+फ़ाइल एक्सप्लोरर में दिखाएँ
+
+Dock Settings…
+डॉक सेटिंग…
+
+Take out of the folder
+फ़ोल्डर से निकालें
+
+Name this folder
+इस फ़ोल्डर को नाम दें
+
+Cancel
+रद्द करें
+
+Settings
+सेटिंग
+
+Files
+फ़ाइलें
+
+Actions
+क्रियाएँ
+
+Default apps
+डिफ़ॉल्ट ऐप
+
+Browser, music, player
+ब्राउज़र, संगीत, प्लेयर
+
+Resolution, scale, HDR
+रिज़ॉल्यूशन, स्केल, HDR
+
+Sound settings
+आवाज़ की सेटिंग
+
+Speakers, microphone
+स्पीकर, माइक्रोफ़ोन
+
+Wi-Fi settings
+Wi-Fi सेटिंग
+
+Networks
+नेटवर्क
+
+Bluetooth & devices
+Bluetooth और डिवाइस
+
+Headphones, mice, phones
+हेडफ़ोन, माउस, फ़ोन
+
+Background
+बैकग्राउंड
+
+Dark mode, accent
+डार्क मोड, ख़ास रंग
+
+Themes
+थीम
+
+Windows themes
+Windows थीम
+
+Lock screen
+लॉक स्क्रीन
+
+Picture, status
+तस्वीर, स्थिति
+
+Taskbar
+टास्कबार
+
+Icons, behaviour
+आइकॉन, व्यवहार
+
+Start menu
+स्टार्ट मेन्यू
+
+Layout, folders
+लेआउट, फ़ोल्डर
+
+Installed apps
+इंस्टॉल किए गए ऐप
+
+Uninstall, change
+हटाएँ, बदलें
+
+Startup apps
+स्टार्टअप ऐप
+
+What opens at sign-in
+साइन इन पर क्या खुले
+
+Windows Update
+Windows Update
+
+Get updates
+अपडेट पाएँ
+
+Free up space
+जगह ख़ाली करें
+
+Notifications
+सूचनाएँ
+
+Alerts, do not disturb
+अलर्ट, परेशान न करें
+
+Power
+पावर
+
+Screen and sleep times
+स्क्रीन और स्लीप का समय
+
+Mouse
+माउस
+
+Speed, buttons
+गति, बटन
+
+Keyboard
+कीबोर्ड
+
+Typing, shortcuts
+टाइपिंग, शॉर्टकट
+
+Date & time
+तारीख़ और समय
+
+Time zone, clock
+समय क्षेत्र, घड़ी
+
+Region, keyboards
+क्षेत्र, कीबोर्ड
+
+Accounts
+खाते
+
+Your info
+आपकी जानकारी
+
+Privacy
+निजता
+
+Permissions
+अनुमतियाँ
+
+Gaming
+गेमिंग
+
+Game mode, captures
+गेम मोड, कैप्चर
+
+Night light settings
+नाइट लाइट सेटिंग
+
+Warmer colours
+गर्म रंग
+
+Multitasking
+मल्टीटास्किंग
+
+Snap, desktops
+स्नैप, डेस्कटॉप
+
+About this PC
+इस PC के बारे में
+
+Specs, name
+विवरण, नाम
+
+Troubleshoot
+समस्या निवारण
+
+Fix problems
+समस्याएँ ठीक करें
+
+Fonts
+फ़ॉन्ट
+
+Add and view fonts
+फ़ॉन्ट जोड़ें और देखें
+
+Accessibility
+सुलभता
+
+Text size, contrast
+पाठ का आकार, कंट्रास्ट
+
+Printers & scanners
+प्रिंटर और स्कैनर
+
+Add a printer
+प्रिंटर जोड़ें
+
+Private networks
+निजी नेटवर्क
+
+Switch light and dark
+हल्का और गहरा बदलें
+
+Warmer screen colours
+स्क्रीन के गर्म रंग
+
+Lock this PC
+यह PC लॉक करें
+
+Put this PC to sleep
+इस PC को सुलाएँ
+
+Stop this PC sleeping, or let it sleep again
+PC को सोने से रोकें, या फिर सोने दें
+
+Restart
+रीस्टार्ट
+
+Asks first
+पहले पूछता है
+
+Shut Down
+शट डाउन
+
+Empty Recycle Bin
+रीसायकल बिन खाली करें
+
+Capture part of the screen
+स्क्रीन का एक हिस्सा कैप्चर करें
+
+Record Screen
+स्क्रीन रिकॉर्ड करें
+
+Record a video
+वीडियो रिकॉर्ड करें
+
+Hide every window
+सभी विंडो छिपाएँ
+
+See everything that's open
+जो कुछ खुला है सब देखें
+
+Mute
+आवाज़ बंद
+
+Turn sound on or off
+आवाज़ चालू या बंद करें
+
+Play or Pause
+चलाएँ या रोकें
+
+Control your music
+अपना संगीत नियंत्रित करें
+
+Next Track
+अगला ट्रैक
+
+Skip this song
+यह गाना छोड़ें
+
+5 Minute Timer
+5 मिनट का टाइमर
+
+Counts down at the top
+ऊपर उलटी गिनती करता है
+
+10 Minute Timer
+10 मिनट का टाइमर
+
+25 Minute Timer
+25 मिनट का टाइमर
+
+Stop Timer
+टाइमर रोकें
+
+Ends the countdown
+उलटी गिनती ख़त्म करता है
+
+Wallpapers
+वॉलपेपर
+
+Browse them on the whole screen
+पूरी स्क्रीन पर देखें
+
+Change the whole look with one click
+एक क्लिक में पूरा रूप बदलें
+
+Undo Setup
+सेटअप वापस लें
+
+Go back to how your desktop was
+डेस्कटॉप को पहले जैसा करें
+
+Put things on your desktop, or make your own
+डेस्कटॉप पर चीज़ें रखें, या अपनी बनाएँ
+
+Show or hide the words of songs
+गानों के बोल दिखाएँ या छिपाएँ
+
+Focus Timer
+फ़ोकस टाइमर
+
+Starts the minutes you picked for the focus widget
+फ़ोकस विजेट के लिए चुने मिनट शुरू करता है
+
+Look, dock and bar
+रूप, डॉक और पट्टी
+
+Bring back the normal taskbar
+सामान्य टास्कबार वापस लाएँ
+
+Setup, changes the whole look
+सेटअप, पूरा रूप बदलता है
+
+Calculator · Press Enter to copy
+कैलकुलेटर · कॉपी के लिए Enter दबाएँ
+
+Timer · Press Enter to start
+टाइमर · शुरू करने के लिए Enter दबाएँ
+
+Web · Your browser
+वेब · आपका ब्राउज़र
+
+App
+ऐप
+
+Search apps
+ऐप खोजें
+
+Run
+चलाएँ
+
+Moving
+चलते-फिरते
+
+Your Windows wallpaper
+आपका Windows वॉलपेपर
+
+Picture
+तस्वीर
+
+Video
+वीडियो
+
+Asking Wallpaper Engine…
+Wallpaper Engine से पूछा जा रहा है…
+
+Fades in, as Wallpaper Engine shows this one itself
+धीरे-धीरे उभरता है, क्योंकि इसे Wallpaper Engine ख़ुद दिखाता है
+
+Next kind
+अगली क़िस्म
+
+Use it
+इसे लगाएँ
+
+Close
+बंद करें
+
+Silk
+रेशम
+
+Tide
+ज्वार
+
+Dunes
+टीले
+
+Fern
+फ़र्न
+
+Petals
+पंखुड़ियाँ
+
+Graphite
+ग्रेफ़ाइट
+
+Cut paper
+कटा काग़ज़
+
+Marbled ink
+मार्बल स्याही
+
+Retro print
+पुरानी छपाई
+
+Black hole
+ब्लैक होल
+
+Galaxy
+आकाशगंगा
+
+Eclipse
+ग्रहण
+
+Bars
+पट्टियाँ
+
+Dot matrix
+डॉट मैट्रिक्स
+
+Ring
+छल्ला
+
+Wave
+लहर
+
+Ridges
+चोटियाँ
+
+Record
+रिकॉर्ड
+
+Ripples
+तरंगें
+
+Skyline
+शहर की रेखा
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine ने इसे नहीं दिखाया। Wallpaper Engine खोलें और वहीं से चुनें।
+
+This wallpaper couldn't be shown.
+यह वॉलपेपर नहीं दिखाया जा सका।
+
+That video isn't there any more.
+वह वीडियो अब वहाँ नहीं है।
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows यह वीडियो नहीं चला सकता। MP4 (H.264) आज़माएँ।
+
+There's no picture in this video.
+इस वीडियो में कोई तस्वीर नहीं है।
+
+Top left
+ऊपर बाएँ
+
+Top right
+ऊपर दाएँ
+
+Bottom left
+नीचे बाएँ
+
+Bottom right
+नीचे दाएँ
+
+All apps
+सभी ऐप
+
+Show the desktop
+डेस्कटॉप दिखाएँ
+
+All open windows
+सभी खुली विंडो
+
+Lock the PC
+PC लॉक करें
+
+Push your mouse into the glowing corner
+माउस को चमकते कोने में ले जाएँ
+
+Skip
+छोड़ें
+
+That's a hot corner!
+यही है हॉट कॉर्नर!
+
+You're all set
+सब तैयार है
+
+Set more corners
+और कोने सेट करें
+
+Looking for the lyrics…
+बोल ढूँढे जा रहे हैं…
+
+No timed lyrics for this one
+इसके लिए समय वाले बोल नहीं हैं
+
+Looking…
+ढूँढा जा रहा है…
+
+You have the newest version.
+आपके पास सबसे नया वर्शन है।
+
+Restarting…
+रीस्टार्ट हो रहा है…
+
+See if there's a newer Flipside.
+देखें कि Flipside का नया वर्शन है या नहीं।
+
+Update
+अपडेट करें
+
+Check
+जाँचें
+
+A new version
+एक नया वर्शन
+
+Couldn't reach GitHub. Try again later.
+GitHub तक नहीं पहुँचा जा सका। बाद में फिर कोशिश करें।
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside अपने फ़ोल्डर की फ़ाइलें नहीं बदल सकता। नया वर्शन GitHub से लें।
+
+The download came through damaged, so nothing was changed. Try again.
+डाउनलोड ख़राब आया, इसलिए कुछ नहीं बदला गया। फिर कोशिश करें।
+
+The download stopped, so nothing was changed. Try again.
+डाउनलोड रुक गया, इसलिए कुछ नहीं बदला गया। फिर कोशिश करें।
+
+Flipside will be back in a moment.
+Flipside पल भर में लौटेगा।
+
+The update didn't work
+अपडेट नहीं हो पाया
+
+Would you like to update?
+क्या आप अपडेट करना चाहेंगे?
+
+All your settings are just how you left them.
+आपकी सारी सेटिंग वैसी ही हैं जैसी आपने छोड़ी थीं।
+
+Not now
+अभी नहीं
+
+Yes, update
+हाँ, अपडेट करें
+
+Open GitHub
+GitHub खोलें
+
+Nice
+बढ़िया
+
+What's new in Flipside
+Flipside में नया क्या है
+
+Welcome to Flipside
+Flipside में आपका स्वागत है
+
+Continue
+जारी रखें
+
+Start using Flipside
+Flipside इस्तेमाल करना शुरू करें
+
+How do you want it laid out?
+आप इसे कैसे जमाना चाहेंगे?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+एक चुनें और अपनी स्क्रीन बदलते देखें। बाद में सेटिंग में बदल सकते हैं।
+
+Dock and top bar
+डॉक और ऊपरी पट्टी
+
+The full Flipside look
+Flipside का पूरा रूप
+
+Just the dock
+सिर्फ़ डॉक
+
+Nothing at the top
+ऊपर कुछ नहीं
+
+Just the top bar
+सिर्फ़ ऊपरी पट्टी
+
+Keeps the Windows taskbar
+Windows टास्कबार बना रहता है
+
+Show it on
+इसे यहाँ दिखाएँ
+
+Every monitor
+हर मॉनिटर
+
+My main monitor only
+सिर्फ़ मेरा मुख्य मॉनिटर
+
+It comes straight back if you quit Flipside.
+Flipside बंद करते ही वह वापस आ जाता है।
+
+Your dock
+आपका डॉक
+
+You've chosen the layout without a dock, so there's nothing to set here.
+आपने बिना डॉक वाला लेआउट चुना है, इसलिए यहाँ सेट करने को कुछ नहीं है।
+
+Show the dock after all
+फिर भी डॉक दिखाएँ
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+यह अभी स्क्रीन के नीचे है। इन्हें हिलाएँ और उसे देखें, फिर उस पर माउस फिराएँ।
+
+How much icons grow
+आइकॉन कितने बड़े हों
+
+When your mouse is over them.
+जब माउस उन पर हो।
+
+Show open windows
+खुली विंडो दिखाएँ
+
+Small live pictures when you hover over an app.
+ऐप पर माउस ले जाने पर छोटी लाइव तस्वीरें।
+
+The Island and widgets
+आइलैंड और विजेट
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+विजेट वॉलपेपर पर, विंडो के पीछे रहते हैं, इसलिए यहाँ काम पूरा होने पर दिखेंगे।
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+ऊपर का एक कैप्सूल जो संगीत, आवाज़ और टाइमर के लिए बाहर आता है। खोलने के लिए इस पर माउस रोकें। टाइमर के लिए खोज खोलें और “timer 10” लिखें।
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+ये अपनी जगह लॉक रहते हैं। यहाँ काम पूरा होने पर इन्हें खींचने के लिए इसे चालू करें, फिर दोबारा लॉक करने के लिए नीले सही निशान पर क्लिक करें।
+
+Pick your look
+अपना रूप चुनें
+
+This changes the dock, the menus and every panel.
+इससे डॉक, मेन्यू और हर पैनल बदलता है।
+
+Changes Windows and your apps too.
+Windows और आपके ऐप भी बदलता है।
+
+Icon colour
+आइकॉन का रंग
+
+Sound and everyday things
+आवाज़ और रोज़ की चीज़ें
+
+The volume changes as you move it.
+आप जैसे खिसकाते हैं, आवाज़ बदलती है।
+
+Volume
+आवाज़
+
+Shortcuts like Win+E still work.
+Win+E जैसे शॉर्टकट चलते रहेंगे।
+
+Red closes, yellow minimises, green fills the screen.
+लाल बंद करता है, पीला छोटा करता है, हरा स्क्रीन भरता है।
+
+Windows pour into the dock
+विंडो डॉक में समा जाती हैं
+
+When you open, close or minimise them.
+जब आप उन्हें खोलें, बंद करें या छोटा करें।
+
+How to use it
+इस्तेमाल कैसे करें
+
+Try them now if you like. Click anywhere else to close what opens.
+चाहें तो अभी आज़माएँ। जो खुले उसे बंद करने के लिए कहीं और क्लिक करें।
+
+Tap the Windows key
+Windows कुंजी दबाएँ
+
+Click the magnifying glass at the top
+ऊपर आवर्धक लेंस पर क्लिक करें
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+ऐप खोलने के लिए क्लिक करें, छोटा करने के लिए फिर क्लिक करें। क्रम बदलने के लिए खींचें, और विकल्पों के लिए राइट-क्लिक करें।
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+बाईं ओर के मेन्यू उस ऐप के हैं जिसे आप इस्तेमाल कर रहे हैं। संगीत, आवाज़ और घड़ी दाईं ओर हैं।
+
+Control centre
+कंट्रोल सेंटर
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+घड़ी के पास के दो छोटे स्विच। आवाज़, चमक, डार्क मोड और स्क्रीनशॉट।
+
+Window buttons
+विंडो के बटन
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+हर विंडो के दाईं ओर। लाल उसे बंद करता है, पीला छोटा करता है, हरा स्क्रीन भरता है।
+
+Ask an AI
+AI से पूछें
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude, ChatGPT, Gemini, Muse या अपने PC पर चलने वाला चुनें। आपके पूछने तक कुछ नहीं भेजा जाता।
+
+Settings and quitting
+सेटिंग और बंद करना
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+सेटिंग के लिए "Flipside" खोजें, या सामान्य Windows वापस पाने के लिए "Flipside बंद करें" खोजें।
+
+This is what it looks like once you've picked one.
+एक चुनने के बाद यह ऐसा दिखता है।
+
+Easiest
+सबसे आसान
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude ऐप या ChatGPT की वेबसाइट। आपका सवाल वहाँ खुलता है, भेजने के लिए तैयार।
+
+Free, right in the bar
+मुफ़्त, सीधे पट्टी में
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Google की मुफ़्त कुंजी के साथ Gemini, या Ollama जो आपके अपने PC पर चलता है।
+
+With your own API key
+अपनी API कुंजी के साथ
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+पट्टी में Claude, ChatGPT या Muse। जितना इस्तेमाल करें उतना उन्हें भुगतान करें।
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+चुनने के लिए ऊपरी पट्टी में “AI जोड़ें” पर क्लिक करें। इसे छोड़ना भी ठीक है।
+
+Ask your AI
+अपने AI से पूछें
+
+Allow user tracking?
+यूज़र ट्रैकिंग की अनुमति दें?
+
+It shows the person who makes Flipside how many people are using it.
+यह Flipside बनाने वाले को दिखाता है कि कितने लोग इसे इस्तेमाल कर रहे हैं।
+
+What it sends
+यह क्या भेजता है
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+कि Flipside चालू है, हर दस मिनट में एक बार, उसके वर्शन और हर बार बदलने वाले एक बेतरतीब कोड के साथ।
+
+What it never sends
+यह क्या कभी नहीं भेजता
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+आपका नाम, आपकी फ़ाइलें या PC पर आप जो कुछ करते हैं। आपका इंटरनेट पता सेव नहीं होता।
+
+Yes, allow
+हाँ, अनुमति दें
+
+No thanks
+नहीं, धन्यवाद
+
+You can change this any time in Settings, under About.
+इसे आप कभी भी सेटिंग में “परिचय” के नीचे बदल सकते हैं।
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+सेटिंग के लिए, या बंद करके सामान्य Windows वापस पाने के लिए ऊपर बाएँ कोने में Flipside आइकॉन पर क्लिक करें।\nइसे आप सेटिंग में “परिचय” से फिर देख सकते हैं।
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+सेटिंग खोलने के लिए "Flipside" खोजें, या सामान्य Windows वापस पाने के लिए "Flipside बंद करें" खोजें।\nइसे आप सेटिंग में “परिचय” से फिर देख सकते हैं।
+
+It didn't send. Check your internet and try again.
+यह नहीं भेजा गया। अपना इंटरनेट जाँचें और फिर कोशिश करें।
+
+Your complaint
+आपकी शिकायत
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+आपका लिखा हुआ, Flipside का वर्शन और Windows का वर्शन भेजता है। कृपया नाम, पासवर्ड या कुछ भी निजी न लिखें।
+
+Send
+भेजें
+
+Write a few words first.
+पहले कुछ शब्द लिखें।
+
+Sending…
+भेजा जा रहा है…
+
+Something wrong?
+कुछ गड़बड़ है?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Flipside बनाने वाले को बताएँ। हर संदेश पढ़ा जाता है, पर यहाँ से जवाब नहीं दिया जा सकता।
+
+Complaints
+शिकायतें
+
+Test
+टेस्ट
+
+Server and Clients
+सर्वर और क्लाइंट
+
+Find in All Scripts
+सभी स्क्रिप्ट में ढूँढें
+
+Recent places
+हाल की जगहें
+
+Play
+चलाएँ
+
+Play or Stop
+चलाएँ या बंद करें
+
+Pause
+रोकें
+
+Next Frame
+अगला फ़्रेम
+
+Build Settings…
+बिल्ड सेटिंग…
+
+Build and Run
+बिल्ड करके चलाएँ
+
+Recent projects
+हाल के प्रोजेक्ट
+
+Start Debugging
+डीबगिंग शुरू करें
+
+Run Without Debugging
+डीबगिंग के बिना चलाएँ
+
+Command Palette…
+कमांड पैलेट…
+
+Go to File…
+फ़ाइल पर जाएँ…
+
+Find in All Files
+सभी फ़ाइलों में ढूँढें
+
+Render
+रेंडर
+
+Render Image
+तस्वीर रेंडर करें
+
+Render Animation
+ऐनिमेशन रेंडर करें
+
+Play Animation
+ऐनिमेशन चलाएँ
+
+Recent files
+हाल की फ़ाइलें
+
+Speakers
+स्पीकर
+
+Not connected
+जुड़ा नहीं है
+
+Data
+डेटा
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+रीसायकल बिन की हर चीज़ हमेशा के लिए मिटाएँ? इसे वापस नहीं लाया जा सकता।
+
+Restart your PC now? Save your work first.
+PC अभी रीस्टार्ट करें? पहले अपना काम सेव करें।
+
+Shut down your PC now? Save your work first.
+PC अभी शट डाउन करें? पहले अपना काम सेव करें।
+
+Stopped.
+रुक गया।
+
+Choose your AI
+अपना AI चुनें
+
+Switch AI
+AI बदलें
+
+Try again
+फिर कोशिश करें
+
+Settings, AI
+सेटिंग, AI
+
+AI settings
+AI सेटिंग
+
+Google gives you one free.
+Google एक मुफ़्त देता है।
+
+Making one is free, then you pay for what you use.
+बनाना मुफ़्त है, फिर इस्तेमाल के हिसाब से भुगतान।
+
+Add key
+कुंजी जोड़ें
+
+Ask, and it opens in Claude
+पूछें, और यह Claude में खुलेगा
+
+Ask, and it opens in ChatGPT
+पूछें, और यह ChatGPT में खुलेगा
+
+Claude app
+Claude ऐप
+
+Free, no key. Opens your question in the Claude app or website.
+मुफ़्त, कुंजी नहीं चाहिए। आपका सवाल Claude ऐप या वेबसाइट में खोलता है।
+
+ChatGPT website
+ChatGPT वेबसाइट
+
+Free, no key. Opens your question in your browser.
+मुफ़्त, कुंजी नहीं चाहिए। आपका सवाल ब्राउज़र में खोलता है।
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+मुफ़्त, कुंजी नहीं चाहिए। आपके अपने PC पर चलता है, इसलिए कुछ बाहर नहीं जाता।
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+कुंजी चाहिए। Google का एक मुफ़्त स्तर है, और वहाँ लिखी बातें वह अपने उत्पाद सुधारने में इस्तेमाल कर सकता है।
+
+Get a key
+कुंजी लें
+
+Needs an API key. You pay Anthropic for what you use.
+API कुंजी चाहिए। इस्तेमाल के हिसाब से Anthropic को भुगतान करें।
+
+Needs an API key. You pay OpenAI for what you use.
+API कुंजी चाहिए। इस्तेमाल के हिसाब से OpenAI को भुगतान करें।
+
+Needs an API key. You pay Meta for what you use.
+API कुंजी चाहिए। इस्तेमाल के हिसाब से Meta को भुगतान करें।
+
+Counting
+गिनती
+
+Count me
+मुझे गिनें
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Flipside बनाने वाले को दिखाता है कि एक और कॉपी चालू है और कौन-सा वर्शन है। यह कभी नहीं बताता कि आप कौन हैं।
+
+left
+बाएँ
+
+right
+दाएँ
+
+bottom
+निचले
+
+top left
+ऊपर बाएँ
+
+top right
+ऊपर दाएँ
+
+bottom left
+नीचे बाएँ
+
+bottom right
+नीचे दाएँ
+
+Folder
+फ़ोल्डर
+
+Speaks your language
+आपकी भाषा बोलता है
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+इसे सेटिंग में “सामान्य” के नीचे चुनें। और दिन में एक बार, एक छोटी सूचना कुछ ऐसा बताती है जो आपने अभी नहीं आज़माया।
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+सेटअप वॉलपेपर, रंग, आइकॉन, डॉक और विजेट एक साथ बदलते हैं। ये सेटिंग में “सेटअप” के नीचे हैं, और आप कभी भी वापस जा सकते हैं।
+
+Make every part your own
+हर हिस्से को अपना बनाएँ
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+ग्यारह आइकॉन शैलियाँ, आठ आकृतियाँ, और डॉक, ऊपरी पट्टी, आइलैंड, विजेट, घड़ी और फ़ॉन्ट की अलग-अलग शैलियाँ। सेटिंग, फिर शैलियाँ।
+
+See your wallpapers big
+अपने वॉलपेपर बड़े देखें
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Flipside के लोगो पर, फिर वॉलपेपर पर क्लिक करें। Wallpaper Engine हो तो उसके वॉलपेपर भी वहीं हैं।
+
+Says hello to your AirPods
+आपके AirPods को नमस्ते कहता है
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+जब AirPods, iPhone या आपका जोड़ा कोई और डिवाइस जुड़ता है, तो आइलैंड उसे दिखाता है, पता हो तो बैटरी के साथ। सेटिंग, फिर आइलैंड।
+
+Lyrics, and wallpapers that hear music
+बोल, और संगीत सुनने वाले वॉलपेपर
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+पूरे प्लेयर के लिए आइलैंड पर माउस रोकें। बोल तब तक बंद हैं जब तक आप चालू न करें। आठ नए वॉलपेपर आपके संगीत पर हिलते हैं।
+
+Make your own widgets
+अपने विजेट बनाएँ
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+चुनें कि वे क्या दिखाएँ और हर एक को अपने रंग दें। “अभी चल रहा है”, फ़ोकस टाइमर, विश्व घड़ियाँ और फ़ोटो भी हैं।
+
+Dotted icons and folders
+बिंदुदार आइकॉन और फ़ोल्डर
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+बिंदुदार आइकॉन माउस के नीचे पूरे रंग में चमकते हैं। फ़ोल्डर बनाने के लिए डॉक में एक ऐप को दूसरे पर खींचें।
+
+For people who make things
+चीज़ें बनाने वालों के लिए
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender और VS Code को ऊपरी पट्टी में अपना मेन्यू मिलता है। हाल के प्रोजेक्ट के लिए डॉक में किसी पर राइट-क्लिक करें।
+
+AI
+AI
+
+Search languages
+भाषाएँ खोजें
+
+No language with that name.
+इस नाम की कोई भाषा नहीं है।
+
+Choose your language
+अपनी भाषा चुनें
+
+You can change it later in Settings, under General.
+इसे बाद में सेटिंग में “सामान्य” के नीचे बदल सकते हैं।
+
+Write a script that says hello
+नमस्ते कहने वाली एक स्क्रिप्ट लिखो
+
+Here's one in Python:
+Python में यह रही:
+
+Save it as *hello.py*, then run it.
+इसे *hello.py* नाम से सेव करें, फिर चलाएँ।
+
+Save it as hello.py, then run it.
+इसे hello.py नाम से सेव करें, फिर चलाएँ।
+
+Example, not a real answer
+उदाहरण, असली जवाब नहीं
+
+Got an idea for dinner tonight?
+आज रात के खाने के लिए कोई सुझाव?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*गार्लिक बटर पास्ता* कैसा रहेगा? क़रीब 15 मिनट लगते हैं, और ज़्यादातर सामान शायद घर पर ही होगा।
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+गार्लिक बटर पास्ता कैसा रहेगा? क़रीब 15 मिनट लगते हैं, और ज़्यादातर सामान शायद घर पर ही होगा।
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+“{1}” के लिए कभी भी {0} कोने में माउस ले जाएँ। बदलने के लिए सेटिंग में “डेस्कटॉप और डॉक” पर जाएँ।
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+यह अभी स्क्रीन के {0} किनारे पर है। इन्हें हिलाएँ और उसे देखें, फिर उस पर माउस फिराएँ।
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+स्क्रीन के {0} किनारे तक जाएँ और पल भर वहीं रोकें।
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} तैयार है। यह बीटा है, इसलिए इसमें कुछ गड़बड़ियाँ हो सकती हैं।
+
+Push your mouse to the {0} edge to bring it back.
+इसे वापस लाने के लिए माउस को {0} किनारे तक ले जाएँ।
+
+{0} needs a key first. Add one in Settings, AI.
+{0} को पहले एक कुंजी चाहिए। सेटिंग, AI में जोड़ें।
+
+{0} is ready. Your settings stay as they are.
+{0} तैयार है। आपकी सेटिंग वैसी ही रहेंगी।
+
+{0}, then type an app, a file or a setting.
+{0}, फिर कोई ऐप, फ़ाइल या सेटिंग लिखें।
+
+{0} needs a key before it can answer here. 
+यहाँ जवाब देने से पहले {0} को एक कुंजी चाहिए। 
+
+Tap the Windows key or press {0}
+Windows कुंजी या {0} दबाएँ
+
+What should the {0} corner do?
+{0} कोना क्या करे?
+
+Search “{0}” on the web
+वेब पर “{0}” खोजें
+
+Windows Settings · {0}
+Windows सेटिंग · {0}
+
+Clipboard · Copied {0}
+क्लिपबोर्ड · कॉपी किया {0}
+
+Updated to version {0}
+वर्शन {0} में अपडेट हुआ
+
+You have {0} monitors.
+आपके पास {0} मॉनिटर हैं।
+
+Start a timer for {0}
+{0} का टाइमर शुरू करें
+
+You've tried {0} of {1}
+आपने {1} में से {0} आज़माए हैं
+
+Downloading {0}… {1}%
+{0} डाउनलोड हो रहा है… {1}%
+
+Folder · {0} items
+फ़ोल्डर · {0} चीज़ें
+
+Ready, {0} models
+तैयार, {0} मॉडल
+
+Close {0} Windows
+{0} विंडो बंद करें
+
+Downloading {0}
+{0} डाउनलोड हो रहा है
+
+Processor {0}%
+प्रोसेसर {0}%
+
+{0} is out now
+{0} आ गया है
+
+You're on {0}
+आपके पास {0} है
+
+Storage {0}%
+स्टोरेज {0}%
+
+Battery {0}%
+बैटरी {0}%
+
+Action · {0}
+क्रिया · {0}
+
+Starting {0}
+{0} शुरू हो रहा है
+
+Version {0}
+वर्शन {0}
+
+Memory {0}%
+मेमोरी {0}%
+
+{0} minutes
+{0} मिनट
+
+{0} widget
+{0} विजेट
+
+{0} lines
+{0} लाइनें
+
+Press {0}
+{0} दबाएँ
+
+Hide {0}
+{0} छिपाएँ
+
+Quit {0}
+{0} बंद करें
+
+Line {0}
+लाइन {0}
+
+{0} key
+{0} कुंजी
+
+{0} of {1}
+{1} में से {0}
+
+Ask {0}
+{0} से पूछें
+
+—  {0}
+—  {0}

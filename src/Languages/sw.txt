@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Kioo
+
+Frosted
+Ukungu
+
+Pills
+Kapsuli
+
+Shade
+Kivuli
+
+None
+Hakuna
+
+Solid
+Imara
+
+Desktop
+Eneo-kazi
+
+File
+Faili
+
+Edit
+Hariri
+
+View
+Mwonekano
+
+Go
+Nenda
+
+Window
+Dirisha
+
+Add AI
+Ongeza AI
+
+Update Flipside…
+Sasisha Flipside…
+
+About Flipside
+Kuhusu Flipside
+
+About
+Kuhusu
+
+Wallpapers…
+Mandhari…
+
+Setups…
+Mipangilio-pamoja…
+
+Settings…
+Mipangilio…
+
+Appearance
+Muonekano
+
+Report a problem…
+Ripoti tatizo…
+
+Windows Settings…
+Mipangilio ya Windows…
+
+Task Manager
+Kidhibiti cha Kazi
+
+Sleep
+Lala
+
+Restart…
+Washa upya…
+
+Shut Down…
+Zima…
+
+Lock Screen
+Funga skrini
+
+Quit Flipside
+Ondoka Flipside
+
+New Window
+Dirisha jipya
+
+Show Desktop
+Onyesha eneo-kazi
+
+New
+Mpya
+
+New Tab
+Kichupo kipya
+
+Open…
+Fungua…
+
+Save
+Hifadhi
+
+Print…
+Chapisha…
+
+Close Window
+Funga dirisha
+
+Undo
+Tendua
+
+Redo
+Rudia
+
+Cut
+Kata
+
+Copy
+Nakili
+
+Paste
+Bandika
+
+Select All
+Chagua zote
+
+Find…
+Tafuta…
+
+Emoji & Symbols
+Emoji na alama
+
+Zoom In
+Kuza
+
+Zoom Out
+Punguza
+
+Actual Size
+Ukubwa halisi
+
+Reload
+Pakia upya
+
+Full Screen
+Skrini nzima
+
+All Windows
+Madirisha yote
+
+Back
+Nyuma
+
+Forward
+Mbele
+
+Home
+Nyumbani
+
+Documents
+Hati
+
+Downloads
+Vipakuliwa
+
+Pictures
+Picha
+
+This PC
+PC hii
+
+Recycle Bin
+Pipa la Kuchakata
+
+Minimise
+Punguza dirisha
+
+Restore Size
+Rejesha ukubwa
+
+Fill Screen
+Jaza skrini
+
+Left Half
+Nusu ya kushoto
+
+Right Half
+Nusu ya kulia
+
+Try it
+Jaribu
+
+Wallpapers that move
+Mandhari zinazosogea
+
+Twenty of them, and some dance to your music.
+Zipo ishirini, na baadhi hucheza kwa muziki wako.
+
+Pick one
+Chagua moja
+
+Search everything
+Tafuta chochote
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Bonyeza kitufe cha Windows na uanze kuandika. Programu, faili na mipangilio vyote hutokea.
+
+Peek at open windows
+Chungulia madirisha yako yaliyo wazi
+
+Rest your mouse on an app in the dock to see its windows live.
+Weka kipanya juu ya programu kwenye doki ili uone madirisha yake moja kwa moja.
+
+Wi-Fi, sound and brightness
+Wi-Fi, sauti na mwangaza
+
+They're all behind this button, with dark mode and screenshots.
+Vyote vipo nyuma ya kitufe hiki, pamoja na hali ya giza na picha za skrini.
+
+Open it
+Fungua
+
+A whole new look in one click
+Muonekano mpya kabisa kwa kubofya mara moja
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Mpangilio-pamoja hubadilisha mandhari, aikoni, doki na wijeti kwa pamoja.
+
+See them
+Angalia
+
+Setups
+Mipangilio-pamoja
+
+Set a timer by typing
+Weka kipima muda kwa kuandika
+
+Open search and type “timer 10” for ten minutes.
+Fungua utafutaji na uandike “timer 10” kwa dakika kumi.
+
+Put a clock on your desktop
+Weka saa kwenye eneo-kazi
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Au kalenda, picha, hali ya PC yako, au moja uliyotengeneza mwenyewe.
+
+Choose widgets
+Chagua wijeti
+
+Widgets
+Wijeti
+
+Make a folder in the dock
+Tengeneza folda kwenye doki
+
+Drag one app onto another and hold it there for a moment.
+Buruta programu moja juu ya nyingine na uishikilie hapo kidogo.
+
+Change every part
+Badilisha kila sehemu
+
+Icons, dock, top bar, clock and font each have their own styles.
+Aikoni, doki, upau wa juu, saa na fonti kila kimoja kina mitindo yake.
+
+Open Styles
+Fungua Mitindo
+
+Styles
+Mitindo
+
+Transparent
+Angavu
+
+Normal
+Kawaida
+
+Classic
+Ya kale
+
+Scroll to change the volume
+Sogeza gurudumu kubadilisha sauti
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Weka kipanya juu ya spika na uzungushe gurudumu. Kubofya kulia hunyamazisha.
+
+Hot corners
+Kona amilifu
+
+Push your mouse into a corner of the screen to make something happen.
+Sukuma kipanya kwenye kona ya skrini na kitu kitatokea.
+
+Set one up
+Weka moja
+
+Nothing
+Hakuna kitu
+
+Find what you copied earlier
+Pata ulichonakili awali
+
+Search looks through the things you've copied too.
+Utafutaji pia huangalia vitu ulivyonakili.
+
+Clipboard
+Ubao wa kunakili
+
+Keep your PC awake
+Weka PC ikiwa macho
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Washa Kaa macho kwa upakuaji mrefu, na haitalala.
+
+Show me
+Nionyeshe
+
+The dock can go on the side
+Doki inaweza kukaa pembeni
+
+Left or right leaves more room for tall windows.
+Kushoto au kulia huacha nafasi zaidi kwa madirisha marefu.
+
+Move it
+Ihamishe
+
+Desktop & Dock
+Eneo-kazi na Doki
+
+Bottom
+Chini
+
+Do sums in search
+Fanya hesabu kwenye utafutaji
+
+Type something like 18*24 and press Enter to copy the answer.
+Andika kitu kama 18*24 na ubonyeze Enter ili kunakili jibu.
+
+Sing along
+Imba pamoja
+
+The Island at the top can show the words in time with your music.
+Kisiwa cha juu kinaweza kuonyesha maneno sambamba na muziki wako.
+
+Turn on lyrics
+Washa maneno ya nyimbo
+
+Island
+Kisiwa
+
+Right-click for more
+Bofya kulia kwa zaidi
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Bofya kulia chochote kwenye doki ili kukibandika, kukifunga au kufungua dirisha jipya.
+
+Ask an AI from the top bar
+Uliza AI kutoka upau wa juu
+
+Connect the one you already use. Nothing is sent until you ask something.
+Unganisha ile unayotumia tayari. Hakuna kinachotumwa hadi uulize.
+
+Choose one
+Chagua moja
+
+Another tip
+Dokezo jingine
+
+Got it
+Nimeelewa
+
+Light
+Mwanga
+
+Auto
+Otomatiki
+
+General
+Jumla
+
+Wallpaper
+Mandhari
+
+Menu Bar
+Upau wa menyu
+
+Control Centre
+Kituo cha udhibiti
+
+Spotlight
+Spotlight
+
+Tips
+Vidokezo
+
+Search
+Utafutaji
+
+Same as Windows
+Sawa na Windows
+
+Language
+Lugha
+
+Flipside's own words. Apps and Windows keep theirs.
+Maneno ya Flipside pekee. Programu na Windows hubaki na lugha yao.
+
+Open Flipside when you sign in
+Fungua Flipside unapoingia
+
+Starts with Windows.
+Huanza pamoja na Windows.
+
+Hide the Windows taskbar
+Ficha upau wa kazi wa Windows
+
+It comes straight back when you quit Flipside.
+Hurudi mara tu unapoondoka Flipside.
+
+Show Flipside on every screen
+Onyesha Flipside kwenye kila skrini
+
+The dock and the bar at the top appear on all your monitors.
+Doki na upau wa juu huonekana kwenye skrini zako zote.
+
+Hide the Windows taskbar on my other screens too
+Ficha upau wa kazi wa Windows kwenye skrini zangu nyingine pia
+
+Screenshots
+Picha za skrini
+
+Show Flipside in screenshots and recordings
+Onyesha Flipside kwenye picha na rekodi za skrini
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Hii ikiwa imewashwa, kioo hushikilia picha tuli ya kilicho nyuma yake, na huburudishwa unapobadilisha dirisha.
+
+Puts your normal taskbar back.
+Hurudisha upau wako wa kazi wa kawaida.
+
+Quit
+Ondoka
+
+Dark
+Giza
+
+Clear to frosted.
+Kutoka angavu hadi ukungu.
+
+Glass opacity
+Unene wa kioo
+
+Everything else
+Vingine vyote
+
+Icons, dock, top bar, Island, widgets, clock and font
+Aikoni, doki, upau wa juu, Kisiwa, wijeti, saa na fonti
+
+Each one has its own styles, shapes and colours.
+Kila kimoja kina mitindo, maumbo na rangi zake.
+
+Dock
+Doki
+
+Show the dock
+Onyesha doki
+
+Size
+Ukubwa
+
+Where it sits
+Mahali ilipo
+
+Left
+Kushoto
+
+Right
+Kulia
+
+Magnification
+Ukuzaji
+
+Hide the dock
+Ficha doki
+
+Never
+Kamwe
+
+When a window covers it
+Dirisha linapoifunika
+
+Always
+Daima
+
+Covered
+Imefunikwa
+
+Coloured window buttons
+Vitufe vya dirisha vyenye rangi
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Nyekundu hufunga, njano hupunguza, kijani hukuza. Programu zinazoficha vitufe vyake kwa programu nyingine hubaki na vyake.
+
+Open and close animations
+Uhuishaji wa kufungua na kufunga
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Madirisha hukua kutoka kwenye doki na kurudi ndani yake. Kwenye skrini yako kuu.
+
+Never used them?
+Hujawahi kutumia?
+
+Try one out, it takes ten seconds.
+Jaribu moja, inachukua sekunde kumi.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Sukuma kipanya kwenye kona ya skrini na ukishikilie hapo kidogo. Hupumzika mchezo au video inapojaza skrini.
+
+Apps
+Programu
+
+Show window previews
+Onyesha hakikisho la dirisha
+
+Rest the mouse on an app that's open.
+Weka kipanya juu ya programu iliyo wazi.
+
+Mark the apps that are open
+Weka alama kwenye programu zilizo wazi
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Nukta, mistari, mng’ao au fremu. Chagua kwenye Mitindo.
+
+Show open apps that aren't kept in the dock
+Onyesha programu zilizo wazi ambazo hazijawekwa kwenye doki
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Buruta aikoni ili kuzipanga upya. Shikilia moja juu ya nyingine kutengeneza folda. Buruta mbali na doki kuiondoa, au bofya kulia kuiweka.
+
+Show the menu bar
+Onyesha upau wa menyu
+
+24-hour clock
+Saa ya saa 24
+
+Show seconds
+Onyesha sekunde
+
+Other apps' tray icons
+Aikoni za trei za programu nyingine
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Bofya « kwenye upau kuzionyesha au kuzificha. Kuzima hili hufanya kazi Flipside itakapoanza tena.
+
+The Island
+Kisiwa
+
+Show the Island
+Onyesha Kisiwa
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Kapsuli ndogo juu ya skrini kuu. Hutokea kwa muziki na sauti. Weka kipanya juu yake kuifungua.
+
+Lyrics
+Maneno ya nyimbo
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Huonyesha maneno sambamba na wimbo. Kwa hilo hutuma jina la wimbo, msanii na urefu wake kwa lrclib.net, maktaba ya bure ya maneno ya nyimbo. Imezimwa mwanzoni.
+
+When a device connects
+Kifaa kinapounganishwa
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone au iPad, au chochote kilichooanishwa na PC hii. Huonyesha jina lake, na betri yake ikijulikana.
+
+Any device
+Kifaa chochote
+
+Apple only
+Apple pekee
+
+Off
+Imezimwa
+
+Timer
+Kipima muda
+
+Or open search and type “timer 10”.
+Au fungua utafutaji na uandike “timer 10”.
+
+Start a timer
+Anza kipima muda
+
+1 minute
+Dakika 1
+
+5 minutes
+Dakika 5
+
+10 minutes
+Dakika 10
+
+25 minutes
+Dakika 25
+
+1 hour
+Saa 1
+
+Music
+Muziki
+
+Music wallpapers
+Mandhari za muziki
+
+Eight that move to whatever your PC is playing.
+Nane zinazosogea kwa chochote PC yako inachocheza.
+
+Browse
+Vinjari
+
+Bars and wallpapers in
+Rangi ya pau na mandhari
+
+The colour of everything that moves to music.
+Rangi ya kila kitu kinachosogea kwa muziki.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Husikiliza sauti ambayo PC yako inacheza, kamwe si maikrofoni. Hakuna kinachorekodiwa, kuhifadhiwa au kutumwa.
+
+Tiles
+Vigae
+
+Shortcut
+Njia ya mkato
+
+Opens search from anywhere.
+Hufungua utafutaji kutoka popote.
+
+Another program is using this shortcut. Try a different one.
+Programu nyingine inatumia njia hii ya mkato. Jaribu nyingine.
+
+Windows key opens search
+Kitufe cha Windows hufungua utafutaji
+
+Tap it on its own. Shortcuts like Win+E still work.
+Kibonyeze peke yake. Njia za mkato kama Win+E bado zinafanya kazi.
+
+Search files
+Tafuta faili
+
+Uses Windows' own index of your user folder.
+Hutumia faharasa ya Windows yenyewe ya folda yako ya mtumiaji.
+
+Search clipboard history
+Tafuta historia ya ubao wa kunakili
+
+Only if clipboard history is on in Windows (Win+V).
+Ikiwa tu historia ya ubao wa kunakili imewashwa kwenye Windows (Win+V).
+
+Web
+Wavuti
+
+Search with
+Tafuta kwa
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Doki ya kioo, upau wa menyu, kituo cha udhibiti na utafutaji kwa Windows 10 na 11.
+
+Welcome screen
+Skrini ya kukaribisha
+
+Set everything up again, and see how it all works.
+Panga kila kitu tena, na uone kinavyofanya kazi.
+
+Open
+Fungua
+
+What's new
+Nini kipya
+
+The newest things in Flipside, in moving pictures.
+Vitu vipya zaidi kwenye Flipside, kwa picha zinazosogea.
+
+Show
+Onyesha
+
+Get help, hear about new versions and show off your desktop.
+Pata msaada, sikia kuhusu matoleo mapya na uonyeshe eneo-kazi lako.
+
+Join
+Jiunge
+
+Its files
+Faili zake
+
+Your settings and a log. They stay on this PC.
+Mipangilio yako na kumbukumbu. Hubaki kwenye PC hii.
+
+Updates
+Masasisho
+
+Newer versions
+Matoleo mapya zaidi
+
+Look for new versions
+Tafuta matoleo mapya
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Huuliza GitHub mara moja kwa siku toleo lipi ni jipya zaidi. Hakuna kinachosakinishwa hadi ubonyeze Sasisha.
+
+Everything Flipside can do that's easy to miss.
+Kila kitu Flipside inaweza kufanya ambacho ni rahisi kukikosa.
+
+Point things out
+Nionyeshe mambo
+
+A small note about something you haven't used yet. One a day at most.
+Ujumbe mdogo kuhusu kitu ambacho bado hujatumia. Usiozidi mmoja kwa siku.
+
+Not tried yet
+Bado haijajaribiwa
+
+You've used these
+Umetumia hizi
+
+Not chosen yet
+Bado haijachaguliwa
+
+Show the AI button
+Onyesha kitufe cha AI
+
+In the bar at the top of the screen.
+Kwenye upau ulio juu ya skrini.
+
+Your AI
+AI yako
+
+Pick who answers your questions.
+Chagua nani ajibu maswali yako.
+
+Model
+Modeli
+
+Bigger models answer better and use up more.
+Modeli kubwa hujibu vizuri zaidi na hutumia zaidi.
+
+Checking…
+Inaangalia…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Programu tofauti ya bure. Chagua modeli yake kwa kubofya jina kwenye gumzo.
+
+Don't have it?
+Huna?
+
+Get Ollama
+Pata Ollama
+
+Not running
+Haifanyi kazi
+
+Running, no models yet
+Inafanya kazi, bado hakuna modeli
+
+Ready, 1 model
+Tayari, modeli 1
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Funguo hufungwa kwa usimbaji wa Windows yenyewe, hivyo akaunti yako ya Windows kwenye PC hii pekee ndiyo inaweza kuzifungua. Ufunguo hutumwa tu kwa kampuni inayoumiliki.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside haitumi chochote hadi uulize kitu, na hapo ni kwa AI uliyochagua pekee. Haihifadhi magumzo yako, lakini kampuni hiyo inaweza kuweka unachotuma. Usajili wa Claude au ChatGPT haujumuishi ufunguo, hivyo chagua programu ya Claude au tovuti ya ChatGPT kwa hizo.
+
+Saved
+Imehifadhiwa
+
+Flipside never shows it again.
+Flipside haiuonyeshi tena kamwe.
+
+Remove
+Ondoa
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Huo hauonekani kama ufunguo. Unakili tena na uubandike wote.
+
+Windows couldn't save that key.
+Windows haikuweza kuhifadhi ufunguo huo.
+
+Paste your key
+Bandika ufunguo wako
+
+Google gives you a key for free
+Google hukupa ufunguo wa bure
+
+Make a key
+Tengeneza ufunguo
+
+Free use has a daily limit.
+Matumizi ya bure yana kikomo cha kila siku.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Kuutengeneza ni bure. Unalipa kwa kila swali, kwa kawaida kidogo sana.
+
+See them big
+Zione kwa ukubwa
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Vinjari zote kwenye skrini nzima, pamoja na zile za Wallpaper Engine yako.
+
+Browse everything on the whole screen.
+Vinjari zote kwenye skrini nzima.
+
+How a new one arrives
+Jinsi mpya inavyoingia
+
+Between Flipside's own wallpapers.
+Kati ya mandhari za Flipside yenyewe.
+
+Circle
+Mduara
+
+Wipe
+Pangusa
+
+Slide
+Teleza
+
+Fade
+Fifia
+
+Motion
+Mwendo
+
+Turn it off to keep the picture still. That also saves power.
+Zima ili picha ibaki tuli. Hiyo pia huokoa umeme.
+
+Rest when you're away
+Pumzika ukiwa haupo
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Baada ya dakika tano bila kipanya au kibodi, vitu vinavyosogea hutulia hadi urudi. Si wakati muziki au video inacheza.
+
+Flowing colours
+Rangi zinazotiririka
+
+Handmade
+Zilizotengenezwa kwa mkono
+
+Space
+Anga za juu
+
+Moves to your music
+Husogea kwa muziki wako
+
+Colour of the music ones
+Rangi ya zile za muziki
+
+It can follow the cover of the song that's playing.
+Inaweza kufuata jalada la wimbo unaocheza.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Hizi husikiliza sauti ambayo PC yako inacheza, kamwe si maikrofoni. Hakuna kinachorekodiwa, kuhifadhiwa au kutumwa.
+
+Add a video
+Ongeza video
+
+Choose a video
+Chagua video
+
+Your videos
+Video zako
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Mandhari hucheza bila sauti na husimama dirisha au mchezo unapofunika skrini.
+
+From your Wallpaper Engine
+Kutoka Wallpaper Engine yako
+
+Your Steam wallpapers
+Mandhari zako za Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Zinaonyeshwa kubwa, na majina yake. Wallpaper Engine ndiyo huzicheza, hivyo swichi ya Mwendo haizibadilishi. Chochote kilichowekwa alama ya watu wazima kimeachwa.
+
+From the cover
+Kutoka jaladani
+
+White
+Nyeupe
+
+Blue
+Bluu
+
+Green
+Kijani
+
+Amber
+Kaharabu
+
+Coral
+Matumbawe
+
+Pink
+Waridi
+
+Violet
+Zambarau
+
+Remove from this list
+Ondoa kwenye orodha hii
+
+Move them around
+Zisogeze
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Zimefungwa mahali pake hadi uwashe hili. Ziburute unapotaka, kisha ubofye alama ya tiki ya bluu.
+
+1 line
+Mstari 1
+
+Change
+Badilisha
+
+Make your own
+Tengeneza yako
+
+Pick what it shows, how big and in which colours.
+Chagua inaonyesha nini, ukubwa wake na rangi zake.
+
+New widget
+Wijeti mpya
+
+My widget
+Wijeti yangu
+
+Day
+Siku
+
+Medium
+Wastani
+
+Time
+Muda
+
+Huge
+Kubwa mno
+
+Date
+Tarehe
+
+Small
+Ndogo
+
+Yours
+Zako
+
+Ready-made
+Zilizo tayari
+
+Colours
+Rangi
+
+Photo
+Picha
+
+No photo yet
+Bado hakuna picha
+
+Choose
+Chagua
+
+Focus timer
+Kipima muda cha umakini
+
+Minutes
+Dakika
+
+World clocks
+Saa za dunia
+
+Middle
+Katikati
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Wijeti hukaa juu ya mandhari yako, nyuma ya madirisha, kwenye skrini kuu. Bofya kulia moja kwa zaidi.
+
+Text
+Maandishi
+
+Six letters and digits, like FF8800
+Herufi na tarakimu sita, kama FF8800
+
+Tall
+Ndefu
+
+Big
+Kubwa
+
+Name
+Jina
+
+Shape
+Umbo
+
+In the middle
+Katikati
+
+Or against the left side.
+Au upande wa kushoto.
+
+Your own words
+Maneno yako mwenyewe
+
+Hello
+Habari
+
+Turn lyrics on under Island to see the words.
+Washa maneno ya nyimbo chini ya Kisiwa ili uyaone.
+
+Line
+Mstari
+
+Up
+Juu
+
+Down
+Chini
+
+Add a line
+Ongeza mstari
+
+Add
+Ongeza
+
+What it shows
+Inaonyesha nini
+
+Pick a pair
+Chagua jozi
+
+Or type your own.
+Au andika yako.
+
+Finished?
+Umemaliza?
+
+It's already on your desktop.
+Tayari ipo kwenye eneo-kazi lako.
+
+Delete
+Futa
+
+Done
+Tayari
+
+Changed your mind?
+Umebadili mawazo?
+
+Puts everything back to how it was before the last setup.
+Hurudisha kila kitu kama kilivyokuwa kabla ya mpangilio-pamoja wa mwisho.
+
+Go back
+Rudi nyuma
+
+Right-click one of yours to remove it.
+Bofya kulia moja ya zako kuiondoa.
+
+Keep the way it looks now
+Hifadhi muonekano wa sasa
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Huhifadhi mandhari, rangi, aikoni, doki na wijeti.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Mpangilio-pamoja hubadilisha mandhari, hali ya mwanga au giza, aikoni, doki na wijeti. Programu zako na vingine vyote hubaki vilivyo.
+
+Clear
+Wazi
+
+Outline
+Muhtasari
+
+Default
+Chaguo-msingi
+
+Tinted
+Yenye rangi
+
+Bold
+Nzito
+
+Pixel
+Pikseli
+
+Pastel
+Rangi laini
+
+Neon
+Neoni
+
+Mono
+Rangi moja
+
+Circles
+Miduara
+
+Dotted
+Ya nukta
+
+Squares
+Miraba
+
+Hexagons
+Pembesita
+
+Flowers
+Maua
+
+After hours
+Baada ya kufunga
+
+Ink
+Wino
+
+Sunday paper
+Gazeti la Jumapili
+
+Glass tiles
+Vigae vya kioo
+
+Paper
+Karatasi
+
+Red
+Nyekundu
+
+Sherbet
+Sharubati
+
+Butter
+Siagi
+
+Mint
+Mnanaa
+
+Rose
+Waridi
+
+Lilac
+Lilaki
+
+Deep end
+Kina kirefu
+
+Navy
+Bluu iliyokolea
+
+Record shop
+Duka la santuri
+
+Greenhouse
+Nyumba ya mimea
+
+Forest
+Msitu
+
+Arcade
+Ukumbi wa michezo
+
+Far out
+Mbali sana
+
+Bare
+Bila mapambo
+
+No tile
+Bila kigae
+
+Late shift
+Zamu ya usiku
+
+Glow
+Mng’ao
+
+Rings
+Pete
+
+Black
+Nyeusi
+
+Cartridge
+Katriji
+
+Lines
+Mistari
+
+Typewriter
+Taipureta
+
+Soft play
+Mchezo laini
+
+Minimal
+Chache tu
+
+Friendly
+Ya kirafiki
+
+Cover
+Jalada
+
+Dots
+Nukta
+
+Before
+Kabla
+
+Go back to how it was
+Rudisha ilivyokuwa
+
+Save this one…
+Hifadhi hii…
+
+Drops
+Matone
+
+Leaves
+Majani
+
+Frame
+Fremu
+
+Roman
+Kirumi
+
+Digital
+Dijitali
+
+Clean
+Safi
+
+Bookish
+Ya kitabu
+
+Handwritten
+Ya mkono
+
+Comic
+Ya katuni
+
+Style
+Mtindo
+
+Colour
+Rangi
+
+No colour
+Bila rangi
+
+Corners
+Kona
+
+Square to round.
+Kutoka mraba hadi mviringo.
+
+Surprise me
+Nishangaze
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Huchanganya muonekano mpya. Mandhari na wijeti hubaki zilipo.
+
+Back to normal
+Rudi kawaida
+
+Every style on this page, the way Flipside comes.
+Kila mtindo kwenye ukurasa huu, kama Flipside inavyokuja.
+
+Reset
+Weka upya
+
+Icons
+Aikoni
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Ya nukta, Muhtasari na Rangi moja huonyesha rangi zake kipanya kikiwa juu yake.
+
+Rounded
+Ya mviringo
+
+For the Tinted style.
+Kwa mtindo wa Yenye rangi.
+
+Stretch across the screen
+Nyoosha kwenye skrini nzima
+
+From one side to the other, like a taskbar.
+Kutoka upande mmoja hadi mwingine, kama upau wa kazi.
+
+Open apps
+Programu zilizo wazi
+
+Mark
+Alama
+
+Turned off right now. Picking one turns them back on.
+Imezimwa sasa. Kuchagua moja huiwasha tena.
+
+Black or white, whichever shows best
+Nyeusi au nyeupe, ipi inaonekana vizuri zaidi
+
+Top bar
+Upau wa juu
+
+Not for Shade or None.
+Si kwa Kivuli au Hakuna.
+
+Cover takes its colour from the song that's playing.
+Jalada huchukua rangi yake kutoka kwa wimbo unaocheza.
+
+Always dark enough to read.
+Daima giza la kutosha kusomeka.
+
+Widgets you've given their own colours keep them.
+Wijeti ulizozipa rangi zake hubaki nazo.
+
+Clock
+Saa
+
+Menus, search and control centre
+Menyu, utafutaji na kituo cha udhibiti
+
+Letters
+Herufi
+
+Font
+Fonti
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Hali ya mwanga na giza na uangavu wa kioo vipo chini ya Muonekano. Hifadhi muonekano mzima chini ya Mipangilio-pamoja.
+
+The time on a glass dial.
+Muda kwenye uso wa saa wa kioo.
+
+PC stats
+Hali ya PC
+
+Processor, memory and storage.
+Kichakataji, kumbukumbu na hifadhi.
+
+Calendar
+Kalenda
+
+Today and the month around it.
+Leo, na mwezi uliomo.
+
+Now playing
+Inayocheza sasa
+
+The song, its cover and buttons, with bars that follow the sound.
+Wimbo, jalada lake na vitufe vyake, na pau zinazofuata sauti.
+
+The words, in time with the song.
+Maneno, sambamba na wimbo.
+
+Visualizer
+Kionyesha sauti
+
+Just the bars, moving to your music.
+Pau pekee, zikisogea kwa muziki wako.
+
+Click to start. Scroll on it to change the minutes.
+Bofya kuanza. Sogeza gurudumu juu yake kubadilisha dakika.
+
+The time in three places.
+Muda katika maeneo matatu.
+
+One of your pictures, on your desktop.
+Moja ya picha zako, kwenye eneo-kazi.
+
+Processor
+Kichakataji
+
+Memory
+Kumbukumbu
+
+Storage
+Hifadhi
+
+Done editing
+Maliza kuhariri
+
+Edit widgets
+Hariri wijeti
+
+Hide this widget
+Ficha wijeti hii
+
+Put widgets back in the corner
+Rudisha wijeti konani
+
+Widget Settings…
+Mipangilio ya wijeti…
+
+Sky
+Mbingu
+
+Your own
+Yako mwenyewe
+
+Square
+Mraba
+
+Wide
+Pana
+
+Music bars
+Pau za muziki
+
+Nothing playing
+Hakuna kinachocheza
+
+Play something in any app
+Cheza kitu kwenye programu yoyote
+
+Lyrics are off
+Maneno ya nyimbo yamezimwa
+
+This player doesn't say where it is
+Kichezaji hiki hakisemi kilipo
+
+Asks lrclib.net for the words of each song
+Huiuliza lrclib.net maneno ya kila wimbo
+
+Turn on
+Washa
+
+Click to stop
+Bofya kusimamisha
+
+min focus
+dak za umakini
+
+Tomorrow
+Kesho
+
+Yesterday
+Jana
+
+Today
+Leo
+
+Click to choose a photo
+Bofya kuchagua picha
+
+That photo isn't there any more
+Picha hiyo haipo tena
+
+Choose a photo
+Chagua picha
+
+Time with seconds
+Muda wenye sekunde
+
+Greeting
+Salamu
+
+Battery
+Betri
+
+Song
+Wimbo
+
+Artist
+Msanii
+
+Large
+Kubwa
+
+Good night
+Usiku mwema
+
+Good morning
+Habari za asubuhi
+
+Good afternoon
+Habari za mchana
+
+Good evening
+Habari za jioni
+
+Plugged in
+Inachaji
+
+No timer
+Hakuna kipima muda
+
+Empty
+Tupu
+
+Choose a photo…
+Chagua picha…
+
+Change this widget…
+Badilisha wijeti hii…
+
+Colour…
+Rangi…
+
+Your own…
+Yako mwenyewe…
+
+Bluetooth
+Bluetooth
+
+Network
+Mtandao
+
+Now Playing
+Inayocheza sasa
+
+Dark Mode
+Hali ya giza
+
+Night Light
+Mwanga wa usiku
+
+Second Screen
+Skrini ya pili
+
+Screenshot
+Picha ya skrini
+
+Screen Recording
+Kurekodi skrini
+
+Keep Awake
+Kaa macho
+
+Focus
+Umakini
+
+Display
+Skrini
+
+Sound
+Sauti
+
+Not available
+Haipatikani
+
+On
+Imewashwa
+
+This screen can't be dimmed from Windows
+Skrini hii haiwezi kufifishwa kutoka Windows
+
+Edit Controls
+Hariri vidhibiti
+
+Not Playing
+Haichezi
+
+No paired devices
+Hakuna vifaa vilivyooanishwa
+
+Bluetooth is off
+Bluetooth imezimwa
+
+Bluetooth Settings…
+Mipangilio ya Bluetooth…
+
+Output
+Towe
+
+Looking for speakers…
+Inatafuta spika…
+
+Play something and it shows up here
+Cheza kitu na kitaonekana hapa
+
+Time's up
+Muda umekwisha
+
+Again
+Tena
+
+Stop
+Simamisha
+
++1 min
++dak 1
+
+This player doesn't say where it is in the song
+Kichezaji hiki hakisemi kilipo kwenye wimbo
+
+Stop the timer
+Simamisha kipima muda
+
+Music wallpapers…
+Mandhari za muziki…
+
+Hide the Island
+Ficha Kisiwa
+
+Island Settings…
+Mipangilio ya Kisiwa…
+
+Connected
+Imeunganishwa
+
+Case
+Kasha
+
+Empty Recycle Bin…
+Safisha Pipa la Kuchakata…
+
+Rename…
+Badilisha jina…
+
+Take it apart
+Tenganisha folda
+
+Remove from Dock
+Ondoa kwenye doki
+
+Keep in Dock
+Weka kwenye doki
+
+Put in a folder…
+Weka kwenye folda…
+
+New folder
+Folda mpya
+
+Show in File Explorer
+Onyesha kwenye File Explorer
+
+Dock Settings…
+Mipangilio ya doki…
+
+Take out of the folder
+Toa kwenye folda
+
+Name this folder
+Ipe folda hii jina
+
+Cancel
+Ghairi
+
+Settings
+Mipangilio
+
+Files
+Faili
+
+Actions
+Vitendo
+
+Default apps
+Programu chaguo-msingi
+
+Browser, music, player
+Kivinjari, muziki, kichezaji
+
+Resolution, scale, HDR
+Mwonekano, kipimo, HDR
+
+Sound settings
+Mipangilio ya sauti
+
+Speakers, microphone
+Spika, maikrofoni
+
+Wi-Fi settings
+Mipangilio ya Wi-Fi
+
+Networks
+Mitandao
+
+Bluetooth & devices
+Bluetooth na vifaa
+
+Headphones, mice, phones
+Vipokea sauti, kipanya, simu
+
+Background
+Usuli
+
+Dark mode, accent
+Hali ya giza, rangi ya msisitizo
+
+Themes
+Mada
+
+Windows themes
+Mada za Windows
+
+Lock screen
+Skrini ya kufunga
+
+Picture, status
+Picha, hali
+
+Taskbar
+Upau wa kazi
+
+Icons, behaviour
+Aikoni, tabia
+
+Start menu
+Menyu ya Anza
+
+Layout, folders
+Mpangilio, folda
+
+Installed apps
+Programu zilizosakinishwa
+
+Uninstall, change
+Sanidua, badilisha
+
+Startup apps
+Programu za kuanzia
+
+What opens at sign-in
+Kinachofunguka unapoingia
+
+Windows Update
+Windows Update
+
+Get updates
+Pata masasisho
+
+Free up space
+Ongeza nafasi
+
+Notifications
+Arifa
+
+Alerts, do not disturb
+Tahadhari, usisumbue
+
+Power
+Nishati
+
+Screen and sleep times
+Muda wa skrini na kulala
+
+Mouse
+Kipanya
+
+Speed, buttons
+Kasi, vitufe
+
+Keyboard
+Kibodi
+
+Typing, shortcuts
+Kuandika, njia za mkato
+
+Date & time
+Tarehe na saa
+
+Time zone, clock
+Saa za eneo, saa
+
+Region, keyboards
+Eneo, kibodi
+
+Accounts
+Akaunti
+
+Your info
+Taarifa zako
+
+Privacy
+Faragha
+
+Permissions
+Ruhusa
+
+Gaming
+Michezo
+
+Game mode, captures
+Hali ya mchezo, rekodi
+
+Night light settings
+Mipangilio ya mwanga wa usiku
+
+Warmer colours
+Rangi za joto zaidi
+
+Multitasking
+Kazi nyingi
+
+Snap, desktops
+Kupanga madirisha, maeneo-kazi
+
+About this PC
+Kuhusu PC hii
+
+Specs, name
+Vipimo, jina
+
+Troubleshoot
+Tatua
+
+Fix problems
+Rekebisha matatizo
+
+Fonts
+Fonti
+
+Add and view fonts
+Ongeza na uone fonti
+
+Accessibility
+Ufikivu
+
+Text size, contrast
+Ukubwa wa maandishi, utofautishaji
+
+Printers & scanners
+Printa na skana
+
+Add a printer
+Ongeza printa
+
+Private networks
+Mitandao ya faragha
+
+Switch light and dark
+Badilisha mwanga na giza
+
+Warmer screen colours
+Rangi za skrini zenye joto zaidi
+
+Lock this PC
+Funga PC hii
+
+Put this PC to sleep
+Laza PC hii
+
+Stop this PC sleeping, or let it sleep again
+Zuia PC isilale, au iruhusu tena
+
+Restart
+Washa upya
+
+Asks first
+Huuliza kwanza
+
+Shut Down
+Zima
+
+Empty Recycle Bin
+Safisha Pipa la Kuchakata
+
+Capture part of the screen
+Piga picha ya sehemu ya skrini
+
+Record Screen
+Rekodi skrini
+
+Record a video
+Rekodi video
+
+Hide every window
+Ficha kila dirisha
+
+See everything that's open
+Ona kila kilicho wazi
+
+Mute
+Nyamazisha
+
+Turn sound on or off
+Washa au zima sauti
+
+Play or Pause
+Cheza au sitisha
+
+Control your music
+Dhibiti muziki wako
+
+Next Track
+Wimbo unaofuata
+
+Skip this song
+Ruka wimbo huu
+
+5 Minute Timer
+Kipima muda cha dakika 5
+
+Counts down at the top
+Huhesabu kurudi nyuma hapo juu
+
+10 Minute Timer
+Kipima muda cha dakika 10
+
+25 Minute Timer
+Kipima muda cha dakika 25
+
+Stop Timer
+Simamisha kipima muda
+
+Ends the countdown
+Humaliza kuhesabu
+
+Wallpapers
+Mandhari
+
+Browse them on the whole screen
+Zivinjari kwenye skrini nzima
+
+Change the whole look with one click
+Badilisha muonekano wote kwa kubofya mara moja
+
+Undo Setup
+Tendua mpangilio-pamoja
+
+Go back to how your desktop was
+Rudisha eneo-kazi lilivyokuwa
+
+Put things on your desktop, or make your own
+Weka vitu kwenye eneo-kazi, au tengeneza vyako
+
+Show or hide the words of songs
+Onyesha au ficha maneno ya nyimbo
+
+Focus Timer
+Kipima muda cha umakini
+
+Starts the minutes you picked for the focus widget
+Huanza dakika ulizochagua kwa wijeti ya umakini
+
+Look, dock and bar
+Muonekano, doki na upau
+
+Bring back the normal taskbar
+Rudisha upau wa kazi wa kawaida
+
+Setup, changes the whole look
+Mpangilio-pamoja, hubadilisha muonekano wote
+
+Calculator · Press Enter to copy
+Kikokotoo · Bonyeza Enter kunakili
+
+Timer · Press Enter to start
+Kipima muda · Bonyeza Enter kuanza
+
+Web · Your browser
+Wavuti · Kivinjari chako
+
+App
+Programu
+
+Search apps
+Tafuta programu
+
+Run
+Endesha
+
+Moving
+Zinazosogea
+
+Your Windows wallpaper
+Mandhari yako ya Windows
+
+Picture
+Picha
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Inauliza Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Hujitokeza taratibu, kwa kuwa Wallpaper Engine yenyewe ndiyo huionyesha
+
+Next kind
+Aina inayofuata
+
+Use it
+Tumia
+
+Close
+Funga
+
+Silk
+Hariri
+
+Tide
+Mawimbi ya pwani
+
+Dunes
+Matuta ya mchanga
+
+Fern
+Jimbi
+
+Petals
+Petali
+
+Graphite
+Grafiti
+
+Cut paper
+Karatasi iliyokatwa
+
+Marbled ink
+Wino wa marumaru
+
+Retro print
+Chapa ya zamani
+
+Black hole
+Shimo jeusi
+
+Galaxy
+Galaksi
+
+Eclipse
+Kupatwa
+
+Bars
+Pau
+
+Dot matrix
+Gridi ya nukta
+
+Ring
+Pete
+
+Wave
+Wimbi
+
+Ridges
+Safu za milima
+
+Record
+Santuri
+
+Ripples
+Viwimbi
+
+Skyline
+Mandhari ya jiji
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine haikutaka kuionyesha hiyo. Fungua Wallpaper Engine na uichague hapo.
+
+This wallpaper couldn't be shown.
+Mandhari hii haikuweza kuonyeshwa.
+
+That video isn't there any more.
+Video hiyo haipo tena.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows haiwezi kucheza video hii. Jaribu MP4 (H.264).
+
+There's no picture in this video.
+Hakuna picha kwenye video hii.
+
+Top left
+Juu kushoto
+
+Top right
+Juu kulia
+
+Bottom left
+Chini kushoto
+
+Bottom right
+Chini kulia
+
+All apps
+Programu zote
+
+Show the desktop
+Onyesha eneo-kazi
+
+All open windows
+Madirisha yote yaliyo wazi
+
+Lock the PC
+Funga PC
+
+Push your mouse into the glowing corner
+Sukuma kipanya kwenye kona inayong’aa
+
+Skip
+Ruka
+
+That's a hot corner!
+Hiyo ndiyo kona amilifu!
+
+You're all set
+Yote yapo tayari
+
+Set more corners
+Weka kona zaidi
+
+Looking for the lyrics…
+Inatafuta maneno ya wimbo…
+
+No timed lyrics for this one
+Wimbo huu hauna maneno yenye muda
+
+Looking…
+Inatafuta…
+
+You have the newest version.
+Una toleo jipya zaidi.
+
+Restarting…
+Inaanza upya…
+
+See if there's a newer Flipside.
+Angalia kama kuna Flipside mpya zaidi.
+
+Update
+Sasisha
+
+Check
+Angalia
+
+A new version
+Toleo jipya
+
+Couldn't reach GitHub. Try again later.
+Haikuweza kufikia GitHub. Jaribu tena baadaye.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside haiwezi kubadilisha faili kwenye folda yake. Pata toleo jipya kutoka GitHub badala yake.
+
+The download came through damaged, so nothing was changed. Try again.
+Upakuaji ulifika ukiwa umeharibika, hivyo hakuna kilichobadilishwa. Jaribu tena.
+
+The download stopped, so nothing was changed. Try again.
+Upakuaji ulisimama, hivyo hakuna kilichobadilishwa. Jaribu tena.
+
+Flipside will be back in a moment.
+Flipside itarudi muda mfupi ujao.
+
+The update didn't work
+Sasisho halikufanikiwa
+
+Would you like to update?
+Ungependa kusasisha?
+
+All your settings are just how you left them.
+Mipangilio yako yote ipo kama ulivyoiacha.
+
+Not now
+Si sasa
+
+Yes, update
+Ndiyo, sasisha
+
+Open GitHub
+Fungua GitHub
+
+Nice
+Safi
+
+What's new in Flipside
+Nini kipya kwenye Flipside
+
+Welcome to Flipside
+Karibu Flipside
+
+Continue
+Endelea
+
+Start using Flipside
+Anza kutumia Flipside
+
+How do you want it laid out?
+Ungependa kuipangaje?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Chagua moja na utazame skrini ikibadilika. Unaweza kuibadilisha baadaye kwenye Mipangilio.
+
+Dock and top bar
+Doki na upau wa juu
+
+The full Flipside look
+Muonekano kamili wa Flipside
+
+Just the dock
+Doki pekee
+
+Nothing at the top
+Hakuna kitu juu
+
+Just the top bar
+Upau wa juu pekee
+
+Keeps the Windows taskbar
+Hubakiza upau wa kazi wa Windows
+
+Show it on
+Onyesha kwenye
+
+Every monitor
+Kila skrini
+
+My main monitor only
+Skrini yangu kuu pekee
+
+It comes straight back if you quit Flipside.
+Hurudi mara moja ukiondoka Flipside.
+
+Your dock
+Doki yako
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Umechagua mpangilio usio na doki, hivyo hakuna cha kuweka hapa.
+
+Show the dock after all
+Onyesha doki hata hivyo
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Ipo chini ya skrini sasa. Sogeza hivi na uitazame, kisha upitishe kipanya juu yake.
+
+How much icons grow
+Aikoni hukua kiasi gani
+
+When your mouse is over them.
+Kipanya chako kikiwa juu yake.
+
+Show open windows
+Onyesha madirisha yaliyo wazi
+
+Small live pictures when you hover over an app.
+Picha ndogo za moja kwa moja unapoelekeza kwenye programu.
+
+The Island and widgets
+Kisiwa na wijeti
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Wijeti hukaa juu ya mandhari yako, nyuma ya madirisha, hivyo utaziona ukimaliza hapa.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Kapsuli iliyo juu inayotokea kwa muziki, sauti na vipima muda. Weka kipanya juu yake kuifungua. Kwa kipima muda, fungua utafutaji na uandike “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Zimefungwa mahali pake. Washa hili uziburute ukimaliza hapa, kisha ubofye alama ya tiki ya bluu kuzifunga tena.
+
+Pick your look
+Chagua muonekano wako
+
+This changes the dock, the menus and every panel.
+Hii hubadilisha doki, menyu na kila paneli.
+
+Changes Windows and your apps too.
+Hubadilisha Windows na programu zako pia.
+
+Icon colour
+Rangi ya aikoni
+
+Sound and everyday things
+Sauti na mambo ya kila siku
+
+The volume changes as you move it.
+Sauti hubadilika unapoisogeza.
+
+Volume
+Kiwango cha sauti
+
+Shortcuts like Win+E still work.
+Njia za mkato kama Win+E bado zinafanya kazi.
+
+Red closes, yellow minimises, green fills the screen.
+Nyekundu hufunga, njano hupunguza, kijani hujaza skrini.
+
+Windows pour into the dock
+Madirisha hutiririka ndani ya doki
+
+When you open, close or minimise them.
+Unapoyafungua, kuyafunga au kuyapunguza.
+
+How to use it
+Jinsi ya kuitumia
+
+Try them now if you like. Click anywhere else to close what opens.
+Jaribu sasa ukipenda. Bofya mahali pengine kufunga kinachofunguka.
+
+Tap the Windows key
+Bonyeza kitufe cha Windows
+
+Click the magnifying glass at the top
+Bofya kioo cha kukuza hapo juu
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Bofya programu kuifungua, bofya tena kuipunguza. Buruta kupanga upya, bofya kulia kwa zaidi.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Menyu za kushoto ni za programu unayotumia. Muziki, sauti na saa vipo kulia.
+
+Control centre
+Kituo cha udhibiti
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Swichi mbili ndogo karibu na saa. Sauti, mwangaza, hali ya giza na picha za skrini.
+
+Window buttons
+Vitufe vya dirisha
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Kulia kwa kila dirisha. Nyekundu hulifunga, njano hulipunguza, kijani hujaza skrini.
+
+Ask an AI
+Uliza AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Chagua Claude, ChatGPT, Gemini, Muse au moja inayofanya kazi kwenye PC yako. Hakuna kinachotumwa hadi uulize.
+
+Settings and quitting
+Mipangilio na kuondoka
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Tafuta "Flipside" kupata Mipangilio, au "Ondoka Flipside" kurudisha Windows ya kawaida.
+
+This is what it looks like once you've picked one.
+Hivi ndivyo inavyoonekana ukishachagua moja.
+
+Easiest
+Rahisi zaidi
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Programu ya Claude au tovuti ya ChatGPT. Swali lako hufunguka hapo, tayari kutumwa.
+
+Free, right in the bar
+Bure, moja kwa moja kwenye upau
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini kwa ufunguo wa bure kutoka Google, au Ollama, inayofanya kazi kwenye PC yako mwenyewe.
+
+With your own API key
+Kwa ufunguo wako wa API
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT au Muse kwenye upau. Unawalipa kwa unachotumia.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Bofya Ongeza AI kwenye upau wa juu kuchagua. Ni sawa pia kuruka hili.
+
+Ask your AI
+Uliza AI yako
+
+Allow user tracking?
+Uruhusu ufuatiliaji wa watumiaji?
+
+It shows the person who makes Flipside how many people are using it.
+Humwonyesha mtengenezaji wa Flipside ni watu wangapi wanaitumia.
+
+What it sends
+Inachotuma
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Kwamba Flipside imewashwa, mara moja kila dakika kumi, pamoja na toleo lake na msimbo wa nasibu unaobadilika kila inapoanza.
+
+What it never sends
+Isichotuma kamwe
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Jina lako, faili zako au chochote unachofanya kwenye PC. Anwani yako ya intaneti haihifadhiwi.
+
+Yes, allow
+Ndiyo, ruhusu
+
+No thanks
+Hapana, asante
+
+You can change this any time in Settings, under About.
+Unaweza kubadilisha wakati wowote kwenye Mipangilio, chini ya Kuhusu.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Bofya aikoni ya Flipside kwenye kona ya juu kushoto kwa Mipangilio, au kuondoka na kurudisha Windows ya kawaida.\nUnaweza kuona hii tena kutoka Mipangilio, chini ya Kuhusu.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Tafuta "Flipside" kufungua Mipangilio, au "Ondoka Flipside" kurudisha Windows ya kawaida.\nUnaweza kuona hii tena kutoka Mipangilio, chini ya Kuhusu.
+
+It didn't send. Check your internet and try again.
+Haikutumwa. Angalia intaneti yako na ujaribu tena.
+
+Your complaint
+Lalamiko lako
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Hutuma unachoandika, toleo lako la Flipside na toleo lako la Windows. Tafadhali usiweke majina, nywila na chochote cha faragha.
+
+Send
+Tuma
+
+Write a few words first.
+Andika maneno machache kwanza.
+
+Sending…
+Inatuma…
+
+Something wrong?
+Kuna tatizo?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Mwambie mtengenezaji wa Flipside. Kila moja husomwa, lakini haiwezi kujibiwa kutoka hapa.
+
+Complaints
+Malalamiko
+
+Test
+Jaribio
+
+Server and Clients
+Seva na wateja
+
+Find in All Scripts
+Tafuta kwenye hati zote
+
+Recent places
+Maeneo ya hivi karibuni
+
+Play
+Cheza
+
+Play or Stop
+Cheza au simamisha
+
+Pause
+Sitisha
+
+Next Frame
+Fremu inayofuata
+
+Build Settings…
+Mipangilio ya kujenga…
+
+Build and Run
+Jenga na uendeshe
+
+Recent projects
+Miradi ya hivi karibuni
+
+Start Debugging
+Anza kutatua hitilafu
+
+Run Without Debugging
+Endesha bila kutatua hitilafu
+
+Command Palette…
+Paleti ya amri…
+
+Go to File…
+Nenda kwenye faili…
+
+Find in All Files
+Tafuta kwenye faili zote
+
+Render
+Tolea
+
+Render Image
+Tolea picha
+
+Render Animation
+Tolea uhuishaji
+
+Play Animation
+Cheza uhuishaji
+
+Recent files
+Faili za hivi karibuni
+
+Speakers
+Spika
+
+Not connected
+Haijaunganishwa
+
+Data
+Data
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Ufute kila kitu kwenye Pipa la Kuchakata kabisa? Hili haliwezi kutenduliwa.
+
+Restart your PC now? Save your work first.
+Uwashe upya PC yako sasa? Hifadhi kazi yako kwanza.
+
+Shut down your PC now? Save your work first.
+Uzime PC yako sasa? Hifadhi kazi yako kwanza.
+
+Stopped.
+Imesimamishwa.
+
+Choose your AI
+Chagua AI yako
+
+Switch AI
+Badilisha AI
+
+Try again
+Jaribu tena
+
+Settings, AI
+Mipangilio, AI
+
+AI settings
+Mipangilio ya AI
+
+Google gives you one free.
+Google hukupa moja bure.
+
+Making one is free, then you pay for what you use.
+Kuutengeneza ni bure, kisha unalipa kwa unachotumia.
+
+Add key
+Ongeza ufunguo
+
+Ask, and it opens in Claude
+Uliza, na itafunguka kwenye Claude
+
+Ask, and it opens in ChatGPT
+Uliza, na itafunguka kwenye ChatGPT
+
+Claude app
+Programu ya Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Bure, bila ufunguo. Hufungua swali lako kwenye programu au tovuti ya Claude.
+
+ChatGPT website
+Tovuti ya ChatGPT
+
+Free, no key. Opens your question in your browser.
+Bure, bila ufunguo. Hufungua swali lako kwenye kivinjari chako.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Bure, bila ufunguo. Hufanya kazi kwenye PC yako mwenyewe, hivyo hakuna kinachotoka.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Inahitaji ufunguo. Google ina kiwango cha bure, na inaweza kutumia unachoandika hapo kuboresha bidhaa zake.
+
+Get a key
+Pata ufunguo
+
+Needs an API key. You pay Anthropic for what you use.
+Inahitaji ufunguo wa API. Unailipa Anthropic kwa unachotumia.
+
+Needs an API key. You pay OpenAI for what you use.
+Inahitaji ufunguo wa API. Unailipa OpenAI kwa unachotumia.
+
+Needs an API key. You pay Meta for what you use.
+Inahitaji ufunguo wa API. Unailipa Meta kwa unachotumia.
+
+Counting
+Kuhesabu
+
+Count me
+Nihesabu
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Humwonyesha mtengenezaji wa Flipside kwamba nakala moja zaidi imewashwa, na toleo gani. Haisemi kamwe wewe ni nani.
+
+left
+kushoto
+
+right
+kulia
+
+bottom
+chini
+
+top left
+juu kushoto
+
+top right
+juu kulia
+
+bottom left
+chini kushoto
+
+bottom right
+chini kulia
+
+Folder
+Folda
+
+Speaks your language
+Huzungumza lugha yako
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Ichague kwenye Mipangilio, chini ya Jumla. Na mara moja kwa siku ujumbe mdogo huonyesha kitu ambacho bado hujajaribu.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Mipangilio-pamoja hubadilisha mandhari, rangi, aikoni, doki na wijeti kwa pamoja. Ipo kwenye Mipangilio, chini ya Mipangilio-pamoja, na unaweza kurudi nyuma wakati wowote.
+
+Make every part your own
+Fanya kila sehemu iwe yako
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Mitindo kumi na moja ya aikoni, maumbo manane, na mitindo tofauti ya doki, upau wa juu, Kisiwa, wijeti, saa na fonti. Mipangilio, kisha Mitindo.
+
+See your wallpapers big
+Ona mandhari zako kwa ukubwa
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Bofya nembo ya Flipside, kisha Mandhari. Zile za Wallpaper Engine yako pia zipo hapo, ikiwa unayo.
+
+Says hello to your AirPods
+Husalimia AirPods zako
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods, iPhone au chochote kilichooanishwa kinapounganishwa, Kisiwa hukionyesha, pamoja na betri yake ikijulikana. Mipangilio, kisha Kisiwa.
+
+Lyrics, and wallpapers that hear music
+Maneno ya nyimbo, na mandhari zinazosikia muziki
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Weka kipanya juu ya Kisiwa kwa kichezaji kamili. Maneno ya nyimbo yamezimwa hadi uyawashe. Mandhari nane mpya husogea kwa muziki wako.
+
+Make your own widgets
+Tengeneza wijeti zako mwenyewe
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Chagua zinaonyesha nini na uipe kila moja rangi zake. Pia kuna Inayocheza sasa, kipima muda cha umakini, saa za dunia na picha.
+
+Dotted icons and folders
+Aikoni za nukta na folda
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Aikoni za nukta huwaka kwa rangi kamili chini ya kipanya. Buruta programu moja juu ya nyingine kwenye doki kutengeneza folda.
+
+For people who make things
+Kwa watu wanaotengeneza vitu
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender na VS Code hupata menyu yake kwenye upau wa juu. Zibofye kulia kwenye doki kwa miradi yako ya karibuni.
+
+AI
+AI
+
+Search languages
+Tafuta lugha
+
+No language with that name.
+Hakuna lugha yenye jina hilo.
+
+Choose your language
+Chagua lugha yako
+
+You can change it later in Settings, under General.
+Unaweza kuibadilisha baadaye kwenye Mipangilio, chini ya Jumla.
+
+Write a script that says hello
+Andika hati inayosema habari
+
+Here's one in Python:
+Hii hapa moja kwa Python:
+
+Save it as *hello.py*, then run it.
+Ihifadhi kama *hello.py*, kisha uiendeshe.
+
+Save it as hello.py, then run it.
+Ihifadhi kama hello.py, kisha uiendeshe.
+
+Example, not a real answer
+Mfano, si jibu halisi
+
+Got an idea for dinner tonight?
+Una wazo la chakula cha jioni leo?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Vipi *tambi za siagi na kitunguu saumu*? Huchukua kama dakika 15, na huenda una sehemu kubwa ya viungo tayari.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Vipi tambi za siagi na kitunguu saumu? Huchukua kama dakika 15, na huenda una sehemu kubwa ya viungo tayari.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Sukuma kipanya kwenye kona ya {0} wakati wowote kwa “{1}”. Kuibadilisha, nenda Mipangilio, kisha Eneo-kazi na Doki.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Ipo {0} kwenye skrini sasa. Sogeza hivi na uitazame, kisha upitishe kipanya juu yake.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Nenda hadi ukingo wa {0} wa skrini na ushikilie kipanya hapo kidogo.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} ipo tayari. Ni toleo la beta, hivyo linaweza kuwa na hitilafu chache.
+
+Push your mouse to the {0} edge to bring it back.
+Sukuma kipanya kwenye ukingo wa {0} kuirudisha.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} inahitaji ufunguo kwanza. Ongeza kwenye Mipangilio, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} ipo tayari. Mipangilio yako hubaki ilivyo.
+
+{0}, then type an app, a file or a setting.
+{0}, kisha andika programu, faili au mpangilio.
+
+{0} needs a key before it can answer here. 
+{0} inahitaji ufunguo kabla ya kujibu hapa. 
+
+Tap the Windows key or press {0}
+Bonyeza kitufe cha Windows au {0}
+
+What should the {0} corner do?
+Kona ya {0} ifanye nini?
+
+Search “{0}” on the web
+Tafuta “{0}” kwenye wavuti
+
+Windows Settings · {0}
+Mipangilio ya Windows · {0}
+
+Clipboard · Copied {0}
+Ubao wa kunakili · Ilinakiliwa {0}
+
+Updated to version {0}
+Imesasishwa hadi toleo {0}
+
+You have {0} monitors.
+Una skrini {0}.
+
+Start a timer for {0}
+Anza kipima muda cha {0}
+
+You've tried {0} of {1}
+Umejaribu {0} kati ya {1}
+
+Downloading {0}… {1}%
+Inapakua {0}… {1}%
+
+Folder · {0} items
+Folda · Vitu {0}
+
+Ready, {0} models
+Tayari, modeli {0}
+
+Close {0} Windows
+Funga madirisha {0}
+
+Downloading {0}
+Inapakua {0}
+
+Processor {0}%
+Kichakataji {0}%
+
+{0} is out now
+{0} imetoka
+
+You're on {0}
+Unatumia {0}
+
+Storage {0}%
+Hifadhi {0}%
+
+Battery {0}%
+Betri {0}%
+
+Action · {0}
+Kitendo · {0}
+
+Starting {0}
+Inaanza {0}
+
+Version {0}
+Toleo {0}
+
+Memory {0}%
+Kumbukumbu {0}%
+
+{0} minutes
+Dakika {0}
+
+{0} widget
+Wijeti ya {0}
+
+{0} lines
+Mistari {0}
+
+Press {0}
+Bonyeza {0}
+
+Hide {0}
+Ficha {0}
+
+Quit {0}
+Ondoka {0}
+
+Line {0}
+Mstari {0}
+
+{0} key
+Ufunguo wa {0}
+
+{0} of {1}
+{0} kati ya {1}
+
+Ask {0}
+Uliza {0}
+
+—  {0}
+—  {0}

@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+玻璃
+
+Frosted
+霧面
+
+Pills
+膠囊
+
+Shade
+遮罩
+
+None
+無
+
+Solid
+純色
+
+Desktop
+桌面
+
+File
+檔案
+
+Edit
+編輯
+
+View
+檢視
+
+Go
+前往
+
+Window
+視窗
+
+Add AI
+加入 AI
+
+Update Flipside…
+更新 Flipside…
+
+About Flipside
+關於 Flipside
+
+About
+關於
+
+Wallpapers…
+桌布…
+
+Setups…
+套裝…
+
+Settings…
+設定…
+
+Appearance
+外觀
+
+Report a problem…
+回報問題…
+
+Windows Settings…
+Windows 設定…
+
+Task Manager
+工作管理員
+
+Sleep
+睡眠
+
+Restart…
+重新啟動…
+
+Shut Down…
+關機…
+
+Lock Screen
+鎖定螢幕
+
+Quit Flipside
+結束 Flipside
+
+New Window
+新視窗
+
+Show Desktop
+顯示桌面
+
+New
+新增
+
+New Tab
+新分頁
+
+Open…
+開啟…
+
+Save
+儲存
+
+Print…
+列印…
+
+Close Window
+關閉視窗
+
+Undo
+復原
+
+Redo
+重做
+
+Cut
+剪下
+
+Copy
+複製
+
+Paste
+貼上
+
+Select All
+全選
+
+Find…
+尋找…
+
+Emoji & Symbols
+表情與符號
+
+Zoom In
+放大
+
+Zoom Out
+縮小
+
+Actual Size
+實際大小
+
+Reload
+重新載入
+
+Full Screen
+全螢幕
+
+All Windows
+所有視窗
+
+Back
+上一頁
+
+Forward
+下一頁
+
+Home
+首頁
+
+Documents
+文件
+
+Downloads
+下載
+
+Pictures
+圖片
+
+This PC
+本機
+
+Recycle Bin
+資源回收筒
+
+Minimise
+最小化
+
+Restore Size
+還原大小
+
+Fill Screen
+填滿螢幕
+
+Left Half
+左半邊
+
+Right Half
+右半邊
+
+Try it
+試試看
+
+Wallpapers that move
+會動的桌布
+
+Twenty of them, and some dance to your music.
+共有二十款，有些會隨著你的音樂起舞。
+
+Pick one
+選一款
+
+Search everything
+搜尋一切
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+輕按 Windows 鍵，然後開始輸入。應用程式、檔案和設定都找得到。
+
+Peek at open windows
+偷看開啟的視窗
+
+Rest your mouse on an app in the dock to see its windows live.
+把滑鼠停在 Dock 的應用程式上，就能看到它的即時視窗。
+
+Wi-Fi, sound and brightness
+Wi-Fi、聲音和亮度
+
+They're all behind this button, with dark mode and screenshots.
+都在這個按鈕裡，還有深色模式和螢幕截圖。
+
+Open it
+打開它
+
+A whole new look in one click
+一鍵換上全新外觀
+
+A setup changes the wallpaper, icons, dock and widgets together.
+套裝會一起更換桌布、圖示、Dock 和小工具。
+
+See them
+看看
+
+Setups
+套裝
+
+Set a timer by typing
+用打字設定計時器
+
+Open search and type “timer 10” for ten minutes.
+開啟搜尋並輸入「timer 10」，就是十分鐘。
+
+Put a clock on your desktop
+在桌面放一個時鐘
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+或是月曆、照片、電腦狀態，或你自己做的。
+
+Choose widgets
+選擇小工具
+
+Widgets
+小工具
+
+Make a folder in the dock
+在 Dock 建立資料夾
+
+Drag one app onto another and hold it there for a moment.
+把一個應用程式拖到另一個上面，停留一下。
+
+Change every part
+改變每個部分
+
+Icons, dock, top bar, clock and font each have their own styles.
+圖示、Dock、頂列、時鐘和字型各有自己的樣式。
+
+Open Styles
+開啟樣式
+
+Styles
+樣式
+
+Transparent
+透明
+
+Normal
+一般
+
+Classic
+經典
+
+Scroll to change the volume
+捲動來調整音量
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+把滑鼠放在喇叭上轉動滾輪。按右鍵可靜音。
+
+Hot corners
+熱點
+
+Push your mouse into a corner of the screen to make something happen.
+把滑鼠推到螢幕角落，就會觸發動作。
+
+Set one up
+設定一個
+
+Nothing
+無
+
+Find what you copied earlier
+找到你之前複製的內容
+
+Search looks through the things you've copied too.
+搜尋也會查看你複製過的內容。
+
+Clipboard
+剪貼簿
+
+Keep your PC awake
+讓電腦保持喚醒
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+下載時間較長時開啟「保持喚醒」，電腦就不會睡眠。
+
+Show me
+給我看看
+
+The dock can go on the side
+Dock 可以放在側邊
+
+Left or right leaves more room for tall windows.
+放在左邊或右邊，較高的視窗就有更多空間。
+
+Move it
+移動它
+
+Desktop & Dock
+桌面與 Dock
+
+Bottom
+底部
+
+Do sums in search
+在搜尋裡算數
+
+Type something like 18*24 and press Enter to copy the answer.
+輸入 18*24 之類的算式，按 Enter 複製答案。
+
+Sing along
+跟著唱
+
+The Island at the top can show the words in time with your music.
+頂端的動態島可以隨著音樂顯示歌詞。
+
+Turn on lyrics
+開啟歌詞
+
+Island
+動態島
+
+Right-click for more
+按右鍵看更多
+
+Right-click anything in the dock to pin it, close it or open a new window.
+在 Dock 裡的任何東西上按右鍵，可以釘選、關閉或開啟新視窗。
+
+Ask an AI from the top bar
+在頂列問 AI
+
+Connect the one you already use. Nothing is sent until you ask something.
+連接你已經在用的那個。你提問之前不會傳送任何內容。
+
+Choose one
+選一個
+
+Another tip
+再一個提示
+
+Got it
+知道了
+
+Light
+淺色
+
+Auto
+自動
+
+General
+一般
+
+Wallpaper
+桌布
+
+Menu Bar
+選單列
+
+Control Centre
+控制中心
+
+Spotlight
+Spotlight
+
+Tips
+提示
+
+Search
+搜尋
+
+Same as Windows
+與 Windows 相同
+
+Language
+語言
+
+Flipside's own words. Apps and Windows keep theirs.
+只改變 Flipside 自己的文字。應用程式和 Windows 維持原樣。
+
+Open Flipside when you sign in
+登入時開啟 Flipside
+
+Starts with Windows.
+隨 Windows 一起啟動。
+
+Hide the Windows taskbar
+隱藏 Windows 工作列
+
+It comes straight back when you quit Flipside.
+結束 Flipside 後會立刻回來。
+
+Show Flipside on every screen
+在每個螢幕上顯示 Flipside
+
+The dock and the bar at the top appear on all your monitors.
+Dock 和頂端的列會出現在所有螢幕上。
+
+Hide the Windows taskbar on my other screens too
+在其他螢幕上也隱藏 Windows 工作列
+
+Screenshots
+螢幕截圖
+
+Show Flipside in screenshots and recordings
+在截圖和錄影中顯示 Flipside
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+開啟後，玻璃會顯示背後內容的靜止畫面，並在切換視窗時更新。
+
+Puts your normal taskbar back.
+恢復你原來的工作列。
+
+Quit
+結束
+
+Dark
+深色
+
+Clear to frosted.
+從透明到霧面。
+
+Glass opacity
+玻璃不透明度
+
+Everything else
+其他一切
+
+Icons, dock, top bar, Island, widgets, clock and font
+圖示、Dock、頂列、動態島、小工具、時鐘和字型
+
+Each one has its own styles, shapes and colours.
+每一項都有自己的樣式、形狀和顏色。
+
+Dock
+Dock
+
+Show the dock
+顯示 Dock
+
+Size
+大小
+
+Where it sits
+位置
+
+Left
+左
+
+Right
+右
+
+Magnification
+放大效果
+
+Hide the dock
+隱藏 Dock
+
+Never
+永不
+
+When a window covers it
+被視窗遮住時
+
+Always
+永遠
+
+Covered
+被遮住時
+
+Coloured window buttons
+彩色視窗按鈕
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+紅色關閉，黃色最小化，綠色最大化。對其他程式隱藏按鈕的應用程式會保留自己的按鈕。
+
+Open and close animations
+開啟和關閉動畫
+
+Windows grow out of the dock and pour back into it. On your main screen.
+視窗從 Dock 展開，再流回 Dock。僅在主螢幕上。
+
+Never used them?
+還沒用過？
+
+Try one out, it takes ten seconds.
+試一個吧，只要十秒。
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+把滑鼠推到螢幕角落並停留一下。遊戲或影片全螢幕時會休息。
+
+Apps
+應用程式
+
+Show window previews
+顯示視窗預覽
+
+Rest the mouse on an app that's open.
+把滑鼠停在已開啟的應用程式上。
+
+Mark the apps that are open
+標示已開啟的應用程式
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+圓點、線條、光暈或外框。在「樣式」裡選擇。
+
+Show open apps that aren't kept in the dock
+顯示未釘選在 Dock 的已開啟應用程式
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+拖曳圖示可重新排序。把一個停在另一個上面可建立資料夾。把圖示拖離 Dock 可移除，按右鍵可保留。
+
+Show the menu bar
+顯示選單列
+
+24-hour clock
+24 小時制
+
+Show seconds
+顯示秒數
+
+Other apps' tray icons
+其他應用程式的系統匣圖示
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+按一下列上的 « 可顯示或隱藏它們。關閉後會在 Flipside 下次啟動時生效。
+
+The Island
+動態島
+
+Show the Island
+顯示動態島
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+主螢幕頂端的小膠囊。播放音樂或調整音量時會出現。把滑鼠停在上面可開啟。
+
+Lyrics
+歌詞
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+隨著歌曲顯示歌詞。為此會把歌名、歌手和長度傳送到免費的歌詞庫 lrclib.net。預設為關閉。
+
+When a device connects
+裝置連線時
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods、iPhone、iPad 或任何與這部電腦配對的裝置。顯示名稱，若有電量也會顯示。
+
+Any device
+任何裝置
+
+Apple only
+僅 Apple
+
+Off
+關
+
+Timer
+計時器
+
+Or open search and type “timer 10”.
+或開啟搜尋並輸入「timer 10」。
+
+Start a timer
+開始計時
+
+1 minute
+1 分鐘
+
+5 minutes
+5 分鐘
+
+10 minutes
+10 分鐘
+
+25 minutes
+25 分鐘
+
+1 hour
+1 小時
+
+Music
+音樂
+
+Music wallpapers
+音樂桌布
+
+Eight that move to whatever your PC is playing.
+八款隨電腦播放的聲音而動的桌布。
+
+Browse
+瀏覽
+
+Bars and wallpapers in
+音樂條和桌布的顏色
+
+The colour of everything that moves to music.
+所有隨音樂而動的東西的顏色。
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+它們只聽電腦播放的聲音，絕不使用麥克風。不會錄製、儲存或傳送任何內容。
+
+Tiles
+圖磚
+
+Shortcut
+快速鍵
+
+Opens search from anywhere.
+在任何地方開啟搜尋。
+
+Another program is using this shortcut. Try a different one.
+另一個程式正在使用這個快速鍵。換一個試試。
+
+Windows key opens search
+用 Windows 鍵開啟搜尋
+
+Tap it on its own. Shortcuts like Win+E still work.
+單獨輕按即可。Win+E 之類的快速鍵仍然有效。
+
+Search files
+搜尋檔案
+
+Uses Windows' own index of your user folder.
+使用 Windows 內建的使用者資料夾索引。
+
+Search clipboard history
+搜尋剪貼簿歷程記錄
+
+Only if clipboard history is on in Windows (Win+V).
+僅當 Windows 中的剪貼簿歷程記錄已開啟時有效（Win+V）。
+
+Web
+網頁
+
+Search with
+搜尋引擎
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+適用於 Windows 10 和 11 的玻璃 Dock、選單列、控制中心和搜尋。
+
+Welcome screen
+歡迎畫面
+
+Set everything up again, and see how it all works.
+重新設定一切，看看它怎麼用。
+
+Open
+開啟
+
+What's new
+新功能
+
+The newest things in Flipside, in moving pictures.
+用動態畫面介紹 Flipside 的最新內容。
+
+Show
+顯示
+
+Get help, hear about new versions and show off your desktop.
+取得協助，了解新版本，展示你的桌面。
+
+Join
+加入
+
+Its files
+它的檔案
+
+Your settings and a log. They stay on this PC.
+你的設定和記錄。它們只留在這部電腦上。
+
+Updates
+更新
+
+Newer versions
+較新的版本
+
+Look for new versions
+檢查新版本
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+每天向 GitHub 詢問一次最新版本。在你按「更新」之前不會安裝任何東西。
+
+Everything Flipside can do that's easy to miss.
+Flipside 能做但容易錯過的一切。
+
+Point things out
+給我指點
+
+A small note about something you haven't used yet. One a day at most.
+一張小提示，介紹你還沒用過的功能。每天最多一則。
+
+Not tried yet
+還沒試過
+
+You've used these
+你已經用過這些
+
+Not chosen yet
+尚未選擇
+
+Show the AI button
+顯示 AI 按鈕
+
+In the bar at the top of the screen.
+在螢幕頂端的列裡。
+
+Your AI
+你的 AI
+
+Pick who answers your questions.
+選擇由誰回答你的問題。
+
+Model
+模型
+
+Bigger models answer better and use up more.
+越大的模型回答越好，用量也越多。
+
+Checking…
+正在檢查…
+
+A separate free app. Pick its model by clicking the name in the chat.
+一個獨立的免費應用程式。在聊天中按一下名稱來選擇模型。
+
+Don't have it?
+還沒有？
+
+Get Ollama
+取得 Ollama
+
+Not running
+未執行
+
+Running, no models yet
+執行中，還沒有模型
+
+Ready, 1 model
+就緒，1 個模型
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+金鑰由 Windows 內建的加密鎖定，只有你在這部電腦上的 Windows 帳戶能打開。金鑰只會傳送給它所屬的公司。
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+在你提問之前，Flipside 不會傳送任何內容，提問後也只傳送給你選的 AI。它不儲存聊天，但那家公司可能會保留你傳送的內容。Claude 或 ChatGPT 訂閱不含金鑰，這種情況請選擇 Claude 應用程式或 ChatGPT 網站。
+
+Saved
+已儲存
+
+Flipside never shows it again.
+Flipside 不會再顯示它。
+
+Remove
+移除
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+這看起來不像金鑰。請重新複製並完整貼上。
+
+Windows couldn't save that key.
+Windows 無法儲存該金鑰。
+
+Paste your key
+貼上你的金鑰
+
+Google gives you a key for free
+Google 免費提供金鑰
+
+Make a key
+建立金鑰
+
+Free use has a daily limit.
+免費使用有每日上限。
+
+Making one is free. You pay for each question, usually a tiny amount.
+建立是免費的。每次提問收費，通常很少。
+
+See them big
+放大觀看
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+全螢幕瀏覽一切，包括你的 Wallpaper Engine 桌布。
+
+Browse everything on the whole screen.
+全螢幕瀏覽一切。
+
+How a new one arrives
+新桌布如何出現
+
+Between Flipside's own wallpapers.
+在 Flipside 自己的桌布之間切換時。
+
+Circle
+圓形
+
+Wipe
+擦除
+
+Slide
+滑動
+
+Fade
+淡化
+
+Motion
+動態
+
+Turn it off to keep the picture still. That also saves power.
+關閉後畫面靜止，還能省電。
+
+Rest when you're away
+離開時休息
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+五分鐘沒有使用滑鼠或鍵盤，動態內容會停下，直到你回來。播放音樂或影片時不會停。
+
+Flowing colours
+流動色彩
+
+Handmade
+手工製作
+
+Space
+太空
+
+Moves to your music
+隨音樂而動
+
+Colour of the music ones
+音樂桌布的顏色
+
+It can follow the cover of the song that's playing.
+可以跟隨正在播放的歌曲封面。
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+它們只聽電腦播放的聲音，絕不使用麥克風。不會錄製、儲存或傳送任何內容。
+
+Add a video
+加入影片
+
+Choose a video
+選擇影片
+
+Your videos
+你的影片
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+桌布靜音播放，視窗或遊戲蓋住螢幕時會暫停。
+
+From your Wallpaper Engine
+來自你的 Wallpaper Engine
+
+Your Steam wallpapers
+你的 Steam 桌布
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+放大顯示並附名稱。它們由 Wallpaper Engine 播放，所以「動態」開關不影響它們。標為成人的內容已排除。
+
+From the cover
+取自封面
+
+White
+白色
+
+Blue
+藍色
+
+Green
+綠色
+
+Amber
+琥珀色
+
+Coral
+珊瑚色
+
+Pink
+粉紅色
+
+Violet
+紫色
+
+Remove from this list
+從清單移除
+
+Move them around
+移動它們
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+在你開啟此項之前，它們會鎖定在原位。拖到喜歡的位置，然後按一下藍色勾號。
+
+1 line
+1 行
+
+Change
+變更
+
+Make your own
+自己做一個
+
+Pick what it shows, how big and in which colours.
+選擇顯示內容、大小和顏色。
+
+New widget
+新小工具
+
+My widget
+我的小工具
+
+Day
+星期
+
+Medium
+中
+
+Time
+時間
+
+Huge
+特大
+
+Date
+日期
+
+Small
+小
+
+Yours
+你的
+
+Ready-made
+現成的
+
+Colours
+顏色
+
+Photo
+照片
+
+No photo yet
+還沒有照片
+
+Choose
+選擇
+
+Focus timer
+專注計時器
+
+Minutes
+分鐘
+
+World clocks
+世界時鐘
+
+Middle
+置中
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+小工具位於主螢幕的桌布上、視窗後面。按右鍵可查看更多。
+
+Text
+文字
+
+Six letters and digits, like FF8800
+六位英文字母和數字，如 FF8800
+
+Tall
+高
+
+Big
+大
+
+Name
+名稱
+
+Shape
+形狀
+
+In the middle
+置中
+
+Or against the left side.
+或靠左對齊。
+
+Your own words
+你自己的文字
+
+Hello
+你好
+
+Turn lyrics on under Island to see the words.
+在「動態島」裡開啟歌詞才能看到歌詞。
+
+Line
+行
+
+Up
+上移
+
+Down
+下移
+
+Add a line
+加入一行
+
+Add
+加入
+
+What it shows
+顯示內容
+
+Pick a pair
+選一組
+
+Or type your own.
+或自己輸入。
+
+Finished?
+完成了？
+
+It's already on your desktop.
+它已經在你的桌面上了。
+
+Delete
+刪除
+
+Done
+完成
+
+Changed your mind?
+改變主意了？
+
+Puts everything back to how it was before the last setup.
+把一切恢復到上一次套裝之前的樣子。
+
+Go back
+返回
+
+Right-click one of yours to remove it.
+在你自己的套裝上按右鍵可移除。
+
+Keep the way it looks now
+保留現在的樣子
+
+Saves the wallpaper, colours, icons, dock and widgets.
+儲存桌布、顏色、圖示、Dock 和小工具。
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+套裝會更換桌布、淺色或深色模式、圖示、Dock 和小工具。你的應用程式和其他一切維持不變。
+
+Clear
+透明
+
+Outline
+輪廓
+
+Default
+預設
+
+Tinted
+著色
+
+Bold
+粗體
+
+Pixel
+像素
+
+Pastel
+粉彩
+
+Neon
+霓虹
+
+Mono
+單色
+
+Circles
+圓形
+
+Dotted
+點陣
+
+Squares
+方形
+
+Hexagons
+六邊形
+
+Flowers
+花朵
+
+After hours
+打烊之後
+
+Ink
+墨水
+
+Sunday paper
+週日報紙
+
+Glass tiles
+玻璃圖磚
+
+Paper
+紙
+
+Red
+紅色
+
+Sherbet
+雪酪
+
+Butter
+奶油
+
+Mint
+薄荷
+
+Rose
+玫瑰
+
+Lilac
+丁香
+
+Deep end
+深水區
+
+Navy
+海軍藍
+
+Record shop
+唱片行
+
+Greenhouse
+溫室
+
+Forest
+森林
+
+Arcade
+電玩店
+
+Far out
+遙遠星空
+
+Bare
+裸
+
+No tile
+無圖磚
+
+Late shift
+夜班
+
+Glow
+光暈
+
+Rings
+圓環
+
+Black
+黑色
+
+Cartridge
+卡匣
+
+Lines
+線條
+
+Typewriter
+打字機
+
+Soft play
+軟綿綿
+
+Minimal
+極簡
+
+Friendly
+親切
+
+Cover
+封面
+
+Dots
+圓點
+
+Before
+之前
+
+Go back to how it was
+恢復原來的樣子
+
+Save this one…
+儲存這個…
+
+Drops
+水滴
+
+Leaves
+葉子
+
+Frame
+外框
+
+Roman
+羅馬數字
+
+Digital
+數位
+
+Clean
+簡潔
+
+Bookish
+書卷氣
+
+Handwritten
+手寫
+
+Comic
+漫畫
+
+Style
+樣式
+
+Colour
+顏色
+
+No colour
+無顏色
+
+Corners
+圓角
+
+Square to round.
+從方到圓。
+
+Surprise me
+給我驚喜
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+搭配出新的外觀。桌布和小工具維持不動。
+
+Back to normal
+恢復預設
+
+Every style on this page, the way Flipside comes.
+把本頁所有樣式恢復為 Flipside 最初的樣子。
+
+Reset
+重設
+
+Icons
+圖示
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+「點陣」「輪廓」和「單色」在滑鼠停上時顯示原色。
+
+Rounded
+圓角
+
+For the Tinted style.
+用於「著色」樣式。
+
+Stretch across the screen
+橫跨整個螢幕
+
+From one side to the other, like a taskbar.
+從一邊到另一邊，像工作列一樣。
+
+Open apps
+已開啟的應用程式
+
+Mark
+標記
+
+Turned off right now. Picking one turns them back on.
+目前已關閉。選一個就會重新開啟。
+
+Black or white, whichever shows best
+黑或白，哪個更清楚用哪個
+
+Top bar
+頂列
+
+Not for Shade or None.
+不適用於「遮罩」或「無」。
+
+Cover takes its colour from the song that's playing.
+「封面」取自正在播放的歌曲。
+
+Always dark enough to read.
+永遠夠深，方便閱讀。
+
+Widgets you've given their own colours keep them.
+你單獨設過顏色的小工具會保留自己的顏色。
+
+Clock
+時鐘
+
+Menus, search and control centre
+選單、搜尋和控制中心
+
+Letters
+文字
+
+Font
+字型
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+淺色與深色模式以及玻璃的透明度在「外觀」裡。整套外觀可在「套裝」裡儲存。
+
+The time on a glass dial.
+玻璃錶面上的時間。
+
+PC stats
+電腦狀態
+
+Processor, memory and storage.
+處理器、記憶體和儲存空間。
+
+Calendar
+月曆
+
+Today and the month around it.
+今天和整個月份。
+
+Now playing
+正在播放
+
+The song, its cover and buttons, with bars that follow the sound.
+歌曲、封面和按鈕，還有隨聲音跳動的音樂條。
+
+The words, in time with the song.
+隨歌曲顯示的歌詞。
+
+Visualizer
+視覺化
+
+Just the bars, moving to your music.
+只有隨音樂跳動的音樂條。
+
+Click to start. Scroll on it to change the minutes.
+按一下開始。在上面捲動可變更分鐘數。
+
+The time in three places.
+三個地方的時間。
+
+One of your pictures, on your desktop.
+把你的一張照片放在桌面上。
+
+Processor
+處理器
+
+Memory
+記憶體
+
+Storage
+儲存空間
+
+Done editing
+完成編輯
+
+Edit widgets
+編輯小工具
+
+Hide this widget
+隱藏此小工具
+
+Put widgets back in the corner
+把小工具放回角落
+
+Widget Settings…
+小工具設定…
+
+Sky
+天空
+
+Your own
+自訂
+
+Square
+方形
+
+Wide
+寬
+
+Music bars
+音樂條
+
+Nothing playing
+沒有播放內容
+
+Play something in any app
+在任何應用程式中播放一些內容
+
+Lyrics are off
+歌詞已關閉
+
+This player doesn't say where it is
+此播放器不提供播放位置
+
+Asks lrclib.net for the words of each song
+向 lrclib.net 查詢每首歌的歌詞
+
+Turn on
+開啟
+
+Click to stop
+按一下停止
+
+min focus
+分鐘專注
+
+Tomorrow
+明天
+
+Yesterday
+昨天
+
+Today
+今天
+
+Click to choose a photo
+按一下選擇照片
+
+That photo isn't there any more
+那張照片已經不在了
+
+Choose a photo
+選擇照片
+
+Time with seconds
+含秒數的時間
+
+Greeting
+問候語
+
+Battery
+電池
+
+Song
+歌曲
+
+Artist
+歌手
+
+Large
+大
+
+Good night
+晚安
+
+Good morning
+早安
+
+Good afternoon
+午安
+
+Good evening
+晚上好
+
+Plugged in
+已接上電源
+
+No timer
+沒有計時器
+
+Empty
+空
+
+Choose a photo…
+選擇照片…
+
+Change this widget…
+變更此小工具…
+
+Colour…
+顏色…
+
+Your own…
+自訂…
+
+Bluetooth
+藍牙
+
+Network
+網路
+
+Now Playing
+正在播放
+
+Dark Mode
+深色模式
+
+Night Light
+夜間光線
+
+Second Screen
+第二螢幕
+
+Screenshot
+螢幕截圖
+
+Screen Recording
+螢幕錄製
+
+Keep Awake
+保持喚醒
+
+Focus
+專注
+
+Display
+顯示器
+
+Sound
+聲音
+
+Not available
+無法使用
+
+On
+開
+
+This screen can't be dimmed from Windows
+無法從 Windows 調暗此螢幕
+
+Edit Controls
+編輯控制項
+
+Not Playing
+未在播放
+
+No paired devices
+沒有已配對的裝置
+
+Bluetooth is off
+藍牙已關閉
+
+Bluetooth Settings…
+藍牙設定…
+
+Output
+輸出
+
+Looking for speakers…
+正在尋找喇叭…
+
+Play something and it shows up here
+播放內容後會顯示在這裡
+
+Time's up
+時間到
+
+Again
+再來一次
+
+Stop
+停止
+
++1 min
++1 分鐘
+
+This player doesn't say where it is in the song
+此播放器不提供歌曲進度
+
+Stop the timer
+停止計時器
+
+Music wallpapers…
+音樂桌布…
+
+Hide the Island
+隱藏動態島
+
+Island Settings…
+動態島設定…
+
+Connected
+已連線
+
+Case
+充電盒
+
+Empty Recycle Bin…
+清空資源回收筒…
+
+Rename…
+重新命名…
+
+Take it apart
+拆開資料夾
+
+Remove from Dock
+從 Dock 移除
+
+Keep in Dock
+保留在 Dock
+
+Put in a folder…
+放入資料夾…
+
+New folder
+新資料夾
+
+Show in File Explorer
+在檔案總管中顯示
+
+Dock Settings…
+Dock 設定…
+
+Take out of the folder
+移出資料夾
+
+Name this folder
+為資料夾命名
+
+Cancel
+取消
+
+Settings
+設定
+
+Files
+檔案
+
+Actions
+動作
+
+Default apps
+預設應用程式
+
+Browser, music, player
+瀏覽器、音樂、播放器
+
+Resolution, scale, HDR
+解析度、縮放、HDR
+
+Sound settings
+聲音設定
+
+Speakers, microphone
+喇叭、麥克風
+
+Wi-Fi settings
+Wi-Fi 設定
+
+Networks
+網路
+
+Bluetooth & devices
+藍牙與裝置
+
+Headphones, mice, phones
+耳機、滑鼠、手機
+
+Background
+背景
+
+Dark mode, accent
+深色模式、輔色
+
+Themes
+佈景主題
+
+Windows themes
+Windows 佈景主題
+
+Lock screen
+鎖定畫面
+
+Picture, status
+圖片、狀態
+
+Taskbar
+工作列
+
+Icons, behaviour
+圖示、行為
+
+Start menu
+開始功能表
+
+Layout, folders
+版面配置、資料夾
+
+Installed apps
+已安裝的應用程式
+
+Uninstall, change
+解除安裝、變更
+
+Startup apps
+啟動應用程式
+
+What opens at sign-in
+登入時開啟的內容
+
+Windows Update
+Windows Update
+
+Get updates
+取得更新
+
+Free up space
+釋放空間
+
+Notifications
+通知
+
+Alerts, do not disturb
+警示、請勿打擾
+
+Power
+電源
+
+Screen and sleep times
+螢幕和睡眠時間
+
+Mouse
+滑鼠
+
+Speed, buttons
+速度、按鈕
+
+Keyboard
+鍵盤
+
+Typing, shortcuts
+輸入、快速鍵
+
+Date & time
+日期和時間
+
+Time zone, clock
+時區、時鐘
+
+Region, keyboards
+地區、鍵盤
+
+Accounts
+帳戶
+
+Your info
+你的資訊
+
+Privacy
+隱私權
+
+Permissions
+權限
+
+Gaming
+遊戲
+
+Game mode, captures
+遊戲模式、擷取
+
+Night light settings
+夜間光線設定
+
+Warmer colours
+較暖的顏色
+
+Multitasking
+多工
+
+Snap, desktops
+貼齊、桌面
+
+About this PC
+關於這部電腦
+
+Specs, name
+規格、名稱
+
+Troubleshoot
+疑難排解
+
+Fix problems
+解決問題
+
+Fonts
+字型
+
+Add and view fonts
+新增和檢視字型
+
+Accessibility
+協助工具
+
+Text size, contrast
+文字大小、對比
+
+Printers & scanners
+印表機和掃描器
+
+Add a printer
+新增印表機
+
+Private networks
+私人網路
+
+Switch light and dark
+切換淺色和深色
+
+Warmer screen colours
+較暖的螢幕顏色
+
+Lock this PC
+鎖定這部電腦
+
+Put this PC to sleep
+讓這部電腦睡眠
+
+Stop this PC sleeping, or let it sleep again
+阻止電腦睡眠，或恢復睡眠
+
+Restart
+重新啟動
+
+Asks first
+會先詢問
+
+Shut Down
+關機
+
+Empty Recycle Bin
+清空資源回收筒
+
+Capture part of the screen
+擷取部分螢幕
+
+Record Screen
+錄製螢幕
+
+Record a video
+錄製影片
+
+Hide every window
+隱藏所有視窗
+
+See everything that's open
+查看所有開啟的內容
+
+Mute
+靜音
+
+Turn sound on or off
+開啟或關閉聲音
+
+Play or Pause
+播放或暫停
+
+Control your music
+控制你的音樂
+
+Next Track
+下一首
+
+Skip this song
+跳過這首歌
+
+5 Minute Timer
+5 分鐘計時器
+
+Counts down at the top
+在頂端倒數
+
+10 Minute Timer
+10 分鐘計時器
+
+25 Minute Timer
+25 分鐘計時器
+
+Stop Timer
+停止計時器
+
+Ends the countdown
+結束倒數
+
+Wallpapers
+桌布
+
+Browse them on the whole screen
+全螢幕瀏覽桌布
+
+Change the whole look with one click
+一鍵更換整套外觀
+
+Undo Setup
+復原套裝
+
+Go back to how your desktop was
+恢復之前的桌面
+
+Put things on your desktop, or make your own
+在桌面上放東西，或自己做
+
+Show or hide the words of songs
+顯示或隱藏歌詞
+
+Focus Timer
+專注計時器
+
+Starts the minutes you picked for the focus widget
+以專注小工具中選的分鐘數開始
+
+Look, dock and bar
+外觀、Dock 和列
+
+Bring back the normal taskbar
+恢復原來的工作列
+
+Setup, changes the whole look
+套裝，更換整套外觀
+
+Calculator · Press Enter to copy
+計算機 · 按 Enter 複製
+
+Timer · Press Enter to start
+計時器 · 按 Enter 開始
+
+Web · Your browser
+網頁 · 你的瀏覽器
+
+App
+應用程式
+
+Search apps
+搜尋應用程式
+
+Run
+執行
+
+Moving
+動態
+
+Your Windows wallpaper
+你的 Windows 桌布
+
+Picture
+圖片
+
+Video
+影片
+
+Asking Wallpaper Engine…
+正在詢問 Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+由 Wallpaper Engine 自己顯示，所以會淡入
+
+Next kind
+下一類
+
+Use it
+使用它
+
+Close
+關閉
+
+Silk
+絲綢
+
+Tide
+潮汐
+
+Dunes
+沙丘
+
+Fern
+蕨葉
+
+Petals
+花瓣
+
+Graphite
+石墨
+
+Cut paper
+剪紙
+
+Marbled ink
+大理石墨水
+
+Retro print
+復古印刷
+
+Black hole
+黑洞
+
+Galaxy
+星系
+
+Eclipse
+日蝕
+
+Bars
+音樂條
+
+Dot matrix
+點陣螢幕
+
+Ring
+圓環
+
+Wave
+波浪
+
+Ridges
+山脊
+
+Record
+唱片
+
+Ripples
+漣漪
+
+Skyline
+天際線
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine 沒能顯示這一款。請開啟 Wallpaper Engine 並在那裡選擇。
+
+This wallpaper couldn't be shown.
+無法顯示這張桌布。
+
+That video isn't there any more.
+那部影片已經不在了。
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows 無法播放此影片。請試試 MP4（H.264）。
+
+There's no picture in this video.
+這部影片裡沒有畫面。
+
+Top left
+左上角
+
+Top right
+右上角
+
+Bottom left
+左下角
+
+Bottom right
+右下角
+
+All apps
+所有應用程式
+
+Show the desktop
+顯示桌面
+
+All open windows
+所有開啟的視窗
+
+Lock the PC
+鎖定電腦
+
+Push your mouse into the glowing corner
+把滑鼠推到發光的角落
+
+Skip
+略過
+
+That's a hot corner!
+這就是熱點！
+
+You're all set
+一切就緒
+
+Set more corners
+設定更多角落
+
+Looking for the lyrics…
+正在尋找歌詞…
+
+No timed lyrics for this one
+這首歌沒有同步歌詞
+
+Looking…
+正在尋找…
+
+You have the newest version.
+你用的是最新版本。
+
+Restarting…
+正在重新啟動…
+
+See if there's a newer Flipside.
+看看有沒有更新的 Flipside。
+
+Update
+更新
+
+Check
+檢查
+
+A new version
+新版本
+
+Couldn't reach GitHub. Try again later.
+無法連線到 GitHub。請稍後再試。
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside 無法變更自己資料夾中的檔案。請從 GitHub 取得新版本。
+
+The download came through damaged, so nothing was changed. Try again.
+下載的檔案已損毀，所以沒有任何變更。請再試一次。
+
+The download stopped, so nothing was changed. Try again.
+下載中斷，所以沒有任何變更。請再試一次。
+
+Flipside will be back in a moment.
+Flipside 馬上回來。
+
+The update didn't work
+更新沒有成功
+
+Would you like to update?
+要更新嗎？
+
+All your settings are just how you left them.
+你的所有設定都原封不動。
+
+Not now
+以後再說
+
+Yes, update
+好，更新
+
+Open GitHub
+開啟 GitHub
+
+Nice
+不錯
+
+What's new in Flipside
+Flipside 新功能
+
+Welcome to Flipside
+歡迎使用 Flipside
+
+Continue
+繼續
+
+Start using Flipside
+開始使用 Flipside
+
+How do you want it laid out?
+你想怎麼配置？
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+選一個，看螢幕怎麼變。以後可以在設定裡改。
+
+Dock and top bar
+Dock 和頂列
+
+The full Flipside look
+完整的 Flipside 外觀
+
+Just the dock
+只有 Dock
+
+Nothing at the top
+頂端什麼都沒有
+
+Just the top bar
+只有頂列
+
+Keeps the Windows taskbar
+保留 Windows 工作列
+
+Show it on
+顯示在
+
+Every monitor
+所有螢幕
+
+My main monitor only
+僅主螢幕
+
+It comes straight back if you quit Flipside.
+結束 Flipside 後會立刻回來。
+
+Your dock
+你的 Dock
+
+You've chosen the layout without a dock, so there's nothing to set here.
+你選了沒有 Dock 的配置，所以這裡沒什麼可設定的。
+
+Show the dock after all
+還是顯示 Dock
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+它現在在螢幕底部。調整這些並觀察，然後把滑鼠劃過它。
+
+How much icons grow
+圖示放大多少
+
+When your mouse is over them.
+滑鼠在上面時。
+
+Show open windows
+顯示開啟的視窗
+
+Small live pictures when you hover over an app.
+把滑鼠移到應用程式上時顯示小的即時畫面。
+
+The Island and widgets
+動態島和小工具
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+小工具位於桌布上、視窗後面，所以這裡完成後就能看到。
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+頂端的膠囊，播放音樂、調整音量和計時時會出現。把滑鼠停在上面可開啟。要設計時器，開啟搜尋並輸入「timer 10」。
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+它們會鎖定在原位。開啟此項後，在這裡完成後就能拖曳它們，再按一下藍色勾號重新鎖定。
+
+Pick your look
+選擇你的外觀
+
+This changes the dock, the menus and every panel.
+這會改變 Dock、選單和每個面板。
+
+Changes Windows and your apps too.
+也會改變 Windows 和你的應用程式。
+
+Icon colour
+圖示顏色
+
+Sound and everyday things
+聲音和日常
+
+The volume changes as you move it.
+移動時音量會隨之變化。
+
+Volume
+音量
+
+Shortcuts like Win+E still work.
+Win+E 之類的快速鍵仍然有效。
+
+Red closes, yellow minimises, green fills the screen.
+紅色關閉，黃色最小化，綠色填滿螢幕。
+
+Windows pour into the dock
+視窗流入 Dock
+
+When you open, close or minimise them.
+開啟、關閉或最小化時。
+
+How to use it
+使用方法
+
+Try them now if you like. Click anywhere else to close what opens.
+想的話現在就試試。按一下其他地方可關閉開啟的內容。
+
+Tap the Windows key
+輕按 Windows 鍵
+
+Click the magnifying glass at the top
+按一下頂端的放大鏡
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+按一下應用程式開啟，再按一下最小化。拖曳可排序，按右鍵看更多。
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+左邊的選單屬於你正在用的應用程式。音樂、音量和時鐘在右邊。
+
+Control centre
+控制中心
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+時鐘旁的兩個小開關。聲音、亮度、深色模式和螢幕截圖。
+
+Window buttons
+視窗按鈕
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+在每個視窗的右邊。紅色關閉，黃色最小化，綠色填滿螢幕。
+
+Ask an AI
+問 AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+選擇 Claude、ChatGPT、Gemini、Muse 或在你電腦上執行的 AI。你提問之前不會傳送任何內容。
+
+Settings and quitting
+設定和結束
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+搜尋「Flipside」可找到設定，搜尋「結束 Flipside」可恢復原來的 Windows。
+
+This is what it looks like once you've picked one.
+選好之後就是這個樣子。
+
+Easiest
+最簡單
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude 應用程式或 ChatGPT 網站。你的問題會在那裡開啟，隨時可傳送。
+
+Free, right in the bar
+免費，就在列裡
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+用 Google 免費金鑰的 Gemini，或在你自己電腦上執行的 Ollama。
+
+With your own API key
+使用你自己的 API 金鑰
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+列裡的 Claude、ChatGPT 或 Muse。依用量付費給他們。
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+按一下頂列裡的「加入 AI」來選擇。略過也沒關係。
+
+Ask your AI
+問你的 AI
+
+Allow user tracking?
+允許使用者追蹤嗎？
+
+It shows the person who makes Flipside how many people are using it.
+它會讓 Flipside 的作者知道有多少人在使用。
+
+What it sends
+它傳送什麼
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+每十分鐘一次，告知 Flipside 正在執行，附上版本和每次啟動都會變的隨機代碼。
+
+What it never sends
+它絕不傳送什麼
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+你的名字、檔案或你在電腦上做的任何事。你的網路位址不會被儲存。
+
+Yes, allow
+好，允許
+
+No thanks
+不用了
+
+You can change this any time in Settings, under About.
+你可以隨時在設定的「關於」裡變更。
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+按一下左上角的 Flipside 圖示可開啟設定，或結束並恢復原來的 Windows。\n你可以在設定的「關於」裡再次查看。
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+搜尋「Flipside」可開啟設定，搜尋「結束 Flipside」可恢復原來的 Windows。\n你可以在設定的「關於」裡再次查看。
+
+It didn't send. Check your internet and try again.
+沒有傳送成功。請檢查網路後再試。
+
+Your complaint
+你的申訴
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+會傳送你寫的內容、Flipside 版本和 Windows 版本。請不要寫姓名、密碼或任何私人資訊。
+
+Send
+傳送
+
+Write a few words first.
+請先寫幾個字。
+
+Sending…
+正在傳送…
+
+Something wrong?
+有什麼問題嗎？
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+告訴 Flipside 的作者。每一則都會看，但無法從這裡回覆。
+
+Complaints
+申訴
+
+Test
+測試
+
+Server and Clients
+伺服器和用戶端
+
+Find in All Scripts
+在所有指令碼中尋找
+
+Recent places
+最近的場所
+
+Play
+播放
+
+Play or Stop
+播放或停止
+
+Pause
+暫停
+
+Next Frame
+下一個影格
+
+Build Settings…
+建置設定…
+
+Build and Run
+建置並執行
+
+Recent projects
+最近的專案
+
+Start Debugging
+開始偵錯
+
+Run Without Debugging
+執行但不偵錯
+
+Command Palette…
+命令選擇區…
+
+Go to File…
+移至檔案…
+
+Find in All Files
+在所有檔案中尋找
+
+Render
+算圖
+
+Render Image
+算圖影像
+
+Render Animation
+算圖動畫
+
+Play Animation
+播放動畫
+
+Recent files
+最近的檔案
+
+Speakers
+喇叭
+
+Not connected
+未連線
+
+Data
+資料
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+永久刪除資源回收筒中的所有內容？此動作無法復原。
+
+Restart your PC now? Save your work first.
+現在重新啟動電腦？請先儲存你的工作。
+
+Shut down your PC now? Save your work first.
+現在關閉電腦？請先儲存你的工作。
+
+Stopped.
+已停止。
+
+Choose your AI
+選擇你的 AI
+
+Switch AI
+切換 AI
+
+Try again
+再試一次
+
+Settings, AI
+設定，AI
+
+AI settings
+AI 設定
+
+Google gives you one free.
+Google 會免費給你一個。
+
+Making one is free, then you pay for what you use.
+建立是免費的，之後依用量付費。
+
+Add key
+加入金鑰
+
+Ask, and it opens in Claude
+提問後會在 Claude 中開啟
+
+Ask, and it opens in ChatGPT
+提問後會在 ChatGPT 中開啟
+
+Claude app
+Claude 應用程式
+
+Free, no key. Opens your question in the Claude app or website.
+免費，不需金鑰。在 Claude 應用程式或網站中開啟你的問題。
+
+ChatGPT website
+ChatGPT 網站
+
+Free, no key. Opens your question in your browser.
+免費，不需金鑰。在瀏覽器中開啟你的問題。
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+免費，不需金鑰。在你自己的電腦上執行，什麼都不會傳出去。
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+需要金鑰。Google 有免費方案，並可能用你輸入的內容改進其產品。
+
+Get a key
+取得金鑰
+
+Needs an API key. You pay Anthropic for what you use.
+需要 API 金鑰。依用量付費給 Anthropic。
+
+Needs an API key. You pay OpenAI for what you use.
+需要 API 金鑰。依用量付費給 OpenAI。
+
+Needs an API key. You pay Meta for what you use.
+需要 API 金鑰。依用量付費給 Meta。
+
+Counting
+統計
+
+Count me
+把我算進去
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+讓 Flipside 的作者知道又多了一份在執行，以及是哪個版本。它絕不會透露你是誰。
+
+left
+左
+
+right
+右
+
+bottom
+底
+
+top left
+左上
+
+top right
+右上
+
+bottom left
+左下
+
+bottom right
+右下
+
+Folder
+資料夾
+
+Speaks your language
+說你的語言
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+在設定的「一般」裡選擇。另外，每天會有一則小提示，介紹你還沒試過的東西。
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+套裝會一起更換桌布、顏色、圖示、Dock 和小工具。在設定的「套裝」裡可以找到，隨時都能恢復。
+
+Make every part your own
+讓每個部分都屬於你
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+十一種圖示樣式、八種形狀，Dock、頂列、動態島、小工具、時鐘和字型也各有樣式。設定，然後「樣式」。
+
+See your wallpapers big
+放大觀看你的桌布
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+按一下 Flipside 標誌，然後按一下「桌布」。如果你有 Wallpaper Engine，它的桌布也在那裡。
+
+Says hello to your AirPods
+向你的 AirPods 打招呼
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods、iPhone 或其他已配對裝置連線時，動態島會顯示它，若有電量也會顯示。設定，然後「動態島」。
+
+Lyrics, and wallpapers that hear music
+歌詞，以及聽得見音樂的桌布
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+把滑鼠停在動態島上可開啟完整播放器。歌詞預設關閉，直到你開啟。八款新桌布會隨音樂而動。
+
+Make your own widgets
+製作你自己的小工具
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+選擇顯示內容，為每個配上自己的顏色。還有正在播放、專注計時器、世界時鐘和照片。
+
+Dotted icons and folders
+點陣圖示和資料夾
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+點陣圖示會在滑鼠下亮起全彩。在 Dock 裡把一個應用程式拖到另一個上即可建立資料夾。
+
+For people who make things
+獻給創作者
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio、Unity、Blender 和 VS Code 在頂列有自己的選單。在 Dock 裡按右鍵可查看最近的專案。
+
+AI
+AI
+
+Search languages
+搜尋語言
+
+No language with that name.
+沒有這個名稱的語言。
+
+Choose your language
+選擇你的語言
+
+You can change it later in Settings, under General.
+以後可以在設定的「一般」裡變更。
+
+Write a script that says hello
+寫一個打招呼的指令碼
+
+Here's one in Python:
+這是一個 Python 的：
+
+Save it as *hello.py*, then run it.
+儲存為 *hello.py*，然後執行。
+
+Save it as hello.py, then run it.
+儲存為 hello.py，然後執行。
+
+Example, not a real answer
+範例，不是真實回答
+
+Got an idea for dinner tonight?
+今晚吃什麼，有點子嗎？
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*蒜香奶油義大利麵*怎麼樣？大約 15 分鐘，大部分材料你可能都有。
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+蒜香奶油義大利麵怎麼樣？大約 15 分鐘，大部分材料你可能都有。
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+隨時推到{0}角即可「{1}」。要變更，請到設定裡的「桌面與 Dock」。
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+它現在在螢幕的{0}邊。調整這些並觀察，然後把滑鼠劃過它。
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+一直移到螢幕的{0}邊緣，停留一下。
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} 已就緒。這是測試版，可能有一些小問題。
+
+Push your mouse to the {0} edge to bring it back.
+把滑鼠推到{0}邊緣就能讓它回來。
+
+{0} needs a key first. Add one in Settings, AI.
+{0} 需要先有金鑰。請在設定的 AI 裡加入。
+
+{0} is ready. Your settings stay as they are.
+{0} 已就緒。你的設定維持不變。
+
+{0}, then type an app, a file or a setting.
+{0}，然後輸入應用程式、檔案或設定。
+
+{0} needs a key before it can answer here. 
+{0} 需要金鑰才能在這裡回答。 
+
+Tap the Windows key or press {0}
+輕按 Windows 鍵或按 {0}
+
+What should the {0} corner do?
+{0}角要做什麼？
+
+Search “{0}” on the web
+在網路上搜尋「{0}」
+
+Windows Settings · {0}
+Windows 設定 · {0}
+
+Clipboard · Copied {0}
+剪貼簿 · 複製於 {0}
+
+Updated to version {0}
+已更新到版本 {0}
+
+You have {0} monitors.
+你有 {0} 個螢幕。
+
+Start a timer for {0}
+開始 {0} 的計時
+
+You've tried {0} of {1}
+已試過 {0} 項，共 {1} 項
+
+Downloading {0}… {1}%
+正在下載 {0}… {1}%
+
+Folder · {0} items
+資料夾 · {0} 個項目
+
+Ready, {0} models
+就緒，{0} 個模型
+
+Close {0} Windows
+關閉 {0} 個視窗
+
+Downloading {0}
+正在下載 {0}
+
+Processor {0}%
+處理器 {0}%
+
+{0} is out now
+{0} 已推出
+
+You're on {0}
+你用的是 {0}
+
+Storage {0}%
+儲存空間 {0}%
+
+Battery {0}%
+電池 {0}%
+
+Action · {0}
+動作 · {0}
+
+Starting {0}
+正在啟動 {0}
+
+Version {0}
+版本 {0}
+
+Memory {0}%
+記憶體 {0}%
+
+{0} minutes
+{0} 分鐘
+
+{0} widget
+{0} 小工具
+
+{0} lines
+{0} 行
+
+Press {0}
+按 {0}
+
+Hide {0}
+隱藏 {0}
+
+Quit {0}
+結束 {0}
+
+Line {0}
+第 {0} 行
+
+{0} key
+{0} 金鑰
+
+{0} of {1}
+{0} / {1}
+
+Ask {0}
+問 {0}
+
+—  {0}
+—  {0}

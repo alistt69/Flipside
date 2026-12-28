@@ -6,7 +6,7 @@ namespace Flipside;
 public class ControlCenter : Surface
 {
     const float U = 68, G = 12, M = 26, Full = U * 4 + G * 3, Wide = U * 2 + G;
-    public string Page = "main", Tag; float t; int anchor; readonly Dictionary<string, Spring> press = new();
+    public string Page = "main", Tag; float t; int anchor; readonly Dictionary<string, Spring> press = new(), lits = new(), overs = new();
     public static readonly (string id, string name)[] Tiles = { ("bt", "Bluetooth"), ("net", "Network"), ("media", "Now Playing"), ("dark", "Dark Mode"), ("night", "Night Light"), ("views", "All Windows"), ("project", "Second Screen"), ("shot", "Screenshot"), ("rec", "Screen Recording"), ("awake", "Keep Awake"), ("focus", "Focus"), ("bright", "Display"), ("sound", "Sound") };
     public ControlCenter() : base("Flipside Control Centre", 0, 0, (int)((Full + M * 2) * Gpu.Scale), 700) { }
     static bool On(string id) => !Config.I.HiddenControls.Contains(id);
@@ -51,7 +51,7 @@ public class ControlCenter : Surface
     {
         float p = P(order++); if (!press.TryGetValue(id, out var s)) press[id] = s = new Spring(0, 520, 30); s.To = Pressed == id && click != null ? 1 : 0; Ease(s, last_dt);
         float sc = (.72f + .28f * p) * (1 - .045f * s.V); A = Math.Clamp(p, 0, 1); tx = x + w / 2; ty = y + h / 2; ts = sc; tw = w; th = h;
-        var g = MakeGlass(tx - w * sc / 2, ty - h * sc / 2, w * sc, h * sc, r * sc); g.Alpha = A; if (lit) g.Fill = White(.97f); else if (Hot == id && click != null) g.Fill = Theme.Light ? White(.22f) : White(.07f); Add(g);
+        var g = MakeGlass(tx - w * sc / 2, ty - h * sc / 2, w * sc, h * sc, r * sc); g.Alpha = A; if (!lits.TryGetValue(id, out var li)) { lits[id] = li = new Spring(0, 520, 42); li.Snap(lit ? 1 : 0); } if (!overs.TryGetValue(id, out var ov)) overs[id] = ov = new Spring(0, 420, 40); if (t < .02f) li.Snap(lit ? 1 : 0); li.To = lit ? 1 : 0; ov.To = Hot == id && click != null ? 1 : 0; EaseShort(li, last_dt, .02f); EaseShort(ov, last_dt, .02f); float lv = Math.Clamp(li.V, 0, 1), fill = .97f * lv + (1 - lv) * Math.Clamp(ov.V, 0, 1) * (Theme.Light ? .22f : .07f); if (fill > .002f) g.Fill = White(fill); Add(g, "menus");
         if (click != null) Area(id, x, y, w, h, click); return true;
     }
     readonly List<(Action a, float x, float y, float s, float o)> inks = new(); float last_dt;
@@ -108,7 +108,7 @@ public class ControlCenter : Surface
             Ink(() => { Dot(bx, by, 15, White(Hot == "out" ? .30f : .20f)); Sym("\uE7F5", bx, by, 14, fg); Sym("\uE76C", x + Full - 22, sy + 17, 10, fg2); }); Area("out", bx - 18, y, 40, U, () => { Page = "sound"; t = 0; Sound.List(); Resize(); });
             y += U + G;
         }
-        Tile("edit", x + Full / 2 - 78, y, 156, 28, 14, false, () => { Hide(); App.OpenSettings("Control Centre"); }); float ey = y; Ink(() => Text("Edit Controls", x, ey - 1, Full, 28, 13, fg, 500, 1));
+        float ew = Math.Clamp(Measure("Edit Controls", 13, 500) + 36, 156, Full); Tile("edit", x + (Full - ew) / 2, y, ew, 28, 14, false, () => { Hide(); App.OpenSettings("Control Centre"); }); float ey = y; Ink(() => Text("Edit Controls", x, ey - 1, Full, 28, 13, fg, 500, 1));
     }
     void HalfMoon(float x, float y, float r, Color4 c)
     {

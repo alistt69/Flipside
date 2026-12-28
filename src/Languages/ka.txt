@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+მინა
+
+Frosted
+მქრქალი
+
+Pills
+კაფსულა
+
+Shade
+ჩრდილი
+
+None
+არცერთი
+
+Solid
+მთლიანი
+
+Desktop
+სამუშაო მაგიდა
+
+File
+ფაილი
+
+Edit
+რედაქტირება
+
+View
+ხედი
+
+Go
+გადასვლა
+
+Window
+ფანჯარა
+
+Add AI
+AI-ს დამატება
+
+Update Flipside…
+Flipside-ის განახლება…
+
+About Flipside
+Flipside-ის შესახებ
+
+About
+შესახებ
+
+Wallpapers…
+ფონები…
+
+Setups…
+კომპლექტები…
+
+Settings…
+პარამეტრები…
+
+Appearance
+იერსახე
+
+Report a problem…
+პრობლემის შეტყობინება…
+
+Windows Settings…
+Windows-ის პარამეტრები…
+
+Task Manager
+ამოცანების მმართველი
+
+Sleep
+ძილი
+
+Restart…
+გადატვირთვა…
+
+Shut Down…
+გამორთვა…
+
+Lock Screen
+ეკრანის დაბლოკვა
+
+Quit Flipside
+Flipside-იდან გასვლა
+
+New Window
+ახალი ფანჯარა
+
+Show Desktop
+სამუშაო მაგიდის ჩვენება
+
+New
+ახალი
+
+New Tab
+ახალი ჩანართი
+
+Open…
+გახსნა…
+
+Save
+შენახვა
+
+Print…
+ბეჭდვა…
+
+Close Window
+ფანჯრის დახურვა
+
+Undo
+გაუქმება
+
+Redo
+გამეორება
+
+Cut
+ამოჭრა
+
+Copy
+კოპირება
+
+Paste
+ჩასმა
+
+Select All
+ყველას მონიშვნა
+
+Find…
+პოვნა…
+
+Emoji & Symbols
+ემოჯი და სიმბოლოები
+
+Zoom In
+გადიდება
+
+Zoom Out
+დაპატარავება
+
+Actual Size
+ნამდვილი ზომა
+
+Reload
+ხელახლა ჩატვირთვა
+
+Full Screen
+სრული ეკრანი
+
+All Windows
+ყველა ფანჯარა
+
+Back
+უკან
+
+Forward
+წინ
+
+Home
+მთავარი
+
+Documents
+დოკუმენტები
+
+Downloads
+ჩამოტვირთვები
+
+Pictures
+სურათები
+
+This PC
+ეს კომპიუტერი
+
+Recycle Bin
+სანაგვე
+
+Minimise
+ჩაკეცვა
+
+Restore Size
+ზომის აღდგენა
+
+Fill Screen
+ეკრანის შევსება
+
+Left Half
+მარცხენა ნახევარი
+
+Right Half
+მარჯვენა ნახევარი
+
+Try it
+სცადე
+
+Wallpapers that move
+ფონები, რომლებიც მოძრაობს
+
+Twenty of them, and some dance to your music.
+ოცია და ზოგი შენს მუსიკაზე ცეკვავს.
+
+Pick one
+აირჩიე ერთი
+
+Search everything
+მოძებნე ყველაფერი
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+დააჭირე Windows ღილაკს და დაიწყე წერა. აპები, ფაილები და პარამეტრები, ყველაფერი გამოჩნდება.
+
+Peek at open windows
+შეხედე გახსნილ ფანჯრებს
+
+Rest your mouse on an app in the dock to see its windows live.
+გააჩერე მაუსი დოკის აპზე, რომ მისი ფანჯრები პირდაპირ ნახო.
+
+Wi-Fi, sound and brightness
+Wi-Fi, ხმა და სიკაშკაშე
+
+They're all behind this button, with dark mode and screenshots.
+ყველაფერი ამ ღილაკის უკანაა, მუქ რეჟიმთან და ეკრანის სურათებთან ერთად.
+
+Open it
+გახსნა
+
+A whole new look in one click
+სრულიად ახალი იერი ერთი დაწკაპუნებით
+
+A setup changes the wallpaper, icons, dock and widgets together.
+კომპლექტი ერთად ცვლის ფონს, ხატულებს, დოკს და ვიჯეტებს.
+
+See them
+ნახვა
+
+Setups
+კომპლექტები
+
+Set a timer by typing
+დააყენე ტაიმერი წერით
+
+Open search and type “timer 10” for ten minutes.
+გახსენი ძებნა და ათი წუთისთვის დაწერე “timer 10”.
+
+Put a clock on your desktop
+დადე საათი სამუშაო მაგიდაზე
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+ან კალენდარი, ფოტო, კომპიუტერის მდგომარეობა, ან შენი გაკეთებული.
+
+Choose widgets
+ვიჯეტების არჩევა
+
+Widgets
+ვიჯეტები
+
+Make a folder in the dock
+გააკეთე საქაღალდე დოკში
+
+Drag one app onto another and hold it there for a moment.
+გადაიტანე ერთი აპი მეორეზე და ცოტა ხანს დაიჭირე.
+
+Change every part
+შეცვალე ყოველი ნაწილი
+
+Icons, dock, top bar, clock and font each have their own styles.
+ხატულებს, დოკს, ზედა ზოლს, საათს და შრიფტს თავისი სტილები აქვს.
+
+Open Styles
+სტილების გახსნა
+
+Styles
+სტილები
+
+Transparent
+გამჭვირვალე
+
+Normal
+ჩვეულებრივი
+
+Classic
+კლასიკური
+
+Scroll to change the volume
+დაატრიალე ხმის შესაცვლელად
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+მიიტანე მაუსი დინამიკთან და დაატრიალე ბორბალი. მარჯვენა ღილაკი ხმას თიშავს.
+
+Hot corners
+აქტიური კუთხეები
+
+Push your mouse into a corner of the screen to make something happen.
+მიაწექი მაუსით ეკრანის კუთხეს და რაღაც მოხდება.
+
+Set one up
+ერთის დაყენება
+
+Nothing
+არაფერი
+
+Find what you copied earlier
+იპოვე, რაც ადრე დააკოპირე
+
+Search looks through the things you've copied too.
+ძებნა შენს დაკოპირებულ ნივთებშიც იყურება.
+
+Clipboard
+გაცვლის ბუფერი
+
+Keep your PC awake
+არ დააძინო კომპიუტერი
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+ხანგრძლივი ჩამოტვირთვისას ჩართე „არ დაიძინო“ და ის არ დაიძინებს.
+
+Show me
+მაჩვენე
+
+The dock can go on the side
+დოკი შეიძლება გვერდზე იყოს
+
+Left or right leaves more room for tall windows.
+მარცხნივ ან მარჯვნივ მეტი ადგილი რჩება მაღალი ფანჯრებისთვის.
+
+Move it
+გადატანა
+
+Desktop & Dock
+სამუშაო მაგიდა და დოკი
+
+Bottom
+ქვემოთ
+
+Do sums in search
+იანგარიშე ძებნაში
+
+Type something like 18*24 and press Enter to copy the answer.
+დაწერე რაღაც 18*24-ის მსგავსი და დააჭირე Enter-ს პასუხის დასაკოპირებლად.
+
+Sing along
+იმღერე ერთად
+
+The Island at the top can show the words in time with your music.
+ზედა კუნძულს შეუძლია სიტყვები მუსიკასთან ერთად აჩვენოს.
+
+Turn on lyrics
+ტექსტის ჩართვა
+
+Island
+კუნძული
+
+Right-click for more
+მარჯვენა ღილაკი მეტისთვის
+
+Right-click anything in the dock to pin it, close it or open a new window.
+დააწკაპუნე მარჯვენა ღილაკით დოკის ნებისმიერ ნივთზე, რომ დაამაგრო, დახურო ან ახალი ფანჯარა გახსნა.
+
+Ask an AI from the top bar
+ჰკითხე AI-ს ზედა ზოლიდან
+
+Connect the one you already use. Nothing is sent until you ask something.
+დააკავშირე ის, რომელსაც უკვე იყენებ. არაფერი იგზავნება, სანამ არ იკითხავ.
+
+Choose one
+აირჩიე ერთი
+
+Another tip
+კიდევ ერთი რჩევა
+
+Got it
+გასაგებია
+
+Light
+ღია
+
+Auto
+ავტომატური
+
+General
+ზოგადი
+
+Wallpaper
+ფონი
+
+Menu Bar
+მენიუს ზოლი
+
+Control Centre
+მართვის ცენტრი
+
+Spotlight
+Spotlight
+
+Tips
+რჩევები
+
+Search
+ძებნა
+
+Same as Windows
+როგორც Windows-ში
+
+Language
+ენა
+
+Flipside's own words. Apps and Windows keep theirs.
+მხოლოდ Flipside-ის საკუთარი სიტყვები. აპები და Windows თავის ენაზე რჩება.
+
+Open Flipside when you sign in
+Flipside-ის გახსნა შესვლისას
+
+Starts with Windows.
+Windows-თან ერთად იწყება.
+
+Hide the Windows taskbar
+Windows-ის ამოცანების ზოლის დამალვა
+
+It comes straight back when you quit Flipside.
+ის ბრუნდება, როგორც კი Flipside-იდან გახვალ.
+
+Show Flipside on every screen
+Flipside-ის ჩვენება ყველა ეკრანზე
+
+The dock and the bar at the top appear on all your monitors.
+დოკი და ზედა ზოლი შენს ყველა მონიტორზე ჩანს.
+
+Hide the Windows taskbar on my other screens too
+Windows-ის ამოცანების ზოლის დამალვა სხვა ეკრანებზეც
+
+Screenshots
+ეკრანის სურათები
+
+Show Flipside in screenshots and recordings
+Flipside-ის ჩვენება ეკრანის სურათებსა და ჩანაწერებში
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+როცა ეს ჩართულია, მინა ინახავს უკან მყოფის უძრავ სურათს და ახლდება ფანჯრის შეცვლისას.
+
+Puts your normal taskbar back.
+აბრუნებს შენს ჩვეულებრივ ამოცანების ზოლს.
+
+Quit
+გასვლა
+
+Dark
+მუქი
+
+Clear to frosted.
+გამჭვირვალედან მქრქალამდე.
+
+Glass opacity
+მინის სისქე
+
+Everything else
+ყველა დანარჩენი
+
+Icons, dock, top bar, Island, widgets, clock and font
+ხატულები, დოკი, ზედა ზოლი, კუნძული, ვიჯეტები, საათი და შრიფტი
+
+Each one has its own styles, shapes and colours.
+თითოეულს თავისი სტილები, ფორმები და ფერები აქვს.
+
+Dock
+დოკი
+
+Show the dock
+დოკის ჩვენება
+
+Size
+ზომა
+
+Where it sits
+სად დგას
+
+Left
+მარცხნივ
+
+Right
+მარჯვნივ
+
+Magnification
+გადიდება მაუსით
+
+Hide the dock
+დოკის დამალვა
+
+Never
+არასდროს
+
+When a window covers it
+როცა ფანჯარა ფარავს
+
+Always
+ყოველთვის
+
+Covered
+დაფარული
+
+Coloured window buttons
+ფანჯრის ფერადი ღილაკები
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+წითელი ხურავს, ყვითელი კეცავს, მწვანე ადიდებს. აპები, რომლებიც ღილაკებს სხვა პროგრამებს უმალავენ, თავისას ინარჩუნებენ.
+
+Open and close animations
+გახსნისა და დახურვის ანიმაციები
+
+Windows grow out of the dock and pour back into it. On your main screen.
+ფანჯრები დოკიდან იზრდება და უკან მასში ჩაედინება. შენს მთავარ ეკრანზე.
+
+Never used them?
+არასდროს გამოგიყენებია?
+
+Try one out, it takes ten seconds.
+სცადე ერთი, ათი წამი სჭირდება.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+მიაწექი მაუსით ეკრანის კუთხეს და ცოტა ხანს გააჩერე. ისვენებენ, როცა თამაში ან ვიდეო ავსებს ეკრანს.
+
+Apps
+აპები
+
+Show window previews
+ფანჯრების გადახედვის ჩვენება
+
+Rest the mouse on an app that's open.
+გააჩერე მაუსი გახსნილ აპზე.
+
+Mark the apps that are open
+გახსნილი აპების მონიშვნა
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+წერტილები, ხაზები, ნათება ან ჩარჩო. აირჩიე სტილებში.
+
+Show open apps that aren't kept in the dock
+გახსნილი აპების ჩვენება, რომლებიც დოკში არ ინახება
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+გადაიტანე ხატულები დასალაგებლად. დაიჭირე ერთი მეორეზე საქაღალდისთვის. მოსაშორებლად გაიტანე დოკიდან, შესანახად დააწკაპუნე მარჯვენა ღილაკით.
+
+Show the menu bar
+მენიუს ზოლის ჩვენება
+
+24-hour clock
+24-საათიანი ფორმატი
+
+Show seconds
+წამების ჩვენება
+
+Other apps' tray icons
+სხვა აპების ხატულები ზოლში
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+დააწკაპუნე «-ს ზოლში მათ საჩვენებლად ან დასამალად. ამის გამორთვა იმოქმედებს, როცა Flipside შემდეგ ჩაირთვება.
+
+The Island
+კუნძული
+
+Show the Island
+კუნძულის ჩვენება
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+პატარა კაფსულა მთავარი ეკრანის თავში. გამოდის მუსიკისა და ხმისთვის. გასახსნელად გააჩერე მასზე მაუსი.
+
+Lyrics
+სიმღერის ტექსტი
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+აჩვენებს სიტყვებს სიმღერასთან ერთად. ამისთვის აგზავნის სიმღერის სახელს, შემსრულებელს და ხანგრძლივობას lrclib.net-ზე, ტექსტების უფასო ბიბლიოთეკაში. თავიდან გამორთულია.
+
+When a device connects
+როცა მოწყობილობა უკავშირდება
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad ან ნებისმიერი რამ, რაც ამ კომპიუტერთანაა დაწყვილებული. აჩვენებს სახელს და ელემენტს, თუ ცნობილია.
+
+Any device
+ნებისმიერი მოწყობილობა
+
+Apple only
+მხოლოდ Apple
+
+Off
+გამორთული
+
+Timer
+ტაიმერი
+
+Or open search and type “timer 10”.
+ან გახსენი ძებნა და დაწერე “timer 10”.
+
+Start a timer
+ტაიმერის დაწყება
+
+1 minute
+1 წუთი
+
+5 minutes
+5 წუთი
+
+10 minutes
+10 წუთი
+
+25 minutes
+25 წუთი
+
+1 hour
+1 საათი
+
+Music
+მუსიკა
+
+Music wallpapers
+მუსიკის ფონები
+
+Eight that move to whatever your PC is playing.
+რვა, რომლებიც მოძრაობს იმაზე, რასაც შენი კომპიუტერი უკრავს.
+
+Browse
+დათვალიერება
+
+Bars and wallpapers in
+ზოლებისა და ფონების ფერი
+
+The colour of everything that moves to music.
+ყველაფრის ფერი, რაც მუსიკაზე მოძრაობს.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+ისინი უსმენენ ხმას, რომელსაც შენი კომპიუტერი უკრავს, არასდროს მიკროფონს. არაფერი იწერება, ინახება ან იგზავნება.
+
+Tiles
+ფილები
+
+Shortcut
+მალსახმობი
+
+Opens search from anywhere.
+ხსნის ძებნას ნებისმიერი ადგილიდან.
+
+Another program is using this shortcut. Try a different one.
+სხვა პროგრამა იყენებს ამ მალსახმობს. სცადე სხვა.
+
+Windows key opens search
+Windows ღილაკი ხსნის ძებნას
+
+Tap it on its own. Shortcuts like Win+E still work.
+დააჭირე მხოლოდ მას. Win+E-ს მსგავსი მალსახმობები კვლავ მუშაობს.
+
+Search files
+ფაილების ძებნა
+
+Uses Windows' own index of your user folder.
+იყენებს Windows-ის საკუთარ ინდექსს შენი საქაღალდისთვის.
+
+Search clipboard history
+ძებნა ბუფერის ისტორიაში
+
+Only if clipboard history is on in Windows (Win+V).
+მხოლოდ თუ ბუფერის ისტორია ჩართულია Windows-ში (Win+V).
+
+Web
+ვები
+
+Search with
+ძებნა აქ:
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+მინის დოკი, მენიუს ზოლი, მართვის ცენტრი და ძებნა Windows 10-ისა და 11-ისთვის.
+
+Welcome screen
+მისალმების ეკრანი
+
+Set everything up again, and see how it all works.
+დააყენე ყველაფერი თავიდან და ნახე, როგორ მუშაობს.
+
+Open
+გახსნა
+
+What's new
+რა არის ახალი
+
+The newest things in Flipside, in moving pictures.
+უახლესი Flipside-ში, მოძრავ სურათებში.
+
+Show
+ჩვენება
+
+Get help, hear about new versions and show off your desktop.
+მიიღე დახმარება, გაიგე ახალი ვერსიების შესახებ და აჩვენე შენი სამუშაო მაგიდა.
+
+Join
+შეერთება
+
+Its files
+მისი ფაილები
+
+Your settings and a log. They stay on this PC.
+შენი პარამეტრები და ჟურნალი. ისინი ამ კომპიუტერზე რჩება.
+
+Updates
+განახლებები
+
+Newer versions
+უფრო ახალი ვერსიები
+
+Look for new versions
+ახალი ვერსიების ძებნა
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+დღეში ერთხელ ეკითხება GitHub-ს, რომელი ვერსიაა უახლესი. არაფერი დაინსტალირდება, სანამ „განახლებას“ არ დააჭერ.
+
+Everything Flipside can do that's easy to miss.
+ყველაფერი, რაც Flipside-ს შეუძლია და ადვილად გამოგრჩება.
+
+Point things out
+მაჩვენე რაღაცები
+
+A small note about something you haven't used yet. One a day at most.
+პატარა შენიშვნა იმაზე, რაც ჯერ არ გამოგიყენებია. დღეში მაქსიმუმ ერთი.
+
+Not tried yet
+ჯერ არ გიცდია
+
+You've used these
+ესენი უკვე გამოიყენე
+
+Not chosen yet
+ჯერ არ არის არჩეული
+
+Show the AI button
+AI ღილაკის ჩვენება
+
+In the bar at the top of the screen.
+ეკრანის თავში მდებარე ზოლში.
+
+Your AI
+შენი AI
+
+Pick who answers your questions.
+აირჩიე, ვინ უპასუხებს შენს კითხვებს.
+
+Model
+მოდელი
+
+Bigger models answer better and use up more.
+დიდი მოდელები უკეთ პასუხობენ და მეტს ხარჯავენ.
+
+Checking…
+მოწმდება…
+
+A separate free app. Pick its model by clicking the name in the chat.
+ცალკე უფასო აპი. აირჩიე მოდელი ჩატში სახელზე დაწკაპუნებით.
+
+Don't have it?
+არ გაქვს?
+
+Get Ollama
+Ollama-ს მიღება
+
+Not running
+არ არის გაშვებული
+
+Running, no models yet
+გაშვებულია, მოდელები ჯერ არ არის
+
+Ready, 1 model
+მზადაა, 1 მოდელი
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+გასაღებები Windows-ის საკუთარი დაშიფვრითაა დაცული, ამიტომ მათი გახსნა მხოლოდ შენს Windows ანგარიშს შეუძლია ამ კომპიუტერზე. გასაღები იგზავნება მხოლოდ იმ კომპანიაში, რომელსაც ეკუთვნის.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside არაფერს აგზავნის, სანამ რამეს არ იკითხავ, და მერეც მხოლოდ შენს არჩეულ AI-სთან. ის შენს ჩატებს არ ინახავს, მაგრამ იმ კომპანიამ შეიძლება შეინახოს, რასაც გაუგზავნი. Claude-ის ან ChatGPT-ის გამოწერა გასაღებს არ მოიცავს, ამიტომ მათთვის აირჩიე Claude-ის აპი ან ChatGPT-ის საიტი.
+
+Saved
+შენახულია
+
+Flipside never shows it again.
+Flipside მას აღარასდროს აჩვენებს.
+
+Remove
+მოშორება
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+ეს გასაღებს არ ჰგავს. დააკოპირე თავიდან და ჩასვი მთლიანად.
+
+Windows couldn't save that key.
+Windows-მა ვერ შეინახა ეს გასაღები.
+
+Paste your key
+ჩასვი შენი გასაღები
+
+Google gives you a key for free
+Google უფასო გასაღებს გაძლევს
+
+Make a key
+გასაღების შექმნა
+
+Free use has a daily limit.
+უფასო გამოყენებას დღიური ლიმიტი აქვს.
+
+Making one is free. You pay for each question, usually a tiny amount.
+შექმნა უფასოა. იხდი თითო კითხვაში, ჩვეულებრივ ძალიან ცოტას.
+
+See them big
+ნახე დიდად
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+დაათვალიერე ყველა სრულ ეკრანზე, შენი Wallpaper Engine-ისაც.
+
+Browse everything on the whole screen.
+დაათვალიერე ყველა სრულ ეკრანზე.
+
+How a new one arrives
+როგორ შემოდის ახალი
+
+Between Flipside's own wallpapers.
+Flipside-ის საკუთარ ფონებს შორის.
+
+Circle
+წრე
+
+Wipe
+გადაწმენდა
+
+Slide
+სრიალი
+
+Fade
+გაქრობა
+
+Motion
+მოძრაობა
+
+Turn it off to keep the picture still. That also saves power.
+გამორთე, რომ სურათი უძრავად დარჩეს. ეს ენერგიასაც ზოგავს.
+
+Rest when you're away
+დასვენება, როცა არ ხარ
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+ხუთი წუთის შემდეგ მაუსისა და კლავიატურის გარეშე მოძრავი რამეები ჩერდება, სანამ დაბრუნდები. არა მაშინ, როცა მუსიკა ან ვიდეო უკრავს.
+
+Flowing colours
+მოედინება ფერები
+
+Handmade
+ხელით ნაკეთები
+
+Space
+კოსმოსი
+
+Moves to your music
+მოძრაობს შენს მუსიკაზე
+
+Colour of the music ones
+მუსიკის ფონების ფერი
+
+It can follow the cover of the song that's playing.
+შეუძლია მიჰყვეს მიმდინარე სიმღერის ყდას.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+ესენი უსმენენ ხმას, რომელსაც შენი კომპიუტერი უკრავს, არასდროს მიკროფონს. არაფერი იწერება, ინახება ან იგზავნება.
+
+Add a video
+ვიდეოს დამატება
+
+Choose a video
+ვიდეოს არჩევა
+
+Your videos
+შენი ვიდეოები
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+ფონები უხმოდ უკრავს და ჩერდება, როცა ფანჯარა ან თამაში ეკრანს ფარავს.
+
+From your Wallpaper Engine
+შენი Wallpaper Engine-იდან
+
+Your Steam wallpapers
+შენი Steam ფონები
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+ნაჩვენებია დიდად, სახელებით. მათ Wallpaper Engine უშვებს, ამიტომ „მოძრაობის“ გადამრთველი მათ არ ცვლის. ყველაფერი, რაც ზრდასრულებისთვისაა მონიშნული, გამოტოვებულია.
+
+From the cover
+ყდიდან
+
+White
+თეთრი
+
+Blue
+ლურჯი
+
+Green
+მწვანე
+
+Amber
+ქარვისფერი
+
+Coral
+მარჯნისფერი
+
+Pink
+ვარდისფერი
+
+Violet
+იისფერი
+
+Remove from this list
+ამ სიიდან მოშორება
+
+Move them around
+მათი გადაადგილება
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+ისინი ადგილზე ჩაკეტილია, სანამ ამას ჩართავ. გადაიტანე სადაც გინდა, შემდეგ დააწკაპუნე ლურჯ ნიშანს.
+
+1 line
+1 ხაზი
+
+Change
+შეცვლა
+
+Make your own
+გააკეთე შენი
+
+Pick what it shows, how big and in which colours.
+აირჩიე რას აჩვენებს, რა ზომისაა და რა ფერებში.
+
+New widget
+ახალი ვიჯეტი
+
+My widget
+ჩემი ვიჯეტი
+
+Day
+დღე
+
+Medium
+საშუალო
+
+Time
+დრო
+
+Huge
+უზარმაზარი
+
+Date
+თარიღი
+
+Small
+პატარა
+
+Yours
+შენი
+
+Ready-made
+მზა
+
+Colours
+ფერები
+
+Photo
+ფოტო
+
+No photo yet
+ფოტო ჯერ არ არის
+
+Choose
+არჩევა
+
+Focus timer
+ფოკუსის ტაიმერი
+
+Minutes
+წუთები
+
+World clocks
+მსოფლიო საათები
+
+Middle
+შუა
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+ვიჯეტები ფონზეა, ფანჯრების უკან, მთავარ ეკრანზე. დააწკაპუნე მარჯვენა ღილაკით მეტისთვის.
+
+Text
+ტექსტი
+
+Six letters and digits, like FF8800
+ექვსი ასო და ციფრი, მაგალითად FF8800
+
+Tall
+მაღალი
+
+Big
+დიდი
+
+Name
+სახელი
+
+Shape
+ფორმა
+
+In the middle
+შუაში
+
+Or against the left side.
+ან მარცხენა მხარეს.
+
+Your own words
+შენი სიტყვები
+
+Hello
+გამარჯობა
+
+Turn lyrics on under Island to see the words.
+ჩართე ტექსტი „კუნძულში“, რომ სიტყვები ნახო.
+
+Line
+ხაზი
+
+Up
+ზემოთ
+
+Down
+ქვემოთ
+
+Add a line
+ხაზის დამატება
+
+Add
+დამატება
+
+What it shows
+რას აჩვენებს
+
+Pick a pair
+აირჩიე წყვილი
+
+Or type your own.
+ან დაწერე შენი.
+
+Finished?
+დაასრულე?
+
+It's already on your desktop.
+ის უკვე შენს სამუშაო მაგიდაზეა.
+
+Delete
+წაშლა
+
+Done
+მზადაა
+
+Changed your mind?
+გადაიფიქრე?
+
+Puts everything back to how it was before the last setup.
+აბრუნებს ყველაფერს ისე, როგორც ბოლო კომპლექტამდე იყო.
+
+Go back
+უკან დაბრუნება
+
+Right-click one of yours to remove it.
+დააწკაპუნე მარჯვენა ღილაკით შენსას მოსაშორებლად.
+
+Keep the way it looks now
+ახლანდელი იერის შენახვა
+
+Saves the wallpaper, colours, icons, dock and widgets.
+ინახავს ფონს, ფერებს, ხატულებს, დოკს და ვიჯეტებს.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+კომპლექტი ცვლის ფონს, ღია ან მუქ რეჟიმს, ხატულებს, დოკს და ვიჯეტებს. შენი აპები და დანარჩენი ისე რჩება, როგორც არის.
+
+Clear
+სუფთა
+
+Outline
+კონტური
+
+Default
+ნაგულისხმევი
+
+Tinted
+შეფერილი
+
+Bold
+მსხვილი
+
+Pixel
+პიქსელი
+
+Pastel
+პასტელი
+
+Neon
+ნეონი
+
+Mono
+მონო
+
+Circles
+წრეები
+
+Dotted
+წერტილოვანი
+
+Squares
+კვადრატები
+
+Hexagons
+ექვსკუთხედები
+
+Flowers
+ყვავილები
+
+After hours
+დახურვის შემდეგ
+
+Ink
+მელანი
+
+Sunday paper
+კვირის გაზეთი
+
+Glass tiles
+მინის ფილები
+
+Paper
+ქაღალდი
+
+Red
+წითელი
+
+Sherbet
+შარბათი
+
+Butter
+კარაქი
+
+Mint
+პიტნა
+
+Rose
+ვარდი
+
+Lilac
+იასამანი
+
+Deep end
+ღრმა წყალი
+
+Navy
+მუქი ლურჯი
+
+Record shop
+ფირფიტების მაღაზია
+
+Greenhouse
+სათბური
+
+Forest
+ტყე
+
+Arcade
+არკადა
+
+Far out
+შორს, შორს
+
+Bare
+უბრალო
+
+No tile
+ფილის გარეშე
+
+Late shift
+ღამის ცვლა
+
+Glow
+ნათება
+
+Rings
+რგოლები
+
+Black
+შავი
+
+Cartridge
+კარტრიჯი
+
+Lines
+ხაზები
+
+Typewriter
+საბეჭდი მანქანა
+
+Soft play
+რბილი თამაში
+
+Minimal
+მინიმალური
+
+Friendly
+მეგობრული
+
+Cover
+ყდა
+
+Dots
+წერტილები
+
+Before
+ადრე
+
+Go back to how it was
+ისე დააბრუნე, როგორც იყო
+
+Save this one…
+ამის შენახვა…
+
+Drops
+წვეთები
+
+Leaves
+ფოთლები
+
+Frame
+ჩარჩო
+
+Roman
+რომაული
+
+Digital
+ციფრული
+
+Clean
+სუფთა ხაზი
+
+Bookish
+წიგნური
+
+Handwritten
+ხელნაწერი
+
+Comic
+კომიქსი
+
+Style
+სტილი
+
+Colour
+ფერი
+
+No colour
+უფერო
+
+Corners
+კუთხეები
+
+Square to round.
+კვადრატულიდან მრგვლამდე.
+
+Surprise me
+გამაოცე
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+ურევს ახალ იერს. ფონი და ვიჯეტები ადგილზე რჩება.
+
+Back to normal
+ჩვეულებრივზე დაბრუნება
+
+Every style on this page, the way Flipside comes.
+ამ გვერდის ყველა სტილი, როგორც Flipside-ს მოჰყვება.
+
+Reset
+აღდგენა
+
+Icons
+ხატულები
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+წერტილოვანი, კონტური და მონო თავის ფერებს აჩვენებს, როცა მაუსი მათზეა.
+
+Rounded
+მომრგვალებული
+
+For the Tinted style.
+შეფერილი სტილისთვის.
+
+Stretch across the screen
+გაჭიმვა მთელ ეკრანზე
+
+From one side to the other, like a taskbar.
+ერთი მხრიდან მეორემდე, ამოცანების ზოლივით.
+
+Open apps
+გახსნილი აპები
+
+Mark
+ნიშანი
+
+Turned off right now. Picking one turns them back on.
+ახლა გამორთულია. ერთის არჩევა ისევ ჩართავს.
+
+Black or white, whichever shows best
+შავი ან თეთრი, რომელიც უკეთ ჩანს
+
+Top bar
+ზედა ზოლი
+
+Not for Shade or None.
+არა ჩრდილისთვის ან არცერთისთვის.
+
+Cover takes its colour from the song that's playing.
+ყდა ფერს მიმდინარე სიმღერიდან იღებს.
+
+Always dark enough to read.
+ყოველთვის საკმარისად მუქი წასაკითხად.
+
+Widgets you've given their own colours keep them.
+ვიჯეტები, რომლებსაც საკუთარი ფერები მიეცი, ინარჩუნებენ მათ.
+
+Clock
+საათი
+
+Menus, search and control centre
+მენიუები, ძებნა და მართვის ცენტრი
+
+Letters
+ასოები
+
+Font
+შრიფტი
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+ღია და მუქი რეჟიმი და მინის გამჭვირვალობა „იერსახეშია“. შეინახე მთელი იერი „კომპლექტებში“.
+
+The time on a glass dial.
+დრო მინის ციფერბლატზე.
+
+PC stats
+კომპიუტერის მდგომარეობა
+
+Processor, memory and storage.
+პროცესორი, მეხსიერება და საცავი.
+
+Calendar
+კალენდარი
+
+Today and the month around it.
+დღეს და მიმდინარე თვე.
+
+Now playing
+ახლა უკრავს
+
+The song, its cover and buttons, with bars that follow the sound.
+სიმღერა, მისი ყდა და ღილაკები, ზოლებით, რომლებიც ხმას მიჰყვება.
+
+The words, in time with the song.
+სიტყვები, სიმღერასთან ერთად.
+
+Visualizer
+ვიზუალიზატორი
+
+Just the bars, moving to your music.
+მხოლოდ ზოლები, შენს მუსიკაზე მოძრავი.
+
+Click to start. Scroll on it to change the minutes.
+დააწკაპუნე დასაწყებად. დაატრიალე ზედ წუთების შესაცვლელად.
+
+The time in three places.
+დრო სამ ადგილას.
+
+One of your pictures, on your desktop.
+შენი ერთ-ერთი სურათი, სამუშაო მაგიდაზე.
+
+Processor
+პროცესორი
+
+Memory
+მეხსიერება
+
+Storage
+საცავი
+
+Done editing
+რედაქტირების დასრულება
+
+Edit widgets
+ვიჯეტების რედაქტირება
+
+Hide this widget
+ამ ვიჯეტის დამალვა
+
+Put widgets back in the corner
+ვიჯეტების კუთხეში დაბრუნება
+
+Widget Settings…
+ვიჯეტის პარამეტრები…
+
+Sky
+ცა
+
+Your own
+საკუთარი
+
+Square
+კვადრატული
+
+Wide
+განიერი
+
+Music bars
+მუსიკის ზოლები
+
+Nothing playing
+არაფერი უკრავს
+
+Play something in any app
+ჩართე რამე ნებისმიერ აპში
+
+Lyrics are off
+ტექსტი გამორთულია
+
+This player doesn't say where it is
+ეს დამკვრელი არ ამბობს, სად არის
+
+Asks lrclib.net for the words of each song
+ეკითხება lrclib.net-ს თითოეული სიმღერის სიტყვებს
+
+Turn on
+ჩართვა
+
+Click to stop
+დააწკაპუნე გასაჩერებლად
+
+min focus
+წთ ფოკუსი
+
+Tomorrow
+ხვალ
+
+Yesterday
+გუშინ
+
+Today
+დღეს
+
+Click to choose a photo
+დააწკაპუნე ფოტოს ასარჩევად
+
+That photo isn't there any more
+ის ფოტო იქ აღარ არის
+
+Choose a photo
+ფოტოს არჩევა
+
+Time with seconds
+დრო წამებით
+
+Greeting
+მისალმება
+
+Battery
+ელემენტი
+
+Song
+სიმღერა
+
+Artist
+შემსრულებელი
+
+Large
+დიდი
+
+Good night
+ღამე მშვიდობისა
+
+Good morning
+დილა მშვიდობისა
+
+Good afternoon
+შუადღე მშვიდობისა
+
+Good evening
+საღამო მშვიდობისა
+
+Plugged in
+იტენება
+
+No timer
+ტაიმერი არ არის
+
+Empty
+ცარიელი
+
+Choose a photo…
+ფოტოს არჩევა…
+
+Change this widget…
+ამ ვიჯეტის შეცვლა…
+
+Colour…
+ფერი…
+
+Your own…
+საკუთარი…
+
+Bluetooth
+Bluetooth
+
+Network
+ქსელი
+
+Now Playing
+ახლა უკრავს
+
+Dark Mode
+მუქი რეჟიმი
+
+Night Light
+ღამის შუქი
+
+Second Screen
+მეორე ეკრანი
+
+Screenshot
+ეკრანის სურათი
+
+Screen Recording
+ეკრანის ჩაწერა
+
+Keep Awake
+არ დაიძინო
+
+Focus
+ფოკუსი
+
+Display
+ეკრანი
+
+Sound
+ხმა
+
+Not available
+მიუწვდომელია
+
+On
+ჩართული
+
+This screen can't be dimmed from Windows
+ამ ეკრანის ჩაბნელება Windows-იდან შეუძლებელია
+
+Edit Controls
+მართვის რედაქტირება
+
+Not Playing
+არ უკრავს
+
+No paired devices
+დაწყვილებული მოწყობილობები არ არის
+
+Bluetooth is off
+Bluetooth გამორთულია
+
+Bluetooth Settings…
+Bluetooth-ის პარამეტრები…
+
+Output
+გამოსავალი
+
+Looking for speakers…
+დინამიკების ძებნა…
+
+Play something and it shows up here
+ჩართე რამე და აქ გამოჩნდება
+
+Time's up
+დრო ამოიწურა
+
+Again
+თავიდან
+
+Stop
+გაჩერება
+
++1 min
++1 წთ
+
+This player doesn't say where it is in the song
+ეს დამკვრელი არ ამბობს, სიმღერის რომელ ადგილასაა
+
+Stop the timer
+ტაიმერის გაჩერება
+
+Music wallpapers…
+მუსიკის ფონები…
+
+Hide the Island
+კუნძულის დამალვა
+
+Island Settings…
+კუნძულის პარამეტრები…
+
+Connected
+დაკავშირებულია
+
+Case
+ქეისი
+
+Empty Recycle Bin…
+სანაგვის დაცლა…
+
+Rename…
+სახელის შეცვლა…
+
+Take it apart
+საქაღალდის დაშლა
+
+Remove from Dock
+დოკიდან მოშორება
+
+Keep in Dock
+დოკში შენახვა
+
+Put in a folder…
+საქაღალდეში ჩადება…
+
+New folder
+ახალი საქაღალდე
+
+Show in File Explorer
+File Explorer-ში ჩვენება
+
+Dock Settings…
+დოკის პარამეტრები…
+
+Take out of the folder
+საქაღალდიდან ამოღება
+
+Name this folder
+დაარქვი საქაღალდეს სახელი
+
+Cancel
+გაუქმება
+
+Settings
+პარამეტრები
+
+Files
+ფაილები
+
+Actions
+ქმედებები
+
+Default apps
+ნაგულისხმევი აპები
+
+Browser, music, player
+ბრაუზერი, მუსიკა, დამკვრელი
+
+Resolution, scale, HDR
+გარჩევადობა, მასშტაბი, HDR
+
+Sound settings
+ხმის პარამეტრები
+
+Speakers, microphone
+დინამიკები, მიკროფონი
+
+Wi-Fi settings
+Wi-Fi-ის პარამეტრები
+
+Networks
+ქსელები
+
+Bluetooth & devices
+Bluetooth და მოწყობილობები
+
+Headphones, mice, phones
+ყურსასმენი, მაუსი, ტელეფონი
+
+Background
+უკანა ფონი
+
+Dark mode, accent
+მუქი რეჟიმი, აქცენტის ფერი
+
+Themes
+თემები
+
+Windows themes
+Windows-ის თემები
+
+Lock screen
+დაბლოკვის ეკრანი
+
+Picture, status
+სურათი, მდგომარეობა
+
+Taskbar
+ამოცანების ზოლი
+
+Icons, behaviour
+ხატულები, ქცევა
+
+Start menu
+დაწყების მენიუ
+
+Layout, folders
+განლაგება, საქაღალდეები
+
+Installed apps
+დაინსტალირებული აპები
+
+Uninstall, change
+წაშლა, შეცვლა
+
+Startup apps
+გაშვებისას ჩართული აპები
+
+What opens at sign-in
+რა იხსნება შესვლისას
+
+Windows Update
+Windows Update
+
+Get updates
+განახლებების მიღება
+
+Free up space
+ადგილის გათავისუფლება
+
+Notifications
+შეტყობინებები
+
+Alerts, do not disturb
+გაფრთხილებები, არ შემაწუხო
+
+Power
+კვება
+
+Screen and sleep times
+ეკრანისა და ძილის დრო
+
+Mouse
+მაუსი
+
+Speed, buttons
+სიჩქარე, ღილაკები
+
+Keyboard
+კლავიატურა
+
+Typing, shortcuts
+წერა, მალსახმობები
+
+Date & time
+თარიღი და დრო
+
+Time zone, clock
+სასაათო სარტყელი, საათი
+
+Region, keyboards
+რეგიონი, კლავიატურები
+
+Accounts
+ანგარიშები
+
+Your info
+შენი ინფორმაცია
+
+Privacy
+კონფიდენციალობა
+
+Permissions
+ნებართვები
+
+Gaming
+თამაშები
+
+Game mode, captures
+თამაშის რეჟიმი, ჩანაწერები
+
+Night light settings
+ღამის შუქის პარამეტრები
+
+Warmer colours
+უფრო თბილი ფერები
+
+Multitasking
+მრავალი ამოცანა
+
+Snap, desktops
+ფანჯრების მიმაგრება, მაგიდები
+
+About this PC
+ამ კომპიუტერის შესახებ
+
+Specs, name
+მახასიათებლები, სახელი
+
+Troubleshoot
+პრობლემების მოძიება
+
+Fix problems
+პრობლემების მოგვარება
+
+Fonts
+შრიფტები
+
+Add and view fonts
+შრიფტების დამატება და ნახვა
+
+Accessibility
+წვდომადობა
+
+Text size, contrast
+ტექსტის ზომა, კონტრასტი
+
+Printers & scanners
+პრინტერები და სკანერები
+
+Add a printer
+პრინტერის დამატება
+
+Private networks
+პირადი ქსელები
+
+Switch light and dark
+ღიასა და მუქს შორის გადართვა
+
+Warmer screen colours
+ეკრანის უფრო თბილი ფერები
+
+Lock this PC
+ამ კომპიუტერის დაბლოკვა
+
+Put this PC to sleep
+ამ კომპიუტერის დაძინება
+
+Stop this PC sleeping, or let it sleep again
+არ მისცე კომპიუტერს დაძინების საშუალება, ან ისევ მიეცი
+
+Restart
+გადატვირთვა
+
+Asks first
+ჯერ გეკითხება
+
+Shut Down
+გამორთვა
+
+Empty Recycle Bin
+სანაგვის დაცლა
+
+Capture part of the screen
+ეკრანის ნაწილის გადაღება
+
+Record Screen
+ეკრანის ჩაწერა
+
+Record a video
+ვიდეოს ჩაწერა
+
+Hide every window
+ყველა ფანჯრის დამალვა
+
+See everything that's open
+ნახე ყველაფერი, რაც გახსნილია
+
+Mute
+დადუმება
+
+Turn sound on or off
+ხმის ჩართვა ან გამორთვა
+
+Play or Pause
+დაკვრა ან პაუზა
+
+Control your music
+მართე შენი მუსიკა
+
+Next Track
+შემდეგი სიმღერა
+
+Skip this song
+ამ სიმღერის გამოტოვება
+
+5 Minute Timer
+5-წუთიანი ტაიმერი
+
+Counts down at the top
+ითვლის უკან ზემოთ
+
+10 Minute Timer
+10-წუთიანი ტაიმერი
+
+25 Minute Timer
+25-წუთიანი ტაიმერი
+
+Stop Timer
+ტაიმერის გაჩერება
+
+Ends the countdown
+ასრულებს უკუთვლას
+
+Wallpapers
+ფონები
+
+Browse them on the whole screen
+დაათვალიერე სრულ ეკრანზე
+
+Change the whole look with one click
+შეცვალე მთელი იერი ერთი დაწკაპუნებით
+
+Undo Setup
+კომპლექტის გაუქმება
+
+Go back to how your desktop was
+სამუშაო მაგიდის დაბრუნება, როგორც იყო
+
+Put things on your desktop, or make your own
+დადე ნივთები სამუშაო მაგიდაზე, ან გააკეთე შენი
+
+Show or hide the words of songs
+სიმღერების სიტყვების ჩვენება ან დამალვა
+
+Focus Timer
+ფოკუსის ტაიმერი
+
+Starts the minutes you picked for the focus widget
+იწყებს წუთებს, რომლებიც ფოკუსის ვიჯეტისთვის აირჩიე
+
+Look, dock and bar
+იერი, დოკი და ზოლი
+
+Bring back the normal taskbar
+ჩვეულებრივი ამოცანების ზოლის დაბრუნება
+
+Setup, changes the whole look
+კომპლექტი, ცვლის მთელ იერს
+
+Calculator · Press Enter to copy
+კალკულატორი · დააჭირე Enter-ს დასაკოპირებლად
+
+Timer · Press Enter to start
+ტაიმერი · დააჭირე Enter-ს დასაწყებად
+
+Web · Your browser
+ვები · შენი ბრაუზერი
+
+App
+აპი
+
+Search apps
+აპების ძებნა
+
+Run
+გაშვება
+
+Moving
+მოძრავი
+
+Your Windows wallpaper
+შენი Windows-ის ფონი
+
+Picture
+სურათი
+
+Video
+ვიდეო
+
+Asking Wallpaper Engine…
+ვეკითხებით Wallpaper Engine-ს…
+
+Fades in, as Wallpaper Engine shows this one itself
+ნელა ჩნდება, რადგან მას თვითონ Wallpaper Engine აჩვენებს
+
+Next kind
+შემდეგი სახეობა
+
+Use it
+გამოყენება
+
+Close
+დახურვა
+
+Silk
+აბრეშუმი
+
+Tide
+მოქცევა
+
+Dunes
+დიუნები
+
+Fern
+გვიმრა
+
+Petals
+ფურცლები
+
+Graphite
+გრაფიტი
+
+Cut paper
+ამოჭრილი ქაღალდი
+
+Marbled ink
+მარმარილოს მელანი
+
+Retro print
+რეტრო ბეჭდვა
+
+Black hole
+შავი ხვრელი
+
+Galaxy
+გალაქტიკა
+
+Eclipse
+დაბნელება
+
+Bars
+ზოლები
+
+Dot matrix
+წერტილების მატრიცა
+
+Ring
+რგოლი
+
+Wave
+ტალღა
+
+Ridges
+ქედები
+
+Record
+ფირფიტა
+
+Ripples
+ჭავლები
+
+Skyline
+ქალაქის სილუეტი
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine-მა მისი ჩვენება არ მოინდომა. გახსენი Wallpaper Engine და იქ აირჩიე.
+
+This wallpaper couldn't be shown.
+ამ ფონის ჩვენება ვერ მოხერხდა.
+
+That video isn't there any more.
+ის ვიდეო იქ აღარ არის.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows ამ ვიდეოს ვერ უკრავს. სცადე MP4 (H.264).
+
+There's no picture in this video.
+ამ ვიდეოში გამოსახულება არ არის.
+
+Top left
+ზემოთ მარცხნივ
+
+Top right
+ზემოთ მარჯვნივ
+
+Bottom left
+ქვემოთ მარცხნივ
+
+Bottom right
+ქვემოთ მარჯვნივ
+
+All apps
+ყველა აპი
+
+Show the desktop
+სამუშაო მაგიდის ჩვენება
+
+All open windows
+ყველა გახსნილი ფანჯარა
+
+Lock the PC
+კომპიუტერის დაბლოკვა
+
+Push your mouse into the glowing corner
+მიაწექი მაუსით მანათობელ კუთხეს
+
+Skip
+გამოტოვება
+
+That's a hot corner!
+ეს არის აქტიური კუთხე!
+
+You're all set
+ყველაფერი მზადაა
+
+Set more corners
+მეტი კუთხის დაყენება
+
+Looking for the lyrics…
+სიმღერის ტექსტის ძებნა…
+
+No timed lyrics for this one
+ამას დროზე მიბმული ტექსტი არ აქვს
+
+Looking…
+ძებნა…
+
+You have the newest version.
+უახლესი ვერსია გაქვს.
+
+Restarting…
+იტვირთება თავიდან…
+
+See if there's a newer Flipside.
+ნახე, არის თუ არა უფრო ახალი Flipside.
+
+Update
+განახლება
+
+Check
+შემოწმება
+
+A new version
+ახალი ვერსია
+
+Couldn't reach GitHub. Try again later.
+GitHub-თან დაკავშირება ვერ მოხერხდა. სცადე მოგვიანებით.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside თავის საქაღალდეში ფაილებს ვერ ცვლის. აიღე ახალი ვერსია GitHub-იდან.
+
+The download came through damaged, so nothing was changed. Try again.
+ჩამოტვირთული ფაილი დაზიანებული მოვიდა, ამიტომ არაფერი შეცვლილა. სცადე თავიდან.
+
+The download stopped, so nothing was changed. Try again.
+ჩამოტვირთვა შეჩერდა, ამიტომ არაფერი შეცვლილა. სცადე თავიდან.
+
+Flipside will be back in a moment.
+Flipside წამში დაბრუნდება.
+
+The update didn't work
+განახლება ვერ მოხერხდა
+
+Would you like to update?
+გინდა განახლება?
+
+All your settings are just how you left them.
+შენი ყველა პარამეტრი ზუსტად ისეა, როგორც დატოვე.
+
+Not now
+ახლა არა
+
+Yes, update
+კი, განაახლე
+
+Open GitHub
+GitHub-ის გახსნა
+
+Nice
+კარგია
+
+What's new in Flipside
+რა არის ახალი Flipside-ში
+
+Welcome to Flipside
+კეთილი იყოს შენი მობრძანება Flipside-ში
+
+Continue
+გაგრძელება
+
+Start using Flipside
+Flipside-ის გამოყენების დაწყება
+
+How do you want it laid out?
+როგორ გინდა განლაგება?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+აირჩიე ერთი და უყურე, როგორ იცვლება ეკრანი. მოგვიანებით პარამეტრებში შეცვლი.
+
+Dock and top bar
+დოკი და ზედა ზოლი
+
+The full Flipside look
+Flipside-ის სრული იერი
+
+Just the dock
+მხოლოდ დოკი
+
+Nothing at the top
+თავში არაფერია
+
+Just the top bar
+მხოლოდ ზედა ზოლი
+
+Keeps the Windows taskbar
+ტოვებს Windows-ის ამოცანების ზოლს
+
+Show it on
+სად აჩვენოს
+
+Every monitor
+ყველა მონიტორი
+
+My main monitor only
+მხოლოდ ჩემი მთავარი მონიტორი
+
+It comes straight back if you quit Flipside.
+მაშინვე ბრუნდება, თუ Flipside-იდან გახვალ.
+
+Your dock
+შენი დოკი
+
+You've chosen the layout without a dock, so there's nothing to set here.
+აირჩიე განლაგება დოკის გარეშე, ამიტომ აქ დასაყენებელი არაფერია.
+
+Show the dock after all
+მაინც აჩვენე დოკი
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+ახლა ის ეკრანის ქვემოთაა. ამოძრავე ესენი და უყურე, შემდეგ გადაატარე მაუსი.
+
+How much icons grow
+რამდენად იზრდება ხატულები
+
+When your mouse is over them.
+როცა მაუსი მათზეა.
+
+Show open windows
+გახსნილი ფანჯრების ჩვენება
+
+Small live pictures when you hover over an app.
+პატარა ცოცხალი სურათები აპზე მითითებისას.
+
+The Island and widgets
+კუნძული და ვიჯეტები
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+ვიჯეტები ფონზეა, ფანჯრების უკან, ამიტომ აქ დასრულების შემდეგ ნახავ.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+კაფსულა თავში, რომელიც გამოდის მუსიკის, ხმისა და ტაიმერებისთვის. გასახსნელად გააჩერე მასზე მაუსი. ტაიმერისთვის გახსენი ძებნა და დაწერე “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+ისინი ადგილზე ჩაკეტილია. ჩართე ეს, რომ აქ დასრულების შემდეგ გადაიტანო, შემდეგ დააწკაპუნე ლურჯ ნიშანს ისევ ჩასაკეტად.
+
+Pick your look
+აირჩიე შენი იერი
+
+This changes the dock, the menus and every panel.
+ეს ცვლის დოკს, მენიუებს და ყველა პანელს.
+
+Changes Windows and your apps too.
+ცვლის Windows-სა და შენს აპებსაც.
+
+Icon colour
+ხატულების ფერი
+
+Sound and everyday things
+ხმა და ყოველდღიური რამეები
+
+The volume changes as you move it.
+ხმა იცვლება მოძრაობასთან ერთად.
+
+Volume
+ხმის დონე
+
+Shortcuts like Win+E still work.
+Win+E-ს მსგავსი მალსახმობები კვლავ მუშაობს.
+
+Red closes, yellow minimises, green fills the screen.
+წითელი ხურავს, ყვითელი კეცავს, მწვანე ავსებს ეკრანს.
+
+Windows pour into the dock
+ფანჯრები დოკში ჩაედინება
+
+When you open, close or minimise them.
+როცა მათ ხსნი, ხურავ ან კეცავ.
+
+How to use it
+როგორ გამოვიყენო
+
+Try them now if you like. Click anywhere else to close what opens.
+სცადე ახლავე, თუ გინდა. დააწკაპუნე სხვაგან, რომ გახსნილი დახურო.
+
+Tap the Windows key
+დააჭირე Windows ღილაკს
+
+Click the magnifying glass at the top
+დააწკაპუნე ლუპას ზემოთ
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+დააწკაპუნე აპს გასახსნელად, ისევ დააწკაპუნე ჩასაკეცად. გადაიტანე დასალაგებლად, მარჯვენა ღილაკი მეტისთვის.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+მარცხენა მენიუები ეკუთვნის აპს, რომელსაც იყენებ. მუსიკა, ხმა და საათი მარჯვნივაა.
+
+Control centre
+მართვის ცენტრი
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+ორი პატარა გადამრთველი საათთან. ხმა, სიკაშკაშე, მუქი რეჟიმი და ეკრანის სურათები.
+
+Window buttons
+ფანჯრის ღილაკები
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+ყოველი ფანჯრის მარჯვნივ. წითელი ხურავს, ყვითელი კეცავს, მწვანე ავსებს ეკრანს.
+
+Ask an AI
+ჰკითხე AI-ს
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+აირჩიე Claude, ChatGPT, Gemini, Muse ან ის, რომელიც შენს კომპიუტერზე მუშაობს. არაფერი იგზავნება, სანამ არ იკითხავ.
+
+Settings and quitting
+პარამეტრები და გასვლა
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+მოძებნე "Flipside" პარამეტრებისთვის, ან "Flipside-იდან გასვლა" ჩვეულებრივი Windows-ის დასაბრუნებლად.
+
+This is what it looks like once you've picked one.
+ასე გამოიყურება, როცა ერთს აირჩევ.
+
+Easiest
+ყველაზე მარტივი
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude-ის აპი ან ChatGPT-ის საიტი. შენი კითხვა იქ იხსნება, გასაგზავნად მზად.
+
+Free, right in the bar
+უფასოდ, პირდაპირ ზოლში
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini Google-ის უფასო გასაღებით, ან Ollama, რომელიც შენს კომპიუტერზე მუშაობს.
+
+With your own API key
+შენი API გასაღებით
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT ან Muse ზოლში. იხდი იმას, რასაც გამოიყენებ.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+დააწკაპუნე „AI-ს დამატებას“ ზედა ზოლში ასარჩევად. ამის გამოტოვებაც შეიძლება.
+
+Ask your AI
+ჰკითხე შენს AI-ს
+
+Allow user tracking?
+დაუშვა მომხმარებლების თვალყურის დევნება?
+
+It shows the person who makes Flipside how many people are using it.
+ეს Flipside-ის ავტორს აჩვენებს, რამდენი ადამიანი იყენებს მას.
+
+What it sends
+რას აგზავნის
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+რომ Flipside ჩართულია, ათ წუთში ერთხელ, ვერსიით და შემთხვევითი კოდით, რომელიც ყოველ ჩართვაზე იცვლება.
+
+What it never sends
+რას არასდროს აგზავნის
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+შენს სახელს, ფაილებს ან რამეს, რასაც კომპიუტერზე აკეთებ. შენი ინტერნეტ მისამართი არ ინახება.
+
+Yes, allow
+კი, დაშვება
+
+No thanks
+არა, გმადლობთ
+
+You can change this any time in Settings, under About.
+ნებისმიერ დროს შეცვლი პარამეტრებში, განყოფილებაში „შესახებ“.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+დააწკაპუნე Flipside-ის ხატულას ზედა მარცხენა კუთხეში პარამეტრებისთვის, ან გასასვლელად და ჩვეულებრივი Windows-ის დასაბრუნებლად.\nამას ისევ ნახავ პარამეტრებში, განყოფილებაში „შესახებ“.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+მოძებნე "Flipside" პარამეტრების გასახსნელად, ან "Flipside-იდან გასვლა" ჩვეულებრივი Windows-ის დასაბრუნებლად.\nამას ისევ ნახავ პარამეტრებში, განყოფილებაში „შესახებ“.
+
+It didn't send. Check your internet and try again.
+არ გაიგზავნა. შეამოწმე ინტერნეტი და სცადე თავიდან.
+
+Your complaint
+შენი საჩივარი
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+აგზავნის იმას, რასაც დაწერ, Flipside-ის ვერსიას და Windows-ის ვერსიას. ნუ ჩაწერ სახელებს, პაროლებს და პირადს.
+
+Send
+გაგზავნა
+
+Write a few words first.
+ჯერ რამდენიმე სიტყვა დაწერე.
+
+Sending…
+იგზავნება…
+
+Something wrong?
+რამე არასწორია?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+უთხარი Flipside-ის ავტორს. ყველა იკითხება, მაგრამ აქედან პასუხი შეუძლებელია.
+
+Complaints
+საჩივრები
+
+Test
+ტესტი
+
+Server and Clients
+სერვერი და კლიენტები
+
+Find in All Scripts
+პოვნა ყველა სკრიპტში
+
+Recent places
+ბოლო ადგილები
+
+Play
+გაშვება
+
+Play or Stop
+გაშვება ან გაჩერება
+
+Pause
+პაუზა
+
+Next Frame
+შემდეგი კადრი
+
+Build Settings…
+აგების პარამეტრები…
+
+Build and Run
+აგება და გაშვება
+
+Recent projects
+ბოლო პროექტები
+
+Start Debugging
+გამართვის დაწყება
+
+Run Without Debugging
+გაშვება გამართვის გარეშე
+
+Command Palette…
+ბრძანებების პალიტრა…
+
+Go to File…
+ფაილზე გადასვლა…
+
+Find in All Files
+პოვნა ყველა ფაილში
+
+Render
+რენდერი
+
+Render Image
+სურათის რენდერი
+
+Render Animation
+ანიმაციის რენდერი
+
+Play Animation
+ანიმაციის დაკვრა
+
+Recent files
+ბოლო ფაილები
+
+Speakers
+დინამიკები
+
+Not connected
+არ არის დაკავშირებული
+
+Data
+მონაცემები
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+სამუდამოდ წაიშალოს ყველაფერი სანაგვიდან? ამის გაუქმება შეუძლებელია.
+
+Restart your PC now? Save your work first.
+გადაიტვირთოს კომპიუტერი ახლა? ჯერ შეინახე ნამუშევარი.
+
+Shut down your PC now? Save your work first.
+გამოირთოს კომპიუტერი ახლა? ჯერ შეინახე ნამუშევარი.
+
+Stopped.
+გაჩერდა.
+
+Choose your AI
+აირჩიე შენი AI
+
+Switch AI
+AI-ს შეცვლა
+
+Try again
+სცადე თავიდან
+
+Settings, AI
+პარამეტრები, AI
+
+AI settings
+AI-ს პარამეტრები
+
+Google gives you one free.
+Google ერთს უფასოდ გაძლევს.
+
+Making one is free, then you pay for what you use.
+შექმნა უფასოა, შემდეგ იხდი გამოყენებულისთვის.
+
+Add key
+გასაღების დამატება
+
+Ask, and it opens in Claude
+იკითხე და Claude-ში გაიხსნება
+
+Ask, and it opens in ChatGPT
+იკითხე და ChatGPT-ში გაიხსნება
+
+Claude app
+Claude-ის აპი
+
+Free, no key. Opens your question in the Claude app or website.
+უფასო, გასაღების გარეშე. ხსნის შენს კითხვას Claude-ის აპში ან საიტზე.
+
+ChatGPT website
+ChatGPT-ის საიტი
+
+Free, no key. Opens your question in your browser.
+უფასო, გასაღების გარეშე. ხსნის შენს კითხვას ბრაუზერში.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+უფასო, გასაღების გარეშე. მუშაობს შენს კომპიუტერზე, ამიტომ არაფერი გადის გარეთ.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+საჭიროებს გასაღებს. Google-ს უფასო დონე აქვს და შეიძლება იქ დაწერილი თავისი პროდუქტების გასაუმჯობესებლად გამოიყენოს.
+
+Get a key
+გასაღების მიღება
+
+Needs an API key. You pay Anthropic for what you use.
+საჭიროებს API გასაღებს. Anthropic-ს იხდი გამოყენებულისთვის.
+
+Needs an API key. You pay OpenAI for what you use.
+საჭიროებს API გასაღებს. OpenAI-ს იხდი გამოყენებულისთვის.
+
+Needs an API key. You pay Meta for what you use.
+საჭიროებს API გასაღებს. Meta-ს იხდი გამოყენებულისთვის.
+
+Counting
+დათვლა
+
+Count me
+დამთვალე
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+აჩვენებს Flipside-ის ავტორს, რომ კიდევ ერთი ასლია ჩართული და რომელი ვერსია. არასდროს ამბობს, ვინ ხარ.
+
+left
+მარცხენა
+
+right
+მარჯვენა
+
+bottom
+ქვედა
+
+top left
+ზედა მარცხენა
+
+top right
+ზედა მარჯვენა
+
+bottom left
+ქვედა მარცხენა
+
+bottom right
+ქვედა მარჯვენა
+
+Folder
+საქაღალდე
+
+Speaks your language
+ლაპარაკობს შენს ენაზე
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+აირჩიე პარამეტრებში, განყოფილებაში „ზოგადი“. და დღეში ერთხელ პატარა შენიშვნა გაჩვენებს რაღაცას, რაც ჯერ არ გიცდია.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+კომპლექტები ერთად ცვლის ფონს, ფერებს, ხატულებს, დოკს და ვიჯეტებს. ისინი პარამეტრებშია, „კომპლექტებში“, და ნებისმიერ დროს დაბრუნდები უკან.
+
+Make every part your own
+გახადე ყოველი ნაწილი შენი
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+ხატულების თერთმეტი სტილი, რვა ფორმა და ცალკე სტილები დოკისთვის, ზედა ზოლისთვის, კუნძულისთვის, ვიჯეტებისთვის, საათისთვის და შრიფტისთვის. პარამეტრები, შემდეგ სტილები.
+
+See your wallpapers big
+ნახე შენი ფონები დიდად
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+დააწკაპუნე Flipside-ის ლოგოს, შემდეგ „ფონებს“. Wallpaper Engine-ისაც იქაა, თუ გაქვს.
+
+Says hello to your AirPods
+ესალმება შენს AirPods-ს
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+როცა AirPods, iPhone ან დაწყვილებული რამ უკავშირდება, კუნძული აჩვენებს მას, ელემენტით, თუ ცნობილია. პარამეტრები, შემდეგ კუნძული.
+
+Lyrics, and wallpapers that hear music
+სიმღერის ტექსტი და ფონები, რომლებსაც მუსიკა ესმის
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+გააჩერე მაუსი კუნძულზე სრული დამკვრელისთვის. ტექსტი გამორთულია, სანამ არ ჩართავ. რვა ახალი ფონი შენს მუსიკაზე მოძრაობს.
+
+Make your own widgets
+გააკეთე შენი ვიჯეტები
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+აირჩიე რას აჩვენებენ და მიეცი თითოეულს თავისი ფერები. არის აგრეთვე „ახლა უკრავს“, ფოკუსის ტაიმერი, მსოფლიო საათები და ფოტო.
+
+Dotted icons and folders
+წერტილოვანი ხატულები და საქაღალდეები
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+წერტილოვანი ხატულები მაუსის ქვეშ სრული ფერით ინთება. საქაღალდისთვის დოკში ერთი აპი მეორეზე გადაიტანე.
+
+For people who make things
+მათთვის, ვინც რაღაცას ქმნის
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender და VS Code ზედა ზოლში თავის მენიუს იღებს. ბოლო პროექტებისთვის დოკში მარჯვენა ღილაკით დააწკაპუნე.
+
+AI
+AI
+
+Search languages
+ენების ძებნა
+
+No language with that name.
+ამ სახელის ენა არ არის.
+
+Choose your language
+აირჩიე შენი ენა
+
+You can change it later in Settings, under General.
+მოგვიანებით შეცვლი პარამეტრებში, განყოფილებაში „ზოგადი“.
+
+Write a script that says hello
+დაწერე სკრიპტი, რომელიც გამარჯობას ამბობს
+
+Here's one in Python:
+აი ერთი Python-ზე:
+
+Save it as *hello.py*, then run it.
+შეინახე როგორც *hello.py* და გაუშვი.
+
+Save it as hello.py, then run it.
+შეინახე როგორც hello.py და გაუშვი.
+
+Example, not a real answer
+მაგალითი, არა ნამდვილი პასუხი
+
+Got an idea for dinner tonight?
+რა მოვამზადო ვახშმად ამაღამ?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+როგორია *პასტა ნივრითა და კარაქით*? დაახლოებით 15 წუთი სჭირდება და უმეტესობა ალბათ უკვე გაქვს.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+როგორია პასტა ნივრითა და კარაქით? დაახლოებით 15 წუთი სჭირდება და უმეტესობა ალბათ უკვე გაქვს.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+ნებისმიერ დროს მიაწექი მაუსით {0} კუთხეს: „{1}“. შესაცვლელად გადადი პარამეტრებში, შემდეგ „სამუშაო მაგიდა და დოკი“.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+ახლა ის ეკრანის {0} მხარესაა. ამოძრავე ესენი და უყურე, შემდეგ გადაატარე მაუსი.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+მიდი ეკრანის {0} კიდემდე და ცოტა ხანს გააჩერე იქ მაუსი.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} მზადაა. ეს ბეტაა, ამიტომ შეიძლება რამდენიმე ხარვეზი ჰქონდეს.
+
+Push your mouse to the {0} edge to bring it back.
+მიაწექი მაუსით {0} კიდეს მის დასაბრუნებლად.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} ჯერ საჭიროებს გასაღებს. დაამატე პარამეტრებში, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} მზადაა. შენი პარამეტრები ისე რჩება, როგორც არის.
+
+{0}, then type an app, a file or a setting.
+{0}, შემდეგ დაწერე აპი, ფაილი ან პარამეტრი.
+
+{0} needs a key before it can answer here. 
+{0} საჭიროებს გასაღებს, სანამ აქ უპასუხებს. 
+
+Tap the Windows key or press {0}
+დააჭირე Windows ღილაკს ან {0}
+
+What should the {0} corner do?
+რა გააკეთოს {0} კუთხემ?
+
+Search “{0}” on the web
+მოძებნე ვებში „{0}“
+
+Windows Settings · {0}
+Windows-ის პარამეტრები · {0}
+
+Clipboard · Copied {0}
+ბუფერი · დაკოპირდა {0}
+
+Updated to version {0}
+განახლდა ვერსიამდე {0}
+
+You have {0} monitors.
+გაქვს {0} მონიტორი.
+
+Start a timer for {0}
+ტაიმერის დაწყება: {0}
+
+You've tried {0} of {1}
+გიცდია {0}, სულ {1}
+
+Downloading {0}… {1}%
+იტვირთება {0}… {1}%
+
+Folder · {0} items
+საქაღალდე · {0} ნივთი
+
+Ready, {0} models
+მზადაა, {0} მოდელი
+
+Close {0} Windows
+{0} ფანჯრის დახურვა
+
+Downloading {0}
+იტვირთება {0}
+
+Processor {0}%
+პროცესორი {0}%
+
+{0} is out now
+{0} გამოვიდა
+
+You're on {0}
+გაქვს {0}
+
+Storage {0}%
+საცავი {0}%
+
+Battery {0}%
+ელემენტი {0}%
+
+Action · {0}
+ქმედება · {0}
+
+Starting {0}
+ირთვება {0}
+
+Version {0}
+ვერსია {0}
+
+Memory {0}%
+მეხსიერება {0}%
+
+{0} minutes
+{0} წუთი
+
+{0} widget
+ვიჯეტი {0}
+
+{0} lines
+{0} ხაზი
+
+Press {0}
+დააჭირე {0}
+
+Hide {0}
+დამალვა: {0}
+
+Quit {0}
+გასვლა: {0}
+
+Line {0}
+ხაზი {0}
+
+{0} key
+გასაღები: {0}
+
+{0} of {1}
+{0} / {1}
+
+Ask {0}
+ჰკითხე: {0}
+
+—  {0}
+—  {0}

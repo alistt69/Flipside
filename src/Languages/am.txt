@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+መስታወት
+
+Frosted
+ጭጋጋማ
+
+Pills
+ካፕሱል
+
+Shade
+ጥላ
+
+None
+ምንም
+
+Solid
+ድፍን
+
+Desktop
+ዴስክቶፕ
+
+File
+ፋይል
+
+Edit
+አርትዕ
+
+View
+እይታ
+
+Go
+ሂድ
+
+Window
+መስኮት
+
+Add AI
+AI ጨምር
+
+Update Flipside…
+Flipsideን አዘምን…
+
+About Flipside
+ስለ Flipside
+
+About
+ስለ
+
+Wallpapers…
+የግድግዳ ምስሎች…
+
+Setups…
+ሙሉ ቅንብሮች…
+
+Settings…
+ማስተካከያዎች…
+
+Appearance
+መልክ
+
+Report a problem…
+ችግር አሳውቅ…
+
+Windows Settings…
+የWindows ማስተካከያዎች…
+
+Task Manager
+የተግባር አስተዳዳሪ
+
+Sleep
+አስተኛ
+
+Restart…
+እንደገና አስጀምር…
+
+Shut Down…
+አጥፋ…
+
+Lock Screen
+ማያ ገጹን ቆልፍ
+
+Quit Flipside
+ከFlipside ውጣ
+
+New Window
+አዲስ መስኮት
+
+Show Desktop
+ዴስክቶፑን አሳይ
+
+New
+አዲስ
+
+New Tab
+አዲስ ትር
+
+Open…
+ክፈት…
+
+Save
+አስቀምጥ
+
+Print…
+አትም…
+
+Close Window
+መስኮቱን ዝጋ
+
+Undo
+ቀልብስ
+
+Redo
+ድገም
+
+Cut
+ቁረጥ
+
+Copy
+ቅዳ
+
+Paste
+ለጥፍ
+
+Select All
+ሁሉንም ምረጥ
+
+Find…
+ፈልግ…
+
+Emoji & Symbols
+ኢሞጂ እና ምልክቶች
+
+Zoom In
+አጉላ
+
+Zoom Out
+አሳንስ
+
+Actual Size
+ትክክለኛ መጠን
+
+Reload
+እንደገና ጫን
+
+Full Screen
+ሙሉ ማያ ገጽ
+
+All Windows
+ሁሉም መስኮቶች
+
+Back
+ተመለስ
+
+Forward
+ወደፊት
+
+Home
+መነሻ
+
+Documents
+ሰነዶች
+
+Downloads
+የወረዱ
+
+Pictures
+ስዕሎች
+
+This PC
+ይህ PC
+
+Recycle Bin
+የቆሻሻ ቅርጫት
+
+Minimise
+አሳንስ
+
+Restore Size
+መጠኑን መልስ
+
+Fill Screen
+ማያ ገጹን ሙላ
+
+Left Half
+ግራ ግማሽ
+
+Right Half
+ቀኝ ግማሽ
+
+Try it
+ሞክረው
+
+Wallpapers that move
+የሚንቀሳቀሱ የግድግዳ ምስሎች
+
+Twenty of them, and some dance to your music.
+ሃያ አሉ፣ አንዳንዶቹም ከሙዚቃዎ ጋር ይጨፍራሉ።
+
+Pick one
+አንዱን ይምረጡ
+
+Search everything
+ማንኛውንም ነገር ይፈልጉ
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+የWindows ቁልፍን ተጭነው መጻፍ ይጀምሩ። መተግበሪያዎች፣ ፋይሎች እና ማስተካከያዎች ሁሉ ይመጣሉ።
+
+Peek at open windows
+ክፍት መስኮቶችን በጨረፍታ ይዩ
+
+Rest your mouse on an app in the dock to see its windows live.
+መዳፊቱን በዶኩ ላይ ባለ መተግበሪያ ላይ ያሳርፉ፣ መስኮቶቹ ወዲያው ይታያሉ።
+
+Wi-Fi, sound and brightness
+Wi-Fi፣ ድምፅ እና ብሩህነት
+
+They're all behind this button, with dark mode and screenshots.
+ሁሉም ከዚህ ቁልፍ ጀርባ ናቸው፣ ከጨለማ ሁነታ እና ከማያ ገጽ ፎቶዎች ጋር።
+
+Open it
+ክፈተው
+
+A whole new look in one click
+በአንድ ጠቅታ ሙሉ በሙሉ አዲስ መልክ
+
+A setup changes the wallpaper, icons, dock and widgets together.
+ሙሉ ቅንብር የግድግዳ ምስሉን፣ አዶዎቹን፣ ዶኩን እና ዊጀቶቹን በአንድ ላይ ይቀይራል።
+
+See them
+ተመልከት
+
+Setups
+ሙሉ ቅንብሮች
+
+Set a timer by typing
+በመጻፍ ሰዓት ቆጣሪ ያስጀምሩ
+
+Open search and type “timer 10” for ten minutes.
+ፍለጋን ከፍተው ለአስር ደቂቃ “timer 10” ብለው ይጻፉ።
+
+Put a clock on your desktop
+ዴስክቶፑ ላይ ሰዓት ያስቀምጡ
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+ወይም ቀን መቁጠሪያ፣ ፎቶ፣ የPC ሁኔታ፣ ወይም እርስዎ የሠሩትን።
+
+Choose widgets
+ዊጀቶችን ይምረጡ
+
+Widgets
+ዊጀቶች
+
+Make a folder in the dock
+በዶኩ ውስጥ አቃፊ ይሥሩ
+
+Drag one app onto another and hold it there for a moment.
+አንድ መተግበሪያ በሌላው ላይ ጎትተው ለአፍታ ይያዙት።
+
+Change every part
+እያንዳንዱን ክፍል ይቀይሩ
+
+Icons, dock, top bar, clock and font each have their own styles.
+አዶዎች፣ ዶክ፣ የላይኛው አሞሌ፣ ሰዓት እና ፊደል ሁሉም የራሳቸው ስታይል አላቸው።
+
+Open Styles
+ስታይሎችን ክፈት
+
+Styles
+ስታይሎች
+
+Transparent
+ግልጽ
+
+Normal
+መደበኛ
+
+Classic
+ክላሲክ
+
+Scroll to change the volume
+ድምፁን በማሸብለል ይቀይሩ
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+መዳፊቱን በድምፅ ማጉያው ላይ አሳርፈው ጎማውን ያዙሩ። ቀኝ ጠቅታ ድምፁን ያጠፋል።
+
+Hot corners
+ንቁ ማዕዘኖች
+
+Push your mouse into a corner of the screen to make something happen.
+መዳፊቱን ወደ ማያ ገጹ ማዕዘን ይግፉ፣ አንድ ነገር ይከሰታል።
+
+Set one up
+አንዱን አዘጋጅ
+
+Nothing
+ምንም
+
+Find what you copied earlier
+ከዚህ በፊት የቀዱትን ይፈልጉ
+
+Search looks through the things you've copied too.
+ፍለጋ የቀዷቸውን ነገሮችም ያያል።
+
+Clipboard
+የቅጂ ሰሌዳ
+
+Keep your PC awake
+PCውን ነቅቶ ያቆዩት
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+ለረጅም ማውረዶች “ነቅተህ ቆይ”ን ያብሩ፣ አይተኛም።
+
+Show me
+አሳየኝ
+
+The dock can go on the side
+ዶኩ በጎን በኩል ሊቀመጥ ይችላል
+
+Left or right leaves more room for tall windows.
+ግራ ወይም ቀኝ ለረጃጅም መስኮቶች ተጨማሪ ቦታ ይተዋል።
+
+Move it
+አንቀሳቅሰው
+
+Desktop & Dock
+ዴስክቶፕ እና ዶክ
+
+Bottom
+ታች
+
+Do sums in search
+በፍለጋ ውስጥ ሒሳብ ይሥሩ
+
+Type something like 18*24 and press Enter to copy the answer.
+እንደ 18*24 ያለ ይጻፉና መልሱን ለመቅዳት Enter ይጫኑ።
+
+Sing along
+አብረው ይዘምሩ
+
+The Island at the top can show the words in time with your music.
+ከላይ ያለው ደሴት ከሙዚቃዎ ጋር ግጥሙን ማሳየት ይችላል።
+
+Turn on lyrics
+ግጥሞችን አብራ
+
+Island
+ደሴት
+
+Right-click for more
+ለተጨማሪ ቀኝ ጠቅ ያድርጉ
+
+Right-click anything in the dock to pin it, close it or open a new window.
+በዶኩ ላይ ማንኛውንም ነገር ለመሰካት፣ ለመዝጋት ወይም አዲስ መስኮት ለመክፈት ቀኝ ጠቅ ያድርጉ።
+
+Ask an AI from the top bar
+ከላይኛው አሞሌ AI ይጠይቁ
+
+Connect the one you already use. Nothing is sent until you ask something.
+አስቀድመው የሚጠቀሙበትን ያገናኙ። እስኪጠይቁ ድረስ ምንም አይላክም።
+
+Choose one
+አንዱን ምረጥ
+
+Another tip
+ሌላ ምክር
+
+Got it
+ገባኝ
+
+Light
+ብሩህ
+
+Auto
+ራስ-ሰር
+
+General
+አጠቃላይ
+
+Wallpaper
+የግድግዳ ምስል
+
+Menu Bar
+የምናሌ አሞሌ
+
+Control Centre
+የመቆጣጠሪያ ማዕከል
+
+Spotlight
+Spotlight
+
+Tips
+ምክሮች
+
+Search
+ፍለጋ
+
+Same as Windows
+እንደ Windows
+
+Language
+ቋንቋ
+
+Flipside's own words. Apps and Windows keep theirs.
+የFlipside ቃላት ብቻ። መተግበሪያዎች እና Windows የራሳቸውን ይይዛሉ።
+
+Open Flipside when you sign in
+ስገባ Flipsideን ክፈት
+
+Starts with Windows.
+ከWindows ጋር ይጀምራል።
+
+Hide the Windows taskbar
+የWindows ተግባር አሞሌን ደብቅ
+
+It comes straight back when you quit Flipside.
+ከFlipside እንደወጡ ይመለሳል።
+
+Show Flipside on every screen
+Flipsideን በእያንዳንዱ ማያ ገጽ አሳይ
+
+The dock and the bar at the top appear on all your monitors.
+ዶኩ እና የላይኛው አሞሌ በሁሉም ማያ ገጾችዎ ላይ ይታያሉ።
+
+Hide the Windows taskbar on my other screens too
+በሌሎቹ ማያ ገጾችም የWindows አሞሌን ደብቅ
+
+Screenshots
+የማያ ገጽ ፎቶዎች
+
+Show Flipside in screenshots and recordings
+Flipsideን በማያ ገጽ ፎቶዎች እና ቅጂዎች አሳይ
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+ይህ ሲበራ መስታወቱ ከጀርባው ያለውን የቆመ ምስል ይይዛል፣ መስኮት ሲቀይሩም ይታደሳል።
+
+Puts your normal taskbar back.
+መደበኛውን የተግባር አሞሌዎን ይመልሳል።
+
+Quit
+ውጣ
+
+Dark
+ጨለማ
+
+Clear to frosted.
+ከግልጽ እስከ ጭጋጋማ።
+
+Glass opacity
+የመስታወት ውፍረት
+
+Everything else
+ሌላው ሁሉ
+
+Icons, dock, top bar, Island, widgets, clock and font
+አዶዎች፣ ዶክ፣ የላይኛው አሞሌ፣ ደሴት፣ ዊጀቶች፣ ሰዓት እና ፊደል
+
+Each one has its own styles, shapes and colours.
+እያንዳንዱ የራሱ ስታይሎች፣ ቅርጾች እና ቀለሞች አሉት።
+
+Dock
+ዶክ
+
+Show the dock
+ዶኩን አሳይ
+
+Size
+መጠን
+
+Where it sits
+የሚቀመጥበት ቦታ
+
+Left
+ግራ
+
+Right
+ቀኝ
+
+Magnification
+ማጉላት
+
+Hide the dock
+ዶኩን ደብቅ
+
+Never
+በጭራሽ
+
+When a window covers it
+መስኮት ሲሸፍነው
+
+Always
+ሁልጊዜ
+
+Covered
+ተሸፍኗል
+
+Coloured window buttons
+ባለቀለም የመስኮት ቁልፎች
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+ቀዩ ይዘጋል፣ ቢጫው ያሳንሳል፣ አረንጓዴው ያሰፋል። ቁልፎቻቸውን ከሌሎች ፕሮግራሞች የሚደብቁ መተግበሪያዎች የራሳቸውን ይይዛሉ።
+
+Open and close animations
+የመክፈቻ እና የመዝጊያ እንቅስቃሴ
+
+Windows grow out of the dock and pour back into it. On your main screen.
+መስኮቶች ከዶኩ ይወጣሉ፣ ወደ እሱም ተመልሰው ይፈስሳሉ። በዋናው ማያ ገጽዎ ላይ።
+
+Never used them?
+ተጠቅመዋቸው አያውቁም?
+
+Try one out, it takes ten seconds.
+አንዱን ይሞክሩ፣ አስር ሰከንድ ብቻ ነው።
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+መዳፊቱን ወደ ማያ ገጹ ማዕዘን ገፍተው ለአፍታ ይተዉት። ጨዋታ ወይም ቪዲዮ ማያ ገጹን ሲሞላ ያርፋሉ።
+
+Apps
+መተግበሪያዎች
+
+Show window previews
+የመስኮት ቅድመ እይታ አሳይ
+
+Rest the mouse on an app that's open.
+መዳፊቱን በክፍት መተግበሪያ ላይ ያሳርፉ።
+
+Mark the apps that are open
+ክፍት መተግበሪያዎችን ምልክት አድርግ
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+ነጥቦች፣ መስመሮች፣ ፍካት ወይም ክፈፍ። በስታይሎች ውስጥ ይምረጡ።
+
+Show open apps that aren't kept in the dock
+በዶኩ ያልተቀመጡ ክፍት መተግበሪያዎችን አሳይ
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+ለመደርደር አዶዎችን ይጎትቱ። አቃፊ ለመሥራት አንዱን በሌላው ላይ ይያዙ። ለማስወገድ ከዶኩ ያውጡት፣ ለማስቀመጥ ቀኝ ጠቅ ያድርጉ።
+
+Show the menu bar
+የምናሌ አሞሌን አሳይ
+
+24-hour clock
+የ24 ሰዓት ሰዓት
+
+Show seconds
+ሰከንዶችን አሳይ
+
+Other apps' tray icons
+የሌሎች መተግበሪያዎች ትሪ አዶዎች
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+ለማሳየት ወይም ለመደበቅ በአሞሌው ላይ « ን ጠቅ ያድርጉ። ይህን ማጥፋት Flipside በሚቀጥለው ጊዜ ሲጀምር ይሠራል።
+
+The Island
+ደሴት
+
+Show the Island
+ደሴቱን አሳይ
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+በዋናው ማያ ገጽ አናት ላይ ያለ ትንሽ ካፕሱል። ለሙዚቃ እና ለድምፅ ይወጣል። ለመክፈት መዳፊቱን ያሳርፉበት።
+
+Lyrics
+ግጥሞች
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+ቃላቱን ከዘፈኑ ጋር ያሳያል። ለዚህም የዘፈኑን ስም፣ ዘፋኙን እና ርዝመቱን ወደ ነፃው የግጥም ቤተ መጻሕፍት lrclib.net ይልካል። መጀመሪያ ላይ ጠፍቷል።
+
+When a device connects
+መሣሪያ ሲገናኝ
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods፣ iPhone፣ iPad ወይም ከዚህ PC ጋር የተጣመረ ማንኛውም ነገር። ስሙን፣ ከታወቀም ባትሪውን ያሳያል።
+
+Any device
+ማንኛውም መሣሪያ
+
+Apple only
+Apple ብቻ
+
+Off
+ጠፍቷል
+
+Timer
+ሰዓት ቆጣሪ
+
+Or open search and type “timer 10”.
+ወይም ፍለጋን ከፍተው “timer 10” ብለው ይጻፉ።
+
+Start a timer
+ሰዓት ቆጣሪ ጀምር
+
+1 minute
+1 ደቂቃ
+
+5 minutes
+5 ደቂቃ
+
+10 minutes
+10 ደቂቃ
+
+25 minutes
+25 ደቂቃ
+
+1 hour
+1 ሰዓት
+
+Music
+ሙዚቃ
+
+Music wallpapers
+የሙዚቃ የግድግዳ ምስሎች
+
+Eight that move to whatever your PC is playing.
+PCዎ ከሚያጫውተው ጋር የሚንቀሳቀሱ ስምንት።
+
+Browse
+እያቸው
+
+Bars and wallpapers in
+የአሞሌዎች እና የግድግዳ ምስሎች ቀለም
+
+The colour of everything that moves to music.
+ከሙዚቃ ጋር የሚንቀሳቀስ ሁሉ ቀለም።
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+PCዎ የሚያጫውተውን ድምፅ ያዳምጣሉ፣ ማይክሮፎኑን በጭራሽ አያዳምጡም። ምንም አይቀዳም፣ አይቀመጥም፣ አይላክም።
+
+Tiles
+ንጣፎች
+
+Shortcut
+አቋራጭ
+
+Opens search from anywhere.
+ከየትኛውም ቦታ ፍለጋን ይከፍታል።
+
+Another program is using this shortcut. Try a different one.
+ሌላ ፕሮግራም ይህን አቋራጭ እየተጠቀመ ነው። ሌላ ይሞክሩ።
+
+Windows key opens search
+የWindows ቁልፍ ፍለጋን ይከፍታል
+
+Tap it on its own. Shortcuts like Win+E still work.
+ብቻውን ይጫኑት። እንደ Win+E ያሉ አቋራጮች አሁንም ይሠራሉ።
+
+Search files
+ፋይሎችን ፈልግ
+
+Uses Windows' own index of your user folder.
+ለተጠቃሚ አቃፊዎ የWindowsን የራሱን ማውጫ ይጠቀማል።
+
+Search clipboard history
+የቅጂ ሰሌዳ ታሪክን ፈልግ
+
+Only if clipboard history is on in Windows (Win+V).
+የቅጂ ሰሌዳ ታሪክ በWindows ውስጥ ከበራ ብቻ (Win+V)።
+
+Web
+ድር
+
+Search with
+የመፈለጊያ ሞተር
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+ለWindows 10 እና 11 የመስታወት ዶክ፣ የምናሌ አሞሌ፣ የመቆጣጠሪያ ማዕከል እና ፍለጋ።
+
+Welcome screen
+የእንኳን ደህና መጡ ማያ ገጽ
+
+Set everything up again, and see how it all works.
+ሁሉንም እንደገና ያዘጋጁ፣ እንዴት እንደሚሠራም ይዩ።
+
+Open
+ክፈት
+
+What's new
+ምን አዲስ ነገር አለ
+
+The newest things in Flipside, in moving pictures.
+በFlipside ውስጥ ያሉ አዳዲስ ነገሮች፣ በሚንቀሳቀሱ ስዕሎች።
+
+Show
+አሳይ
+
+Get help, hear about new versions and show off your desktop.
+እርዳታ ያግኙ፣ ስለ አዳዲስ ስሪቶች ይስሙ፣ ዴስክቶፕዎንም ያሳዩ።
+
+Join
+ተቀላቀል
+
+Its files
+ፋይሎቹ
+
+Your settings and a log. They stay on this PC.
+ማስተካከያዎችዎ እና መዝገብ። በዚህ PC ላይ ይቆያሉ።
+
+Updates
+ዝመናዎች
+
+Newer versions
+አዳዲስ ስሪቶች
+
+Look for new versions
+አዳዲስ ስሪቶችን ፈልግ
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+በቀን አንድ ጊዜ የትኛው አዲስ እንደሆነ GitHubን ይጠይቃል። አዘምን እስኪጫኑ ድረስ ምንም አይጫንም።
+
+Everything Flipside can do that's easy to miss.
+Flipside ሊያደርጋቸው የሚችላቸው በቀላሉ የሚያመልጡ ነገሮች ሁሉ።
+
+Point things out
+ነገሮችን ማሳየትህን ቀጥል
+
+A small note about something you haven't used yet. One a day at most.
+እስካሁን ስላልተጠቀሙበት ነገር ትንሽ ማስታወሻ። ቢበዛ በቀን አንድ ጊዜ።
+
+Not tried yet
+እስካሁን ያልተሞከሩ
+
+You've used these
+እነዚህን ተጠቅመዋል
+
+Not chosen yet
+እስካሁን አልተመረጠም
+
+Show the AI button
+የAI ቁልፍን አሳይ
+
+In the bar at the top of the screen.
+በማያ ገጹ አናት ባለው አሞሌ ላይ።
+
+Your AI
+የእርስዎ AI
+
+Pick who answers your questions.
+ለጥያቄዎችዎ ማን እንደሚመልስ ይምረጡ።
+
+Model
+ሞዴል
+
+Bigger models answer better and use up more.
+ትልልቅ ሞዴሎች የተሻለ ይመልሳሉ፣ ብዙም ይጠቀማሉ።
+
+Checking…
+በማጣራት ላይ…
+
+A separate free app. Pick its model by clicking the name in the chat.
+የተለየ ነፃ መተግበሪያ። በውይይቱ ውስጥ ስሙን ጠቅ በማድረግ ሞዴልዎን ይምረጡ።
+
+Don't have it?
+የለዎትም?
+
+Get Ollama
+Ollama አግኝ
+
+Not running
+እየሠራ አይደለም
+
+Running, no models yet
+እየሠራ ነው፣ እስካሁን ሞዴል የለም
+
+Ready, 1 model
+ዝግጁ፣ 1 ሞዴል
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+ቁልፎች በWindows የራሱ ምስጠራ ይቆለፋሉ፣ ስለዚህ በዚህ PC ላይ ያለው የWindows መለያዎ ብቻ ሊከፍታቸው ይችላል። ቁልፍ የሚላከው ለራሱ ኩባንያ ብቻ ነው።
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+አንድ ነገር እስኪጠይቁ ድረስ Flipside ምንም አይልክም፣ ከዚያም ለመረጡት AI ብቻ። ውይይቶችዎን አያስቀምጥም፣ ያ ኩባንያ ግን የላኩትን ሊይዝ ይችላል። የClaude ወይም ChatGPT ምዝገባ ቁልፍ የለውም፣ ስለዚህ ለእነዚያ የClaude መተግበሪያን ወይም የChatGPT ድረ ገጽን ይምረጡ።
+
+Saved
+ተቀምጧል
+
+Flipside never shows it again.
+Flipside እንደገና አያሳየውም።
+
+Remove
+አስወግድ
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+ያ ቁልፍ አይመስልም። እንደገና ቀድተው ሙሉውን ይለጥፉ።
+
+Windows couldn't save that key.
+Windows ያንን ቁልፍ ማስቀመጥ አልቻለም።
+
+Paste your key
+ቁልፍዎን ይለጥፉ
+
+Google gives you a key for free
+Google ነፃ ቁልፍ ይሰጥዎታል
+
+Make a key
+ቁልፍ ሥራ
+
+Free use has a daily limit.
+ነፃ አጠቃቀም የቀን ገደብ አለው።
+
+Making one is free. You pay for each question, usually a tiny amount.
+ለመሥራት ነፃ ነው። በጥያቄ ይከፍላሉ፣ አብዛኛውን ጊዜ በጣም ትንሽ።
+
+See them big
+በትልቁ እያቸው
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+ከWallpaper Engineዎ ያሉትን ጨምሮ ሁሉንም በሙሉ ማያ ገጽ ይመልከቱ።
+
+Browse everything on the whole screen.
+ሁሉንም በሙሉ ማያ ገጽ ይመልከቱ።
+
+How a new one arrives
+አዲሱ እንዴት እንደሚገባ
+
+Between Flipside's own wallpapers.
+በFlipside የራሱ የግድግዳ ምስሎች መካከል።
+
+Circle
+ክብ
+
+Wipe
+መጥረግ
+
+Slide
+መንሸራተት
+
+Fade
+መደብዘዝ
+
+Motion
+እንቅስቃሴ
+
+Turn it off to keep the picture still. That also saves power.
+ምስሉ እንዲቆም ያጥፉት። ኃይልም ይቆጥባል።
+
+Rest when you're away
+ሳልኖር እረፍ
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+ያለ መዳፊት ወይም የቁልፍ ሰሌዳ ከአምስት ደቂቃ በኋላ የሚንቀሳቀሱ ነገሮች እስኪመለሱ ይቆማሉ። ሙዚቃ ወይም ቪዲዮ እየተጫወተ ከሆነ ግን አይቆሙም።
+
+Flowing colours
+የሚፈሱ ቀለሞች
+
+Handmade
+በእጅ የተሠራ
+
+Space
+ጠፈር
+
+Moves to your music
+ከሙዚቃዎ ጋር ይንቀሳቀሳል
+
+Colour of the music ones
+የሙዚቃዎቹ ቀለም
+
+It can follow the cover of the song that's playing.
+የሚጫወተውን ዘፈን ሽፋን መከተል ይችላል።
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+እነዚህ PCዎ የሚያጫውተውን ድምፅ ያዳምጣሉ፣ ማይክሮፎኑን በጭራሽ አያዳምጡም። ምንም አይቀዳም፣ አይቀመጥም፣ አይላክም።
+
+Add a video
+ቪዲዮ ጨምር
+
+Choose a video
+ቪዲዮ ምረጥ
+
+Your videos
+የእርስዎ ቪዲዮዎች
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+የግድግዳ ምስሎች ያለ ድምፅ ይጫወታሉ፣ መስኮት ወይም ጨዋታ ማያ ገጹን ሲሸፍንም ይቆማሉ።
+
+From your Wallpaper Engine
+ከWallpaper Engineዎ
+
+Your Steam wallpapers
+የSteam የግድግዳ ምስሎችዎ
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+ከስማቸው ጋር በትልቁ ይታያሉ። የሚያጫውታቸው Wallpaper Engine ነው፣ ስለዚህ የእንቅስቃሴ ማብሪያው አይቀይራቸውም። ለአዋቂዎች የተባለ ሁሉ ተትቷል።
+
+From the cover
+ከሽፋኑ
+
+White
+ነጭ
+
+Blue
+ሰማያዊ
+
+Green
+አረንጓዴ
+
+Amber
+አምበር
+
+Coral
+ኮራል
+
+Pink
+ሮዝ
+
+Violet
+ሐምራዊ
+
+Remove from this list
+ከዚህ ዝርዝር አስወግድ
+
+Move them around
+አንቀሳቅሳቸው
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+ይህን እስኪያበሩ ድረስ በቦታቸው ተቆልፈዋል። ወደሚፈልጉበት ይጎትቷቸው፣ ከዚያ ሰማያዊውን ምልክት ጠቅ ያድርጉ።
+
+1 line
+1 መስመር
+
+Change
+ቀይር
+
+Make your own
+የራስዎን ይሥሩ
+
+Pick what it shows, how big and in which colours.
+የሚያሳየውን፣ መጠኑን እና ቀለሞቹን ይምረጡ።
+
+New widget
+አዲስ ዊጀት
+
+My widget
+የእኔ ዊጀት
+
+Day
+ቀን
+
+Medium
+መካከለኛ
+
+Time
+ጊዜ
+
+Huge
+በጣም ትልቅ
+
+Date
+ዕለት
+
+Small
+ትንሽ
+
+Yours
+የእርስዎ
+
+Ready-made
+የተዘጋጁ
+
+Colours
+ቀለሞች
+
+Photo
+ፎቶ
+
+No photo yet
+እስካሁን ፎቶ የለም
+
+Choose
+ምረጥ
+
+Focus timer
+የትኩረት ሰዓት ቆጣሪ
+
+Minutes
+ደቂቃዎች
+
+World clocks
+የዓለም ሰዓቶች
+
+Middle
+መካከል
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+ዊጀቶች በዋናው ማያ ገጽ የግድግዳ ምስል ላይ፣ ከመስኮቶች ጀርባ ይቀመጣሉ። ለተጨማሪ ቀኝ ጠቅ ያድርጉ።
+
+Text
+ጽሑፍ
+
+Six letters and digits, like FF8800
+ስድስት ፊደላት እና ቁጥሮች፣ እንደ FF8800
+
+Tall
+ረጅም
+
+Big
+ትልቅ
+
+Name
+ስም
+
+Shape
+ቅርጽ
+
+In the middle
+መሃል ላይ
+
+Or against the left side.
+ወይም በግራ በኩል።
+
+Your own words
+የራስዎ ቃላት
+
+Hello
+ሰላም
+
+Turn lyrics on under Island to see the words.
+ቃላቱን ለማየት በደሴት ሥር ግጥሞችን ያብሩ።
+
+Line
+መስመር
+
+Up
+ላይ
+
+Down
+ወደታች
+
+Add a line
+መስመር ጨምር
+
+Add
+ጨምር
+
+What it shows
+የሚያሳየው
+
+Pick a pair
+ጥንድ ይምረጡ
+
+Or type your own.
+ወይም የራስዎን ይጻፉ።
+
+Finished?
+ጨረሱ?
+
+It's already on your desktop.
+አስቀድሞ ዴስክቶፕዎ ላይ ነው።
+
+Delete
+ሰርዝ
+
+Done
+ተጠናቋል
+
+Changed your mind?
+ሐሳብዎን ቀየሩ?
+
+Puts everything back to how it was before the last setup.
+ሁሉንም ከመጨረሻው ሙሉ ቅንብር በፊት እንደነበረ ይመልሳል።
+
+Go back
+ወደ ኋላ ተመለስ
+
+Right-click one of yours to remove it.
+የራስዎን ለማስወገድ ቀኝ ጠቅ ያድርጉት።
+
+Keep the way it looks now
+የአሁኑን መልክ አስቀምጥ
+
+Saves the wallpaper, colours, icons, dock and widgets.
+የግድግዳ ምስሉን፣ ቀለሞቹን፣ አዶዎቹን፣ ዶኩን እና ዊጀቶቹን ያስቀምጣል።
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+ሙሉ ቅንብር የግድግዳ ምስሉን፣ ብሩህ ወይም ጨለማ ሁነታን፣ አዶዎቹን፣ ዶኩን እና ዊጀቶቹን ይቀይራል። መተግበሪያዎችዎ እና ሌላው ሁሉ እንዳሉ ይቆያሉ።
+
+Clear
+ጥርት ያለ
+
+Outline
+ንድፍ መስመር
+
+Default
+ነባሪ
+
+Tinted
+የተቀባ
+
+Bold
+ደማቅ
+
+Pixel
+ፒክሰል
+
+Pastel
+ፓስቴል
+
+Neon
+ኒዮን
+
+Mono
+አንድ ቀለም
+
+Circles
+ክበቦች
+
+Dotted
+ነጠብጣብ
+
+Squares
+አራት ማዕዘኖች
+
+Hexagons
+ስድስት ጎኖች
+
+Flowers
+አበቦች
+
+After hours
+ከመዝጊያ በኋላ
+
+Ink
+ቀለም ብዕር
+
+Sunday paper
+የእሑድ ጋዜጣ
+
+Glass tiles
+የመስታወት ንጣፎች
+
+Paper
+ወረቀት
+
+Red
+ቀይ
+
+Sherbet
+ሶርቤ
+
+Butter
+ቅቤ
+
+Mint
+ሚንት
+
+Rose
+ጽጌረዳ
+
+Lilac
+ሊላክ
+
+Deep end
+ጥልቅ ውሃ
+
+Navy
+ጥቁር ሰማያዊ
+
+Record shop
+የሸክላ ሱቅ
+
+Greenhouse
+የአትክልት ቤት
+
+Forest
+ጫካ
+
+Arcade
+የጨዋታ ቤት
+
+Far out
+በጣም ሩቅ
+
+Bare
+ቀላል
+
+No tile
+ንጣፍ የለም
+
+Late shift
+የሌሊት ፈረቃ
+
+Glow
+ፍካት
+
+Rings
+ቀለበቶች
+
+Black
+ጥቁር
+
+Cartridge
+ካርትሪጅ
+
+Lines
+መስመሮች
+
+Typewriter
+የጽሕፈት መኪና
+
+Soft play
+ለስላሳ ጨዋታ
+
+Minimal
+አነስተኛ
+
+Friendly
+ወዳጃዊ
+
+Cover
+ሽፋን
+
+Dots
+ነጥቦች
+
+Before
+በፊት
+
+Go back to how it was
+እንደነበረ መልሰው
+
+Save this one…
+ይህን አስቀምጥ…
+
+Drops
+ጠብታዎች
+
+Leaves
+ቅጠሎች
+
+Frame
+ክፈፍ
+
+Roman
+ሮማዊ
+
+Digital
+ዲጂታል
+
+Clean
+ንጹሕ
+
+Bookish
+የመጽሐፍ
+
+Handwritten
+የእጅ ጽሑፍ
+
+Comic
+ኮሚክ
+
+Style
+ስታይል
+
+Colour
+ቀለም
+
+No colour
+ቀለም የለም
+
+Corners
+ማዕዘኖች
+
+Square to round.
+ከአራት ማዕዘን እስከ ክብ።
+
+Surprise me
+አስገርመኝ
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+አዲስ መልክ ይቀላቅላል። የግድግዳ ምስሉ እና ዊጀቶቹ ባሉበት ይቆያሉ።
+
+Back to normal
+ወደ መደበኛው ተመለስ
+
+Every style on this page, the way Flipside comes.
+በዚህ ገጽ ያለው እያንዳንዱ ስታይል፣ Flipside ሲመጣ እንደነበረው።
+
+Reset
+ዳግም አስጀምር
+
+Icons
+አዶዎች
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+ነጠብጣብ፣ ንድፍ መስመር እና አንድ ቀለም መዳፊቱ ሲያርፍባቸው ቀለማቸውን ያሳያሉ።
+
+Rounded
+ክብነት
+
+For the Tinted style.
+ለ“የተቀባ” ስታይል።
+
+Stretch across the screen
+በማያ ገጹ ስፋት ዘርጋ
+
+From one side to the other, like a taskbar.
+ከዳር እስከ ዳር፣ እንደ ተግባር አሞሌ።
+
+Open apps
+ክፍት መተግበሪያዎች
+
+Mark
+ምልክት
+
+Turned off right now. Picking one turns them back on.
+አሁን ጠፍቷል። አንዱን መምረጥ መልሶ ያበራዋል።
+
+Black or white, whichever shows best
+ጥቁር ወይም ነጭ፣ የበለጠ የሚታየው
+
+Top bar
+የላይኛው አሞሌ
+
+Not for Shade or None.
+ለጥላ ወይም ለምንም አይሆንም።
+
+Cover takes its colour from the song that's playing.
+ሽፋኑ ቀለሙን ከሚጫወተው ዘፈን ይወስዳል።
+
+Always dark enough to read.
+ሁልጊዜ ለማንበብ የሚበቃ ጨለማ።
+
+Widgets you've given their own colours keep them.
+የራሳቸውን ቀለም የሰጧቸው ዊጀቶች ይይዙታል።
+
+Clock
+ሰዓት
+
+Menus, search and control centre
+ምናሌዎች፣ ፍለጋ እና የመቆጣጠሪያ ማዕከል
+
+Letters
+ፊደላት
+
+Font
+የፊደል ዓይነት
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+ብሩህ እና ጨለማ ሁነታ እንዲሁም የመስታወቱ ግልጽነት በመልክ ሥር ናቸው። ሙሉ መልክን በሙሉ ቅንብሮች ውስጥ ያስቀምጡ።
+
+The time on a glass dial.
+ጊዜው በመስታወት ሰዓት ላይ።
+
+PC stats
+የPC ሁኔታ
+
+Processor, memory and storage.
+ፕሮሰሰር፣ ማህደረ ትውስታ እና ማከማቻ።
+
+Calendar
+ቀን መቁጠሪያ
+
+Today and the month around it.
+ዛሬ፣ እና ወሩ።
+
+Now playing
+አሁን የሚጫወት
+
+The song, its cover and buttons, with bars that follow the sound.
+ዘፈኑ፣ ሽፋኑ እና ቁልፎቹ፣ ድምፁን ከሚከተሉ አሞሌዎች ጋር።
+
+The words, in time with the song.
+ቃላቱ፣ ከዘፈኑ ጋር።
+
+Visualizer
+የድምፅ ማሳያ
+
+Just the bars, moving to your music.
+አሞሌዎቹ ብቻ፣ ከሙዚቃዎ ጋር እየተንቀሳቀሱ።
+
+Click to start. Scroll on it to change the minutes.
+ለመጀመር ጠቅ ያድርጉ። ደቂቃዎቹን ለመቀየር በላዩ ላይ ያሸብልሉ።
+
+The time in three places.
+በሦስት ቦታዎች ያለው ጊዜ።
+
+One of your pictures, on your desktop.
+ከስዕሎችዎ አንዱ በዴስክቶፑ ላይ።
+
+Processor
+ፕሮሰሰር
+
+Memory
+ማህደረ ትውስታ
+
+Storage
+ማከማቻ
+
+Done editing
+አርትዖት ጨርስ
+
+Edit widgets
+ዊጀቶችን አርትዕ
+
+Hide this widget
+ይህን ዊጀት ደብቅ
+
+Put widgets back in the corner
+ዊጀቶችን ወደ ማዕዘኑ መልስ
+
+Widget Settings…
+የዊጀት ማስተካከያዎች…
+
+Sky
+ሰማይ
+
+Your own
+የራስ ምርጫ
+
+Square
+አራት ማዕዘን
+
+Wide
+ሰፊ
+
+Music bars
+የሙዚቃ አሞሌዎች
+
+Nothing playing
+ምንም እየተጫወተ አይደለም
+
+Play something in any app
+በማንኛውም መተግበሪያ አንድ ነገር ያጫውቱ
+
+Lyrics are off
+ግጥሞች ጠፍተዋል
+
+This player doesn't say where it is
+ይህ ማጫወቻ የት እንደደረሰ አይናገርም
+
+Asks lrclib.net for the words of each song
+የእያንዳንዱን ዘፈን ቃላት lrclib.netን ይጠይቃል
+
+Turn on
+አብራ
+
+Click to stop
+ለማቆም ጠቅ ያድርጉ
+
+min focus
+የትኩረት ደቂቃ
+
+Tomorrow
+ነገ
+
+Yesterday
+ትናንት
+
+Today
+ዛሬ
+
+Click to choose a photo
+ፎቶ ለመምረጥ ጠቅ ያድርጉ
+
+That photo isn't there any more
+ያ ፎቶ አሁን እዚያ የለም
+
+Choose a photo
+ፎቶ ምረጥ
+
+Time with seconds
+ጊዜ ከሰከንድ ጋር
+
+Greeting
+ሰላምታ
+
+Battery
+ባትሪ
+
+Song
+ዘፈን
+
+Artist
+ዘፋኝ
+
+Large
+ተጨማሪ ትልቅ
+
+Good night
+ደህና እደሩ
+
+Good morning
+እንደምን አደሩ
+
+Good afternoon
+እንደምን ዋሉ
+
+Good evening
+እንደምን አመሹ
+
+Plugged in
+ኃይል እየሞላ
+
+No timer
+ሰዓት ቆጣሪ የለም
+
+Empty
+ባዶ
+
+Choose a photo…
+ፎቶ ምረጥ…
+
+Change this widget…
+ይህን ዊጀት ቀይር…
+
+Colour…
+ቀለም…
+
+Your own…
+የራስ ምርጫ…
+
+Bluetooth
+Bluetooth
+
+Network
+አውታረ መረብ
+
+Now Playing
+አሁን የሚጫወት
+
+Dark Mode
+ጨለማ ሁነታ
+
+Night Light
+የሌሊት ብርሃን
+
+Second Screen
+ሁለተኛ ማያ ገጽ
+
+Screenshot
+የማያ ገጽ ፎቶ
+
+Screen Recording
+የማያ ገጽ ቅጂ
+
+Keep Awake
+ነቅተህ ቆይ
+
+Focus
+ትኩረት
+
+Display
+ማያ ገጽ
+
+Sound
+ድምፅ
+
+Not available
+አይገኝም
+
+On
+በርቷል
+
+This screen can't be dimmed from Windows
+ይህን ማያ ገጽ ከWindows ማደብዘዝ አይቻልም
+
+Edit Controls
+መቆጣጠሪያዎችን አርትዕ
+
+Not Playing
+እየተጫወተ አይደለም
+
+No paired devices
+የተጣመሩ መሣሪያዎች የሉም
+
+Bluetooth is off
+Bluetooth ጠፍቷል
+
+Bluetooth Settings…
+የBluetooth ማስተካከያዎች…
+
+Output
+ውጤት
+
+Looking for speakers…
+ድምፅ ማጉያዎችን በመፈለግ ላይ…
+
+Play something and it shows up here
+አንድ ነገር ያጫውቱ፣ እዚህ ይታያል
+
+Time's up
+ጊዜው አልቋል
+
+Again
+እንደገና
+
+Stop
+አቁም
+
++1 min
++1 ደቂቃ
+
+This player doesn't say where it is in the song
+ይህ ማጫወቻ ዘፈኑ የት እንደደረሰ አይናገርም
+
+Stop the timer
+ሰዓት ቆጣሪውን አቁም
+
+Music wallpapers…
+የሙዚቃ የግድግዳ ምስሎች…
+
+Hide the Island
+ደሴቱን ደብቅ
+
+Island Settings…
+የደሴት ማስተካከያዎች…
+
+Connected
+ተገናኝቷል
+
+Case
+መያዣ
+
+Empty Recycle Bin…
+የቆሻሻ ቅርጫቱን ባዶ አድርግ…
+
+Rename…
+ስሙን ቀይር…
+
+Take it apart
+አቃፊውን በትን
+
+Remove from Dock
+ከዶኩ አስወግድ
+
+Keep in Dock
+በዶኩ አቆይ
+
+Put in a folder…
+በአቃፊ ውስጥ አስገባ…
+
+New folder
+አዲስ አቃፊ
+
+Show in File Explorer
+በFile Explorer አሳይ
+
+Dock Settings…
+የዶክ ማስተካከያዎች…
+
+Take out of the folder
+ከአቃፊው አውጣ
+
+Name this folder
+ለዚህ አቃፊ ስም ስጥ
+
+Cancel
+ተወው
+
+Settings
+ማስተካከያዎች
+
+Files
+ፋይሎች
+
+Actions
+ተግባራት
+
+Default apps
+ነባሪ መተግበሪያዎች
+
+Browser, music, player
+አሳሽ፣ ሙዚቃ፣ ማጫወቻ
+
+Resolution, scale, HDR
+ጥራት፣ መጠን፣ HDR
+
+Sound settings
+የድምፅ ማስተካከያዎች
+
+Speakers, microphone
+ድምፅ ማጉያዎች፣ ማይክሮፎን
+
+Wi-Fi settings
+የWi-Fi ማስተካከያዎች
+
+Networks
+አውታረ መረቦች
+
+Bluetooth & devices
+Bluetooth እና መሣሪያዎች
+
+Headphones, mice, phones
+የጆሮ ማዳመጫ፣ መዳፊት፣ ስልክ
+
+Background
+ዳራ
+
+Dark mode, accent
+ጨለማ ሁነታ፣ ዋና ቀለም
+
+Themes
+ገጽታዎች
+
+Windows themes
+የWindows ገጽታዎች
+
+Lock screen
+የቁልፍ ማያ ገጽ
+
+Picture, status
+ስዕል፣ ሁኔታ
+
+Taskbar
+የተግባር አሞሌ
+
+Icons, behaviour
+አዶዎች፣ ባህሪ
+
+Start menu
+የጀምር ምናሌ
+
+Layout, folders
+አቀማመጥ፣ አቃፊዎች
+
+Installed apps
+የተጫኑ መተግበሪያዎች
+
+Uninstall, change
+አራግፍ፣ ቀይር
+
+Startup apps
+የመነሻ መተግበሪያዎች
+
+What opens at sign-in
+ሲገቡ የሚከፈተው
+
+Windows Update
+Windows Update
+
+Get updates
+ዝመናዎችን አግኝ
+
+Free up space
+ቦታ አስለቅቅ
+
+Notifications
+ማሳወቂያዎች
+
+Alerts, do not disturb
+ማንቂያዎች፣ አትረብሽ
+
+Power
+ኃይል
+
+Screen and sleep times
+የማያ ገጽ ጊዜ እና እንቅልፍ
+
+Mouse
+መዳፊት
+
+Speed, buttons
+ፍጥነት፣ ቁልፎች
+
+Keyboard
+የቁልፍ ሰሌዳ
+
+Typing, shortcuts
+መተየብ፣ አቋራጮች
+
+Date & time
+ቀን እና ሰዓት
+
+Time zone, clock
+የሰዓት ሰቅ፣ ሰዓት
+
+Region, keyboards
+ክልል፣ የቁልፍ ሰሌዳዎች
+
+Accounts
+መለያዎች
+
+Your info
+የእርስዎ መረጃ
+
+Privacy
+ግላዊነት
+
+Permissions
+ፈቃዶች
+
+Gaming
+ጨዋታዎች
+
+Game mode, captures
+የጨዋታ ሁነታ፣ ቅጂዎች
+
+Night light settings
+የሌሊት ብርሃን ማስተካከያዎች
+
+Warmer colours
+ሞቅ ያሉ ቀለሞች
+
+Multitasking
+ብዙ ተግባር
+
+Snap, desktops
+መስኮት ማጣበቅ፣ ዴስክቶፖች
+
+About this PC
+ስለዚህ PC
+
+Specs, name
+ዝርዝር፣ ስም
+
+Troubleshoot
+ችግር መፍቻ
+
+Fix problems
+ችግሮችን አስተካክል
+
+Fonts
+የፊደል ዓይነቶች
+
+Add and view fonts
+ፊደሎችን ጨምር እና ተመልከት
+
+Accessibility
+ተደራሽነት
+
+Text size, contrast
+የጽሑፍ መጠን፣ ንፅፅር
+
+Printers & scanners
+አታሚዎች እና ስካነሮች
+
+Add a printer
+አታሚ ጨምር
+
+Private networks
+የግል አውታረ መረቦች
+
+Switch light and dark
+ብሩህ እና ጨለማን ቀይር
+
+Warmer screen colours
+ሞቅ ያሉ የማያ ገጽ ቀለሞች
+
+Lock this PC
+ይህን PC ቆልፍ
+
+Put this PC to sleep
+ይህን PC አስተኛ
+
+Stop this PC sleeping, or let it sleep again
+PCውን ከመተኛት አግድ፣ ወይም እንደገና ፍቀድለት
+
+Restart
+እንደገና አስጀምር
+
+Asks first
+መጀመሪያ ይጠይቃል
+
+Shut Down
+አጥፋ
+
+Empty Recycle Bin
+የቆሻሻ ቅርጫቱን ባዶ አድርግ
+
+Capture part of the screen
+የማያ ገጹን ክፍል ያንሱ
+
+Record Screen
+ማያ ገጹን ቅረጽ
+
+Record a video
+ቪዲዮ ቅረጽ
+
+Hide every window
+ሁሉንም መስኮቶች ደብቅ
+
+See everything that's open
+ክፍት የሆነውን ሁሉ እይ
+
+Mute
+ድምፅ አጥፋ
+
+Turn sound on or off
+ድምፁን አብራ ወይም አጥፋ
+
+Play or Pause
+አጫውት ወይም ለአፍታ አቁም
+
+Control your music
+ሙዚቃዎን ይቆጣጠሩ
+
+Next Track
+ቀጣይ ዘፈን
+
+Skip this song
+ይህን ዘፈን ዝለል
+
+5 Minute Timer
+የ5 ደቂቃ ሰዓት ቆጣሪ
+
+Counts down at the top
+ከላይ ወደ ኋላ ይቆጥራል
+
+10 Minute Timer
+የ10 ደቂቃ ሰዓት ቆጣሪ
+
+25 Minute Timer
+የ25 ደቂቃ ሰዓት ቆጣሪ
+
+Stop Timer
+ሰዓት ቆጣሪን አቁም
+
+Ends the countdown
+ቆጠራውን ያበቃል
+
+Wallpapers
+የግድግዳ ምስሎች
+
+Browse them on the whole screen
+በሙሉ ማያ ገጽ እያቸው
+
+Change the whole look with one click
+ሙሉውን መልክ በአንድ ጠቅታ ይቀይሩ
+
+Undo Setup
+ሙሉ ቅንብሩን ቀልብስ
+
+Go back to how your desktop was
+ዴስክቶፑን እንደነበረ መልስ
+
+Put things on your desktop, or make your own
+ነገሮችን በዴስክቶፑ ላይ ያስቀምጡ፣ ወይም የራስዎን ይሥሩ
+
+Show or hide the words of songs
+የዘፈን ቃላትን አሳይ ወይም ደብቅ
+
+Focus Timer
+የትኩረት ሰዓት ቆጣሪ
+
+Starts the minutes you picked for the focus widget
+ለትኩረት ዊጀት የመረጡትን ደቂቃዎች ይጀምራል
+
+Look, dock and bar
+መልክ፣ ዶክ እና አሞሌ
+
+Bring back the normal taskbar
+መደበኛውን የተግባር አሞሌ መልስ
+
+Setup, changes the whole look
+ሙሉ ቅንብር፣ ሙሉውን መልክ ይቀይራል
+
+Calculator · Press Enter to copy
+ካልኩሌተር · ለመቅዳት Enter ይጫኑ
+
+Timer · Press Enter to start
+ሰዓት ቆጣሪ · ለመጀመር Enter ይጫኑ
+
+Web · Your browser
+ድር · አሳሽዎ
+
+App
+መተግበሪያ
+
+Search apps
+መተግበሪያዎችን ፈልግ
+
+Run
+አስኪድ
+
+Moving
+የሚንቀሳቀስ
+
+Your Windows wallpaper
+የWindows የግድግዳ ምስልዎ
+
+Picture
+ስዕል
+
+Video
+ቪዲዮ
+
+Asking Wallpaper Engine…
+Wallpaper Engineን በመጠየቅ ላይ…
+
+Fades in, as Wallpaper Engine shows this one itself
+ቀስ ብሎ ይታያል፣ ምክንያቱም የሚያሳየው Wallpaper Engine ራሱ ነው
+
+Next kind
+ቀጣይ ዓይነት
+
+Use it
+ተጠቀም
+
+Close
+ዝጋ
+
+Silk
+ሐር
+
+Tide
+የባሕር ሞገድ
+
+Dunes
+የአሸዋ ክምር
+
+Fern
+ፈርን
+
+Petals
+የአበባ ቅጠሎች
+
+Graphite
+ግራፋይት
+
+Cut paper
+የተቆረጠ ወረቀት
+
+Marbled ink
+የእብነበረድ ቀለም
+
+Retro print
+የድሮ ህትመት
+
+Black hole
+ጥቁር ጉድጓድ
+
+Galaxy
+ጋላክሲ
+
+Eclipse
+ግርዶሽ
+
+Bars
+አሞሌዎች
+
+Dot matrix
+የነጥብ ሰሌዳ
+
+Ring
+ቀለበት
+
+Wave
+ሞገዶች
+
+Ridges
+ተራሮች
+
+Record
+ሸክላ
+
+Ripples
+ትናንሽ ሞገዶች
+
+Skyline
+የከተማ ገጽታ
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine ያንን ማሳየት አልፈለገም። Wallpaper Engineን ከፍተው እዚያ ይምረጡት።
+
+This wallpaper couldn't be shown.
+ይህን የግድግዳ ምስል ማሳየት አልተቻለም።
+
+That video isn't there any more.
+ያ ቪዲዮ አሁን እዚያ የለም።
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows ይህን ቪዲዮ ማጫወት አይችልም። MP4 (H.264) ይሞክሩ።
+
+There's no picture in this video.
+ይህ ቪዲዮ ስዕል የለውም።
+
+Top left
+ላይ ግራ
+
+Top right
+ላይ ቀኝ
+
+Bottom left
+ታች ግራ
+
+Bottom right
+ታች ቀኝ
+
+All apps
+ሁሉም መተግበሪያዎች
+
+Show the desktop
+ዴስክቶፑን አሳይ
+
+All open windows
+ሁሉም ክፍት መስኮቶች
+
+Lock the PC
+PCውን ቆልፍ
+
+Push your mouse into the glowing corner
+መዳፊቱን ወደሚያበራው ማዕዘን ይግፉ
+
+Skip
+ዝለል
+
+That's a hot corner!
+ያ ንቁ ማዕዘን ነው!
+
+You're all set
+ሁሉም ዝግጁ
+
+Set more corners
+ተጨማሪ ማዕዘኖችን አዘጋጅ
+
+Looking for the lyrics…
+ግጥሞችን በመፈለግ ላይ…
+
+No timed lyrics for this one
+ለዚህ በጊዜ የተቀመጠ ግጥም የለም
+
+Looking…
+በመፈለግ ላይ…
+
+You have the newest version.
+አዲሱ ስሪት አለዎት።
+
+Restarting…
+እንደገና በመጀመር ላይ…
+
+See if there's a newer Flipside.
+አዲስ Flipside እንዳለ ይመልከቱ።
+
+Update
+አዘምን
+
+Check
+ፈትሽ
+
+A new version
+አዲስ ስሪት
+
+Couldn't reach GitHub. Try again later.
+GitHubን ማግኘት አልተቻለም። በኋላ ይሞክሩ።
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside በአቃፊው ውስጥ ያሉትን ፋይሎች መቀየር አይችልም። በምትኩ አዲሱን ስሪት ከGitHub ያግኙ።
+
+The download came through damaged, so nothing was changed. Try again.
+የወረደው ተበላሽቷል፣ ስለዚህ ምንም አልተቀየረም። እንደገና ይሞክሩ።
+
+The download stopped, so nothing was changed. Try again.
+ማውረዱ ቆሟል፣ ስለዚህ ምንም አልተቀየረም። እንደገና ይሞክሩ።
+
+Flipside will be back in a moment.
+Flipside ከጥቂት ጊዜ በኋላ ይመለሳል።
+
+The update didn't work
+ዝመናው አልሠራም
+
+Would you like to update?
+ማዘመን ይፈልጋሉ?
+
+All your settings are just how you left them.
+ሁሉም ማስተካከያዎችዎ እንደተዉዋቸው ናቸው።
+
+Not now
+አሁን አይደለም
+
+Yes, update
+አዎ፣ አዘምን
+
+Open GitHub
+GitHub ክፈት
+
+Nice
+እሺ
+
+What's new in Flipside
+በFlipside ምን አዲስ ነገር አለ
+
+Welcome to Flipside
+ወደ Flipside እንኳን ደህና መጡ
+
+Continue
+ቀጥል
+
+Start using Flipside
+Flipsideን መጠቀም ጀምር
+
+How do you want it laid out?
+እንዴት እንዲቀመጥ ይፈልጋሉ?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+አንዱን መርጠው ማያ ገጽዎ ሲቀየር ይመልከቱ። በኋላ በማስተካከያዎች ውስጥ መቀየር ይችላሉ።
+
+Dock and top bar
+ዶክ እና የላይኛው አሞሌ
+
+The full Flipside look
+ሙሉው የFlipside መልክ
+
+Just the dock
+ዶክ ብቻ
+
+Nothing at the top
+ከላይ ምንም የለም
+
+Just the top bar
+የላይኛው አሞሌ ብቻ
+
+Keeps the Windows taskbar
+የWindows ተግባር አሞሌን ያቆያል
+
+Show it on
+የሚታይበት ቦታ
+
+Every monitor
+እያንዳንዱ ማያ ገጽ
+
+My main monitor only
+ዋናው ማያ ገጼ ብቻ
+
+It comes straight back if you quit Flipside.
+ከFlipside ይውጡ፣ ወዲያው ይመለሳል።
+
+Your dock
+የእርስዎ ዶክ
+
+You've chosen the layout without a dock, so there's nothing to set here.
+ዶክ የሌለው አቀማመጥ መርጠዋል፣ ስለዚህ እዚህ የሚዘጋጅ ነገር የለም።
+
+Show the dock after all
+ቢሆንም ዶኩን አሳይ
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+አሁን በማያ ገጹ ታች ነው። እነዚህን አንቀሳቅሰው ይመልከቱት፣ ከዚያ መዳፊቱን በላዩ ያሳልፉ።
+
+How much icons grow
+አዶዎች ምን ያህል እንደሚያድጉ
+
+When your mouse is over them.
+መዳፊቱ ሲያርፍባቸው።
+
+Show open windows
+ክፍት መስኮቶችን አሳይ
+
+Small live pictures when you hover over an app.
+መተግበሪያ ሲያመለክቱ ትናንሽ ቀጥታ ስዕሎች።
+
+The Island and widgets
+ደሴት እና ዊጀቶች
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+ዊጀቶች በግድግዳ ምስሉ ላይ፣ ከመስኮቶች ጀርባ ይቀመጣሉ፣ ስለዚህ እዚህ ሲጨርሱ ያዩዋቸዋል።
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+ለሙዚቃ፣ ለድምፅ እና ለሰዓት ቆጣሪዎች የሚወጣው የላይኛው ካፕሱል። ለመክፈት መዳፊቱን ያሳርፉበት። ለሰዓት ቆጣሪ ፍለጋን ከፍተው “timer 10” ብለው ይጻፉ።
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+በቦታቸው ተቆልፈዋል። እዚህ ሲጨርሱ ለመጎተት ይህን ያብሩ፣ ከዚያ እንደገና ለመቆለፍ ሰማያዊውን ምልክት ጠቅ ያድርጉ።
+
+Pick your look
+መልክዎን ይምረጡ
+
+This changes the dock, the menus and every panel.
+ይህ ዶኩን፣ ምናሌዎቹን እና እያንዳንዱን ፓነል ይቀይራል።
+
+Changes Windows and your apps too.
+Windowsን እና መተግበሪያዎችዎንም ይቀይራል።
+
+Icon colour
+የአዶ ቀለም
+
+Sound and everyday things
+ድምፅ እና የዕለት ተዕለት ነገሮች
+
+The volume changes as you move it.
+ሲያንቀሳቅሱት ድምፁ ይቀየራል።
+
+Volume
+የድምፅ መጠን
+
+Shortcuts like Win+E still work.
+እንደ Win+E ያሉ አቋራጮች አሁንም ይሠራሉ።
+
+Red closes, yellow minimises, green fills the screen.
+ቀዩ ይዘጋል፣ ቢጫው ያሳንሳል፣ አረንጓዴው ማያ ገጹን ይሞላል።
+
+Windows pour into the dock
+መስኮቶች ወደ ዶኩ ይፈስሳሉ
+
+When you open, close or minimise them.
+ሲከፍቷቸው፣ ሲዘጓቸው ወይም ሲያሳንሷቸው።
+
+How to use it
+እንዴት እንደሚጠቀሙበት
+
+Try them now if you like. Click anywhere else to close what opens.
+ከፈለጉ አሁን ይሞክሩት። የተከፈተውን ለመዝጋት ሌላ ቦታ ጠቅ ያድርጉ።
+
+Tap the Windows key
+የWindows ቁልፍን ይጫኑ
+
+Click the magnifying glass at the top
+ከላይ ያለውን ማጉያ መነጽር ጠቅ ያድርጉ
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+ለመክፈት መተግበሪያን ጠቅ ያድርጉ፣ ለማሳነስ እንደገና። ለመደርደር ይጎትቱ፣ ለተጨማሪ ቀኝ ጠቅ ያድርጉ።
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+በግራ ያሉት ምናሌዎች እየተጠቀሙበት ያለው መተግበሪያ ናቸው። ሙዚቃ፣ ድምፅ እና ሰዓት በቀኝ ናቸው።
+
+Control centre
+የመቆጣጠሪያ ማዕከል
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+ከሰዓቱ አጠገብ ያሉት ሁለት ትናንሽ ማብሪያዎች። ድምፅ፣ ብሩህነት፣ ጨለማ ሁነታ እና የማያ ገጽ ፎቶዎች።
+
+Window buttons
+የመስኮት ቁልፎች
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+በእያንዳንዱ መስኮት ቀኝ። ቀዩ ይዘጋል፣ ቢጫው ያሳንሳል፣ አረንጓዴው ማያ ገጹን ይሞላል።
+
+Ask an AI
+AI ይጠይቁ
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude፣ ChatGPT፣ Gemini፣ Muse ወይም በPCዎ ላይ የሚሠራ ይምረጡ። እስኪጠይቁ ድረስ ምንም አይላክም።
+
+Settings and quitting
+ማስተካከያዎች እና መውጣት
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+ለማስተካከያዎች "Flipside" ይፈልጉ፣ ወይም መደበኛውን Windows ለመመለስ "ከFlipside ውጣ"።
+
+This is what it looks like once you've picked one.
+አንዱን ከመረጡ በኋላ እንዲህ ይመስላል።
+
+Easiest
+በጣም ቀላሉ
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+የClaude መተግበሪያ ወይም የChatGPT ድረ ገጽ። ጥያቄዎ እዚያ ይከፈታል፣ ለመላክ ዝግጁ።
+
+Free, right in the bar
+ነፃ፣ በአሞሌው ውስጥ
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini ከGoogle ነፃ ቁልፍ ጋር፣ ወይም በራስዎ PC ላይ የሚሠራ Ollama።
+
+With your own API key
+በራስዎ API ቁልፍ
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude፣ ChatGPT ወይም Muse በአሞሌው ውስጥ። ለተጠቀሙት ለእነሱ ይከፍላሉ።
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+ለመምረጥ በላይኛው አሞሌ “AI ጨምር”ን ጠቅ ያድርጉ። ይህን መዝለልም ችግር የለውም።
+
+Ask your AI
+AIዎን ይጠይቁ
+
+Allow user tracking?
+የተጠቃሚ ክትትል ይፈቀድ?
+
+It shows the person who makes Flipside how many people are using it.
+ስንት ሰዎች እየተጠቀሙበት እንደሆነ ለFlipside ሠሪ ያሳያል።
+
+What it sends
+የሚልከው
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Flipside እንደበራ፣ በየአስር ደቂቃው አንድ ጊዜ፣ ከስሪቱ እና በጀመረ ቁጥር ከሚቀየር የዘፈቀደ ኮድ ጋር።
+
+What it never sends
+በጭራሽ የማይልከው
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+ስምዎን፣ ፋይሎችዎን ወይም በPCው ላይ የሚያደርጉትን ማንኛውንም ነገር። የኢንተርኔት አድራሻዎ አይቀመጥም።
+
+Yes, allow
+አዎ፣ ፍቀድ
+
+No thanks
+አይ፣ አመሰግናለሁ
+
+You can change this any time in Settings, under About.
+ይህን በማንኛውም ጊዜ በማስተካከያዎች፣ በስለ ሥር መቀየር ይችላሉ።
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+ለማስተካከያዎች በላይኛው ግራ ማዕዘን ያለውን የFlipside አዶ ጠቅ ያድርጉ፣ ወይም ወጥተው መደበኛውን Windows ለመመለስ።\nይህን እንደገና በማስተካከያዎች፣ በስለ ሥር ማየት ይችላሉ።
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+ማስተካከያዎችን ለመክፈት "Flipside" ይፈልጉ፣ ወይም መደበኛውን Windows ለመመለስ "ከFlipside ውጣ"።\nይህን እንደገና በማስተካከያዎች፣ በስለ ሥር ማየት ይችላሉ።
+
+It didn't send. Check your internet and try again.
+አልተላከም። ኢንተርኔትዎን ፈትሸው እንደገና ይሞክሩ።
+
+Your complaint
+ቅሬታዎ
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+የጻፉትን፣ የFlipside ስሪትዎን እና የWindows ስሪትዎን ይልካል። እባክዎ ስሞችን፣ የይለፍ ቃሎችን ወይም የግል ነገር አይጻፉ።
+
+Send
+ላክ
+
+Write a few words first.
+መጀመሪያ ጥቂት ቃላት ይጻፉ።
+
+Sending…
+በመላክ ላይ…
+
+Something wrong?
+የሆነ ችግር አለ?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+ለFlipside ሠሪ ይንገሩ። እያንዳንዱ ይነበባል፣ ከዚህ ግን መመለስ አይቻልም።
+
+Complaints
+ቅሬታዎች
+
+Test
+ሙከራ
+
+Server and Clients
+አገልጋይ እና ደንበኞች
+
+Find in All Scripts
+በሁሉም ስክሪፕቶች ፈልግ
+
+Recent places
+የቅርብ ቦታዎች
+
+Play
+አጫውት
+
+Play or Stop
+አጫውት ወይም አቁም
+
+Pause
+ለአፍታ አቁም
+
+Next Frame
+ቀጣይ ክፈፍ
+
+Build Settings…
+የግንባታ ማስተካከያዎች…
+
+Build and Run
+ገንባ እና አስኪድ
+
+Recent projects
+የቅርብ ፕሮጀክቶች
+
+Start Debugging
+ስህተት ፍለጋ ጀምር
+
+Run Without Debugging
+ያለ ስህተት ፍለጋ አስኪድ
+
+Command Palette…
+የትእዛዝ ዝርዝር…
+
+Go to File…
+ወደ ፋይል ሂድ…
+
+Find in All Files
+በሁሉም ፋይሎች ፈልግ
+
+Render
+Render
+
+Render Image
+ምስል አውጣ
+
+Render Animation
+እንቅስቃሴ አውጣ
+
+Play Animation
+እንቅስቃሴውን አጫውት
+
+Recent files
+የቅርብ ፋይሎች
+
+Speakers
+ድምፅ ማጉያዎች
+
+Not connected
+አልተገናኘም
+
+Data
+ውሂብ
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+በቆሻሻ ቅርጫቱ ያለው ሁሉ ለዘለዓለም ይሰረዝ? ይህን መመለስ አይቻልም።
+
+Restart your PC now? Save your work first.
+PCው አሁን እንደገና ይጀመር? መጀመሪያ ሥራዎን ያስቀምጡ።
+
+Shut down your PC now? Save your work first.
+PCው አሁን ይጥፋ? መጀመሪያ ሥራዎን ያስቀምጡ።
+
+Stopped.
+ቆሟል።
+
+Choose your AI
+AIዎን ይምረጡ
+
+Switch AI
+AI ቀይር
+
+Try again
+እንደገና ሞክር
+
+Settings, AI
+ማስተካከያዎች፣ AI
+
+AI settings
+የAI ማስተካከያዎች
+
+Google gives you one free.
+Google አንዱን በነፃ ይሰጥዎታል።
+
+Making one is free, then you pay for what you use.
+ለመሥራት ነፃ ነው፣ ከዚያ ለተጠቀሙት ይከፍላሉ።
+
+Add key
+ቁልፍ ጨምር
+
+Ask, and it opens in Claude
+ይጠይቁ፣ በClaude ይከፈታል
+
+Ask, and it opens in ChatGPT
+ይጠይቁ፣ በChatGPT ይከፈታል
+
+Claude app
+የClaude መተግበሪያ
+
+Free, no key. Opens your question in the Claude app or website.
+ነፃ፣ ቁልፍ አያስፈልግም። ጥያቄዎን በClaude መተግበሪያ ወይም ድረ ገጽ ይከፍታል።
+
+ChatGPT website
+የChatGPT ድረ ገጽ
+
+Free, no key. Opens your question in your browser.
+ነፃ፣ ቁልፍ አያስፈልግም። ጥያቄዎን በአሳሽዎ ይከፍታል።
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+ነፃ፣ ቁልፍ አያስፈልግም። በራስዎ PC ላይ ይሠራል፣ ስለዚህ ምንም አይወጣም።
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+ቁልፍ ያስፈልገዋል። Google ነፃ ደረጃ አለው፣ እዚያ የሚጽፉትንም ምርቶቹን ለማሻሻል ሊጠቀም ይችላል።
+
+Get a key
+ቁልፍ አግኝ
+
+Needs an API key. You pay Anthropic for what you use.
+API ቁልፍ ያስፈልገዋል። ለተጠቀሙት ለAnthropic ይከፍላሉ።
+
+Needs an API key. You pay OpenAI for what you use.
+API ቁልፍ ያስፈልገዋል። ለተጠቀሙት ለOpenAI ይከፍላሉ።
+
+Needs an API key. You pay Meta for what you use.
+API ቁልፍ ያስፈልገዋል። ለተጠቀሙት ለMeta ይከፍላሉ።
+
+Counting
+ቆጠራ
+
+Count me
+ቁጠረኝ
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+አንድ ተጨማሪ ቅጂ እንደበራ እና የትኛው ስሪት እንደሆነ ለFlipside ሠሪ ያሳያል። ማን እንደሆኑ በጭራሽ አይናገርም።
+
+left
+ግራ
+
+right
+ቀኝ
+
+bottom
+ታች
+
+top left
+ላይ ግራ
+
+top right
+ላይ ቀኝ
+
+bottom left
+ታች ግራ
+
+bottom right
+ታች ቀኝ
+
+Folder
+አቃፊ
+
+Speaks your language
+ቋንቋዎን ይናገራል
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+በማስተካከያዎች፣ በአጠቃላይ ሥር ይምረጡት። በቀን አንድ ጊዜም ትንሽ ማስታወሻ እስካሁን ያልሞከሩትን ያሳይዎታል።
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+ሙሉ ቅንብሮች የግድግዳ ምስሉን፣ ቀለሞቹን፣ አዶዎቹን፣ ዶኩን እና ዊጀቶቹን በአንድ ላይ ይቀይራሉ። በማስተካከያዎች፣ በሙሉ ቅንብሮች ሥር ናቸው፣ በማንኛውም ጊዜም መመለስ ይችላሉ።
+
+Make every part your own
+እያንዳንዱን ክፍል የራስዎ ያድርጉ
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+አሥራ አንድ የአዶ ስታይሎች፣ ስምንት ቅርጾች፣ እና ለዶኩ፣ ለላይኛው አሞሌ፣ ለደሴት፣ ለዊጀቶች፣ ለሰዓት እና ለፊደል የተለያዩ ስታይሎች። ማስተካከያዎች፣ ከዚያ ስታይሎች።
+
+See your wallpapers big
+የግድግዳ ምስሎችዎን በትልቁ ይዩ
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+የFlipside አርማን ጠቅ ያድርጉ፣ ከዚያ የግድግዳ ምስሎች። Wallpaper Engine ካለዎት የእሱም እዚያ አሉ።
+
+Says hello to your AirPods
+ለAirPodsዎ ሰላምታ ይሰጣል
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods፣ iPhone ወይም የተጣመረ ነገር ሲገናኝ ደሴቱ ያሳየዋል፣ ከታወቀም ከባትሪው ጋር። ማስተካከያዎች፣ ከዚያ ደሴት።
+
+Lyrics, and wallpapers that hear music
+ግጥሞች፣ እና ሙዚቃ የሚያዳምጡ የግድግዳ ምስሎች
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+ለሙሉ ማጫወቻ መዳፊቱን በደሴቱ ላይ ያሳርፉ። ግጥሞች እስኪያበሯቸው ጠፍተዋል። ስምንት አዳዲስ የግድግዳ ምስሎች ከሙዚቃዎ ጋር ይንቀሳቀሳሉ።
+
+Make your own widgets
+የራስዎን ዊጀቶች ይሥሩ
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+የሚያሳዩትን ይምረጡ፣ ለእያንዳንዱም የራሱን ቀለም ይስጡ። አሁን የሚጫወት፣ የትኩረት ሰዓት ቆጣሪ፣ የዓለም ሰዓቶች እና ፎቶም አሉ።
+
+Dotted icons and folders
+ነጠብጣብ አዶዎች እና አቃፊዎች
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+ነጠብጣብ አዶዎች ከመዳፊቱ ሥር በሙሉ ቀለም ያበራሉ። አቃፊ ለመሥራት በዶኩ አንድ መተግበሪያ በሌላው ላይ ይጎትቱ።
+
+For people who make things
+ነገሮችን ለሚሠሩ ሰዎች
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio፣ Unity፣ Blender እና VS Code በላይኛው አሞሌ የራሳቸውን ምናሌ ያገኛሉ። ለቅርብ ፕሮጀክቶችዎ በዶኩ ላይ ቀኝ ጠቅ ያድርጓቸው።
+
+AI
+AI
+
+Search languages
+ቋንቋዎችን ፈልግ
+
+No language with that name.
+በዚያ ስም ቋንቋ የለም።
+
+Choose your language
+ቋንቋዎን ይምረጡ
+
+You can change it later in Settings, under General.
+በኋላ በማስተካከያዎች፣ በአጠቃላይ ሥር መቀየር ይችላሉ።
+
+Write a script that says hello
+ሰላም የሚል ስክሪፕት ጻፍ
+
+Here's one in Python:
+በPython አንድ ይኸውና፦
+
+Save it as *hello.py*, then run it.
+እንደ *hello.py* ያስቀምጡት፣ ከዚያ ያስኪዱት።
+
+Save it as hello.py, then run it.
+እንደ hello.py ያስቀምጡት፣ ከዚያ ያስኪዱት።
+
+Example, not a real answer
+ምሳሌ፣ እውነተኛ መልስ አይደለም
+
+Got an idea for dinner tonight?
+ለዛሬ እራት ሐሳብ አለህ?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*ፓስታ በቅቤ እና በነጭ ሽንኩርት* እንዴት ነው? 15 ደቂቃ ያህል ይወስዳል፣ አብዛኛውንም ሳይኖርዎት አይቀርም።
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+ፓስታ በቅቤ እና በነጭ ሽንኩርት እንዴት ነው? 15 ደቂቃ ያህል ይወስዳል፣ አብዛኛውንም ሳይኖርዎት አይቀርም።
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+ለ“{1}” በማንኛውም ጊዜ መዳፊቱን ወደ {0} ማዕዘን ይግፉ። ለመቀየር ወደ ማስተካከያዎች፣ ከዚያ ዴስክቶፕ እና ዶክ ይሂዱ።
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+አሁን በማያ ገጹ {0} ነው። እነዚህን አንቀሳቅሰው ይመልከቱት፣ ከዚያ መዳፊቱን በላዩ ያሳልፉ።
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+እስከ ማያ ገጹ {0} ጠርዝ ድረስ ሄደው መዳፊቱን እዚያ ለአፍታ ይተዉት።
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} ዝግጁ ነው። ቤታ ነው፣ ስለዚህ ጥቂት ስህተቶች ሊኖሩት ይችላሉ።
+
+Push your mouse to the {0} edge to bring it back.
+ለመመለስ መዳፊቱን ወደ {0} ጠርዝ ይግፉ።
+
+{0} needs a key first. Add one in Settings, AI.
+{0} መጀመሪያ ቁልፍ ያስፈልገዋል። በማስተካከያዎች፣ AI ይጨምሩት።
+
+{0} is ready. Your settings stay as they are.
+{0} ዝግጁ ነው። ማስተካከያዎችዎ እንዳሉ ይቆያሉ።
+
+{0}, then type an app, a file or a setting.
+{0}፣ ከዚያ መተግበሪያ፣ ፋይል ወይም ማስተካከያ ይጻፉ።
+
+{0} needs a key before it can answer here. 
+{0} እዚህ ለመመለስ ቁልፍ ያስፈልገዋል። 
+
+Tap the Windows key or press {0}
+የWindows ቁልፍን ወይም {0} ይጫኑ
+
+What should the {0} corner do?
+የ{0} ማዕዘን ምን ያድርግ?
+
+Search “{0}” on the web
+“{0}”ን በድር ፈልግ
+
+Windows Settings · {0}
+የWindows ማስተካከያዎች · {0}
+
+Clipboard · Copied {0}
+የቅጂ ሰሌዳ · የተቀዳው {0}
+
+Updated to version {0}
+ወደ ስሪት {0} ተዘምኗል
+
+You have {0} monitors.
+{0} ማያ ገጾች አሉዎት።
+
+Start a timer for {0}
+የ{0} ሰዓት ቆጣሪ ጀምር
+
+You've tried {0} of {1}
+ከ{1} ውስጥ {0} ሞክረዋል
+
+Downloading {0}… {1}%
+{0} በማውረድ ላይ… {1}%
+
+Folder · {0} items
+አቃፊ · {0} ነገሮች
+
+Ready, {0} models
+ዝግጁ፣ {0} ሞዴሎች
+
+Close {0} Windows
+{0} መስኮቶችን ዝጋ
+
+Downloading {0}
+{0} በማውረድ ላይ
+
+Processor {0}%
+ፕሮሰሰር {0}%
+
+{0} is out now
+{0} ወጥቷል
+
+You're on {0}
+{0} አለዎት
+
+Storage {0}%
+ማከማቻ {0}%
+
+Battery {0}%
+ባትሪ {0}%
+
+Action · {0}
+ተግባር · {0}
+
+Starting {0}
+{0} በመጀመር ላይ
+
+Version {0}
+ስሪት {0}
+
+Memory {0}%
+ማህደረ ትውስታ {0}%
+
+{0} minutes
+{0} ደቂቃ
+
+{0} widget
+{0} ዊጀት
+
+{0} lines
+{0} መስመሮች
+
+Press {0}
+{0} ይጫኑ
+
+Hide {0}
+{0} ደብቅ
+
+Quit {0}
+ከ{0} ውጣ
+
+Line {0}
+መስመር {0}
+
+{0} key
+የ{0} ቁልፍ
+
+{0} of {1}
+{0} ከ{1}
+
+Ask {0}
+{0} ይጠይቁ
+
+—  {0}
+—  {0}

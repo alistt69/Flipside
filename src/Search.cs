@@ -81,7 +81,7 @@ public class Search : Surface
     static void SetClip(string s) { try { System.Windows.Clipboard.SetText(s); } catch (Exception e) { Log.Write("clipboard: " + e.Message); } }
     void Move(int d) { if (found.Count == 0) return; sel = Math.Clamp(sel + d, 0, found.Count - 1); Reveal(); Dirty = true; }
     void NextFilter(int d) { var t = Types(); if (t.Count == 0) return; int i = filter == null ? -1 : t.IndexOf(filter); i += d; filter = i < 0 || i >= t.Count ? null : t[i]; sel = 0; Update(); }
-    void Run(int i) { if (i < 0 || i >= found.Count) return; var f = found[i]; Hide(); f.Act?.Invoke(); }
+    void Run(int i) { if (i < 0 || i >= found.Count) return; var f = found[i]; Hide(); f.Act?.Invoke(); Tips.Did("search"); if (f.Type == "Clipboard") Tips.Did("copied"); if (f.Title.StartsWith('=')) Tips.Did("sums"); }
     void Changed()
     {
         all = false; blink = Clock.Now; N.GetCursorPos(out still); if (q.Length == 0) { files.Clear(); if (filter != "Apps") filter = null; } sel = 0; scr.Snap(0); Update(); int mine = ++asked; var text = q;
@@ -90,6 +90,8 @@ public class Search : Surface
 
     // ---------- finding things ----------
 
+    /// <summary>Finds Flipside's own words in English and in the language that was picked.</summary>
+    static float Named(string name, string q) { float s = Match(name, q); var t = L.T(name); return ReferenceEquals(t, name) ? s : Math.Max(s, Match(t, q)); }
     static float Match(string name, string q)
     {
         if (string.IsNullOrEmpty(name)) return 0; int i = name.IndexOf(q, StringComparison.CurrentCultureIgnoreCase);
@@ -101,7 +103,7 @@ public class Search : Surface
         ("Default apps","Browser, music, player","defaultapps","\uE7AC"),("Display","Resolution, scale, HDR","display","\uE7F4"),("Sound settings","Speakers, microphone","sound","\uE767"),("Wi-Fi settings","Networks","network-wifi","\uE701"),("Bluetooth & devices","Headphones, mice, phones","bluetooth","\uE702"),("Background","Wallpaper","personalization-background","\uE91B"),("Colours","Dark mode, accent","colors","\uE790"),("Themes","Windows themes","themes","\uE771"),("Lock screen","Picture, status","lockscreen","\uE72E"),("Taskbar","Icons, behaviour","taskbar","\uE75B"),("Start menu","Layout, folders","personalization-start","\uE8FC"),("Installed apps","Uninstall, change","appsfeatures","\uE71D"),("Startup apps","What opens at sign-in","startupapps","\uE7B5"),("Windows Update","Get updates","windowsupdate","\uE895"),("Storage","Free up space","storagesense","\uEDA2"),("Notifications","Alerts, do not disturb","notifications","\uEA8F"),("Power","Screen and sleep times","powersleep","\uE7E8"),("Mouse","Speed, buttons","mousetouchpad","\uE962"),("Keyboard","Typing, shortcuts","typing","\uE765"),("Date & time","Time zone, clock","dateandtime","\uE787"),("Language","Region, keyboards","regionlanguage","\uE774"),("Accounts","Your info","yourinfo","\uE77B"),("Privacy","Permissions","privacy","\uE72E"),("Gaming","Game mode, captures","gaming-gamebar","\uE7FC"),("Night light settings","Warmer colours","nightlight","\uF08C"),("Multitasking","Snap, desktops","multitasking","\uE7C4"),("About this PC","Specs, name","about","\uE946"),("Troubleshoot","Fix problems","troubleshoot","\uE90F"),("Fonts","Add and view fonts","fonts","\uE8D2"),("Accessibility","Text size, contrast","easeofaccess","\uE776"),("Printers & scanners","Add a printer","printers","\uE749"),("VPN","Private networks","network-vpn","\uE705") };
     static List<Found> acts; static List<Found> Acts => acts ??= new() {
         Do("Dark Mode","Switch light and dark","\uE793",()=>Theme.Set(!Theme.Light)), Do("Night Light","Warmer screen colours","\uF08C",Actions.NightLight), Do("Lock Screen","Lock this PC","\uE72E",Actions.Lock), Do("Sleep","Put this PC to sleep","\uE708",Actions.Sleep), Do("Keep Awake","Stop this PC sleeping, or let it sleep again","\uEC32",Awake.Toggle), Do("Restart","Asks first","\uE777",Actions.Restart), Do("Shut Down","Asks first","\uE7E8",Actions.ShutDown),
-        Do("Empty Recycle Bin","Asks first","\uE74D",Actions.EmptyTrash), Do("Screenshot","Capture part of the screen","\uE722",()=>Ui.After(200,Actions.Screenshot)), Do("Record Screen","Record a video","\uE7C8",()=>Ui.After(200,Actions.Record)), Do("Show Desktop","Hide every window","\uE7F4",Actions.Desktop), Do("All Windows","See everything that's open","\uE7C4",Actions.TaskView), Do("Mute","Turn sound on or off","\uE74F",()=>Sound.Mute(!Sound.Muted)), Do("Play or Pause","Control your music","\uF5B0",Media.Toggle), Do("Next Track","Skip this song","\uEB9D",Media.Next), Do("5 Minute Timer","Counts down at the top","\uE916",()=>Countdown.Start(TimeSpan.FromMinutes(5))), Do("10 Minute Timer","Counts down at the top","\uE916",()=>Countdown.Start(TimeSpan.FromMinutes(10))), Do("25 Minute Timer","Counts down at the top","\uE916",()=>Countdown.Start(TimeSpan.FromMinutes(25))), Do("Stop Timer","Ends the countdown","\uE916",Countdown.Stop), Do("Flipside Settings","Look, dock and bar","\uE713",()=>App.OpenSettings("Appearance")), Do("Quit Flipside","Bring back the normal taskbar","\uE711",App.Quit) };
+        Do("Empty Recycle Bin","Asks first","\uE74D",Actions.EmptyTrash), Do("Screenshot","Capture part of the screen","\uE722",()=>Ui.After(200,Actions.Screenshot)), Do("Record Screen","Record a video","\uE7C8",()=>Ui.After(200,Actions.Record)), Do("Show Desktop","Hide every window","\uE7F4",Actions.Desktop), Do("All Windows","See everything that's open","\uE7C4",Actions.TaskView), Do("Mute","Turn sound on or off","\uE74F",()=>Sound.Mute(!Sound.Muted)), Do("Play or Pause","Control your music","\uF5B0",Media.Toggle), Do("Next Track","Skip this song","\uEB9D",Media.Next), Do("5 Minute Timer","Counts down at the top","\uE916",()=>Countdown.Start(TimeSpan.FromMinutes(5))), Do("10 Minute Timer","Counts down at the top","\uE916",()=>Countdown.Start(TimeSpan.FromMinutes(10))), Do("25 Minute Timer","Counts down at the top","\uE916",()=>Countdown.Start(TimeSpan.FromMinutes(25))), Do("Stop Timer","Ends the countdown","\uE916",Countdown.Stop), Do("Wallpapers","Browse them on the whole screen","\uE91B",()=>App.Picker.Open()), Do("Setups","Change the whole look with one click","\uE771",()=>App.OpenSettings("Setups")), Do("Undo Setup","Go back to how your desktop was","\uE7A7",Setups.Back), Do("Widgets","Put things on your desktop, or make your own","\uE809",()=>App.OpenSettings("Widgets")), Do("Lyrics","Show or hide the words of songs","\uE8D6",()=>Lyrics.Switch(!Config.I.Lyrics)), Do("Focus Timer","Starts the minutes you picked for the focus widget","\uE916",()=>Countdown.Start(TimeSpan.FromMinutes(Config.I.FocusMinutes))), Do("Flipside Settings","Look, dock and bar","\uE713",()=>App.OpenSettings("Appearance")), Do("Quit Flipside","Bring back the normal taskbar","\uE711",App.Quit) };
     static Found Do(string t, string s, string g, Action a) => new() { Type = "Actions", Title = t, Sub = "Action · " + s, Sym = g, Act = a };
 
     List<Found> everything = new(); List<string> Types() => Order.Where(t => everything.Any(f => f.Type == t)).ToList();
@@ -116,8 +118,8 @@ public class Search : Surface
         else
         {
             foreach (var p in Apps.Known) { float s = Match(p.Value, t); if (s > 0) l.Add(AppHit(p.Key, p.Value, s + .06f)); }
-            foreach (var p in Sets) { float s = Math.Max(Match(p.n, t), Match(p.s, t) * .6f); if (s > 0) { var u = p.u; l.Add(new Found { Type = "Settings", Title = p.n, Sub = "Windows Settings · " + p.s, Sym = p.g, Score = s * .93f, Act = () => N.Open("ms-settings:" + u) }); } }
-            foreach (var a in Acts) { float s = Match(a.Title, t); if (s > 0) { a.Score = s * .97f; l.Add(a); } }
+            foreach (var p in Sets) { float s = Math.Max(Named(p.n, t), Named(p.s, t) * .6f); if (s > 0) { var u = p.u; l.Add(new Found { Type = "Settings", Title = p.n, Sub = "Windows Settings · " + p.s, Sym = p.g, Score = s * .93f, Act = () => N.Open("ms-settings:" + u) }); } }
+            foreach (var a in Acts.Concat(Setups.Everything.Select(k => Do(k.Name, "Setup, changes the whole look", "\uE771", () => Setups.Use(k))))) { float s = Named(a.Title, t); if (s > 0) { a.Score = s * .97f; l.Add(a); } }
             l.AddRange(files); foreach (var c in clips) { float s = Match(c.Title, t); if (s > 0) { c.Score = s * .5f; l.Add(c); } }
             if (Calc(t) is { } ans) l.Add(new Found { Type = "Actions", Title = "= " + ans, Sub = "Calculator · Press Enter to copy", Sym = "\uE8EF", Score = 9, Act = () => SetClip(ans) });
             if (Countdown.Read(t) is { } len) l.Add(new Found { Type = "Actions", Title = "Start a timer for " + Countdown.Say(len), Sub = "Timer · Press Enter to start", Sym = "\uE916", Score = 9, Act = () => Countdown.Start(len) });
@@ -177,11 +179,11 @@ public class Search : Surface
     protected override void Draw(float dt)
     {
         Ease(open, dt); Ease(height, dt); Ease(scr, dt); selY.To = sel * Row; if (sel == 0 && scr.V < 1) selY.Snap(0); Ease(selY, dt); float p = open.V, a = Math.Clamp(p * 1.4f, 0, 1), x = M, y = M + (1 - p) * -10, h = height.V; A = a;
-        var g = MakeGlass(x, y, WW, h, Math.Min(26, h / 2)); g.Blur = 20; g.Corner = 2.3f; g.ShadowS = 24; g.ShadowA = .15f; g.Tint = Theme.Light ? new Color4(.97f, .97f, .98f, .64f) : new Color4(.12f, .13f, .15f, .52f); Add(g); NextLayer();
+        var g = MakeGlass(x, y, WW, h, Math.Min(26, h / 2)); g.Blur = 20; g.Corner = 2.3f; g.ShadowS = 24; g.ShadowA = .15f; g.Tint = Theme.Light ? new Color4(.97f, .97f, .98f, .64f) : new Color4(.12f, .13f, .15f, .52f); Add(g, "menus"); NextLayer();
         var fg = Fg; var fg2 = Fg2; var soft = Theme.Light ? Black(.07f) : White(.10f);
-        Sym("\uE721", x + 31, y + Head / 2, 20, fg2); float tx = x + 58, tw = Measure(q, 21); bool any = q.Length > 0;
+        Sym("\uE721", x + 31, y + Head / 2, 20, fg2); float tx = x + 58; bool any = q.Length > 0; L.Raw = any; float tw = Measure(q, 21);
         if (all && any) Fill(tx - 2, y + 15, tw + 4, 28, 4, new Color4(Theme.Blue.R, Theme.Blue.G, Theme.Blue.B, .55f));
-        Text(any ? q : filter == "Apps" ? "Search apps" : "Search", tx, y, WW - 130, Head - 2, 21, any ? fg : new Color4(fg.R, fg.G, fg.B, .42f)); float cx = tx + Measure(q[..caret], 21);
+        Text(any ? q : filter == "Apps" ? "Search apps" : "Search", tx, y, WW - 130, Head - 2, 21, any ? fg : new Color4(fg.R, fg.G, fg.B, .42f)); L.Raw = true; float cx = tx + Measure(q[..caret], 21); L.Raw = false;
         if ((Clock.Now - blink) % 1060 < 560 || Clock.Now - blink < 400) Fill(cx, y + 17, 2, 25, 1, Theme.Blue); Ui.After(280, () => { if (Visible) Dirty = true; });
         var top = found.Count > 0 && sel < found.Count ? found[sel] : null;
         if (any && top != null && tw < 330) { string verb = top.Type switch { "Clipboard" => "Copy", "Web" => "Search", "Actions" => top.Title[0] == '=' ? top.Title : "Run", _ => "Open" }; Text("—  " + verb, tx + tw + 8, y, 260, Head - 2, 18, new Color4(fg.R, fg.G, fg.B, .5f)); }
@@ -196,7 +198,7 @@ public class Search : Surface
             for (int i = 0; i < found.Count; i++)
             {
                 float gx = x + 14 + i % Cols * cw, gy = y + Head + 10 + i / Cols * Cell - scr.V; if (gy > y + h || gy + Cell < y + Head) continue; int n = i; if (i == sel) Fill(gx + 5, gy, cw - 10, Cell - 6, 13, soft);
-                Icon(found[i], gx + cw / 2 - 24, gy + 9, 48); Text(found[i].Title, gx + 7, gy + 62, cw - 14, 24, 12, fg, 450, 1); var ar = Area("g" + i, gx, Math.Max(gy, y + Head), cw, Cell, () => Run(n)); ar.Enter = () => { if (Moved_()) sel = n; }; ar.Wheel = Wheel;
+                Icon(found[i], gx + cw / 2 - 24, gy + 9, 48); L.Raw = true; Text(found[i].Title, gx + 7, gy + 62, cw - 14, 24, 12, fg, 450, 1); L.Raw = false; var ar = Area("g" + i, gx, Math.Max(gy, y + Head), cw, Cell, () => Run(n)); ar.Enter = () => { if (Moved_()) sel = n; }; ar.Wheel = Wheel;
             }
             dc.PopAxisAlignedClip(); A = 1; Clicks(x, y, h); return;
         }
@@ -205,7 +207,7 @@ public class Search : Surface
         float top0 = y + Head + 46; dc.PushAxisAlignedClip(new Vortice.RawRectF(x, top0 - 2, x + WW, y + h - 6), Vortice.Direct2D1.AntialiasMode.PerPrimitive); Fill(x + 12, top0 + selY.V - scr.V, WW - 24, Row - 2, 13, soft);
         for (int i = 0; i < found.Count; i++)
         {
-            float ry = top0 + i * Row - scr.V; if (ry > y + h || ry + Row < top0) continue; int n = i; var f = found[i]; Icon(f, x + 24, ry + 10, 32); Text(f.Title, x + 68, ry + 6, WW - 100, 22, 14.5f, fg, 500); Text(f.Sub, x + 68, ry + 26, WW - 100, 18, 12, fg2);
+            float ry = top0 + i * Row - scr.V; if (ry > y + h || ry + Row < top0) continue; int n = i; var f = found[i]; Icon(f, x + 24, ry + 10, 32); L.Raw = f.Type is "Apps" or "Files" or "Clipboard"; Text(f.Title, x + 68, ry + 6, WW - 100, 22, 14.5f, fg, 500); L.Raw = false; Text(f.Sub, x + 68, ry + 26, WW - 100, 18, 12, fg2);
             var ar = Area("r" + i, x + 12, Math.Max(ry, top0), WW - 24, Row, () => Run(n)); ar.Enter = () => { if (Moved_()) sel = n; }; ar.Wheel = Wheel;
         }
         dc.PopAxisAlignedClip(); A = 1; Clicks(x, y, h);

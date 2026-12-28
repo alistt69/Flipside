@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Gloine
+
+Frosted
+Siocaithe
+
+Pills
+Capsúl
+
+Shade
+Scáth
+
+None
+Dada
+
+Solid
+Soladach
+
+Desktop
+Deasc
+
+File
+Comhad
+
+Edit
+Eagar
+
+View
+Amharc
+
+Go
+Téigh
+
+Window
+Fuinneog
+
+Add AI
+Cuir AI leis
+
+Update Flipside…
+Nuashonraigh Flipside…
+
+About Flipside
+Maidir le Flipside
+
+About
+Maidir leis
+
+Wallpapers…
+Cúlbhraití…
+
+Setups…
+Leaganacha amach…
+
+Settings…
+Socruithe…
+
+Appearance
+Cuma
+
+Report a problem…
+Tuairiscigh fadhb…
+
+Windows Settings…
+Socruithe Windows…
+
+Task Manager
+Bainisteoir Tascanna
+
+Sleep
+Codladh
+
+Restart…
+Atosaigh…
+
+Shut Down…
+Múch…
+
+Lock Screen
+Cuir glas ar an scáileán
+
+Quit Flipside
+Scoir de Flipside
+
+New Window
+Fuinneog nua
+
+Show Desktop
+Taispeáin an deasc
+
+New
+Nua
+
+New Tab
+Cluaisín nua
+
+Open…
+Oscail…
+
+Save
+Sábháil
+
+Print…
+Priontáil…
+
+Close Window
+Dún an fhuinneog
+
+Undo
+Cealaigh gníomh
+
+Redo
+Athdhéan
+
+Cut
+Gearr
+
+Copy
+Cóipeáil
+
+Paste
+Greamaigh
+
+Select All
+Roghnaigh uile
+
+Find…
+Aimsigh…
+
+Emoji & Symbols
+Emoji agus siombailí
+
+Zoom In
+Méadaigh
+
+Zoom Out
+Laghdaigh
+
+Actual Size
+Fíormhéid
+
+Reload
+Athlódáil
+
+Full Screen
+Lánscáileán
+
+All Windows
+Gach fuinneog
+
+Back
+Siar
+
+Forward
+Ar aghaidh
+
+Home
+Baile
+
+Documents
+Doiciméid
+
+Downloads
+Íoslódálacha
+
+Pictures
+Pictiúir
+
+This PC
+An ríomhaire seo
+
+Recycle Bin
+Bosca Athchúrsála
+
+Minimise
+Íoslaghdaigh
+
+Restore Size
+Cuir an méid ar ais
+
+Fill Screen
+Líon an scáileán
+
+Left Half
+An leath chlé
+
+Right Half
+An leath dheas
+
+Try it
+Bain triail as
+
+Wallpapers that move
+Cúlbhraití a bhogann
+
+Twenty of them, and some dance to your music.
+Tá fiche ann, agus damhsaíonn cuid acu le do cheol.
+
+Pick one
+Roghnaigh ceann
+
+Search everything
+Cuardaigh rud ar bith
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Brúigh an eochair Windows agus tosaigh ag clóscríobh. Tagann aipeanna, comhaid agus socruithe ar fad aníos.
+
+Peek at open windows
+Féach ar d’fhuinneoga oscailte
+
+Rest your mouse on an app in the dock to see its windows live.
+Coinnigh an luch os cionn aipe sa duga chun a fuinneoga a fheiceáil beo.
+
+Wi-Fi, sound and brightness
+Wi-Fi, fuaim agus gile
+
+They're all behind this button, with dark mode and screenshots.
+Tá siad ar fad taobh thiar den chnaipe seo, le mód dorcha agus gabhálacha scáileáin.
+
+Open it
+Oscail
+
+A whole new look in one click
+Cuma úrnua le cliceáil amháin
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Athraíonn leagan amach an cúlbhrat, na deilbhíní, an duga agus na giuirléidí le chéile.
+
+See them
+Féach
+
+Setups
+Leaganacha amach
+
+Set a timer by typing
+Socraigh amadóir trí chlóscríobh
+
+Open search and type “timer 10” for ten minutes.
+Oscail an cuardach agus clóscríobh “timer 10” le haghaidh deich nóiméad.
+
+Put a clock on your desktop
+Cuir clog ar an deasc
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Nó féilire, grianghraf, staid an ríomhaire, nó ceann a rinne tú féin.
+
+Choose widgets
+Roghnaigh giuirléidí
+
+Widgets
+Giuirléidí
+
+Make a folder in the dock
+Déan fillteán sa duga
+
+Drag one app onto another and hold it there for a moment.
+Tarraing aip amháin ar aip eile agus coinnigh ansin í ar feadh nóiméid.
+
+Change every part
+Athraigh gach cuid
+
+Icons, dock, top bar, clock and font each have their own styles.
+Tá a stíleanna féin ag na deilbhíní, an duga, an barra uachtair, an clog agus an cló.
+
+Open Styles
+Oscail Stíleanna
+
+Styles
+Stíleanna
+
+Transparent
+Tréshoilseach
+
+Normal
+Gnáth
+
+Classic
+Clasaiceach
+
+Scroll to change the volume
+Scrollaigh chun an fhuaim a athrú
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Cuir an luch ar an gcallaire agus cas an roth. Balbhaíonn cliceáil dheas í.
+
+Hot corners
+Cúinní beo
+
+Push your mouse into a corner of the screen to make something happen.
+Brúigh an luch isteach i gcúinne den scáileán agus tarlóidh rud éigin.
+
+Set one up
+Socraigh ceann
+
+Nothing
+Dada
+
+Find what you copied earlier
+Aimsigh an rud a chóipeáil tú níos luaithe
+
+Search looks through the things you've copied too.
+Féachann an cuardach trí rudaí a chóipeáil tú freisin.
+
+Clipboard
+Gearrthaisce
+
+Keep your PC awake
+Coinnigh an ríomhaire ina dhúiseacht
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Cuir “Fan i do dhúiseacht” ar siúl d’íoslódáil fhada, agus ní rachaidh sé a chodladh.
+
+Show me
+Taispeáin dom
+
+The dock can go on the side
+Is féidir leis an duga suí ar an taobh
+
+Left or right leaves more room for tall windows.
+Fágann clé nó deas níos mó spáis d’fhuinneoga arda.
+
+Move it
+Bog é
+
+Desktop & Dock
+Deasc agus duga
+
+Bottom
+Bun
+
+Do sums in search
+Déan suimeanna sa chuardach
+
+Type something like 18*24 and press Enter to copy the answer.
+Clóscríobh rud mar 18*24 agus brúigh Enter chun an freagra a chóipeáil.
+
+Sing along
+Can leis
+
+The Island at the top can show the words in time with your music.
+Is féidir leis an Oileán ag an mbarr na focail a thaispeáint in am le do cheol.
+
+Turn on lyrics
+Cuir liricí ar siúl
+
+Island
+Oileán
+
+Right-click for more
+Cliceáil ar dheis le haghaidh tuilleadh
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Cliceáil ar dheis ar rud ar bith sa duga chun é a phionnáil, a dhúnadh nó fuinneog nua a oscailt.
+
+Ask an AI from the top bar
+Cuir ceist ar AI ón mbarra uachtair
+
+Connect the one you already use. Nothing is sent until you ask something.
+Ceangail an ceann a úsáideann tú cheana. Ní sheoltar dada go dtí go gcuireann tú ceist.
+
+Choose one
+Roghnaigh ceann
+
+Another tip
+Leid eile
+
+Got it
+Tuigim
+
+Light
+Geal
+
+Auto
+Uathoibríoch
+
+General
+Ginearálta
+
+Wallpaper
+Cúlbhrat
+
+Menu Bar
+Barra roghchláir
+
+Control Centre
+Ionad rialaithe
+
+Spotlight
+Spotlight
+
+Tips
+Leideanna
+
+Search
+Cuardach
+
+Same as Windows
+Mar atá Windows
+
+Language
+Teanga
+
+Flipside's own words. Apps and Windows keep theirs.
+Focail Flipside féin amháin. Coinníonn aipeanna agus Windows a gcuid féin.
+
+Open Flipside when you sign in
+Oscail Flipside nuair a shíneann tú isteach
+
+Starts with Windows.
+Tosaíonn sé le Windows.
+
+Hide the Windows taskbar
+Folaigh tascbharra Windows
+
+It comes straight back when you quit Flipside.
+Tagann sé ar ais an nóiméad a scoireann tú de Flipside.
+
+Show Flipside on every screen
+Taispeáin Flipside ar gach scáileán
+
+The dock and the bar at the top appear on all your monitors.
+Bíonn an duga agus an barra uachtair ar do mhonatóirí uile.
+
+Hide the Windows taskbar on my other screens too
+Folaigh tascbharra Windows ar mo scáileáin eile freisin
+
+Screenshots
+Gabhálacha scáileáin
+
+Show Flipside in screenshots and recordings
+Taispeáin Flipside i ngabhálacha agus i dtaifeadtaí
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Fad is atá sé seo ar siúl, coinníonn an ghloine pictiúr socair den rud atá taobh thiar di, agus athnuann sí nuair a athraíonn tú fuinneog.
+
+Puts your normal taskbar back.
+Tugann sé do ghnáth-thascbharra ar ais.
+
+Quit
+Scoir
+
+Dark
+Dorcha
+
+Clear to frosted.
+Ó ghlan go siocaithe.
+
+Glass opacity
+Tiús na gloine
+
+Everything else
+Gach rud eile
+
+Icons, dock, top bar, Island, widgets, clock and font
+Deilbhíní, duga, barra uachtair, Oileán, giuirléidí, clog agus cló
+
+Each one has its own styles, shapes and colours.
+Tá a stíleanna, a chruthanna agus a dhathanna féin ag gach ceann.
+
+Dock
+Duga
+
+Show the dock
+Taispeáin an duga
+
+Size
+Méid
+
+Where it sits
+Cá suíonn sé
+
+Left
+Clé
+
+Right
+Deas
+
+Magnification
+Méadú faoin luch
+
+Hide the dock
+Folaigh an duga
+
+Never
+Riamh
+
+When a window covers it
+Nuair a chlúdaíonn fuinneog é
+
+Always
+I gcónaí
+
+Covered
+Clúdaithe
+
+Coloured window buttons
+Cnaipí fuinneoige daite
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Dúnann dearg, íoslaghdaíonn buí, uasmhéadaíonn glas. Coinníonn aipeanna a fholaíonn a gcnaipí ó chláir eile a gcuid féin.
+
+Open and close animations
+Beochan oscailte agus dúnta
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Fásann fuinneoga as an duga agus sreabhann siad ar ais isteach ann. Ar do phríomhscáileán.
+
+Never used them?
+Nár úsáid tú ceann riamh?
+
+Try one out, it takes ten seconds.
+Bain triail as ceann, tógann sé deich soicind.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Brúigh an luch isteach i gcúinne den scáileán agus coinnigh ansin í ar feadh nóiméid. Ligeann siad a scíth nuair a líonann cluiche nó físeán an scáileán.
+
+Apps
+Aipeanna
+
+Show window previews
+Taispeáin réamhamharc fuinneoige
+
+Rest the mouse on an app that's open.
+Coinnigh an luch os cionn aipe oscailte.
+
+Mark the apps that are open
+Marcáil aipeanna oscailte
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Poncanna, línte, loinnir nó fráma. Roghnaigh faoi Stíleanna.
+
+Show open apps that aren't kept in the dock
+Taispeáin aipeanna oscailte nach gcoinnítear sa duga
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Tarraing deilbhíní chun iad a atheagrú. Coinnigh ceann os cionn cinn eile chun fillteán a dhéanamh. Tarraing ceann as an duga chun é a bhaint, nó cliceáil ar dheis chun é a choinneáil.
+
+Show the menu bar
+Taispeáin an barra roghchláir
+
+24-hour clock
+Clog 24 uair
+
+Show seconds
+Taispeáin soicindí
+
+Other apps' tray icons
+Deilbhíní tráidire aipeanna eile
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Cliceáil « sa bharra chun iad a thaispeáint nó a fholú. Tagann a mhúchadh i bhfeidhm nuair a thosóidh Flipside arís.
+
+The Island
+An tOileán
+
+Show the Island
+Taispeáin an tOileán
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Capsúl beag ag barr an phríomhscáileáin. Tagann sé amach do cheol agus d’fhuaim. Coinnigh an luch air chun é a oscailt.
+
+Lyrics
+Liricí
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Taispeánann sé na focail in am leis an amhrán. Chuige sin seolann sé ainm, ealaíontóir agus fad an amhráin chuig lrclib.net, leabharlann liricí saor in aisce. As ar dtús.
+
+When a device connects
+Nuair a nascann gléas
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone nó iPad, nó aon rud atá péireáilte leis an ríomhaire seo. Taispeánann sé a ainm, agus a cheallra má tá sé ar eolas.
+
+Any device
+Gléas ar bith
+
+Apple only
+Apple amháin
+
+Off
+As
+
+Timer
+Amadóir
+
+Or open search and type “timer 10”.
+Nó oscail an cuardach agus clóscríobh “timer 10”.
+
+Start a timer
+Tosaigh amadóir
+
+1 minute
+1 nóiméad
+
+5 minutes
+5 nóiméad
+
+10 minutes
+10 nóiméad
+
+25 minutes
+25 nóiméad
+
+1 hour
+1 uair an chloig
+
+Music
+Ceol
+
+Music wallpapers
+Cúlbhraití ceoil
+
+Eight that move to whatever your PC is playing.
+Ocht gcinn a bhogann le cibé rud atá do ríomhaire ag seinm.
+
+Browse
+Brabhsáil
+
+Bars and wallpapers in
+Dath na mbarraí agus na gcúlbhrat
+
+The colour of everything that moves to music.
+Dath gach rud a bhogann le ceol.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Éisteann siad leis an bhfuaim atá do ríomhaire ag seinm, riamh le micreafón. Ní thaifeadtar, ní shábháiltear agus ní sheoltar dada.
+
+Tiles
+Tíleanna
+
+Shortcut
+Aicearra
+
+Opens search from anywhere.
+Osclaíonn sé an cuardach ó áit ar bith.
+
+Another program is using this shortcut. Try a different one.
+Tá clár eile ag úsáid an aicearra seo. Bain triail as ceann eile.
+
+Windows key opens search
+Osclaíonn eochair Windows an cuardach
+
+Tap it on its own. Shortcuts like Win+E still work.
+Brúigh ina haonar í. Oibríonn aicearraí mar Win+E fós.
+
+Search files
+Cuardaigh comhaid
+
+Uses Windows' own index of your user folder.
+Úsáideann sé innéacs Windows féin do d’fhillteán úsáideora.
+
+Search clipboard history
+Cuardaigh stair na gearrthaisce
+
+Only if clipboard history is on in Windows (Win+V).
+Más rud é go bhfuil stair na gearrthaisce ar siúl in Windows amháin (Win+V).
+
+Web
+Gréasán
+
+Search with
+Cuardaigh le
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Duga gloine, barra roghchláir, ionad rialaithe agus cuardach do Windows 10 agus 11.
+
+Welcome screen
+Scáileán fáilte
+
+Set everything up again, and see how it all works.
+Socraigh gach rud arís, agus féach conas a oibríonn sé.
+
+Open
+Oscail
+
+What's new
+Cad atá nua
+
+The newest things in Flipside, in moving pictures.
+Na rudaí is nuaí in Flipside, i bpictiúir bheo.
+
+Show
+Taispeáin
+
+Get help, hear about new versions and show off your desktop.
+Faigh cabhair, cloisfidh tú faoi leaganacha nua, agus taispeáin do dheasc.
+
+Join
+Glac páirt
+
+Its files
+A chomhaid
+
+Your settings and a log. They stay on this PC.
+Do shocruithe agus logchomhad. Fanann siad ar an ríomhaire seo.
+
+Updates
+Nuashonruithe
+
+Newer versions
+Leaganacha níos nuaí
+
+Look for new versions
+Lorg leaganacha nua
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Fiafraíonn sé de GitHub uair sa lá cén leagan is nuaí. Ní shuiteáiltear dada go dtí go mbrúnn tú Nuashonraigh.
+
+Everything Flipside can do that's easy to miss.
+Gach rud is féidir le Flipside a dhéanamh agus atá éasca a chailleadh.
+
+Point things out
+Taispeáin rudaí dom
+
+A small note about something you haven't used yet. One a day at most.
+Nóta beag faoi rud nár úsáid tú fós. Ceann amháin sa lá ar a mhéad.
+
+Not tried yet
+Gan triail fós
+
+You've used these
+D’úsáid tú iad seo
+
+Not chosen yet
+Gan roghnú fós
+
+Show the AI button
+Taispeáin an cnaipe AI
+
+In the bar at the top of the screen.
+Sa bharra ag barr an scáileáin.
+
+Your AI
+Do AI
+
+Pick who answers your questions.
+Roghnaigh cé a fhreagraíonn do cheisteanna.
+
+Model
+Samhail
+
+Bigger models answer better and use up more.
+Freagraíonn samhlacha níos mó níos fearr agus úsáideann siad níos mó.
+
+Checking…
+Á sheiceáil…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Aip ar leith saor in aisce. Roghnaigh a samhail trí chliceáil ar an ainm sa chomhrá.
+
+Don't have it?
+Nach bhfuil sé agat?
+
+Get Ollama
+Faigh Ollama
+
+Not running
+Níl sé ag rith
+
+Running, no models yet
+Ag rith, gan samhlacha fós
+
+Ready, 1 model
+Réidh, 1 samhail
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Cuirtear glas ar eochracha le criptiú Windows féin, mar sin is é do chuntas Windows ar an ríomhaire seo amháin a osclaíonn iad. Ní sheoltar eochair ach chuig an gcomhlacht ar leis í.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Ní sheolann Flipside dada go dtí go gcuireann tú ceist, agus ansin ní sheolann sé ach chuig an AI a roghnaigh tú. Ní shábhálann sé do chomhráite, ach féadfaidh an comhlacht sin an méid a sheolann tú a choinneáil. Níl eochair i síntiús Claude nó ChatGPT, mar sin roghnaigh aip Claude nó suíomh ChatGPT dóibh sin.
+
+Saved
+Sábháilte
+
+Flipside never shows it again.
+Ní thaispeánann Flipside arís í.
+
+Remove
+Bain
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Níl cuma eochrach air sin. Cóipeáil arís í agus greamaigh ar fad í.
+
+Windows couldn't save that key.
+Níorbh fhéidir le Windows an eochair sin a shábháil.
+
+Paste your key
+Greamaigh d’eochair
+
+Google gives you a key for free
+Tugann Google eochair duit saor in aisce
+
+Make a key
+Cruthaigh eochair
+
+Free use has a daily limit.
+Tá teorainn laethúil le húsáid saor in aisce.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Tá sé saor in aisce ceann a dhéanamh. Íocann tú in aghaidh na ceiste, an-bheagán de ghnáth.
+
+See them big
+Féach orthu go mór
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Brabhsáil iad ar fad ar lánscáileán, cinn do Wallpaper Engine san áireamh.
+
+Browse everything on the whole screen.
+Brabhsáil iad ar fad ar lánscáileán.
+
+How a new one arrives
+Conas a thagann ceann nua isteach
+
+Between Flipside's own wallpapers.
+Idir cúlbhraití Flipside féin.
+
+Circle
+Ciorcal
+
+Wipe
+Glanadh
+
+Slide
+Sleamhnú
+
+Fade
+Céimniú
+
+Motion
+Gluaiseacht
+
+Turn it off to keep the picture still. That also saves power.
+Múch é seo chun an pictiúr a choinneáil socair. Sábhálann sé sin cumhacht freisin.
+
+Rest when you're away
+Lig scíth nuair atá tú imithe
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Tar éis cúig nóiméad gan luch ná méarchlár, stopann rudaí atá ag bogadh go dtí go dtagann tú ar ais. Ní tharlaíonn sé nuair atá ceol nó físeán ar siúl.
+
+Flowing colours
+Dathanna a shreabhann
+
+Handmade
+Lámhdhéanta
+
+Space
+An spás
+
+Moves to your music
+Bogann siad le do cheol
+
+Colour of the music ones
+Dath na gcinn cheoil
+
+It can follow the cover of the song that's playing.
+Is féidir leis clúdach an amhráin atá ar siúl a leanúint.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Éisteann siad seo leis an bhfuaim atá do ríomhaire ag seinm, riamh le micreafón. Ní thaifeadtar, ní shábháiltear agus ní sheoltar dada.
+
+Add a video
+Cuir físeán leis
+
+Choose a video
+Roghnaigh físeán
+
+Your videos
+D’fhíseáin
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Seinneann cúlbhraití gan fuaim agus cuirtear ar sos iad nuair a chlúdaíonn fuinneog nó cluiche an scáileán.
+
+From your Wallpaper Engine
+Ó do Wallpaper Engine
+
+Your Steam wallpapers
+Do chúlbhraití Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Taispeánta go mór, lena n-ainmneacha. Is é Wallpaper Engine a sheinneann iad, mar sin ní athraíonn an lasc Gluaiseacht iad. Fágtar amach aon rud atá marcáilte do dhaoine fásta.
+
+From the cover
+Ón gclúdach
+
+White
+Bán
+
+Blue
+Gorm
+
+Green
+Glas
+
+Amber
+Ómra
+
+Coral
+Coiréal
+
+Pink
+Bándearg
+
+Violet
+Corcairghorm
+
+Remove from this list
+Bain den liosta seo
+
+Move them around
+Bog thart iad
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Tá siad faoi ghlas ina n-áit go dtí go gcuireann tú é seo ar siúl. Tarraing iad cibé áit is mian leat, ansin cliceáil an tic gorm.
+
+1 line
+1 líne
+
+Change
+Athraigh
+
+Make your own
+Déan do cheann féin
+
+Pick what it shows, how big and in which colours.
+Roghnaigh cad a thaispeánann sé, cé chomh mór is atá sé agus na dathanna.
+
+New widget
+Giuirléid nua
+
+My widget
+Mo ghiuirléid
+
+Day
+Lá
+
+Medium
+Meánach
+
+Time
+Am
+
+Huge
+Ollmhór
+
+Date
+Dáta
+
+Small
+Beag
+
+Yours
+Do chuid féin
+
+Ready-made
+Réamhdhéanta
+
+Colours
+Dathanna
+
+Photo
+Grianghraf
+
+No photo yet
+Gan grianghraf fós
+
+Choose
+Roghnaigh
+
+Focus timer
+Amadóir fócais
+
+Minutes
+Nóiméid
+
+World clocks
+Cloig an domhain
+
+Middle
+Lár
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Suíonn giuirléidí ar do chúlbhrat, taobh thiar de d’fhuinneoga, ar an bpríomhscáileán. Cliceáil ar dheis ar cheann le haghaidh tuilleadh.
+
+Text
+Téacs
+
+Six letters and digits, like FF8800
+Sé litir agus uimhir, mar FF8800
+
+Tall
+Ard
+
+Big
+Mór
+
+Name
+Ainm
+
+Shape
+Cruth
+
+In the middle
+Sa lár
+
+Or against the left side.
+Nó in aghaidh an taoibh chlé.
+
+Your own words
+D’fhocail féin
+
+Hello
+Dia duit
+
+Turn lyrics on under Island to see the words.
+Cuir liricí ar siúl faoi Oileán chun na focail a fheiceáil.
+
+Line
+Líne
+
+Up
+Suas
+
+Down
+Síos
+
+Add a line
+Cuir líne leis
+
+Add
+Cuir leis
+
+What it shows
+Cad a thaispeánann sé
+
+Pick a pair
+Roghnaigh péire
+
+Or type your own.
+Nó clóscríobh do chuid féin.
+
+Finished?
+Críochnaithe?
+
+It's already on your desktop.
+Tá sé ar do dheasc cheana.
+
+Delete
+Scrios
+
+Done
+Déanta
+
+Changed your mind?
+Ar athraigh tú d’intinn?
+
+Puts everything back to how it was before the last setup.
+Cuireann sé gach rud ar ais mar a bhí roimh an leagan amach deireanach.
+
+Go back
+Téigh siar
+
+Right-click one of yours to remove it.
+Cliceáil ar dheis ar cheann leat chun é a bhaint.
+
+Keep the way it looks now
+Coinnigh an chuma reatha
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Sábhálann sé an cúlbhrat, dathanna, deilbhíní, duga agus giuirléidí.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Athraíonn leagan amach an cúlbhrat, mód geal nó dorcha, deilbhíní, duga agus giuirléidí. Fanann d’aipeanna agus gach rud eile mar atá siad.
+
+Clear
+Glan
+
+Outline
+Imlíne
+
+Default
+Réamhshocrú
+
+Tinted
+Daite
+
+Bold
+Trom
+
+Pixel
+Picteilín
+
+Pastel
+Pastal
+
+Neon
+Neon
+
+Mono
+Mona
+
+Circles
+Ciorcail
+
+Dotted
+Poncach
+
+Squares
+Cearnóga
+
+Hexagons
+Heicseagáin
+
+Flowers
+Bláthanna
+
+After hours
+Tar éis dúnta
+
+Ink
+Dúch
+
+Sunday paper
+Páipéar an Domhnaigh
+
+Glass tiles
+Tíleanna gloine
+
+Paper
+Páipéar
+
+Red
+Dearg
+
+Sherbet
+Sorbet
+
+Butter
+Im
+
+Mint
+Miontas
+
+Rose
+Rós
+
+Lilac
+Craobh liathchorcra
+
+Deep end
+Uisce domhain
+
+Navy
+Dúghorm
+
+Record shop
+Siopa ceirníní
+
+Greenhouse
+Teach gloine
+
+Forest
+Foraois
+
+Arcade
+Stuara
+
+Far out
+I bhfad ar shiúl
+
+Bare
+Simplí
+
+No tile
+Gan tíl
+
+Late shift
+Seal oíche
+
+Glow
+Loinnir
+
+Rings
+Fáinní
+
+Black
+Dubh
+
+Cartridge
+Cartús
+
+Lines
+Línte
+
+Typewriter
+Clóscríobhán
+
+Soft play
+Súgradh bog
+
+Minimal
+Íosta
+
+Friendly
+Cairdiúil
+
+Cover
+Clúdach
+
+Dots
+Poncanna
+
+Before
+Roimhe
+
+Go back to how it was
+Cuir ar ais mar a bhí
+
+Save this one…
+Sábháil é seo…
+
+Drops
+Braonta
+
+Leaves
+Duilleoga
+
+Frame
+Fráma
+
+Roman
+Rómhánach
+
+Digital
+Digiteach
+
+Clean
+Glan simplí
+
+Bookish
+Leabhar
+
+Handwritten
+Lámhscríofa
+
+Comic
+Greannán
+
+Style
+Stíl
+
+Colour
+Dath
+
+No colour
+Gan dath
+
+Corners
+Cúinní
+
+Square to round.
+Ó chearnach go cruinn.
+
+Surprise me
+Cuir iontas orm
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Meascann sé cuma nua. Fanann an cúlbhrat agus na giuirléidí mar a bhfuil siad.
+
+Back to normal
+Ar ais go gnáth
+
+Every style on this page, the way Flipside comes.
+Gach stíl ar an leathanach seo, mar a thagann Flipside.
+
+Reset
+Athshocraigh
+
+Icons
+Deilbhíní
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Taispeánann Poncach, Imlíne agus Mona a ndathanna nuair atá an luch orthu.
+
+Rounded
+Cruinnithe
+
+For the Tinted style.
+Don stíl Daite.
+
+Stretch across the screen
+Sín trasna an scáileáin
+
+From one side to the other, like a taskbar.
+Ó thaobh go taobh, cosúil le tascbharra.
+
+Open apps
+Aipeanna oscailte
+
+Mark
+Marc
+
+Turned off right now. Picking one turns them back on.
+As faoi láthair. Má roghnaíonn tú ceann, cuirtear ar siúl arís é.
+
+Black or white, whichever shows best
+Dubh nó bán, cibé acu is fearr a fheictear
+
+Top bar
+Barra uachtair
+
+Not for Shade or None.
+Ní do Scáth ná Dada.
+
+Cover takes its colour from the song that's playing.
+Tógann Clúdach a dhath ón amhrán atá ar siúl.
+
+Always dark enough to read.
+Dorcha go leor le léamh i gcónaí.
+
+Widgets you've given their own colours keep them.
+Coinníonn giuirléidí ar thug tú a ndathanna féin dóibh iad.
+
+Clock
+Clog
+
+Menus, search and control centre
+Roghchláir, cuardach agus ionad rialaithe
+
+Letters
+Litreacha
+
+Font
+Cló
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Tá mód geal agus dorcha agus cé chomh glan is atá an ghloine faoi Cuma. Sábháil cuma iomlán faoi Leaganacha amach.
+
+The time on a glass dial.
+An t-am ar aghaidh cloig gloine.
+
+PC stats
+Staid an ríomhaire
+
+Processor, memory and storage.
+Próiseálaí, cuimhne agus stóras.
+
+Calendar
+Féilire
+
+Today and the month around it.
+Inniu, agus an mhí ina bhfuil sé.
+
+Now playing
+Ag seinm anois
+
+The song, its cover and buttons, with bars that follow the sound.
+An t-amhrán, a chlúdach agus a chnaipí, le barraí a leanann an fhuaim.
+
+The words, in time with the song.
+Na focail, in am leis an amhrán.
+
+Visualizer
+Amharcléiriú
+
+Just the bars, moving to your music.
+Na barraí amháin, ag bogadh le do cheol.
+
+Click to start. Scroll on it to change the minutes.
+Cliceáil chun tosú. Scrollaigh air chun na nóiméid a athrú.
+
+The time in three places.
+An t-am i dtrí áit.
+
+One of your pictures, on your desktop.
+Ceann de do phictiúir, ar an deasc.
+
+Processor
+Próiseálaí
+
+Memory
+Cuimhne
+
+Storage
+Stóras
+
+Done editing
+Críochnaigh an eagarthóireacht
+
+Edit widgets
+Cuir giuirléidí in eagar
+
+Hide this widget
+Folaigh an ghiuirléid seo
+
+Put widgets back in the corner
+Cuir giuirléidí ar ais sa chúinne
+
+Widget Settings…
+Socruithe giuirléide…
+
+Sky
+Spéir
+
+Your own
+Do rogha féin
+
+Square
+Cearnach
+
+Wide
+Leathan
+
+Music bars
+Barraí ceoil
+
+Nothing playing
+Níl dada ag seinm
+
+Play something in any app
+Seinn rud éigin in aip ar bith
+
+Lyrics are off
+Tá liricí múchta
+
+This player doesn't say where it is
+Ní deir an seinnteoir seo cá bhfuil sé
+
+Asks lrclib.net for the words of each song
+Iarrann sé focail gach amhráin ar lrclib.net
+
+Turn on
+Cuir ar siúl
+
+Click to stop
+Cliceáil chun stopadh
+
+min focus
+nóim fócais
+
+Tomorrow
+Amárach
+
+Yesterday
+Inné
+
+Today
+Inniu
+
+Click to choose a photo
+Cliceáil chun grianghraf a roghnú
+
+That photo isn't there any more
+Níl an grianghraf sin ann níos mó
+
+Choose a photo
+Roghnaigh grianghraf
+
+Time with seconds
+Am le soicindí
+
+Greeting
+Beannacht
+
+Battery
+Ceallra
+
+Song
+Amhrán
+
+Artist
+Ealaíontóir
+
+Large
+Mór
+
+Good night
+Oíche mhaith
+
+Good morning
+Maidin mhaith
+
+Good afternoon
+Tráthnóna maith
+
+Good evening
+Tráthnóna maith
+
+Plugged in
+Ag luchtú
+
+No timer
+Gan amadóir
+
+Empty
+Folamh
+
+Choose a photo…
+Roghnaigh grianghraf…
+
+Change this widget…
+Athraigh an ghiuirléid seo…
+
+Colour…
+Dath…
+
+Your own…
+Do rogha féin…
+
+Bluetooth
+Bluetooth
+
+Network
+Líonra
+
+Now Playing
+Ag seinm anois
+
+Dark Mode
+Mód dorcha
+
+Night Light
+Solas oíche
+
+Second Screen
+Dara scáileán
+
+Screenshot
+Gabháil scáileáin
+
+Screen Recording
+Taifeadadh scáileáin
+
+Keep Awake
+Fan i do dhúiseacht
+
+Focus
+Fócas
+
+Display
+Scáileán
+
+Sound
+Fuaim
+
+Not available
+Níl sé ar fáil
+
+On
+Ar siúl
+
+This screen can't be dimmed from Windows
+Ní féidir an scáileán seo a dhoirchiú ó Windows
+
+Edit Controls
+Cuir rialtáin in eagar
+
+Not Playing
+Níl sé ag seinm
+
+No paired devices
+Gan gléasanna péireáilte
+
+Bluetooth is off
+Tá Bluetooth múchta
+
+Bluetooth Settings…
+Socruithe Bluetooth…
+
+Output
+Aschur
+
+Looking for speakers…
+Ag lorg callairí…
+
+Play something and it shows up here
+Seinn rud éigin agus feicfidh tú anseo é
+
+Time's up
+Tá an t-am istigh
+
+Again
+Arís
+
+Stop
+Stop
+
++1 min
++1 nóim
+
+This player doesn't say where it is in the song
+Ní deir an seinnteoir seo cá bhfuil sé san amhrán
+
+Stop the timer
+Stop an t-amadóir
+
+Music wallpapers…
+Cúlbhraití ceoil…
+
+Hide the Island
+Folaigh an tOileán
+
+Island Settings…
+Socruithe an Oileáin…
+
+Connected
+Nasctha
+
+Case
+Cás
+
+Empty Recycle Bin…
+Folmhaigh an Bosca Athchúrsála…
+
+Rename…
+Athainmnigh…
+
+Take it apart
+Scaoil an fillteán
+
+Remove from Dock
+Bain den duga
+
+Keep in Dock
+Coinnigh sa duga
+
+Put in a folder…
+Cuir i bhfillteán…
+
+New folder
+Fillteán nua
+
+Show in File Explorer
+Taispeáin in File Explorer
+
+Dock Settings…
+Socruithe an duga…
+
+Take out of the folder
+Tóg as an bhfillteán
+
+Name this folder
+Tabhair ainm ar an bhfillteán seo
+
+Cancel
+Cealaigh
+
+Settings
+Socruithe
+
+Files
+Comhaid
+
+Actions
+Gníomhartha
+
+Default apps
+Aipeanna réamhshocraithe
+
+Browser, music, player
+Brabhsálaí, ceol, seinnteoir
+
+Resolution, scale, HDR
+Taifeach, scála, HDR
+
+Sound settings
+Socruithe fuaime
+
+Speakers, microphone
+Callairí, micreafón
+
+Wi-Fi settings
+Socruithe Wi-Fi
+
+Networks
+Líonraí
+
+Bluetooth & devices
+Bluetooth agus gléasanna
+
+Headphones, mice, phones
+Cluasáin, luch, fón
+
+Background
+Cúlra
+
+Dark mode, accent
+Mód dorcha, dath béime
+
+Themes
+Téamaí
+
+Windows themes
+Téamaí Windows
+
+Lock screen
+Scáileán glasála
+
+Picture, status
+Pictiúr, stádas
+
+Taskbar
+Tascbharra
+
+Icons, behaviour
+Deilbhíní, iompar
+
+Start menu
+Roghchlár tosaigh
+
+Layout, folders
+Leagan amach, fillteáin
+
+Installed apps
+Aipeanna suiteáilte
+
+Uninstall, change
+Díshuiteáil, athraigh
+
+Startup apps
+Aipeanna tosaithe
+
+What opens at sign-in
+Cad a osclaíonn ag síniú isteach
+
+Windows Update
+Windows Update
+
+Get updates
+Faigh nuashonruithe
+
+Free up space
+Saor spás
+
+Notifications
+Fógraí
+
+Alerts, do not disturb
+Foláirimh, ná cuir isteach orm
+
+Power
+Cumhacht
+
+Screen and sleep times
+Amanna scáileáin agus codlata
+
+Mouse
+Luch
+
+Speed, buttons
+Luas, cnaipí
+
+Keyboard
+Méarchlár
+
+Typing, shortcuts
+Clóscríobh, aicearraí
+
+Date & time
+Dáta agus am
+
+Time zone, clock
+Crios ama, clog
+
+Region, keyboards
+Réigiún, méarchláir
+
+Accounts
+Cuntais
+
+Your info
+D’fhaisnéis
+
+Privacy
+Príobháideachas
+
+Permissions
+Ceadanna
+
+Gaming
+Cluichí
+
+Game mode, captures
+Mód cluiche, taifeadtaí
+
+Night light settings
+Socruithe solais oíche
+
+Warmer colours
+Dathanna níos teo
+
+Multitasking
+Iltascáil
+
+Snap, desktops
+Fuinneoga a ghreamú, deasca
+
+About this PC
+Maidir leis an ríomhaire seo
+
+Specs, name
+Sonraí, ainm
+
+Troubleshoot
+Fabhtcheartú
+
+Fix problems
+Deisigh fadhbanna
+
+Fonts
+Clónna
+
+Add and view fonts
+Cuir clónna leis agus féach orthu
+
+Accessibility
+Inrochtaineacht
+
+Text size, contrast
+Méid téacs, codarsnacht
+
+Printers & scanners
+Printéirí agus scanóirí
+
+Add a printer
+Cuir printéir leis
+
+Private networks
+Líonraí príobháideacha
+
+Switch light and dark
+Athraigh idir geal agus dorcha
+
+Warmer screen colours
+Dathanna scáileáin níos teo
+
+Lock this PC
+Cuir glas ar an ríomhaire seo
+
+Put this PC to sleep
+Cuir an ríomhaire seo a chodladh
+
+Stop this PC sleeping, or let it sleep again
+Ná lig don ríomhaire dul a chodladh, nó lig dó arís
+
+Restart
+Atosaigh
+
+Asks first
+Fiafraíonn sé ar dtús
+
+Shut Down
+Múch
+
+Empty Recycle Bin
+Folmhaigh an Bosca Athchúrsála
+
+Capture part of the screen
+Gabh cuid den scáileán
+
+Record Screen
+Taifead an scáileán
+
+Record a video
+Taifead físeán
+
+Hide every window
+Folaigh gach fuinneog
+
+See everything that's open
+Féach gach rud atá oscailte agat
+
+Mute
+Balbhaigh
+
+Turn sound on or off
+Cuir an fhuaim ar siúl nó as
+
+Play or Pause
+Seinn nó cuir ar sos
+
+Control your music
+Rialaigh do cheol
+
+Next Track
+An chéad amhrán eile
+
+Skip this song
+Léim thar an amhrán seo
+
+5 Minute Timer
+Amadóir 5 nóiméad
+
+Counts down at the top
+Comhaireann sé síos ag an mbarr
+
+10 Minute Timer
+Amadóir 10 nóiméad
+
+25 Minute Timer
+Amadóir 25 nóiméad
+
+Stop Timer
+Stop an t-amadóir
+
+Ends the countdown
+Críochnaíonn sé an comhaireamh síos
+
+Wallpapers
+Cúlbhraití
+
+Browse them on the whole screen
+Brabhsáil iad ar lánscáileán
+
+Change the whole look with one click
+Athraigh an chuma ar fad le cliceáil amháin
+
+Undo Setup
+Cealaigh an leagan amach
+
+Go back to how your desktop was
+Cuir an deasc ar ais mar a bhí
+
+Put things on your desktop, or make your own
+Cuir rudaí ar an deasc, nó déan do chuid féin
+
+Show or hide the words of songs
+Taispeáin nó folaigh focail amhrán
+
+Focus Timer
+Amadóir fócais
+
+Starts the minutes you picked for the focus widget
+Tosaíonn sé na nóiméid a roghnaigh tú don ghiuirléid fócais
+
+Look, dock and bar
+Cuma, duga agus barra
+
+Bring back the normal taskbar
+Tabhair an gnáth-thascbharra ar ais
+
+Setup, changes the whole look
+Leagan amach, athraíonn sé an chuma ar fad
+
+Calculator · Press Enter to copy
+Áireamhán · Brúigh Enter chun cóipeáil
+
+Timer · Press Enter to start
+Amadóir · Brúigh Enter chun tosú
+
+Web · Your browser
+Gréasán · Do bhrabhsálaí
+
+App
+Aip
+
+Search apps
+Cuardaigh aipeanna
+
+Run
+Rith
+
+Moving
+Beo
+
+Your Windows wallpaper
+Do chúlbhrat Windows
+
+Picture
+Pictiúr
+
+Video
+Físeán
+
+Asking Wallpaper Engine…
+Ag fiafraí de Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Tagann sé go mall, mar is é Wallpaper Engine féin a thaispeánann é
+
+Next kind
+An chéad chineál eile
+
+Use it
+Úsáid
+
+Close
+Dún
+
+Silk
+Síoda
+
+Tide
+Taoide
+
+Dunes
+Dumhcha
+
+Fern
+Raithneach
+
+Petals
+Peitil
+
+Graphite
+Graifít
+
+Cut paper
+Páipéar gearrtha
+
+Marbled ink
+Dúch marmair
+
+Retro print
+Prionta retro
+
+Black hole
+Poll dubh
+
+Galaxy
+Réaltra
+
+Eclipse
+Urú
+
+Bars
+Barraí
+
+Dot matrix
+Maitrís poncanna
+
+Ring
+Fáinne
+
+Wave
+Tonn
+
+Ridges
+Iomairí
+
+Record
+Ceirnín
+
+Ripples
+Cuilithíní
+
+Skyline
+Spéirlíne
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Níor theastaigh ó Wallpaper Engine é sin a thaispeáint. Oscail Wallpaper Engine agus roghnaigh ansin é.
+
+This wallpaper couldn't be shown.
+Níorbh fhéidir an cúlbhrat seo a thaispeáint.
+
+That video isn't there any more.
+Níl an físeán sin ann níos mó.
+
+Windows can't play this video. Try an MP4 (H.264).
+Ní féidir le Windows an físeán seo a sheinm. Bain triail as MP4 (H.264).
+
+There's no picture in this video.
+Níl aon phictiúr san fhíseán seo.
+
+Top left
+Barr ar chlé
+
+Top right
+Barr ar dheis
+
+Bottom left
+Bun ar chlé
+
+Bottom right
+Bun ar dheis
+
+All apps
+Gach aip
+
+Show the desktop
+Taispeáin an deasc
+
+All open windows
+Gach fuinneog oscailte
+
+Lock the PC
+Cuir glas ar an ríomhaire
+
+Push your mouse into the glowing corner
+Brúigh do luch isteach sa chúinne atá ag lonrú
+
+Skip
+Léim thar
+
+That's a hot corner!
+Sin cúinne beo!
+
+You're all set
+Gach rud réidh
+
+Set more corners
+Socraigh tuilleadh cúinní
+
+Looking for the lyrics…
+Ag lorg liricí…
+
+No timed lyrics for this one
+Níl liricí amaithe don cheann seo
+
+Looking…
+Ag cuardach…
+
+You have the newest version.
+Tá an leagan is nuaí agat.
+
+Restarting…
+Ag atosú…
+
+See if there's a newer Flipside.
+Féach an bhfuil Flipside níos nuaí ann.
+
+Update
+Nuashonraigh
+
+Check
+Seiceáil
+
+A new version
+Leagan nua
+
+Couldn't reach GitHub. Try again later.
+Níorbh fhéidir teacht ar GitHub. Bain triail eile as ar ball.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Ní féidir le Flipside na comhaid ina fhillteán a athrú. Faigh an leagan nua ó GitHub ina ionad.
+
+The download came through damaged, so nothing was changed. Try again.
+Tháinig an íoslódáil damáistithe, mar sin níor athraíodh dada. Bain triail eile as.
+
+The download stopped, so nothing was changed. Try again.
+Stop an íoslódáil, mar sin níor athraíodh dada. Bain triail eile as.
+
+Flipside will be back in a moment.
+Beidh Flipside ar ais i gceann nóiméid.
+
+The update didn't work
+Níor oibrigh an nuashonrú
+
+Would you like to update?
+Ar mhaith leat nuashonrú?
+
+All your settings are just how you left them.
+Tá do shocruithe uile díreach mar a d’fhág tú iad.
+
+Not now
+Ní anois
+
+Yes, update
+Ba mhaith, nuashonraigh
+
+Open GitHub
+Oscail GitHub
+
+Nice
+Go hiontach
+
+What's new in Flipside
+Cad atá nua in Flipside
+
+Welcome to Flipside
+Fáilte go Flipside
+
+Continue
+Lean ar aghaidh
+
+Start using Flipside
+Tosaigh ag úsáid Flipside
+
+How do you want it laid out?
+Conas is mian leat é a leagan amach?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Roghnaigh ceann agus féach ar an scáileán ag athrú. Is féidir leat é a athrú níos déanaí sna Socruithe.
+
+Dock and top bar
+Duga agus barra uachtair
+
+The full Flipside look
+Cuma iomlán Flipside
+
+Just the dock
+Duga amháin
+
+Nothing at the top
+Dada ag an mbarr
+
+Just the top bar
+Barra uachtair amháin
+
+Keeps the Windows taskbar
+Coinníonn sé tascbharra Windows
+
+Show it on
+Taispeáin ar
+
+Every monitor
+Gach monatóir
+
+My main monitor only
+Mo phríomh-mhonatóir amháin
+
+It comes straight back if you quit Flipside.
+Tagann sé ar ais láithreach má scoireann tú de Flipside.
+
+Your dock
+Do dhuga
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Roghnaigh tú leagan amach gan duga, mar sin níl dada le socrú anseo.
+
+Show the dock after all
+Taispeáin an duga ar aon nós
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Tá sé ag bun an scáileáin anois. Bog iad seo agus féach air, ansin rith an luch thairis.
+
+How much icons grow
+Cé mhéad a fhásann deilbhíní
+
+When your mouse is over them.
+Nuair atá do luch os a gcionn.
+
+Show open windows
+Taispeáin fuinneoga oscailte
+
+Small live pictures when you hover over an app.
+Pictiúir bheaga bheo nuair a dhíríonn tú ar aip.
+
+The Island and widgets
+An tOileán agus na giuirléidí
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Suíonn giuirléidí ar do chúlbhrat, taobh thiar de d’fhuinneoga, mar sin feicfidh tú iad nuair a chríochnóidh tú anseo.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Capsúl ag an mbarr a thagann amach do cheol, d’fhuaim agus d’amadóirí. Coinnigh an luch air chun é a oscailt. Le haghaidh amadóra, oscail an cuardach agus clóscríobh “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Tá siad faoi ghlas ina n-áit. Cuir é seo ar siúl chun iad a tharraingt nuair a chríochnóidh tú anseo, ansin cliceáil an tic gorm chun glas a chur orthu arís.
+
+Pick your look
+Roghnaigh do chuma
+
+This changes the dock, the menus and every panel.
+Athraíonn sé seo an duga, na roghchláir agus gach painéal.
+
+Changes Windows and your apps too.
+Athraíonn sé Windows agus d’aipeanna freisin.
+
+Icon colour
+Dath na ndeilbhíní
+
+Sound and everyday things
+Fuaim agus rudaí laethúla
+
+The volume changes as you move it.
+Athraíonn an fhuaim de réir mar a bhogann tú é.
+
+Volume
+Leibhéal na fuaime
+
+Shortcuts like Win+E still work.
+Oibríonn aicearraí mar Win+E fós.
+
+Red closes, yellow minimises, green fills the screen.
+Dúnann dearg, íoslaghdaíonn buí, líonann glas an scáileán.
+
+Windows pour into the dock
+Sreabhann fuinneoga isteach sa duga
+
+When you open, close or minimise them.
+Nuair a osclaíonn, a dhúnann nó a íoslaghdaíonn tú iad.
+
+How to use it
+Conas é a úsáid
+
+Try them now if you like. Click anywhere else to close what opens.
+Bain triail as anois más mian leat. Cliceáil in áit eile chun an rud a osclaíonn a dhúnadh.
+
+Tap the Windows key
+Brúigh an eochair Windows
+
+Click the magnifying glass at the top
+Cliceáil an gloine formhéadúcháin ag an mbarr
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Cliceáil aip chun í a oscailt, cliceáil arís chun í a íoslaghdú. Tarraing chun atheagrú, cliceáil ar dheis le haghaidh tuilleadh.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Baineann na roghchláir ar chlé leis an aip atá in úsáid agat. Tá ceol, fuaim agus an clog ar dheis.
+
+Control centre
+Ionad rialaithe
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+An dá lasc bheaga in aice leis an gclog. Fuaim, gile, mód dorcha agus gabhálacha scáileáin.
+
+Window buttons
+Cnaipí fuinneoige
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Ar thaobh deas gach fuinneoige. Dúnann dearg í, íoslaghdaíonn buí í, líonann glas an scáileán.
+
+Ask an AI
+Cuir ceist ar AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Roghnaigh Claude, ChatGPT, Gemini, Muse nó ceann a ritheann ar do ríomhaire. Ní sheoltar dada go dtí go gcuireann tú ceist.
+
+Settings and quitting
+Socruithe agus scor
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Cuardaigh "Flipside" le haghaidh Socruithe, nó "Scoir de Flipside" chun gnáth-Windows a fháil ar ais.
+
+This is what it looks like once you've picked one.
+Seo an chuma a bheidh air nuair a roghnaíonn tú ceann.
+
+Easiest
+Is fusa
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Aip Claude nó suíomh ChatGPT. Osclaíonn do cheist ansin, réidh le seoladh.
+
+Free, right in the bar
+Saor in aisce, díreach sa bharra
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini le heochair saor in aisce ó Google, nó Ollama, a ritheann ar do ríomhaire féin.
+
+With your own API key
+Le d’eochair API féin
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT nó Muse sa bharra. Íocann tú iad as an méid a úsáideann tú.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Cliceáil Cuir AI leis sa bharra uachtair chun ceann a roghnú. Tá sé ceart go leor léim thairis seo freisin.
+
+Ask your AI
+Cuir ceist ar do AI
+
+Allow user tracking?
+An gceadaíonn tú rianú úsáideoirí?
+
+It shows the person who makes Flipside how many people are using it.
+Taispeánann sé do dhéantóir Flipside cé mhéad duine atá á úsáid.
+
+What it sends
+Cad a sheolann sé
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Go bhfuil Flipside ar siúl, uair gach deich nóiméad, lena leagan agus cód randamach a athraíonn gach uair a thosaíonn sé.
+
+What it never sends
+Cad nach seolann sé riamh
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+D’ainm, do chomhaid nó aon rud a dhéanann tú ar an ríomhaire. Ní shábháiltear do sheoladh idirlín.
+
+Yes, allow
+Ceadaím
+
+No thanks
+Ní cheadaím, go raibh maith agat
+
+You can change this any time in Settings, under About.
+Is féidir leat é seo a athrú am ar bith sna Socruithe, faoi Maidir leis.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Cliceáil deilbhín Flipside sa chúinne uachtarach ar chlé le haghaidh Socruithe, nó chun scor agus gnáth-Windows a fháil ar ais.\nIs féidir leat é seo a fheiceáil arís ó na Socruithe, faoi Maidir leis.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Cuardaigh "Flipside" chun Socruithe a oscailt, nó "Scoir de Flipside" chun gnáth-Windows a fháil ar ais.\nIs féidir leat é seo a fheiceáil arís ó na Socruithe, faoi Maidir leis.
+
+It didn't send. Check your internet and try again.
+Níor seoladh é. Seiceáil d’idirlíon agus bain triail eile as.
+
+Your complaint
+Do ghearán
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Seolann sé an méid a scríobhann tú, do leagan Flipside agus do leagan Windows. Ná cuir ainmneacha, pasfhocail ná aon rud príobháideach isteach, le do thoil.
+
+Send
+Seol
+
+Write a few words first.
+Scríobh cúpla focal ar dtús.
+
+Sending…
+Á sheoladh…
+
+Something wrong?
+An bhfuil rud éigin cearr?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Inis do dhéantóir Flipside é. Léitear gach ceann, ach ní féidir freagra a thabhairt ón áit seo.
+
+Complaints
+Gearáin
+
+Test
+Tástáil
+
+Server and Clients
+Freastalaí agus cliaint
+
+Find in All Scripts
+Aimsigh i ngach script
+
+Recent places
+Áiteanna le déanaí
+
+Play
+Seinn
+
+Play or Stop
+Seinn nó stop
+
+Pause
+Sos
+
+Next Frame
+An chéad fhráma eile
+
+Build Settings…
+Socruithe tógála…
+
+Build and Run
+Tóg agus rith
+
+Recent projects
+Tionscadail le déanaí
+
+Start Debugging
+Tosaigh dífhabhtú
+
+Run Without Debugging
+Rith gan dífhabhtú
+
+Command Palette…
+Pailéad orduithe…
+
+Go to File…
+Téigh chuig comhad…
+
+Find in All Files
+Aimsigh i ngach comhad
+
+Render
+Rindreáil
+
+Render Image
+Rindreáil íomhá
+
+Render Animation
+Rindreáil beochan
+
+Play Animation
+Seinn beochan
+
+Recent files
+Comhaid le déanaí
+
+Speakers
+Callairí
+
+Not connected
+Gan nascadh
+
+Data
+Sonraí
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Scrios gach rud sa Bhosca Athchúrsála go buan? Ní féidir é seo a chealú.
+
+Restart your PC now? Save your work first.
+Atosaigh do ríomhaire anois? Sábháil do chuid oibre ar dtús.
+
+Shut down your PC now? Save your work first.
+Múch do ríomhaire anois? Sábháil do chuid oibre ar dtús.
+
+Stopped.
+Stoptha.
+
+Choose your AI
+Roghnaigh do AI
+
+Switch AI
+Athraigh AI
+
+Try again
+Bain triail eile as
+
+Settings, AI
+Socruithe, AI
+
+AI settings
+Socruithe AI
+
+Google gives you one free.
+Tugann Google ceann duit saor in aisce.
+
+Making one is free, then you pay for what you use.
+Saor in aisce le déanamh, ansin íocann tú as an méid a úsáideann tú.
+
+Add key
+Cuir eochair leis
+
+Ask, and it opens in Claude
+Cuir ceist, agus osclaíonn sé in Claude
+
+Ask, and it opens in ChatGPT
+Cuir ceist, agus osclaíonn sé in ChatGPT
+
+Claude app
+Aip Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Saor in aisce, gan eochair. Osclaíonn sé do cheist in aip nó ar shuíomh Claude.
+
+ChatGPT website
+Suíomh ChatGPT
+
+Free, no key. Opens your question in your browser.
+Saor in aisce, gan eochair. Osclaíonn sé do cheist i do bhrabhsálaí.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Saor in aisce, gan eochair. Ritheann sé ar do ríomhaire féin, mar sin ní fhágann dada é.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Tá eochair de dhíth. Tá leibhéal saor in aisce ag Google, agus féadfaidh sé an méid a chlóscríobhann tú ann a úsáid chun a tháirgí a fheabhsú.
+
+Get a key
+Faigh eochair
+
+Needs an API key. You pay Anthropic for what you use.
+Tá eochair API de dhíth. Íocann tú Anthropic as an méid a úsáideann tú.
+
+Needs an API key. You pay OpenAI for what you use.
+Tá eochair API de dhíth. Íocann tú OpenAI as an méid a úsáideann tú.
+
+Needs an API key. You pay Meta for what you use.
+Tá eochair API de dhíth. Íocann tú Meta as an méid a úsáideann tú.
+
+Counting
+Comhaireamh
+
+Count me
+Comhair mise
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Taispeánann sé do dhéantóir Flipside go bhfuil cóip eile ar siúl, agus cén leagan. Ní deir sé riamh cé tú féin.
+
+left
+clé
+
+right
+deas
+
+bottom
+bun
+
+top left
+barr ar chlé
+
+top right
+barr ar dheis
+
+bottom left
+bun ar chlé
+
+bottom right
+bun ar dheis
+
+Folder
+Fillteán
+
+Speaks your language
+Labhraíonn sé do theanga
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Roghnaigh í sna Socruithe, faoi Ginearálta. Agus uair sa lá taispeánann nóta beag rud nár bhain tú triail as fós.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Athraíonn leaganacha amach an cúlbhrat, dathanna, deilbhíní, duga agus giuirléidí le chéile. Tá siad sna Socruithe, faoi Leaganacha amach, agus is féidir leat dul siar am ar bith.
+
+Make every part your own
+Déan do chuid féin de gach cuid
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Aon stíl déag deilbhíní, ocht gcruth, agus stíleanna ar leith don duga, barra uachtair, Oileán, giuirléidí, clog agus cló. Socruithe, ansin Stíleanna.
+
+See your wallpapers big
+Féach ar do chúlbhraití go mór
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Cliceáil lógó Flipside, ansin Cúlbhraití. Tá cinn do Wallpaper Engine ann freisin, má tá sé agat.
+
+Says hello to your AirPods
+Beannaíonn sé do d’AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Nuair a nascann AirPods, iPhone nó aon rud péireáilte, taispeánann an tOileán é, lena cheallra má tá sé ar eolas. Socruithe, ansin Oileán.
+
+Lyrics, and wallpapers that hear music
+Liricí, agus cúlbhraití a chloiseann ceol
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Coinnigh an luch ar an Oileán le haghaidh seinnteora iomláin. Bíonn liricí múchta go dtí go gcuireann tú ar siúl iad. Bogann ocht gcúlbhrat nua le do cheol.
+
+Make your own widgets
+Déan do ghiuirléidí féin
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Roghnaigh cad a thaispeánann siad agus tabhair a dhathanna féin do gach ceann. Tá Ag seinm anois, amadóir fócais, cloig an domhain agus grianghraf ann freisin.
+
+Dotted icons and folders
+Deilbhíní poncacha agus fillteáin
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Lasann deilbhíní poncacha i ndathanna iomlána faoin luch. Tarraing aip amháin ar aip eile sa duga chun fillteán a dhéanamh.
+
+For people who make things
+Do dhaoine a dhéanann rudaí
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Faigheann Roblox Studio, Unity, Blender agus VS Code a roghchlár féin sa bharra uachtair. Cliceáil ar dheis orthu sa duga le haghaidh do thionscadal is déanaí.
+
+AI
+AI
+
+Search languages
+Cuardaigh teangacha
+
+No language with that name.
+Níl aon teanga leis an ainm sin.
+
+Choose your language
+Roghnaigh do theanga
+
+You can change it later in Settings, under General.
+Is féidir leat í a athrú níos déanaí sna Socruithe, faoi Ginearálta.
+
+Write a script that says hello
+Scríobh script a deir dia duit
+
+Here's one in Python:
+Seo ceann in Python:
+
+Save it as *hello.py*, then run it.
+Sábháil é mar *hello.py*, ansin rith é.
+
+Save it as hello.py, then run it.
+Sábháil é mar hello.py, ansin rith é.
+
+Example, not a real answer
+Sampla, ní fíorfhreagra é
+
+Got an idea for dinner tonight?
+Aon smaoineamh don dinnéar anocht?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Cad faoi *phasta im gairleoige*? Tógann sé thart ar 15 nóiméad, agus is dócha go bhfuil an chuid is mó de agat cheana.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Cad faoi phasta im gairleoige? Tógann sé thart ar 15 nóiméad, agus is dócha go bhfuil an chuid is mó de agat cheana.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Brúigh an luch isteach sa chúinne ({0}) am ar bith le haghaidh “{1}”. Chun é a athrú, téigh go Socruithe, ansin Deasc agus duga.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Seo a áit ar an scáileán anois: {0}. Bog iad seo agus féach air, ansin rith an luch thairis.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Téigh an bealach ar fad go himeall an scáileáin ({0}) agus coinnigh an luch ansin ar feadh nóiméid.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+Tá {0} réidh. Béite atá ann, mar sin d’fhéadfadh cúpla fabht a bheith ann.
+
+Push your mouse to the {0} edge to bring it back.
+Brúigh an luch in aghaidh an imill ({0}) chun é a thabhairt ar ais.
+
+{0} needs a key first. Add one in Settings, AI.
+Tá eochair de dhíth ar {0} ar dtús. Cuir ceann leis i Socruithe, AI.
+
+{0} is ready. Your settings stay as they are.
+Tá {0} réidh. Fanann do shocruithe mar atá siad.
+
+{0}, then type an app, a file or a setting.
+{0}, ansin clóscríobh aip, comhad nó socrú.
+
+{0} needs a key before it can answer here. 
+Tá eochair de dhíth ar {0} sula bhfreagraíonn sé anseo. 
+
+Tap the Windows key or press {0}
+Brúigh an eochair Windows nó {0}
+
+What should the {0} corner do?
+Cad ba cheart don chúinne seo a dhéanamh ({0})?
+
+Search “{0}” on the web
+Cuardaigh “{0}” ar an ngréasán
+
+Windows Settings · {0}
+Socruithe Windows · {0}
+
+Clipboard · Copied {0}
+Gearrthaisce · Cóipeáladh {0}
+
+Updated to version {0}
+Nuashonraithe go leagan {0}
+
+You have {0} monitors.
+Tá {0} monatóir agat.
+
+Start a timer for {0}
+Tosaigh amadóir {0}
+
+You've tried {0} of {1}
+Bhain tú triail as {0} as {1}
+
+Downloading {0}… {1}%
+Ag íoslódáil {0}… {1}%
+
+Folder · {0} items
+Fillteán · {0} mír
+
+Ready, {0} models
+Réidh, {0} samhail
+
+Close {0} Windows
+Dún {0} fuinneog
+
+Downloading {0}
+Ag íoslódáil {0}
+
+Processor {0}%
+Próiseálaí {0}%
+
+{0} is out now
+Tá {0} amuigh
+
+You're on {0}
+Tá {0} agat
+
+Storage {0}%
+Stóras {0}%
+
+Battery {0}%
+Ceallra {0}%
+
+Action · {0}
+Gníomh · {0}
+
+Starting {0}
+Ag tosú {0}
+
+Version {0}
+Leagan {0}
+
+Memory {0}%
+Cuimhne {0}%
+
+{0} minutes
+{0} nóiméad
+
+{0} widget
+Giuirléid {0}
+
+{0} lines
+{0} líne
+
+Press {0}
+Brúigh {0}
+
+Hide {0}
+Folaigh {0}
+
+Quit {0}
+Scoir de {0}
+
+Line {0}
+Líne {0}
+
+{0} key
+Eochair {0}
+
+{0} of {1}
+{0} as {1}
+
+Ask {0}
+Cuir ceist ar {0}
+
+—  {0}
+—  {0}

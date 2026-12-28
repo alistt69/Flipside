@@ -21,7 +21,7 @@ public static class Clock { public static long Film = -1; public static long Now
 /// </summary>
 public static partial class Film
 {
-    public static bool On; public const int SW = 2160, SH = 3840, OW = 1080, OH = 1920; public static int Top;
+    public static bool On; public static int SW = 2160, SH = 3840; public const int OW = 1080, OH = 1920; public static int Top;
     static int Beats = 54, Last = 47, BF = 24; public static bool Teaser; // 150 beats a minute at 60 frames a second
     static int f; static float Beat => f / (float)BF; static float light;
     static readonly List<(int frame, Action a)> todo = new();
@@ -145,7 +145,7 @@ public static partial class Film
         var c = Config.I = new Config { DockSize = 62, DockHide = "Never", Previews = false, SearchFiles = false, SearchClipboard = false, TrayIcons = false, IconStyle = "Transparent", Island = Teaser };
         Clock.Film = 1000; Gpu.Init(); Gpu.Main.Scale = 2; Theme.Light = false; Top = 235;
         App.Popup = new Popup(); App.Preview = new Preview(); App.Control = new ControlCenter(); App.Dock = new Dock(Gpu.Main); App.Bar = new MenuBar(Gpu.Main); App.Search = new Search(); App.Chat = new Chat(); App.Island = new Island(); App.Island.Y = Top * 2;
-        if (Teaser) { c.WidgetSpots["clock"] = new[] { 372f, 418 }; c.WidgetSpots["stats"] = new[] { 548f, 418 }; c.WidgetSpots["calendar"] = new[] { 372f, 594 }; foreach (var k in Widget.Kinds) App.Widgets.Add(new Widget(k.id)); }
+        if (Teaser) { c.WidgetSpots["clock"] = new[] { 372f, 418 }; c.WidgetSpots["stats"] = new[] { 548f, 418 }; c.WidgetSpots["calendar"] = new[] { 372f, 594 }; foreach (var k in Widget.Kinds.Take(3)) App.Widgets.Add(new Widget(k.id)); }
         App.Bar.Y = Top * 2; App.Dock.Y = (1480 - 300) * 2;
 
         // demo content: a short list of well-known apps, a made-up song, everything switched on

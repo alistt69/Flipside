@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Gwydr
+
+Frosted
+Barugog
+
+Pills
+Capsiwl
+
+Shade
+Cysgod
+
+None
+Dim
+
+Solid
+Solet
+
+Desktop
+Bwrdd gwaith
+
+File
+Ffeil
+
+Edit
+Golygu
+
+View
+Gweld
+
+Go
+Mynd
+
+Window
+Ffenestr
+
+Add AI
+Ychwanegu AI
+
+Update Flipside…
+Diweddaru Flipside…
+
+About Flipside
+Ynghylch Flipside
+
+About
+Ynghylch
+
+Wallpapers…
+Papurau wal…
+
+Setups…
+Gosodiadau llawn…
+
+Settings…
+Gosodiadau…
+
+Appearance
+Golwg
+
+Report a problem…
+Rhoi gwybod am broblem…
+
+Windows Settings…
+Gosodiadau Windows…
+
+Task Manager
+Rheolwr Tasgau
+
+Sleep
+Cysgu
+
+Restart…
+Ailgychwyn…
+
+Shut Down…
+Diffodd…
+
+Lock Screen
+Cloi’r sgrin
+
+Quit Flipside
+Gadael Flipside
+
+New Window
+Ffenestr newydd
+
+Show Desktop
+Dangos y bwrdd gwaith
+
+New
+Newydd
+
+New Tab
+Tab newydd
+
+Open…
+Agor…
+
+Save
+Cadw
+
+Print…
+Argraffu…
+
+Close Window
+Cau’r ffenestr
+
+Undo
+Dadwneud
+
+Redo
+Ail-wneud
+
+Cut
+Torri
+
+Copy
+Copïo
+
+Paste
+Gludo
+
+Select All
+Dewis y cyfan
+
+Find…
+Canfod…
+
+Emoji & Symbols
+Emoji a symbolau
+
+Zoom In
+Chwyddo
+
+Zoom Out
+Lleihau
+
+Actual Size
+Maint go iawn
+
+Reload
+Ail-lwytho
+
+Full Screen
+Sgrin lawn
+
+All Windows
+Pob ffenestr
+
+Back
+Yn ôl
+
+Forward
+Ymlaen
+
+Home
+Cartref
+
+Documents
+Dogfennau
+
+Downloads
+Lawrlwythiadau
+
+Pictures
+Lluniau
+
+This PC
+Y PC hwn
+
+Recycle Bin
+Bin Ailgylchu
+
+Minimise
+Lleihau ffenestr
+
+Restore Size
+Adfer maint
+
+Fill Screen
+Llenwi’r sgrin
+
+Left Half
+Hanner chwith
+
+Right Half
+Hanner de
+
+Try it
+Rhoi cynnig arni
+
+Wallpapers that move
+Papurau wal sy’n symud
+
+Twenty of them, and some dance to your music.
+Mae ugain ohonyn nhw, ac mae rhai’n dawnsio i dy gerddoriaeth.
+
+Pick one
+Dewis un
+
+Search everything
+Chwilio am unrhyw beth
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Pwysa’r fysell Windows a dechrau teipio. Mae apiau, ffeiliau a gosodiadau i gyd yn ymddangos.
+
+Peek at open windows
+Cipolwg ar dy ffenestri agored
+
+Rest your mouse on an app in the dock to see its windows live.
+Dal y llygoden dros ap yn y doc i weld ei ffenestri’n fyw.
+
+Wi-Fi, sound and brightness
+Wi-Fi, sain a disgleirdeb
+
+They're all behind this button, with dark mode and screenshots.
+Maen nhw i gyd y tu ôl i’r botwm hwn, gyda modd tywyll a sgrinluniau.
+
+Open it
+Agor
+
+A whole new look in one click
+Golwg hollol newydd mewn un clic
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Mae gosodiad llawn yn newid y papur wal, yr eiconau, y doc a’r teclynnau gyda’i gilydd.
+
+See them
+Cael golwg
+
+Setups
+Gosodiadau llawn
+
+Set a timer by typing
+Gosod amserydd drwy deipio
+
+Open search and type “timer 10” for ten minutes.
+Agor chwilio a theipio “timer 10” am ddeg munud.
+
+Put a clock on your desktop
+Rhoi cloc ar y bwrdd gwaith
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Neu galendr, llun, sut mae’r PC, neu un o dy waith dy hun.
+
+Choose widgets
+Dewis teclynnau
+
+Widgets
+Teclynnau
+
+Make a folder in the dock
+Gwneud ffolder yn y doc
+
+Drag one app onto another and hold it there for a moment.
+Llusga un ap ar ben un arall a’i ddal yno am eiliad.
+
+Change every part
+Newid pob rhan
+
+Icons, dock, top bar, clock and font each have their own styles.
+Mae gan yr eiconau, y doc, y bar uchaf, y cloc a’r ffont eu harddulliau eu hunain.
+
+Open Styles
+Agor Arddulliau
+
+Styles
+Arddulliau
+
+Transparent
+Tryleu
+
+Normal
+Arferol
+
+Classic
+Clasurol
+
+Scroll to change the volume
+Sgrolio i newid y sain
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Rho’r llygoden ar y seinydd a throi’r olwyn. Mae clic de yn ei dewi.
+
+Hot corners
+Corneli byw
+
+Push your mouse into a corner of the screen to make something happen.
+Gwthia’r llygoden i gornel y sgrin ac mae rhywbeth yn digwydd.
+
+Set one up
+Gosod un
+
+Nothing
+Dim byd
+
+Find what you copied earlier
+Dod o hyd i’r hyn gopïaist ti’n gynt
+
+Search looks through the things you've copied too.
+Mae chwilio’n edrych drwy’r pethau rwyt ti wedi’u copïo hefyd.
+
+Clipboard
+Clipfwrdd
+
+Keep your PC awake
+Cadw’r PC yn effro
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Tro Aros yn effro ymlaen ar gyfer lawrlwythiad hir, a wnaiff e ddim cysgu.
+
+Show me
+Dangos i mi
+
+The dock can go on the side
+Gall y doc fod ar yr ochr
+
+Left or right leaves more room for tall windows.
+Mae chwith neu dde yn gadael mwy o le i ffenestri tal.
+
+Move it
+Ei symud
+
+Desktop & Dock
+Bwrdd gwaith a doc
+
+Bottom
+Gwaelod
+
+Do sums in search
+Gwneud symiau yn chwilio
+
+Type something like 18*24 and press Enter to copy the answer.
+Teipia rywbeth fel 18*24 a phwyso Enter i gopïo’r ateb.
+
+Sing along
+Canu gyda’r gân
+
+The Island at the top can show the words in time with your music.
+Gall yr Ynys ar y top ddangos y geiriau mewn pryd â dy gerddoriaeth.
+
+Turn on lyrics
+Troi geiriau caneuon ymlaen
+
+Island
+Ynys
+
+Right-click for more
+Clic de am fwy
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Rho glic de ar unrhyw beth yn y doc i’w binio, ei gau neu agor ffenestr newydd.
+
+Ask an AI from the top bar
+Gofyn i AI o’r bar uchaf
+
+Connect the one you already use. Nothing is sent until you ask something.
+Cysyllta’r un rwyt ti’n ei ddefnyddio’n barod. Does dim yn cael ei anfon nes i ti ofyn.
+
+Choose one
+Dewis un
+
+Another tip
+Awgrym arall
+
+Got it
+Iawn
+
+Light
+Golau
+
+Auto
+Awtomatig
+
+General
+Cyffredinol
+
+Wallpaper
+Papur wal
+
+Menu Bar
+Bar dewislen
+
+Control Centre
+Canolfan reoli
+
+Spotlight
+Spotlight
+
+Tips
+Awgrymiadau
+
+Search
+Chwilio
+
+Same as Windows
+Yr un fath â Windows
+
+Language
+Iaith
+
+Flipside's own words. Apps and Windows keep theirs.
+Geiriau Flipside ei hun yn unig. Mae apiau a Windows yn cadw eu rhai nhw.
+
+Open Flipside when you sign in
+Agor Flipside wrth fewngofnodi
+
+Starts with Windows.
+Yn cychwyn gyda Windows.
+
+Hide the Windows taskbar
+Cuddio bar tasgau Windows
+
+It comes straight back when you quit Flipside.
+Mae’n dod yn ôl yr eiliad rwyt ti’n gadael Flipside.
+
+Show Flipside on every screen
+Dangos Flipside ar bob sgrin
+
+The dock and the bar at the top appear on all your monitors.
+Mae’r doc a’r bar ar y top yn ymddangos ar bob un o dy fonitorau.
+
+Hide the Windows taskbar on my other screens too
+Cuddio bar tasgau Windows ar fy sgriniau eraill hefyd
+
+Screenshots
+Sgrinluniau
+
+Show Flipside in screenshots and recordings
+Dangos Flipside mewn sgrinluniau a recordiadau
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Tra bo hwn ymlaen, mae’r gwydr yn dal llun llonydd o’r hyn sydd y tu ôl iddo, ac yn adnewyddu wrth newid ffenestr.
+
+Puts your normal taskbar back.
+Yn dod â dy far tasgau arferol yn ôl.
+
+Quit
+Gadael
+
+Dark
+Tywyll
+
+Clear to frosted.
+O glir i farugog.
+
+Glass opacity
+Trwch y gwydr
+
+Everything else
+Popeth arall
+
+Icons, dock, top bar, Island, widgets, clock and font
+Eiconau, doc, bar uchaf, Ynys, teclynnau, cloc a ffont
+
+Each one has its own styles, shapes and colours.
+Mae gan bob un ei arddulliau, ei siapiau a’i liwiau ei hun.
+
+Dock
+Doc
+
+Show the dock
+Dangos y doc
+
+Size
+Maint
+
+Where it sits
+Ble mae’n eistedd
+
+Left
+Chwith
+
+Right
+De
+
+Magnification
+Chwyddo wrth bwyntio
+
+Hide the dock
+Cuddio’r doc
+
+Never
+Byth
+
+When a window covers it
+Pan fydd ffenestr yn ei orchuddio
+
+Always
+Bob amser
+
+Covered
+Wedi’i orchuddio
+
+Coloured window buttons
+Botymau ffenestr lliw
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Coch yn cau, melyn yn lleihau, gwyrdd yn mwyhau. Mae apiau sy’n cuddio’u botymau rhag rhaglenni eraill yn cadw eu rhai eu hunain.
+
+Open and close animations
+Animeiddiadau agor a chau
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Mae ffenestri’n tyfu o’r doc ac yn llifo’n ôl iddo. Ar dy brif sgrin.
+
+Never used them?
+Erioed wedi defnyddio un?
+
+Try one out, it takes ten seconds.
+Rho gynnig ar un, mae’n cymryd deg eiliad.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Gwthia’r llygoden i gornel y sgrin a’i dal yno am eiliad. Maen nhw’n gorffwys tra bo gêm neu fideo’n llenwi’r sgrin.
+
+Apps
+Apiau
+
+Show window previews
+Dangos rhagolwg ffenestri
+
+Rest the mouse on an app that's open.
+Dal y llygoden dros ap agored.
+
+Mark the apps that are open
+Marcio apiau agored
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Dotiau, llinellau, llewyrch neu ffrâm. Dewis dan Arddulliau.
+
+Show open apps that aren't kept in the dock
+Dangos apiau agored nad ydyn nhw’n cael eu cadw yn y doc
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Llusga eiconau i’w haildrefnu. Dal un dros un arall i wneud ffolder. Llusga un o’r doc i’w dynnu, neu rho glic de i’w gadw.
+
+Show the menu bar
+Dangos y bar dewislen
+
+24-hour clock
+Cloc 24 awr
+
+Show seconds
+Dangos eiliadau
+
+Other apps' tray icons
+Eiconau hambwrdd apiau eraill
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Clicia « yn y bar i’w dangos neu eu cuddio. Mae diffodd hwn yn gweithio pan fydd Flipside yn cychwyn nesaf.
+
+The Island
+Yr Ynys
+
+Show the Island
+Dangos yr Ynys
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Capsiwl bach ar dop y brif sgrin. Mae’n dod allan ar gyfer cerddoriaeth a sain. Dal y llygoden drosto i’w agor.
+
+Lyrics
+Geiriau caneuon
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Yn dangos y geiriau mewn pryd â’r gân. Ar gyfer hynny mae’n anfon enw, artist a hyd y gân i lrclib.net, llyfrgell eiriau am ddim. Wedi’i ddiffodd i ddechrau.
+
+When a device connects
+Pan fydd dyfais yn cysylltu
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone neu iPad, neu unrhyw beth sydd wedi’i baru â’r PC hwn. Yn dangos ei enw, a’i fatri os yw’n hysbys.
+
+Any device
+Unrhyw ddyfais
+
+Apple only
+Apple yn unig
+
+Off
+Wedi’i ddiffodd
+
+Timer
+Amserydd
+
+Or open search and type “timer 10”.
+Neu agor chwilio a theipio “timer 10”.
+
+Start a timer
+Cychwyn amserydd
+
+1 minute
+1 munud
+
+5 minutes
+5 munud
+
+10 minutes
+10 munud
+
+25 minutes
+25 munud
+
+1 hour
+1 awr
+
+Music
+Cerddoriaeth
+
+Music wallpapers
+Papurau wal cerddoriaeth
+
+Eight that move to whatever your PC is playing.
+Wyth sy’n symud i beth bynnag mae dy PC yn ei chwarae.
+
+Browse
+Pori
+
+Bars and wallpapers in
+Lliw’r bariau a’r papurau wal
+
+The colour of everything that moves to music.
+Lliw popeth sy’n symud i gerddoriaeth.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Maen nhw’n gwrando ar y sain mae dy PC yn ei chwarae, byth ar feicroffon. Does dim yn cael ei recordio, ei gadw na’i anfon.
+
+Tiles
+Teils
+
+Shortcut
+Llwybr byr
+
+Opens search from anywhere.
+Yn agor chwilio o unrhyw le.
+
+Another program is using this shortcut. Try a different one.
+Mae rhaglen arall yn defnyddio’r llwybr byr hwn. Rho gynnig ar un arall.
+
+Windows key opens search
+Bysell Windows yn agor chwilio
+
+Tap it on its own. Shortcuts like Win+E still work.
+Pwysa hi ar ei phen ei hun. Mae llwybrau byr fel Win+E yn dal i weithio.
+
+Search files
+Chwilio ffeiliau
+
+Uses Windows' own index of your user folder.
+Yn defnyddio mynegai Windows ei hun o dy ffolder defnyddiwr.
+
+Search clipboard history
+Chwilio hanes y clipfwrdd
+
+Only if clipboard history is on in Windows (Win+V).
+Dim ond os yw hanes y clipfwrdd ymlaen yn Windows (Win+V).
+
+Web
+Gwe
+
+Search with
+Chwilio gyda
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Doc gwydr, bar dewislen, canolfan reoli a chwilio ar gyfer Windows 10 ac 11.
+
+Welcome screen
+Sgrin groeso
+
+Set everything up again, and see how it all works.
+Gosod popeth eto, a gweld sut mae’n gweithio.
+
+Open
+Agor
+
+What's new
+Beth sy’n newydd
+
+The newest things in Flipside, in moving pictures.
+Y pethau diweddaraf yn Flipside, mewn lluniau symudol.
+
+Show
+Dangos
+
+Get help, hear about new versions and show off your desktop.
+Cael help, clywed am fersiynau newydd a dangos dy fwrdd gwaith.
+
+Join
+Ymuno
+
+Its files
+Ei ffeiliau
+
+Your settings and a log. They stay on this PC.
+Dy osodiadau a chofnod. Maen nhw’n aros ar y PC hwn.
+
+Updates
+Diweddariadau
+
+Newer versions
+Fersiynau mwy newydd
+
+Look for new versions
+Chwilio am fersiynau newydd
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Yn gofyn i GitHub unwaith y dydd pa fersiwn yw’r diweddaraf. Does dim yn cael ei osod nes i ti bwyso Diweddaru.
+
+Everything Flipside can do that's easy to miss.
+Popeth y gall Flipside ei wneud sy’n hawdd ei fethu.
+
+Point things out
+Dangos pethau i mi
+
+A small note about something you haven't used yet. One a day at most.
+Nodyn bach am rywbeth nad wyt ti wedi’i ddefnyddio eto. Un y dydd ar y mwyaf.
+
+Not tried yet
+Heb roi cynnig arno eto
+
+You've used these
+Rwyt ti wedi defnyddio’r rhain
+
+Not chosen yet
+Heb ei ddewis eto
+
+Show the AI button
+Dangos y botwm AI
+
+In the bar at the top of the screen.
+Yn y bar ar dop y sgrin.
+
+Your AI
+Dy AI
+
+Pick who answers your questions.
+Dewis pwy sy’n ateb dy gwestiynau.
+
+Model
+Model
+
+Bigger models answer better and use up more.
+Mae modelau mwy yn ateb yn well ac yn defnyddio mwy.
+
+Checking…
+Yn gwirio…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Ap ar wahân am ddim. Dewis ei fodel drwy glicio’r enw yn y sgwrs.
+
+Don't have it?
+Ddim gyda ti?
+
+Get Ollama
+Cael Ollama
+
+Not running
+Ddim yn rhedeg
+
+Running, no models yet
+Yn rhedeg, dim modelau eto
+
+Ready, 1 model
+Yn barod, 1 model
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Mae allweddi’n cael eu cloi gydag amgryptio Windows ei hun, felly dim ond dy gyfrif Windows ar y PC hwn all eu hagor. Dim ond at y cwmni sy’n berchen arni y mae allwedd yn cael ei hanfon.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Nid yw Flipside yn anfon dim nes i ti ofyn rhywbeth, ac yna dim ond at yr AI a ddewisaist. Nid yw’n cadw dy sgyrsiau, ond gall y cwmni hwnnw gadw’r hyn rwyt ti’n ei anfon. Nid yw tanysgrifiad Claude neu ChatGPT yn cynnwys allwedd, felly dewis ap Claude neu wefan ChatGPT ar gyfer y rheini.
+
+Saved
+Wedi’i chadw
+
+Flipside never shows it again.
+Nid yw Flipside byth yn ei dangos eto.
+
+Remove
+Tynnu
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Nid yw hwnna’n edrych fel allwedd. Copïa hi eto a gludo’r cyfan.
+
+Windows couldn't save that key.
+Doedd Windows ddim yn gallu cadw’r allwedd honno.
+
+Paste your key
+Gluda dy allwedd
+
+Google gives you a key for free
+Mae Google yn rhoi allwedd am ddim i ti
+
+Make a key
+Creu allwedd
+
+Free use has a daily limit.
+Mae terfyn dyddiol ar ddefnydd am ddim.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Mae’n rhad ac am ddim i’w gwneud. Rwyt ti’n talu fesul cwestiwn, ychydig iawn fel arfer.
+
+See them big
+Eu gweld yn fawr
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Pori drwyddyn nhw i gyd ar sgrin lawn, gan gynnwys rhai dy Wallpaper Engine.
+
+Browse everything on the whole screen.
+Pori drwyddyn nhw i gyd ar sgrin lawn.
+
+How a new one arrives
+Sut mae un newydd yn dod i mewn
+
+Between Flipside's own wallpapers.
+Rhwng papurau wal Flipside ei hun.
+
+Circle
+Cylch
+
+Wipe
+Sychu
+
+Slide
+Llithro
+
+Fade
+Pylu
+
+Motion
+Symudiad
+
+Turn it off to keep the picture still. That also saves power.
+Diffodd hwn i gadw’r llun yn llonydd. Mae hynny’n arbed trydan hefyd.
+
+Rest when you're away
+Gorffwys tra wyt ti i ffwrdd
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Ar ôl pum munud heb lygoden na bysellfwrdd, mae pethau symudol yn aros yn llonydd nes i ti ddod yn ôl. Ddim tra bo cerddoriaeth neu fideo’n chwarae.
+
+Flowing colours
+Lliwiau sy’n llifo
+
+Handmade
+Gwaith llaw
+
+Space
+Y gofod
+
+Moves to your music
+Yn symud i dy gerddoriaeth
+
+Colour of the music ones
+Lliw’r rhai cerddoriaeth
+
+It can follow the cover of the song that's playing.
+Gall ddilyn clawr y gân sy’n chwarae.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Mae’r rhain yn gwrando ar y sain mae dy PC yn ei chwarae, byth ar feicroffon. Does dim yn cael ei recordio, ei gadw na’i anfon.
+
+Add a video
+Ychwanegu fideo
+
+Choose a video
+Dewis fideo
+
+Your videos
+Dy fideos
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Mae papurau wal yn chwarae heb sain ac yn oedi pan fydd ffenestr neu gêm yn gorchuddio’r sgrin.
+
+From your Wallpaper Engine
+O dy Wallpaper Engine
+
+Your Steam wallpapers
+Dy bapurau wal Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Wedi’u dangos yn fawr, gyda’u henwau. Wallpaper Engine sy’n eu chwarae, felly nid yw’r switsh Symudiad yn eu newid. Mae unrhyw beth wedi’i farcio ar gyfer oedolion wedi’i adael allan.
+
+From the cover
+O’r clawr
+
+White
+Gwyn
+
+Blue
+Glas
+
+Green
+Gwyrdd
+
+Amber
+Ambr
+
+Coral
+Cwrel
+
+Pink
+Pinc
+
+Violet
+Fioled
+
+Remove from this list
+Tynnu o’r rhestr hon
+
+Move them around
+Eu symud o gwmpas
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Maen nhw wedi’u cloi yn eu lle nes i ti droi hwn ymlaen. Llusga nhw i ble bynnag rwyt ti eisiau, wedyn clicio’r tic glas.
+
+1 line
+1 llinell
+
+Change
+Newid
+
+Make your own
+Gwneud dy un dy hun
+
+Pick what it shows, how big and in which colours.
+Dewis beth mae’n ei ddangos, pa mor fawr yw e ac ym mha liwiau.
+
+New widget
+Teclyn newydd
+
+My widget
+Fy nheclyn
+
+Day
+Diwrnod
+
+Medium
+Canolig
+
+Time
+Amser
+
+Huge
+Enfawr
+
+Date
+Dyddiad
+
+Small
+Bach
+
+Yours
+Dy rai di
+
+Ready-made
+Parod
+
+Colours
+Lliwiau
+
+Photo
+Llun
+
+No photo yet
+Dim llun eto
+
+Choose
+Dewis
+
+Focus timer
+Amserydd ffocws
+
+Minutes
+Munudau
+
+World clocks
+Clociau’r byd
+
+Middle
+Canol
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Mae teclynnau’n eistedd ar dy bapur wal, y tu ôl i dy ffenestri, ar y brif sgrin. Clic de ar un am fwy.
+
+Text
+Testun
+
+Six letters and digits, like FF8800
+Chwe llythyren a digid, fel FF8800
+
+Tall
+Tal
+
+Big
+Mawr
+
+Name
+Enw
+
+Shape
+Siâp
+
+In the middle
+Yn y canol
+
+Or against the left side.
+Neu yn erbyn yr ochr chwith.
+
+Your own words
+Dy eiriau dy hun
+
+Hello
+Helo
+
+Turn lyrics on under Island to see the words.
+Tro geiriau caneuon ymlaen dan Ynys i weld y geiriau.
+
+Line
+Llinell
+
+Up
+I fyny
+
+Down
+I lawr
+
+Add a line
+Ychwanegu llinell
+
+Add
+Ychwanegu
+
+What it shows
+Beth mae’n ei ddangos
+
+Pick a pair
+Dewis pâr
+
+Or type your own.
+Neu teipio dy rai dy hun.
+
+Finished?
+Wedi gorffen?
+
+It's already on your desktop.
+Mae ar dy fwrdd gwaith yn barod.
+
+Delete
+Dileu
+
+Done
+Wedi gorffen
+
+Changed your mind?
+Wedi newid dy feddwl?
+
+Puts everything back to how it was before the last setup.
+Yn rhoi popeth yn ôl fel yr oedd cyn y gosodiad llawn diwethaf.
+
+Go back
+Mynd yn ôl
+
+Right-click one of yours to remove it.
+Clic de ar un o dy rai di i’w dynnu.
+
+Keep the way it looks now
+Cadw’r olwg bresennol
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Yn cadw’r papur wal, lliwiau, eiconau, doc a theclynnau.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Mae gosodiad llawn yn newid y papur wal, modd golau neu dywyll, eiconau, doc a theclynnau. Mae dy apiau a phopeth arall yn aros fel maen nhw.
+
+Clear
+Clir
+
+Outline
+Amlinell
+
+Default
+Rhagosodedig
+
+Tinted
+Arlliw
+
+Bold
+Trwm
+
+Pixel
+Picsel
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Cylchoedd
+
+Dotted
+Dotiog
+
+Squares
+Sgwariau
+
+Hexagons
+Hecsagonau
+
+Flowers
+Blodau
+
+After hours
+Ar ôl cau
+
+Ink
+Inc
+
+Sunday paper
+Papur Sul
+
+Glass tiles
+Teils gwydr
+
+Paper
+Papur
+
+Red
+Coch
+
+Sherbet
+Sorbet
+
+Butter
+Menyn
+
+Mint
+Mintys
+
+Rose
+Rhosyn
+
+Lilac
+Lelog
+
+Deep end
+Pen dwfn
+
+Navy
+Glas tywyll
+
+Record shop
+Siop recordiau
+
+Greenhouse
+Tŷ gwydr
+
+Forest
+Coedwig
+
+Arcade
+Arcêd
+
+Far out
+Ymhell i ffwrdd
+
+Bare
+Plaen
+
+No tile
+Dim teilsen
+
+Late shift
+Sifft nos
+
+Glow
+Llewyrch
+
+Rings
+Modrwyau
+
+Black
+Du
+
+Cartridge
+Cetrisen
+
+Lines
+Llinellau
+
+Typewriter
+Teipiadur
+
+Soft play
+Chwarae meddal
+
+Minimal
+Minimol
+
+Friendly
+Cyfeillgar
+
+Cover
+Clawr
+
+Dots
+Dotiau
+
+Before
+Cyn hyn
+
+Go back to how it was
+Rhoi’n ôl fel yr oedd
+
+Save this one…
+Cadw hwn…
+
+Drops
+Diferion
+
+Leaves
+Dail
+
+Frame
+Ffrâm
+
+Roman
+Rhufeinig
+
+Digital
+Digidol
+
+Clean
+Glân
+
+Bookish
+Llyfr
+
+Handwritten
+Llawysgrifen
+
+Comic
+Comig
+
+Style
+Arddull
+
+Colour
+Lliw
+
+No colour
+Dim lliw
+
+Corners
+Corneli
+
+Square to round.
+O sgwâr i grwn.
+
+Surprise me
+Synna fi
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Yn cymysgu golwg newydd. Mae’r papur wal a’r teclynnau’n aros lle maen nhw.
+
+Back to normal
+Yn ôl i’r arferol
+
+Every style on this page, the way Flipside comes.
+Pob arddull ar y dudalen hon, fel mae Flipside yn dod.
+
+Reset
+Ailosod
+
+Icons
+Eiconau
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Mae Dotiog, Amlinell a Mono yn dangos eu lliwiau tra bo’r llygoden arnyn nhw.
+
+Rounded
+Crwn
+
+For the Tinted style.
+Ar gyfer yr arddull Arlliw.
+
+Stretch across the screen
+Ymestyn ar draws y sgrin
+
+From one side to the other, like a taskbar.
+O un ochr i’r llall, fel bar tasgau.
+
+Open apps
+Apiau agored
+
+Mark
+Marc
+
+Turned off right now. Picking one turns them back on.
+Wedi’i ddiffodd nawr. Mae dewis un yn ei droi’n ôl ymlaen.
+
+Black or white, whichever shows best
+Du neu wyn, pa un bynnag sy’n dangos orau
+
+Top bar
+Bar uchaf
+
+Not for Shade or None.
+Ddim ar gyfer Cysgod na Dim.
+
+Cover takes its colour from the song that's playing.
+Mae Clawr yn cymryd ei liw o’r gân sy’n chwarae.
+
+Always dark enough to read.
+Bob amser yn ddigon tywyll i’w ddarllen.
+
+Widgets you've given their own colours keep them.
+Mae teclynnau y rhoddaist eu lliwiau eu hunain iddyn nhw yn eu cadw.
+
+Clock
+Cloc
+
+Menus, search and control centre
+Dewislenni, chwilio a chanolfan reoli
+
+Letters
+Llythrennau
+
+Font
+Ffont
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Mae modd golau a thywyll a pha mor glir yw’r gwydr dan Golwg. Cadw golwg gyfan dan Gosodiadau llawn.
+
+The time on a glass dial.
+Yr amser ar wyneb cloc gwydr.
+
+PC stats
+Statws y PC
+
+Processor, memory and storage.
+Prosesydd, cof a storfa.
+
+Calendar
+Calendr
+
+Today and the month around it.
+Heddiw, a’r mis mae ynddo.
+
+Now playing
+Yn chwarae nawr
+
+The song, its cover and buttons, with bars that follow the sound.
+Y gân, ei chlawr a’i botymau, gyda bariau sy’n dilyn y sain.
+
+The words, in time with the song.
+Y geiriau, mewn pryd â’r gân.
+
+Visualizer
+Delweddydd
+
+Just the bars, moving to your music.
+Dim ond y bariau, yn symud i dy gerddoriaeth.
+
+Click to start. Scroll on it to change the minutes.
+Clicia i gychwyn. Sgrolia drosto i newid y munudau.
+
+The time in three places.
+Yr amser mewn tri lle.
+
+One of your pictures, on your desktop.
+Un o dy luniau, ar y bwrdd gwaith.
+
+Processor
+Prosesydd
+
+Memory
+Cof
+
+Storage
+Storfa
+
+Done editing
+Gorffen golygu
+
+Edit widgets
+Golygu teclynnau
+
+Hide this widget
+Cuddio’r teclyn hwn
+
+Put widgets back in the corner
+Rhoi teclynnau’n ôl yn y gornel
+
+Widget Settings…
+Gosodiadau teclyn…
+
+Sky
+Awyr
+
+Your own
+Dy ddewis dy hun
+
+Square
+Sgwâr
+
+Wide
+Llydan
+
+Music bars
+Bariau cerddoriaeth
+
+Nothing playing
+Dim yn chwarae
+
+Play something in any app
+Chwarae rhywbeth mewn unrhyw ap
+
+Lyrics are off
+Mae geiriau caneuon wedi’u diffodd
+
+This player doesn't say where it is
+Nid yw’r chwaraewr hwn yn dweud ble mae
+
+Asks lrclib.net for the words of each song
+Yn gofyn i lrclib.net am eiriau pob cân
+
+Turn on
+Troi ymlaen
+
+Click to stop
+Clicia i stopio
+
+min focus
+mun o ffocws
+
+Tomorrow
+Yfory
+
+Yesterday
+Ddoe
+
+Today
+Heddiw
+
+Click to choose a photo
+Clicia i ddewis llun
+
+That photo isn't there any more
+Nid yw’r llun hwnnw yno bellach
+
+Choose a photo
+Dewis llun
+
+Time with seconds
+Amser gydag eiliadau
+
+Greeting
+Cyfarchiad
+
+Battery
+Batri
+
+Song
+Cân
+
+Artist
+Artist
+
+Large
+Mawr
+
+Good night
+Nos da
+
+Good morning
+Bore da
+
+Good afternoon
+Prynhawn da
+
+Good evening
+Noswaith dda
+
+Plugged in
+Yn gwefru
+
+No timer
+Dim amserydd
+
+Empty
+Gwag
+
+Choose a photo…
+Dewis llun…
+
+Change this widget…
+Newid y teclyn hwn…
+
+Colour…
+Lliw…
+
+Your own…
+Dy ddewis dy hun…
+
+Bluetooth
+Bluetooth
+
+Network
+Rhwydwaith
+
+Now Playing
+Yn chwarae nawr
+
+Dark Mode
+Modd tywyll
+
+Night Light
+Golau nos
+
+Second Screen
+Ail sgrin
+
+Screenshot
+Sgrinlun
+
+Screen Recording
+Recordio’r sgrin
+
+Keep Awake
+Aros yn effro
+
+Focus
+Ffocws
+
+Display
+Sgrin
+
+Sound
+Sain
+
+Not available
+Ddim ar gael
+
+On
+Ymlaen
+
+This screen can't be dimmed from Windows
+Ni ellir pylu’r sgrin hon o Windows
+
+Edit Controls
+Golygu rheolyddion
+
+Not Playing
+Ddim yn chwarae
+
+No paired devices
+Dim dyfeisiau wedi’u paru
+
+Bluetooth is off
+Mae Bluetooth wedi’i ddiffodd
+
+Bluetooth Settings…
+Gosodiadau Bluetooth…
+
+Output
+Allbwn
+
+Looking for speakers…
+Yn chwilio am seinyddion…
+
+Play something and it shows up here
+Chwarae rhywbeth a bydd yn ymddangos yma
+
+Time's up
+Amser ar ben
+
+Again
+Eto
+
+Stop
+Stopio
+
++1 min
++1 mun
+
+This player doesn't say where it is in the song
+Nid yw’r chwaraewr hwn yn dweud ble mae yn y gân
+
+Stop the timer
+Stopio’r amserydd
+
+Music wallpapers…
+Papurau wal cerddoriaeth…
+
+Hide the Island
+Cuddio’r Ynys
+
+Island Settings…
+Gosodiadau’r Ynys…
+
+Connected
+Wedi cysylltu
+
+Case
+Cas
+
+Empty Recycle Bin…
+Gwagio’r Bin Ailgylchu…
+
+Rename…
+Ailenwi…
+
+Take it apart
+Chwalu’r ffolder
+
+Remove from Dock
+Tynnu o’r doc
+
+Keep in Dock
+Cadw yn y doc
+
+Put in a folder…
+Rhoi mewn ffolder…
+
+New folder
+Ffolder newydd
+
+Show in File Explorer
+Dangos yn File Explorer
+
+Dock Settings…
+Gosodiadau’r doc…
+
+Take out of the folder
+Tynnu o’r ffolder
+
+Name this folder
+Enwi’r ffolder hon
+
+Cancel
+Canslo
+
+Settings
+Gosodiadau
+
+Files
+Ffeiliau
+
+Actions
+Gweithredoedd
+
+Default apps
+Apiau rhagosodedig
+
+Browser, music, player
+Porwr, cerddoriaeth, chwaraewr
+
+Resolution, scale, HDR
+Cydraniad, graddfa, HDR
+
+Sound settings
+Gosodiadau sain
+
+Speakers, microphone
+Seinyddion, meicroffon
+
+Wi-Fi settings
+Gosodiadau Wi-Fi
+
+Networks
+Rhwydweithiau
+
+Bluetooth & devices
+Bluetooth a dyfeisiau
+
+Headphones, mice, phones
+Clustffonau, llygoden, ffôn
+
+Background
+Cefndir
+
+Dark mode, accent
+Modd tywyll, lliw acen
+
+Themes
+Themâu
+
+Windows themes
+Themâu Windows
+
+Lock screen
+Sgrin glo
+
+Picture, status
+Llun, statws
+
+Taskbar
+Bar tasgau
+
+Icons, behaviour
+Eiconau, ymddygiad
+
+Start menu
+Dewislen Cychwyn
+
+Layout, folders
+Cynllun, ffolderi
+
+Installed apps
+Apiau wedi’u gosod
+
+Uninstall, change
+Dadosod, newid
+
+Startup apps
+Apiau cychwyn
+
+What opens at sign-in
+Beth sy’n agor wrth fewngofnodi
+
+Windows Update
+Windows Update
+
+Get updates
+Cael diweddariadau
+
+Free up space
+Rhyddhau lle
+
+Notifications
+Hysbysiadau
+
+Alerts, do not disturb
+Rhybuddion, peidio â tharfu
+
+Power
+Pŵer
+
+Screen and sleep times
+Amseroedd sgrin a chysgu
+
+Mouse
+Llygoden
+
+Speed, buttons
+Cyflymder, botymau
+
+Keyboard
+Bysellfwrdd
+
+Typing, shortcuts
+Teipio, llwybrau byr
+
+Date & time
+Dyddiad ac amser
+
+Time zone, clock
+Cylchfa amser, cloc
+
+Region, keyboards
+Rhanbarth, bysellfyrddau
+
+Accounts
+Cyfrifon
+
+Your info
+Dy wybodaeth
+
+Privacy
+Preifatrwydd
+
+Permissions
+Caniatâd
+
+Gaming
+Gemau
+
+Game mode, captures
+Modd gêm, recordiadau
+
+Night light settings
+Gosodiadau golau nos
+
+Warmer colours
+Lliwiau cynhesach
+
+Multitasking
+Amldasgio
+
+Snap, desktops
+Gosod ffenestri, byrddau gwaith
+
+About this PC
+Ynghylch y PC hwn
+
+Specs, name
+Manylion, enw
+
+Troubleshoot
+Datrys problemau
+
+Fix problems
+Trwsio problemau
+
+Fonts
+Ffontiau
+
+Add and view fonts
+Ychwanegu a gweld ffontiau
+
+Accessibility
+Hygyrchedd
+
+Text size, contrast
+Maint testun, cyferbyniad
+
+Printers & scanners
+Argraffwyr a sganwyr
+
+Add a printer
+Ychwanegu argraffydd
+
+Private networks
+Rhwydweithiau preifat
+
+Switch light and dark
+Newid rhwng golau a thywyll
+
+Warmer screen colours
+Lliwiau sgrin cynhesach
+
+Lock this PC
+Cloi’r PC hwn
+
+Put this PC to sleep
+Rhoi’r PC hwn i gysgu
+
+Stop this PC sleeping, or let it sleep again
+Atal y PC rhag cysgu, neu ei adael eto
+
+Restart
+Ailgychwyn
+
+Asks first
+Yn gofyn yn gyntaf
+
+Shut Down
+Diffodd
+
+Empty Recycle Bin
+Gwagio’r Bin Ailgylchu
+
+Capture part of the screen
+Cipio rhan o’r sgrin
+
+Record Screen
+Recordio’r sgrin
+
+Record a video
+Recordio fideo
+
+Hide every window
+Cuddio pob ffenestr
+
+See everything that's open
+Gweld popeth sydd ar agor
+
+Mute
+Tewi
+
+Turn sound on or off
+Troi’r sain ymlaen neu i ffwrdd
+
+Play or Pause
+Chwarae neu oedi
+
+Control your music
+Rheoli dy gerddoriaeth
+
+Next Track
+Cân nesaf
+
+Skip this song
+Hepgor y gân hon
+
+5 Minute Timer
+Amserydd 5 munud
+
+Counts down at the top
+Yn cyfrif i lawr ar y top
+
+10 Minute Timer
+Amserydd 10 munud
+
+25 Minute Timer
+Amserydd 25 munud
+
+Stop Timer
+Stopio’r amserydd
+
+Ends the countdown
+Yn gorffen y cyfrif i lawr
+
+Wallpapers
+Papurau wal
+
+Browse them on the whole screen
+Pori drwyddyn nhw ar sgrin lawn
+
+Change the whole look with one click
+Newid yr holl olwg mewn un clic
+
+Undo Setup
+Dadwneud gosodiad llawn
+
+Go back to how your desktop was
+Rhoi’r bwrdd gwaith yn ôl fel yr oedd
+
+Put things on your desktop, or make your own
+Rhoi pethau ar y bwrdd gwaith, neu wneud dy rai dy hun
+
+Show or hide the words of songs
+Dangos neu guddio geiriau caneuon
+
+Focus Timer
+Amserydd ffocws
+
+Starts the minutes you picked for the focus widget
+Yn cychwyn y munudau a ddewisaist ar gyfer y teclyn ffocws
+
+Look, dock and bar
+Golwg, doc a bar
+
+Bring back the normal taskbar
+Dod â’r bar tasgau arferol yn ôl
+
+Setup, changes the whole look
+Gosodiad llawn, yn newid yr holl olwg
+
+Calculator · Press Enter to copy
+Cyfrifiannell · Pwysa Enter i gopïo
+
+Timer · Press Enter to start
+Amserydd · Pwysa Enter i gychwyn
+
+Web · Your browser
+Gwe · Dy borwr
+
+App
+Ap
+
+Search apps
+Chwilio apiau
+
+Run
+Rhedeg
+
+Moving
+Symudol
+
+Your Windows wallpaper
+Dy bapur wal Windows
+
+Picture
+Llun
+
+Video
+Fideo
+
+Asking Wallpaper Engine…
+Yn gofyn i Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Yn ymddangos yn araf, am mai Wallpaper Engine ei hun sy’n ei ddangos
+
+Next kind
+Math nesaf
+
+Use it
+Defnyddio
+
+Close
+Cau
+
+Silk
+Sidan
+
+Tide
+Llanw
+
+Dunes
+Twyni
+
+Fern
+Rhedyn
+
+Petals
+Petalau
+
+Graphite
+Graffit
+
+Cut paper
+Papur wedi’i dorri
+
+Marbled ink
+Inc marmor
+
+Retro print
+Print retro
+
+Black hole
+Twll du
+
+Galaxy
+Galaeth
+
+Eclipse
+Diffyg
+
+Bars
+Bariau
+
+Dot matrix
+Matrics dotiau
+
+Ring
+Modrwy
+
+Wave
+Ton
+
+Ridges
+Cribau
+
+Record
+Record
+
+Ripples
+Crychdonnau
+
+Skyline
+Gorwel y ddinas
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Doedd Wallpaper Engine ddim eisiau dangos hwnna. Agor Wallpaper Engine a’i ddewis yno.
+
+This wallpaper couldn't be shown.
+Doedd dim modd dangos y papur wal hwn.
+
+That video isn't there any more.
+Nid yw’r fideo hwnnw yno bellach.
+
+Windows can't play this video. Try an MP4 (H.264).
+Ni all Windows chwarae’r fideo hwn. Rho gynnig ar MP4 (H.264).
+
+There's no picture in this video.
+Does dim llun yn y fideo hwn.
+
+Top left
+Top chwith
+
+Top right
+Top de
+
+Bottom left
+Gwaelod chwith
+
+Bottom right
+Gwaelod de
+
+All apps
+Pob ap
+
+Show the desktop
+Dangos y bwrdd gwaith
+
+All open windows
+Pob ffenestr agored
+
+Lock the PC
+Cloi’r PC
+
+Push your mouse into the glowing corner
+Gwthia dy lygoden i’r gornel sy’n tywynnu
+
+Skip
+Hepgor
+
+That's a hot corner!
+Dyna gornel fyw!
+
+You're all set
+Popeth yn barod
+
+Set more corners
+Gosod mwy o gorneli
+
+Looking for the lyrics…
+Yn chwilio am eiriau…
+
+No timed lyrics for this one
+Dim geiriau wedi’u hamseru i’r un yma
+
+Looking…
+Yn chwilio…
+
+You have the newest version.
+Mae’r fersiwn diweddaraf gyda ti.
+
+Restarting…
+Yn ailgychwyn…
+
+See if there's a newer Flipside.
+Gweld a oes Flipside mwy newydd.
+
+Update
+Diweddaru
+
+Check
+Gwirio
+
+A new version
+Fersiwn newydd
+
+Couldn't reach GitHub. Try again later.
+Methu cyrraedd GitHub. Rho gynnig arall yn nes ymlaen.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Ni all Flipside newid y ffeiliau yn ei ffolder. Cael y fersiwn newydd o GitHub yn lle hynny.
+
+The download came through damaged, so nothing was changed. Try again.
+Cyrhaeddodd y lawrlwythiad wedi’i ddifrodi, felly newidiwyd dim. Rho gynnig arall.
+
+The download stopped, so nothing was changed. Try again.
+Stopiodd y lawrlwythiad, felly newidiwyd dim. Rho gynnig arall.
+
+Flipside will be back in a moment.
+Bydd Flipside yn ôl mewn eiliad.
+
+The update didn't work
+Wnaeth y diweddariad ddim gweithio
+
+Would you like to update?
+Hoffet ti ddiweddaru?
+
+All your settings are just how you left them.
+Mae dy holl osodiadau yn union fel y gadewaist nhw.
+
+Not now
+Ddim nawr
+
+Yes, update
+Ie, diweddaru
+
+Open GitHub
+Agor GitHub
+
+Nice
+Gwych
+
+What's new in Flipside
+Beth sy’n newydd yn Flipside
+
+Welcome to Flipside
+Croeso i Flipside
+
+Continue
+Parhau
+
+Start using Flipside
+Dechrau defnyddio Flipside
+
+How do you want it laid out?
+Sut hoffet ti ei osod?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Dewis un a gwylio’r sgrin yn newid. Gelli di ei newid wedyn yn Gosodiadau.
+
+Dock and top bar
+Doc a bar uchaf
+
+The full Flipside look
+Golwg lawn Flipside
+
+Just the dock
+Doc yn unig
+
+Nothing at the top
+Dim byd ar y top
+
+Just the top bar
+Bar uchaf yn unig
+
+Keeps the Windows taskbar
+Yn cadw bar tasgau Windows
+
+Show it on
+Dangos ar
+
+Every monitor
+Pob monitor
+
+My main monitor only
+Fy mhrif fonitor yn unig
+
+It comes straight back if you quit Flipside.
+Mae’n dod yn ôl yn syth os wyt ti’n gadael Flipside.
+
+Your dock
+Dy ddoc
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Dewisaist gynllun heb ddoc, felly does dim i’w osod yma.
+
+Show the dock after all
+Dangos y doc beth bynnag
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Mae ar waelod y sgrin nawr. Symuda’r rhain a’i wylio, wedyn rhedeg y llygoden drosto.
+
+How much icons grow
+Faint mae’r eiconau’n tyfu
+
+When your mouse is over them.
+Pan fydd dy lygoden drostyn nhw.
+
+Show open windows
+Dangos ffenestri agored
+
+Small live pictures when you hover over an app.
+Lluniau byw bach wrth bwyntio at ap.
+
+The Island and widgets
+Yr Ynys a’r teclynnau
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Mae teclynnau’n eistedd ar dy bapur wal, y tu ôl i dy ffenestri, felly byddi di’n eu gweld ar ôl gorffen yma.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Capsiwl ar y top sy’n dod allan ar gyfer cerddoriaeth, sain ac amseryddion. Dal y llygoden drosto i’w agor. Am amserydd, agor chwilio a theipio “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Maen nhw wedi’u cloi yn eu lle. Tro hwn ymlaen i’w llusgo ar ôl gorffen yma, wedyn clicio’r tic glas i’w cloi eto.
+
+Pick your look
+Dewis dy olwg
+
+This changes the dock, the menus and every panel.
+Mae hwn yn newid y doc, y dewislenni a phob panel.
+
+Changes Windows and your apps too.
+Yn newid Windows a dy apiau hefyd.
+
+Icon colour
+Lliw’r eiconau
+
+Sound and everyday things
+Sain a phethau bob dydd
+
+The volume changes as you move it.
+Mae’r sain yn newid wrth i ti ei symud.
+
+Volume
+Lefel y sain
+
+Shortcuts like Win+E still work.
+Mae llwybrau byr fel Win+E yn dal i weithio.
+
+Red closes, yellow minimises, green fills the screen.
+Coch yn cau, melyn yn lleihau, gwyrdd yn llenwi’r sgrin.
+
+Windows pour into the dock
+Ffenestri’n llifo i’r doc
+
+When you open, close or minimise them.
+Wrth i ti eu hagor, eu cau neu eu lleihau.
+
+How to use it
+Sut i’w ddefnyddio
+
+Try them now if you like. Click anywhere else to close what opens.
+Rho gynnig arni nawr os hoffet ti. Clicia rywle arall i gau beth sy’n agor.
+
+Tap the Windows key
+Pwysa’r fysell Windows
+
+Click the magnifying glass at the top
+Clicia’r chwyddwydr ar y top
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Clicia ap i’w agor, clicia eto i’w leihau. Llusga i aildrefnu, clic de am fwy.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Mae’r dewislenni ar y chwith yn perthyn i’r ap rwyt ti’n ei ddefnyddio. Mae cerddoriaeth, sain a’r cloc ar y dde.
+
+Control centre
+Canolfan reoli
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Y ddau switsh bach wrth y cloc. Sain, disgleirdeb, modd tywyll a sgrinluniau.
+
+Window buttons
+Botymau ffenestr
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Ar ochr dde pob ffenestr. Coch yn ei chau, melyn yn ei lleihau, gwyrdd yn llenwi’r sgrin.
+
+Ask an AI
+Gofyn i AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Dewis Claude, ChatGPT, Gemini, Muse neu un sy’n rhedeg ar dy PC. Does dim yn cael ei anfon nes i ti ofyn.
+
+Settings and quitting
+Gosodiadau a gadael
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Chwilio am "Flipside" i gael Gosodiadau, neu "Gadael Flipside" i gael Windows arferol yn ôl.
+
+This is what it looks like once you've picked one.
+Dyma sut mae’n edrych ar ôl dewis un.
+
+Easiest
+Hawsaf
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Ap Claude neu wefan ChatGPT. Mae dy gwestiwn yn agor yno, yn barod i’w anfon.
+
+Free, right in the bar
+Am ddim, yn y bar ei hun
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini gydag allwedd am ddim gan Google, neu Ollama, sy’n rhedeg ar dy PC dy hun.
+
+With your own API key
+Gyda dy allwedd API dy hun
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT neu Muse yn y bar. Rwyt ti’n eu talu am yr hyn rwyt ti’n ei ddefnyddio.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Clicia Ychwanegu AI yn y bar uchaf i ddewis. Mae’n iawn hepgor hwn hefyd.
+
+Ask your AI
+Gofyn i dy AI
+
+Allow user tracking?
+Caniatáu tracio defnyddwyr?
+
+It shows the person who makes Flipside how many people are using it.
+Mae’n dangos i wneuthurwr Flipside faint o bobl sy’n ei ddefnyddio.
+
+What it sends
+Beth mae’n ei anfon
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Bod Flipside ymlaen, unwaith bob deg munud, gyda’i fersiwn a chod ar hap sy’n newid bob tro mae’n cychwyn.
+
+What it never sends
+Beth nad yw byth yn ei anfon
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Dy enw, dy ffeiliau neu unrhyw beth rwyt ti’n ei wneud ar y PC. Nid yw dy gyfeiriad rhyngrwyd yn cael ei gadw.
+
+Yes, allow
+Ie, caniatáu
+
+No thanks
+Dim diolch
+
+You can change this any time in Settings, under About.
+Gelli di ei newid unrhyw bryd yn Gosodiadau, dan Ynghylch.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Clicia eicon Flipside yn y gornel top chwith am Gosodiadau, neu i adael a chael Windows arferol yn ôl.\nGelli di weld hwn eto o Gosodiadau, dan Ynghylch.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Chwilio am "Flipside" i agor Gosodiadau, neu "Gadael Flipside" i gael Windows arferol yn ôl.\nGelli di weld hwn eto o Gosodiadau, dan Ynghylch.
+
+It didn't send. Check your internet and try again.
+Heb ei anfon. Gwirio dy rhyngrwyd a rhoi cynnig arall.
+
+Your complaint
+Dy gŵyn
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Yn anfon yr hyn rwyt ti’n ei ysgrifennu, dy fersiwn Flipside a dy fersiwn Windows. Paid â chynnwys enwau, cyfrineiriau na dim byd preifat.
+
+Send
+Anfon
+
+Write a few words first.
+Ysgrifenna ychydig eiriau’n gyntaf.
+
+Sending…
+Yn anfon…
+
+Something wrong?
+Rhywbeth o’i le?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Dyweda wrth wneuthurwr Flipside. Mae pob un yn cael ei darllen, ond does dim modd ateb o fan hyn.
+
+Complaints
+Cwynion
+
+Test
+Profi
+
+Server and Clients
+Gweinydd a chleientiaid
+
+Find in All Scripts
+Canfod ym mhob sgript
+
+Recent places
+Lleoedd diweddar
+
+Play
+Chwarae
+
+Play or Stop
+Chwarae neu stopio
+
+Pause
+Oedi
+
+Next Frame
+Ffrâm nesaf
+
+Build Settings…
+Gosodiadau adeiladu…
+
+Build and Run
+Adeiladu a rhedeg
+
+Recent projects
+Prosiectau diweddar
+
+Start Debugging
+Dechrau dadfygio
+
+Run Without Debugging
+Rhedeg heb ddadfygio
+
+Command Palette…
+Palet gorchmynion…
+
+Go to File…
+Mynd i ffeil…
+
+Find in All Files
+Canfod ym mhob ffeil
+
+Render
+Rendro
+
+Render Image
+Rendro delwedd
+
+Render Animation
+Rendro animeiddiad
+
+Play Animation
+Chwarae animeiddiad
+
+Recent files
+Ffeiliau diweddar
+
+Speakers
+Seinyddion
+
+Not connected
+Heb gysylltu
+
+Data
+Data
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Dileu popeth yn y Bin Ailgylchu am byth? Ni ellir dadwneud hyn.
+
+Restart your PC now? Save your work first.
+Ailgychwyn dy PC nawr? Cadwa dy waith yn gyntaf.
+
+Shut down your PC now? Save your work first.
+Diffodd dy PC nawr? Cadwa dy waith yn gyntaf.
+
+Stopped.
+Wedi stopio.
+
+Choose your AI
+Dewis dy AI
+
+Switch AI
+Newid AI
+
+Try again
+Rhoi cynnig arall
+
+Settings, AI
+Gosodiadau, AI
+
+AI settings
+Gosodiadau AI
+
+Google gives you one free.
+Mae Google yn rhoi un i ti am ddim.
+
+Making one is free, then you pay for what you use.
+Am ddim i’w gwneud, wedyn rwyt ti’n talu am yr hyn rwyt ti’n ei ddefnyddio.
+
+Add key
+Ychwanegu allwedd
+
+Ask, and it opens in Claude
+Gofyn, ac mae’n agor yn Claude
+
+Ask, and it opens in ChatGPT
+Gofyn, ac mae’n agor yn ChatGPT
+
+Claude app
+Ap Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Am ddim, dim allwedd. Yn agor dy gwestiwn yn ap neu wefan Claude.
+
+ChatGPT website
+Gwefan ChatGPT
+
+Free, no key. Opens your question in your browser.
+Am ddim, dim allwedd. Yn agor dy gwestiwn yn dy borwr.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Am ddim, dim allwedd. Yn rhedeg ar dy PC dy hun, felly does dim yn ei adael.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Angen allwedd. Mae gan Google lefel am ddim, a gall ddefnyddio’r hyn rwyt ti’n ei deipio yno i wella ei gynhyrchion.
+
+Get a key
+Cael allwedd
+
+Needs an API key. You pay Anthropic for what you use.
+Angen allwedd API. Rwyt ti’n talu Anthropic am yr hyn rwyt ti’n ei ddefnyddio.
+
+Needs an API key. You pay OpenAI for what you use.
+Angen allwedd API. Rwyt ti’n talu OpenAI am yr hyn rwyt ti’n ei ddefnyddio.
+
+Needs an API key. You pay Meta for what you use.
+Angen allwedd API. Rwyt ti’n talu Meta am yr hyn rwyt ti’n ei ddefnyddio.
+
+Counting
+Cyfrif
+
+Count me
+Fy nghyfrif i
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Yn dangos i wneuthurwr Flipside bod un copi arall ymlaen, a pha fersiwn. Nid yw byth yn dweud pwy wyt ti.
+
+left
+chwith
+
+right
+de
+
+bottom
+gwaelod
+
+top left
+top chwith
+
+top right
+top de
+
+bottom left
+gwaelod chwith
+
+bottom right
+gwaelod de
+
+Folder
+Ffolder
+
+Speaks your language
+Yn siarad dy iaith
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Dewisa hi yn Gosodiadau, dan Cyffredinol. Ac unwaith y dydd mae nodyn bach yn dangos rhywbeth nad wyt ti wedi rhoi cynnig arno eto.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Mae gosodiadau llawn yn newid y papur wal, lliwiau, eiconau, doc a theclynnau gyda’i gilydd. Maen nhw yn Gosodiadau, dan Gosodiadau llawn, a gelli di fynd yn ôl unrhyw bryd.
+
+Make every part your own
+Gwneud pob rhan yn eiddo i ti
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Un ar ddeg arddull eicon, wyth siâp, ac arddulliau ar wahân i’r doc, y bar uchaf, yr Ynys, y teclynnau, y cloc a’r ffont. Gosodiadau, wedyn Arddulliau.
+
+See your wallpapers big
+Gweld dy bapurau wal yn fawr
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Clicia logo Flipside, wedyn Papurau wal. Mae rhai dy Wallpaper Engine yno hefyd, os yw gyda ti.
+
+Says hello to your AirPods
+Yn dweud helo wrth dy AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Pan fydd AirPods, iPhone neu unrhyw beth wedi’i baru yn cysylltu, mae’r Ynys yn ei ddangos, gyda’i fatri os yw’n hysbys. Gosodiadau, wedyn Ynys.
+
+Lyrics, and wallpapers that hear music
+Geiriau caneuon, a phapurau wal sy’n clywed cerddoriaeth
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Dal y llygoden dros yr Ynys am chwaraewr llawn. Mae geiriau wedi’u diffodd nes i ti eu troi ymlaen. Mae wyth papur wal newydd yn symud i dy gerddoriaeth.
+
+Make your own widgets
+Gwneud dy declynnau dy hun
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Dewis beth maen nhw’n ei ddangos a rhoi ei liwiau ei hun i bob un. Mae Yn chwarae nawr, amserydd ffocws, clociau’r byd a llun hefyd.
+
+Dotted icons and folders
+Eiconau dotiog a ffolderi
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Mae eiconau dotiog yn goleuo mewn lliw llawn dan y llygoden. Llusga un ap ar ben un arall yn y doc i wneud ffolder.
+
+For people who make things
+I bobl sy’n gwneud pethau
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Mae Roblox Studio, Unity, Blender a VS Code yn cael eu dewislen eu hunain yn y bar uchaf. Clic de arnyn nhw yn y doc am dy brosiectau diweddaraf.
+
+AI
+AI
+
+Search languages
+Chwilio ieithoedd
+
+No language with that name.
+Dim iaith â’r enw hwnnw.
+
+Choose your language
+Dewis dy iaith
+
+You can change it later in Settings, under General.
+Gelli di ei newid wedyn yn Gosodiadau, dan Cyffredinol.
+
+Write a script that says hello
+Ysgrifenna sgript sy’n dweud helo
+
+Here's one in Python:
+Dyma un yn Python:
+
+Save it as *hello.py*, then run it.
+Cadwa hi fel *hello.py*, wedyn ei rhedeg.
+
+Save it as hello.py, then run it.
+Cadwa hi fel hello.py, wedyn ei rhedeg.
+
+Example, not a real answer
+Enghraifft, nid ateb go iawn
+
+Got an idea for dinner tonight?
+Unrhyw syniadau am swper heno?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Beth am *basta menyn garlleg*? Mae’n cymryd tua 15 munud, ac mae’n debyg bod y rhan fwyaf ohono gyda ti’n barod.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Beth am basta menyn garlleg? Mae’n cymryd tua 15 munud, ac mae’n debyg bod y rhan fwyaf ohono gyda ti’n barod.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Gwthia’r llygoden i’r gornel {0} unrhyw bryd ar gyfer “{1}”. I’w newid, cer i Gosodiadau, wedyn Bwrdd gwaith a doc.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Mae ar ochr {0} y sgrin nawr. Symuda’r rhain a’i wylio, wedyn rhedeg y llygoden drosto.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Cer yr holl ffordd i ymyl {0} y sgrin a dal y llygoden yno am eiliad.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+Mae {0} yn barod. Fersiwn beta yw e, felly gall fod ychydig o wallau.
+
+Push your mouse to the {0} edge to bring it back.
+Gwthia’r llygoden i’r ymyl {0} i ddod ag e’n ôl.
+
+{0} needs a key first. Add one in Settings, AI.
+Mae angen allwedd ar {0} yn gyntaf. Ychwanega un yn Gosodiadau, AI.
+
+{0} is ready. Your settings stay as they are.
+Mae {0} yn barod. Mae dy osodiadau’n aros fel maen nhw.
+
+{0}, then type an app, a file or a setting.
+{0}, wedyn teipio ap, ffeil neu osodiad.
+
+{0} needs a key before it can answer here. 
+Mae angen allwedd ar {0} cyn y gall ateb yma. 
+
+Tap the Windows key or press {0}
+Pwysa’r fysell Windows neu {0}
+
+What should the {0} corner do?
+Beth ddylai’r gornel {0} ei wneud?
+
+Search “{0}” on the web
+Chwilio’r we am “{0}”
+
+Windows Settings · {0}
+Gosodiadau Windows · {0}
+
+Clipboard · Copied {0}
+Clipfwrdd · Copïwyd {0}
+
+Updated to version {0}
+Wedi’i ddiweddaru i fersiwn {0}
+
+You have {0} monitors.
+Mae gen ti {0} monitor.
+
+Start a timer for {0}
+Cychwyn amserydd {0}
+
+You've tried {0} of {1}
+Rwyt ti wedi rhoi cynnig ar {0} o {1}
+
+Downloading {0}… {1}%
+Yn lawrlwytho {0}… {1}%
+
+Folder · {0} items
+Ffolder · {0} eitem
+
+Ready, {0} models
+Yn barod, {0} model
+
+Close {0} Windows
+Cau {0} ffenestr
+
+Downloading {0}
+Yn lawrlwytho {0}
+
+Processor {0}%
+Prosesydd {0}%
+
+{0} is out now
+Mae {0} allan
+
+You're on {0}
+Rwyt ti ar {0}
+
+Storage {0}%
+Storfa {0}%
+
+Battery {0}%
+Batri {0}%
+
+Action · {0}
+Gweithred · {0}
+
+Starting {0}
+Yn cychwyn {0}
+
+Version {0}
+Fersiwn {0}
+
+Memory {0}%
+Cof {0}%
+
+{0} minutes
+{0} munud
+
+{0} widget
+Teclyn {0}
+
+{0} lines
+{0} llinell
+
+Press {0}
+Pwysa {0}
+
+Hide {0}
+Cuddio {0}
+
+Quit {0}
+Gadael {0}
+
+Line {0}
+Llinell {0}
+
+{0} key
+Allwedd {0}
+
+{0} of {1}
+{0} o {1}
+
+Ask {0}
+Gofyn i {0}
+
+—  {0}
+—  {0}

@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Salamin
+
+Frosted
+Malabo
+
+Pills
+Kapsula
+
+Shade
+Anino
+
+None
+Wala
+
+Solid
+Buo
+
+Desktop
+Desktop
+
+File
+File
+
+Edit
+I-edit
+
+View
+Tingnan
+
+Go
+Pumunta
+
+Window
+Window
+
+Add AI
+Magdagdag ng AI
+
+Update Flipside…
+I-update ang Flipside…
+
+About Flipside
+Tungkol sa Flipside
+
+About
+Tungkol
+
+Wallpapers…
+Mga wallpaper…
+
+Setups…
+Mga setup…
+
+Settings…
+Mga setting…
+
+Appearance
+Hitsura
+
+Report a problem…
+Mag-ulat ng problema…
+
+Windows Settings…
+Mga setting ng Windows…
+
+Task Manager
+Task Manager
+
+Sleep
+Sleep
+
+Restart…
+I-restart…
+
+Shut Down…
+I-shut down…
+
+Lock Screen
+I-lock ang screen
+
+Quit Flipside
+Isara ang Flipside
+
+New Window
+Bagong window
+
+Show Desktop
+Ipakita ang desktop
+
+New
+Bago
+
+New Tab
+Bagong tab
+
+Open…
+Buksan…
+
+Save
+I-save
+
+Print…
+I-print…
+
+Close Window
+Isara ang window
+
+Undo
+I-undo
+
+Redo
+I-redo
+
+Cut
+I-cut
+
+Copy
+Kopyahin
+
+Paste
+I-paste
+
+Select All
+Piliin lahat
+
+Find…
+Hanapin…
+
+Emoji & Symbols
+Emoji at mga simbolo
+
+Zoom In
+Palakihin
+
+Zoom Out
+Paliitin
+
+Actual Size
+Tunay na laki
+
+Reload
+I-reload
+
+Full Screen
+Buong screen
+
+All Windows
+Lahat ng window
+
+Back
+Bumalik
+
+Forward
+Pasulong
+
+Home
+Home
+
+Documents
+Mga dokumento
+
+Downloads
+Mga download
+
+Pictures
+Mga larawan
+
+This PC
+Itong PC
+
+Recycle Bin
+Recycle Bin
+
+Minimise
+I-minimize
+
+Restore Size
+Ibalik ang laki
+
+Fill Screen
+Punuin ang screen
+
+Left Half
+Kaliwang kalahati
+
+Right Half
+Kanang kalahati
+
+Try it
+Subukan
+
+Wallpapers that move
+Mga wallpaper na gumagalaw
+
+Twenty of them, and some dance to your music.
+Dalawampu ang mga ito, at may ilang sumasayaw sa musika mo.
+
+Pick one
+Pumili ng isa
+
+Search everything
+Hanapin ang kahit ano
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Pindutin ang Windows key at magsimulang mag-type. Lalabas ang mga app, file at setting.
+
+Peek at open windows
+Silipin ang mga bukas na window
+
+Rest your mouse on an app in the dock to see its windows live.
+Itapat ang mouse sa isang app sa dock para makita nang live ang mga window nito.
+
+Wi-Fi, sound and brightness
+Wi-Fi, tunog at liwanag
+
+They're all behind this button, with dark mode and screenshots.
+Nasa likod ng button na ito ang lahat, kasama ang dark mode at mga screenshot.
+
+Open it
+Buksan
+
+A whole new look in one click
+Bagong-bagong hitsura sa isang click
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Sabay-sabay na pinapalitan ng setup ang wallpaper, mga icon, dock at mga widget.
+
+See them
+Tingnan
+
+Setups
+Mga setup
+
+Set a timer by typing
+Magtakda ng timer sa pag-type
+
+Open search and type “timer 10” for ten minutes.
+Buksan ang paghahanap at i-type ang “timer 10” para sa sampung minuto.
+
+Put a clock on your desktop
+Maglagay ng orasan sa desktop
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+O kalendaryo, larawan, lagay ng PC mo, o sarili mong gawa.
+
+Choose widgets
+Pumili ng mga widget
+
+Widgets
+Mga widget
+
+Make a folder in the dock
+Gumawa ng folder sa dock
+
+Drag one app onto another and hold it there for a moment.
+I-drag ang isang app sa ibabaw ng iba at hawakan doon sandali.
+
+Change every part
+Baguhin ang bawat bahagi
+
+Icons, dock, top bar, clock and font each have their own styles.
+May sariling istilo ang mga icon, dock, itaas na bar, orasan at font.
+
+Open Styles
+Buksan ang Mga istilo
+
+Styles
+Mga istilo
+
+Transparent
+Naaaninag
+
+Normal
+Normal
+
+Classic
+Klasiko
+
+Scroll to change the volume
+Mag-scroll para baguhin ang volume
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Itapat ang mouse sa speaker at paikutin ang gulong. Right-click para i-mute.
+
+Hot corners
+Mga hot corner
+
+Push your mouse into a corner of the screen to make something happen.
+Itulak ang mouse sa sulok ng screen at may mangyayari.
+
+Set one up
+Mag-set up ng isa
+
+Nothing
+Wala
+
+Find what you copied earlier
+Hanapin ang kinopya mo kanina
+
+Search looks through the things you've copied too.
+Tinitingnan din ng paghahanap ang mga kinopya mo.
+
+Clipboard
+Clipboard
+
+Keep your PC awake
+Panatilihing gising ang PC
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+I-on ang Manatiling gising para sa mahabang download, at hindi ito matutulog.
+
+Show me
+Ipakita sa akin
+
+The dock can go on the side
+Puwedeng nasa gilid ang dock
+
+Left or right leaves more room for tall windows.
+Sa kaliwa o kanan, mas maraming espasyo para sa matataas na window.
+
+Move it
+Ilipat
+
+Desktop & Dock
+Desktop at Dock
+
+Bottom
+Ibaba
+
+Do sums in search
+Magkuwenta sa paghahanap
+
+Type something like 18*24 and press Enter to copy the answer.
+Mag-type ng tulad ng 18*24 at pindutin ang Enter para kopyahin ang sagot.
+
+Sing along
+Sumabay sa kanta
+
+The Island at the top can show the words in time with your music.
+Kayang ipakita ng Isla sa itaas ang mga salita kasabay ng musika mo.
+
+Turn on lyrics
+I-on ang lyrics
+
+Island
+Isla
+
+Right-click for more
+Right-click para sa iba pa
+
+Right-click anything in the dock to pin it, close it or open a new window.
+I-right-click ang kahit ano sa dock para i-pin, isara o magbukas ng bagong window.
+
+Ask an AI from the top bar
+Magtanong sa AI mula sa itaas na bar
+
+Connect the one you already use. Nothing is sent until you ask something.
+Ikonekta ang ginagamit mo na. Walang ipinapadala hangga't hindi ka nagtatanong.
+
+Choose one
+Pumili ng isa
+
+Another tip
+Isa pang tip
+
+Got it
+Sige
+
+Light
+Maliwanag
+
+Auto
+Awtomatiko
+
+General
+Pangkalahatan
+
+Wallpaper
+Wallpaper
+
+Menu Bar
+Menu bar
+
+Control Centre
+Control center
+
+Spotlight
+Spotlight
+
+Tips
+Mga tip
+
+Search
+Paghahanap
+
+Same as Windows
+Katulad ng Windows
+
+Language
+Wika
+
+Flipside's own words. Apps and Windows keep theirs.
+Sariling mga salita lang ng Flipside. Nananatili ang sa mga app at Windows.
+
+Open Flipside when you sign in
+Buksan ang Flipside kapag nag-sign in ka
+
+Starts with Windows.
+Nagsisimula kasabay ng Windows.
+
+Hide the Windows taskbar
+Itago ang taskbar ng Windows
+
+It comes straight back when you quit Flipside.
+Bumabalik ito agad kapag isinara mo ang Flipside.
+
+Show Flipside on every screen
+Ipakita ang Flipside sa bawat screen
+
+The dock and the bar at the top appear on all your monitors.
+Lumalabas ang dock at ang bar sa itaas sa lahat ng monitor mo.
+
+Hide the Windows taskbar on my other screens too
+Itago rin ang taskbar ng Windows sa iba kong screen
+
+Screenshots
+Mga screenshot
+
+Show Flipside in screenshots and recordings
+Ipakita ang Flipside sa mga screenshot at recording
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Habang naka-on ito, hawak ng salamin ang nakapirming larawan ng nasa likod nito, at nagre-refresh kapag lumipat ka ng window.
+
+Puts your normal taskbar back.
+Ibinabalik ang karaniwan mong taskbar.
+
+Quit
+Isara
+
+Dark
+Madilim
+
+Clear to frosted.
+Mula malinaw hanggang malabo.
+
+Glass opacity
+Kapal ng salamin
+
+Everything else
+Lahat ng iba pa
+
+Icons, dock, top bar, Island, widgets, clock and font
+Mga icon, dock, itaas na bar, Isla, mga widget, orasan at font
+
+Each one has its own styles, shapes and colours.
+May sariling mga istilo, hugis at kulay ang bawat isa.
+
+Dock
+Dock
+
+Show the dock
+Ipakita ang dock
+
+Size
+Laki
+
+Where it sits
+Kung nasaan ito
+
+Left
+Kaliwa
+
+Right
+Kanan
+
+Magnification
+Paglaki
+
+Hide the dock
+Itago ang dock
+
+Never
+Hindi kailanman
+
+When a window covers it
+Kapag natakpan ito ng window
+
+Always
+Palagi
+
+Covered
+Natakpan
+
+Coloured window buttons
+May kulay na mga button ng window
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Pula ang nagsasara, dilaw ang nagmi-minimize, berde ang nagma-maximize. Ang mga app na nagtatago ng button sa ibang program ay pinananatili ang sa kanila.
+
+Open and close animations
+Mga animation sa pagbukas at pagsara
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Lumalaki ang mga window mula sa dock at bumabalik na dumadaloy rito. Sa pangunahing screen mo.
+
+Never used them?
+Hindi mo pa nagagamit?
+
+Try one out, it takes ten seconds.
+Subukan ang isa, sampung segundo lang.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Itulak ang mouse sa sulok ng screen at hawakan doon sandali. Nagpapahinga ang mga ito habang puno ng laro o video ang screen.
+
+Apps
+Mga app
+
+Show window previews
+Ipakita ang mga preview ng window
+
+Rest the mouse on an app that's open.
+Itapat ang mouse sa bukas na app.
+
+Mark the apps that are open
+Markahan ang mga bukas na app
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Mga tuldok, linya, ningning o kuwadro. Pumili sa Mga istilo.
+
+Show open apps that aren't kept in the dock
+Ipakita ang mga bukas na app na wala sa dock
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+I-drag ang mga icon para ayusin ang pagkakasunod. Ipatong ang isa sa iba para gumawa ng folder. I-drag palayo sa dock para alisin, o i-right-click para panatilihin.
+
+Show the menu bar
+Ipakita ang menu bar
+
+24-hour clock
+24-oras na orasan
+
+Show seconds
+Ipakita ang mga segundo
+
+Other apps' tray icons
+Mga tray icon ng ibang app
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+I-click ang « sa bar para ipakita o itago ang mga ito. Magkakabisa ang pag-off nito sa susunod na pagsisimula ng Flipside.
+
+The Island
+Ang Isla
+
+Show the Island
+Ipakita ang Isla
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Maliit na kapsula sa itaas ng pangunahing screen. Lumalabas ito para sa musika at volume. Itapat ang mouse dito para buksan.
+
+Lyrics
+Lyrics
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Ipinapakita ang mga salita kasabay ng kanta. Para rito, ipinapadala ang pamagat, artist at haba ng kanta sa lrclib.net, isang libreng aklatan ng lyrics. Naka-off sa simula.
+
+When a device connects
+Kapag may kumonektang device
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone o iPad, o anumang nakapares sa PC na ito. Ipinapakita ang pangalan, at ang baterya kung alam.
+
+Any device
+Anumang device
+
+Apple only
+Apple lang
+
+Off
+Naka-off
+
+Timer
+Timer
+
+Or open search and type “timer 10”.
+O buksan ang paghahanap at i-type ang “timer 10”.
+
+Start a timer
+Magsimula ng timer
+
+1 minute
+1 minuto
+
+5 minutes
+5 minuto
+
+10 minutes
+10 minuto
+
+25 minutes
+25 minuto
+
+1 hour
+1 oras
+
+Music
+Musika
+
+Music wallpapers
+Mga wallpaper na may musika
+
+Eight that move to whatever your PC is playing.
+Walo na gumagalaw sa pinapatugtog ng PC mo.
+
+Browse
+Mag-browse
+
+Bars and wallpapers in
+Kulay ng mga bar at wallpaper
+
+The colour of everything that moves to music.
+Ang kulay ng lahat ng gumagalaw sa musika.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Nakikinig ang mga ito sa tunog na pinapatugtog ng PC mo, hindi kailanman sa mikropono. Walang nire-record, sine-save o ipinapadala.
+
+Tiles
+Mga tile
+
+Shortcut
+Shortcut
+
+Opens search from anywhere.
+Binubuksan ang paghahanap mula saanman.
+
+Another program is using this shortcut. Try a different one.
+Ginagamit ng ibang program ang shortcut na ito. Sumubok ng iba.
+
+Windows key opens search
+Windows key ang nagbubukas ng paghahanap
+
+Tap it on its own. Shortcuts like Win+E still work.
+Pindutin ito nang mag-isa. Gumagana pa rin ang mga shortcut tulad ng Win+E.
+
+Search files
+Maghanap ng mga file
+
+Uses Windows' own index of your user folder.
+Gamit ang sariling index ng Windows para sa user folder mo.
+
+Search clipboard history
+Maghanap sa history ng clipboard
+
+Only if clipboard history is on in Windows (Win+V).
+Kung naka-on lang ang history ng clipboard sa Windows (Win+V).
+
+Web
+Web
+
+Search with
+Maghanap gamit ang
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Salaming dock, menu bar, control center at paghahanap para sa Windows 10 at 11.
+
+Welcome screen
+Welcome screen
+
+Set everything up again, and see how it all works.
+I-set up ulit ang lahat, at tingnan kung paano gumagana.
+
+Open
+Buksan
+
+What's new
+Ano ang bago
+
+The newest things in Flipside, in moving pictures.
+Ang pinakabago sa Flipside, sa gumagalaw na mga larawan.
+
+Show
+Ipakita
+
+Get help, hear about new versions and show off your desktop.
+Humingi ng tulong, makibalita sa mga bagong bersyon at ipakita ang desktop mo.
+
+Join
+Sumali
+
+Its files
+Mga file nito
+
+Your settings and a log. They stay on this PC.
+Ang mga setting mo at isang log. Nananatili ang mga ito sa PC na ito.
+
+Updates
+Mga update
+
+Newer versions
+Mga mas bagong bersyon
+
+Look for new versions
+Maghanap ng mga bagong bersyon
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Tinatanong ang GitHub isang beses sa isang araw kung alin ang pinakabago. Walang ini-install hangga't hindi mo pinipindot ang I-update.
+
+Everything Flipside can do that's easy to miss.
+Lahat ng kaya ng Flipside na madaling makaligtaan.
+
+Point things out
+Ituro sa akin ang mga bagay
+
+A small note about something you haven't used yet. One a day at most.
+Maliit na paalala tungkol sa hindi mo pa nagagamit. Isa lang bawat araw sa pinakamarami.
+
+Not tried yet
+Hindi pa nasusubukan
+
+You've used these
+Nagamit mo na ang mga ito
+
+Not chosen yet
+Hindi pa napipili
+
+Show the AI button
+Ipakita ang AI button
+
+In the bar at the top of the screen.
+Sa bar sa itaas ng screen.
+
+Your AI
+Ang AI mo
+
+Pick who answers your questions.
+Piliin kung sino ang sasagot sa mga tanong mo.
+
+Model
+Modelo
+
+Bigger models answer better and use up more.
+Mas mahusay sumagot ang malalaking modelo at mas malakas gumamit.
+
+Checking…
+Sinusuri…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Hiwalay na libreng app. Piliin ang modelo sa pag-click ng pangalan sa chat.
+
+Don't have it?
+Wala ka pa nito?
+
+Get Ollama
+Kunin ang Ollama
+
+Not running
+Hindi tumatakbo
+
+Running, no models yet
+Tumatakbo, wala pang modelo
+
+Ready, 1 model
+Handa, 1 modelo
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Naka-lock ang mga key gamit ang encryption ng Windows, kaya ang Windows account mo lang sa PC na ito ang makakabukas. Ipinapadala lang ang key sa kumpanyang may-ari nito.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Walang ipinapadala ang Flipside hangga't hindi ka nagtatanong, at sa AI lang na pinili mo. Hindi nito sine-save ang mga chat mo, pero maaaring itago ng kumpanyang iyon ang ipinadala mo. Walang kasamang key ang subscription sa Claude o ChatGPT, kaya piliin ang Claude app o website ng ChatGPT para sa mga iyon.
+
+Saved
+Na-save
+
+Flipside never shows it again.
+Hindi na ito muling ipapakita ng Flipside.
+
+Remove
+Alisin
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Mukhang hindi iyon key. Kopyahin ulit at i-paste nang buo.
+
+Windows couldn't save that key.
+Hindi na-save ng Windows ang key.
+
+Paste your key
+I-paste ang key mo
+
+Google gives you a key for free
+Binibigyan ka ng Google ng libreng key
+
+Make a key
+Gumawa ng key
+
+Free use has a daily limit.
+May limitasyon bawat araw ang libreng paggamit.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Libre ang paggawa. Magbabayad ka sa bawat tanong, kadalasan ay napakaliit.
+
+See them big
+Tingnan nang malaki
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+I-browse ang lahat sa buong screen, pati ang mga nasa Wallpaper Engine mo.
+
+Browse everything on the whole screen.
+I-browse ang lahat sa buong screen.
+
+How a new one arrives
+Paano dumarating ang bago
+
+Between Flipside's own wallpapers.
+Sa pagitan ng sariling mga wallpaper ng Flipside.
+
+Circle
+Bilog
+
+Wipe
+Punas
+
+Slide
+Dulas
+
+Fade
+Pagkupas
+
+Motion
+Paggalaw
+
+Turn it off to keep the picture still. That also saves power.
+I-off para manatiling nakapirmi ang larawan. Nakakatipid din iyon ng kuryente.
+
+Rest when you're away
+Magpahinga kapag wala ka
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Pagkalipas ng limang minuto na walang mouse o keyboard, humihinto ang mga gumagalaw hanggang makabalik ka. Hindi habang may musika o video.
+
+Flowing colours
+Dumadaloy na mga kulay
+
+Handmade
+Gawang-kamay
+
+Space
+Kalawakan
+
+Moves to your music
+Gumagalaw sa musika mo
+
+Colour of the music ones
+Kulay ng mga may musika
+
+It can follow the cover of the song that's playing.
+Kaya nitong sundan ang cover ng kantang tumutugtog.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Nakikinig ang mga ito sa tunog na pinapatugtog ng PC mo, hindi kailanman sa mikropono. Walang nire-record, sine-save o ipinapadala.
+
+Add a video
+Magdagdag ng video
+
+Choose a video
+Pumili ng video
+
+Your videos
+Mga video mo
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Tumatakbo ang mga wallpaper nang walang tunog at humihinto kapag natakpan ng window o laro ang screen.
+
+From your Wallpaper Engine
+Mula sa Wallpaper Engine mo
+
+Your Steam wallpapers
+Mga wallpaper mo sa Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Ipinapakita nang malaki, kasama ang mga pangalan. Wallpaper Engine ang nagpapatakbo, kaya hindi ito binabago ng switch na Paggalaw. Hindi isinama ang anumang may markang pang-adulto.
+
+From the cover
+Mula sa cover
+
+White
+Puti
+
+Blue
+Asul
+
+Green
+Berde
+
+Amber
+Amber
+
+Coral
+Coral
+
+Pink
+Rosas
+
+Violet
+Lila
+
+Remove from this list
+Alisin sa listahang ito
+
+Move them around
+Ilipat-lipat ang mga ito
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Naka-lock ang mga ito hanggang i-on mo ito. I-drag kung saan mo gusto, saka i-click ang asul na tsek.
+
+1 line
+1 linya
+
+Change
+Baguhin
+
+Make your own
+Gumawa ng sarili mo
+
+Pick what it shows, how big and in which colours.
+Piliin ang ipapakita, gaano kalaki at anong mga kulay.
+
+New widget
+Bagong widget
+
+My widget
+Widget ko
+
+Day
+Araw
+
+Medium
+Katamtaman
+
+Time
+Oras
+
+Huge
+Napakalaki
+
+Date
+Petsa
+
+Small
+Maliit
+
+Yours
+Sa iyo
+
+Ready-made
+Handa na
+
+Colours
+Mga kulay
+
+Photo
+Larawan
+
+No photo yet
+Wala pang larawan
+
+Choose
+Pumili
+
+Focus timer
+Focus timer
+
+Minutes
+Mga minuto
+
+World clocks
+Mga orasan ng mundo
+
+Middle
+Gitna
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Nasa wallpaper ang mga widget, sa likod ng mga window, sa pangunahing screen. I-right-click ang isa para sa iba pa.
+
+Text
+Teksto
+
+Six letters and digits, like FF8800
+Anim na letra at numero, tulad ng FF8800
+
+Tall
+Mataas
+
+Big
+Malaki
+
+Name
+Pangalan
+
+Shape
+Hugis
+
+In the middle
+Sa gitna
+
+Or against the left side.
+O sa kaliwang gilid.
+
+Your own words
+Sarili mong mga salita
+
+Hello
+Kumusta
+
+Turn lyrics on under Island to see the words.
+I-on ang lyrics sa Isla para makita ang mga salita.
+
+Line
+Linya
+
+Up
+Taas
+
+Down
+Baba
+
+Add a line
+Magdagdag ng linya
+
+Add
+Idagdag
+
+What it shows
+Ang ipinapakita nito
+
+Pick a pair
+Pumili ng pares
+
+Or type your own.
+O i-type ang sa iyo.
+
+Finished?
+Tapos na?
+
+It's already on your desktop.
+Nasa desktop mo na ito.
+
+Delete
+Burahin
+
+Done
+Tapos na
+
+Changed your mind?
+Nagbago ang isip?
+
+Puts everything back to how it was before the last setup.
+Ibinabalik ang lahat sa dati bago ang huling setup.
+
+Go back
+Bumalik
+
+Right-click one of yours to remove it.
+I-right-click ang isa sa iyo para alisin.
+
+Keep the way it looks now
+Panatilihin ang hitsura ngayon
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Sine-save ang wallpaper, mga kulay, icon, dock at widget.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Pinapalitan ng setup ang wallpaper, light o dark mode, mga icon, dock at widget. Mananatili ang mga app mo at lahat ng iba pa.
+
+Clear
+Malinaw
+
+Outline
+Balangkas
+
+Default
+Default
+
+Tinted
+May tinta
+
+Bold
+Makapal
+
+Pixel
+Pixel
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Mga bilog
+
+Dotted
+Tuldok-tuldok
+
+Squares
+Mga parisukat
+
+Hexagons
+Mga hexagon
+
+Flowers
+Mga bulaklak
+
+After hours
+Pagkatapos magsara
+
+Ink
+Tinta
+
+Sunday paper
+Dyaryo ng Linggo
+
+Glass tiles
+Mga tile na salamin
+
+Paper
+Papel
+
+Red
+Pula
+
+Sherbet
+Sherbet
+
+Butter
+Mantikilya
+
+Mint
+Mint
+
+Rose
+Rosas na bulaklak
+
+Lilac
+Lilac
+
+Deep end
+Malalim na tubig
+
+Navy
+Matingkad na asul
+
+Record shop
+Tindahan ng plaka
+
+Greenhouse
+Greenhouse
+
+Forest
+Gubat
+
+Arcade
+Arcade
+
+Far out
+Napakalayo
+
+Bare
+Payak
+
+No tile
+Walang tile
+
+Late shift
+Panggabing shift
+
+Glow
+Ningning
+
+Rings
+Mga singsing
+
+Black
+Itim
+
+Cartridge
+Cartridge
+
+Lines
+Mga linya
+
+Typewriter
+Makinilya
+
+Soft play
+Malambot na laro
+
+Minimal
+Minimal
+
+Friendly
+Palakaibigan
+
+Cover
+Cover
+
+Dots
+Mga tuldok
+
+Before
+Dati
+
+Go back to how it was
+Ibalik sa dati
+
+Save this one…
+I-save ito…
+
+Drops
+Mga patak
+
+Leaves
+Mga dahon
+
+Frame
+Kuwadro
+
+Roman
+Romano
+
+Digital
+Digital
+
+Clean
+Malinis
+
+Bookish
+Pang-aklat
+
+Handwritten
+Sulat-kamay
+
+Comic
+Komiks
+
+Style
+Istilo
+
+Colour
+Kulay
+
+No colour
+Walang kulay
+
+Corners
+Mga sulok
+
+Square to round.
+Mula parisukat hanggang bilog.
+
+Surprise me
+Sorpresahin ako
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Gumagawa ng bagong hitsura. Mananatili ang wallpaper at mga widget kung nasaan sila.
+
+Back to normal
+Ibalik sa normal
+
+Every style on this page, the way Flipside comes.
+Bawat istilo sa pahinang ito, tulad ng orihinal na Flipside.
+
+Reset
+I-reset
+
+Icons
+Mga icon
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Ipinapakita ng Tuldok-tuldok, Balangkas at Mono ang mga kulay habang nakatapat ang mouse.
+
+Rounded
+Bilugan
+
+For the Tinted style.
+Para sa istilong May tinta.
+
+Stretch across the screen
+Iunat sa buong screen
+
+From one side to the other, like a taskbar.
+Mula sa isang gilid hanggang sa kabila, parang taskbar.
+
+Open apps
+Mga bukas na app
+
+Mark
+Marka
+
+Turned off right now. Picking one turns them back on.
+Naka-off ngayon. Mag-o-on ulit kapag pumili ka ng isa.
+
+Black or white, whichever shows best
+Itim o puti, alinman ang mas kita
+
+Top bar
+Itaas na bar
+
+Not for Shade or None.
+Hindi para sa Anino o Wala.
+
+Cover takes its colour from the song that's playing.
+Kinukuha ng Cover ang kulay mula sa kantang tumutugtog.
+
+Always dark enough to read.
+Laging sapat ang dilim para mabasa.
+
+Widgets you've given their own colours keep them.
+Pinananatili ng mga widget ang sariling kulay na ibinigay mo.
+
+Clock
+Orasan
+
+Menus, search and control centre
+Mga menu, paghahanap at control center
+
+Letters
+Mga letra
+
+Font
+Font
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Nasa Hitsura ang light at dark mode at kung gaano kalinaw ang salamin. I-save ang buong hitsura sa Mga setup.
+
+The time on a glass dial.
+Ang oras sa salaming mukha ng orasan.
+
+PC stats
+Lagay ng PC
+
+Processor, memory and storage.
+Processor, memory at storage.
+
+Calendar
+Kalendaryo
+
+Today and the month around it.
+Ngayong araw at ang buwan nito.
+
+Now playing
+Tumutugtog ngayon
+
+The song, its cover and buttons, with bars that follow the sound.
+Ang kanta, cover at mga button nito, may mga bar na sumusunod sa tunog.
+
+The words, in time with the song.
+Ang mga salita, kasabay ng kanta.
+
+Visualizer
+Visualizer
+
+Just the bars, moving to your music.
+Ang mga bar lang, gumagalaw sa musika mo.
+
+Click to start. Scroll on it to change the minutes.
+I-click para magsimula. Mag-scroll dito para baguhin ang minuto.
+
+The time in three places.
+Ang oras sa tatlong lugar.
+
+One of your pictures, on your desktop.
+Isa sa mga larawan mo, sa desktop.
+
+Processor
+Processor
+
+Memory
+Memory
+
+Storage
+Storage
+
+Done editing
+Tapos na sa pag-edit
+
+Edit widgets
+I-edit ang mga widget
+
+Hide this widget
+Itago ang widget na ito
+
+Put widgets back in the corner
+Ibalik ang mga widget sa sulok
+
+Widget Settings…
+Mga setting ng widget…
+
+Sky
+Langit
+
+Your own
+Sarili mo
+
+Square
+Parisukat
+
+Wide
+Malapad
+
+Music bars
+Mga bar ng musika
+
+Nothing playing
+Walang tumutugtog
+
+Play something in any app
+Magpatugtog sa kahit anong app
+
+Lyrics are off
+Naka-off ang lyrics
+
+This player doesn't say where it is
+Hindi sinasabi ng player kung nasaan na ito
+
+Asks lrclib.net for the words of each song
+Hinihingi sa lrclib.net ang mga salita ng bawat kanta
+
+Turn on
+I-on
+
+Click to stop
+I-click para ihinto
+
+min focus
+min na focus
+
+Tomorrow
+Bukas
+
+Yesterday
+Kahapon
+
+Today
+Ngayon
+
+Click to choose a photo
+I-click para pumili ng larawan
+
+That photo isn't there any more
+Wala na roon ang larawang iyon
+
+Choose a photo
+Pumili ng larawan
+
+Time with seconds
+Oras na may segundo
+
+Greeting
+Pagbati
+
+Battery
+Baterya
+
+Song
+Kanta
+
+Artist
+Artist
+
+Large
+Malaki
+
+Good night
+Magandang gabi
+
+Good morning
+Magandang umaga
+
+Good afternoon
+Magandang hapon
+
+Good evening
+Magandang gabi
+
+Plugged in
+Naka-charge
+
+No timer
+Walang timer
+
+Empty
+Walang laman
+
+Choose a photo…
+Pumili ng larawan…
+
+Change this widget…
+Baguhin ang widget na ito…
+
+Colour…
+Kulay…
+
+Your own…
+Sarili mo…
+
+Bluetooth
+Bluetooth
+
+Network
+Network
+
+Now Playing
+Tumutugtog ngayon
+
+Dark Mode
+Dark mode
+
+Night Light
+Night light
+
+Second Screen
+Ikalawang screen
+
+Screenshot
+Screenshot
+
+Screen Recording
+Pag-record ng screen
+
+Keep Awake
+Manatiling gising
+
+Focus
+Focus
+
+Display
+Display
+
+Sound
+Tunog
+
+Not available
+Hindi available
+
+On
+Naka-on
+
+This screen can't be dimmed from Windows
+Hindi mapapadilim ang screen na ito mula sa Windows
+
+Edit Controls
+I-edit ang mga kontrol
+
+Not Playing
+Hindi tumutugtog
+
+No paired devices
+Walang nakapares na device
+
+Bluetooth is off
+Naka-off ang Bluetooth
+
+Bluetooth Settings…
+Mga setting ng Bluetooth…
+
+Output
+Output
+
+Looking for speakers…
+Naghahanap ng mga speaker…
+
+Play something and it shows up here
+Magpatugtog at lalabas ito rito
+
+Time's up
+Tapos na ang oras
+
+Again
+Ulitin
+
+Stop
+Ihinto
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Hindi sinasabi ng player kung nasaan na sa kanta
+
+Stop the timer
+Ihinto ang timer
+
+Music wallpapers…
+Mga wallpaper na may musika…
+
+Hide the Island
+Itago ang Isla
+
+Island Settings…
+Mga setting ng Isla…
+
+Connected
+Nakakonekta
+
+Case
+Case
+
+Empty Recycle Bin…
+Alisan ng laman ang Recycle Bin…
+
+Rename…
+Palitan ang pangalan…
+
+Take it apart
+Buwagin ang folder
+
+Remove from Dock
+Alisin sa dock
+
+Keep in Dock
+Panatilihin sa dock
+
+Put in a folder…
+Ilagay sa folder…
+
+New folder
+Bagong folder
+
+Show in File Explorer
+Ipakita sa File Explorer
+
+Dock Settings…
+Mga setting ng dock…
+
+Take out of the folder
+Alisin sa folder
+
+Name this folder
+Pangalanan ang folder
+
+Cancel
+Kanselahin
+
+Settings
+Mga setting
+
+Files
+Mga file
+
+Actions
+Mga aksyon
+
+Default apps
+Mga default na app
+
+Browser, music, player
+Browser, musika, player
+
+Resolution, scale, HDR
+Resolution, scale, HDR
+
+Sound settings
+Mga setting ng tunog
+
+Speakers, microphone
+Mga speaker, mikropono
+
+Wi-Fi settings
+Mga setting ng Wi-Fi
+
+Networks
+Mga network
+
+Bluetooth & devices
+Bluetooth at mga device
+
+Headphones, mice, phones
+Mga headphone, mouse, telepono
+
+Background
+Background
+
+Dark mode, accent
+Dark mode, kulay ng accent
+
+Themes
+Mga tema
+
+Windows themes
+Mga tema ng Windows
+
+Lock screen
+Lock screen
+
+Picture, status
+Larawan, status
+
+Taskbar
+Taskbar
+
+Icons, behaviour
+Mga icon, asal
+
+Start menu
+Start menu
+
+Layout, folders
+Layout, mga folder
+
+Installed apps
+Mga naka-install na app
+
+Uninstall, change
+I-uninstall, baguhin
+
+Startup apps
+Mga startup app
+
+What opens at sign-in
+Ang nagbubukas sa pag-sign in
+
+Windows Update
+Windows Update
+
+Get updates
+Kumuha ng mga update
+
+Free up space
+Magpalaya ng espasyo
+
+Notifications
+Mga notification
+
+Alerts, do not disturb
+Mga alerto, huwag istorbohin
+
+Power
+Power
+
+Screen and sleep times
+Mga oras ng screen at sleep
+
+Mouse
+Mouse
+
+Speed, buttons
+Bilis, mga button
+
+Keyboard
+Keyboard
+
+Typing, shortcuts
+Pag-type, mga shortcut
+
+Date & time
+Petsa at oras
+
+Time zone, clock
+Time zone, orasan
+
+Region, keyboards
+Rehiyon, mga keyboard
+
+Accounts
+Mga account
+
+Your info
+Impormasyon mo
+
+Privacy
+Privacy
+
+Permissions
+Mga pahintulot
+
+Gaming
+Paglalaro
+
+Game mode, captures
+Game mode, mga capture
+
+Night light settings
+Mga setting ng night light
+
+Warmer colours
+Mas maiinit na kulay
+
+Multitasking
+Multitasking
+
+Snap, desktops
+Snap, mga desktop
+
+About this PC
+Tungkol sa PC na ito
+
+Specs, name
+Specs, pangalan
+
+Troubleshoot
+Mag-troubleshoot
+
+Fix problems
+Ayusin ang mga problema
+
+Fonts
+Mga font
+
+Add and view fonts
+Magdagdag at tumingin ng font
+
+Accessibility
+Accessibility
+
+Text size, contrast
+Laki ng teksto, contrast
+
+Printers & scanners
+Mga printer at scanner
+
+Add a printer
+Magdagdag ng printer
+
+Private networks
+Mga pribadong network
+
+Switch light and dark
+Magpalit ng light at dark
+
+Warmer screen colours
+Mas maiinit na kulay ng screen
+
+Lock this PC
+I-lock ang PC na ito
+
+Put this PC to sleep
+Patulugin ang PC na ito
+
+Stop this PC sleeping, or let it sleep again
+Pigilang matulog ang PC, o hayaan ulit
+
+Restart
+I-restart
+
+Asks first
+Magtatanong muna
+
+Shut Down
+I-shut down
+
+Empty Recycle Bin
+Alisan ng laman ang Recycle Bin
+
+Capture part of the screen
+Kunan ang bahagi ng screen
+
+Record Screen
+I-record ang screen
+
+Record a video
+Mag-record ng video
+
+Hide every window
+Itago ang bawat window
+
+See everything that's open
+Tingnan ang lahat ng bukas
+
+Mute
+I-mute
+
+Turn sound on or off
+I-on o i-off ang tunog
+
+Play or Pause
+I-play o i-pause
+
+Control your music
+Kontrolin ang musika mo
+
+Next Track
+Susunod na kanta
+
+Skip this song
+Laktawan ang kantang ito
+
+5 Minute Timer
+5 minutong timer
+
+Counts down at the top
+Nagbibilang pababa sa itaas
+
+10 Minute Timer
+10 minutong timer
+
+25 Minute Timer
+25 minutong timer
+
+Stop Timer
+Ihinto ang timer
+
+Ends the countdown
+Tinatapos ang pagbilang
+
+Wallpapers
+Mga wallpaper
+
+Browse them on the whole screen
+I-browse sa buong screen
+
+Change the whole look with one click
+Baguhin ang buong hitsura sa isang click
+
+Undo Setup
+I-undo ang setup
+
+Go back to how your desktop was
+Ibalik ang desktop sa dati
+
+Put things on your desktop, or make your own
+Maglagay ng mga bagay sa desktop, o gumawa ng sarili
+
+Show or hide the words of songs
+Ipakita o itago ang mga salita ng kanta
+
+Focus Timer
+Focus timer
+
+Starts the minutes you picked for the focus widget
+Sinisimulan ang mga minutong pinili mo para sa focus widget
+
+Look, dock and bar
+Hitsura, dock at bar
+
+Bring back the normal taskbar
+Ibalik ang karaniwang taskbar
+
+Setup, changes the whole look
+Setup, binabago ang buong hitsura
+
+Calculator · Press Enter to copy
+Calculator · Pindutin ang Enter para kopyahin
+
+Timer · Press Enter to start
+Timer · Pindutin ang Enter para magsimula
+
+Web · Your browser
+Web · Browser mo
+
+App
+App
+
+Search apps
+Maghanap ng mga app
+
+Run
+Patakbuhin
+
+Moving
+Gumagalaw
+
+Your Windows wallpaper
+Wallpaper mo sa Windows
+
+Picture
+Larawan
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Tinatanong ang Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Unti-unting lumalabas, dahil Wallpaper Engine mismo ang nagpapakita nito
+
+Next kind
+Susunod na uri
+
+Use it
+Gamitin
+
+Close
+Isara
+
+Silk
+Seda
+
+Tide
+Alon ng dagat
+
+Dunes
+Mga buhanginan
+
+Fern
+Pako
+
+Petals
+Mga talulot
+
+Graphite
+Grapayt
+
+Cut paper
+Ginupit na papel
+
+Marbled ink
+Tintang marmol
+
+Retro print
+Retrong limbag
+
+Black hole
+Black hole
+
+Galaxy
+Galaksiya
+
+Eclipse
+Eklipse
+
+Bars
+Mga bar
+
+Dot matrix
+Dot matrix
+
+Ring
+Singsing
+
+Wave
+Alon
+
+Ridges
+Mga tagaytay
+
+Record
+Plaka
+
+Ripples
+Mga munting alon
+
+Skyline
+Tanawin ng lungsod
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Ayaw itong ipakita ng Wallpaper Engine. Buksan ang Wallpaper Engine at doon piliin.
+
+This wallpaper couldn't be shown.
+Hindi maipakita ang wallpaper na ito.
+
+That video isn't there any more.
+Wala na roon ang video na iyon.
+
+Windows can't play this video. Try an MP4 (H.264).
+Hindi ma-play ng Windows ang video na ito. Subukan ang MP4 (H.264).
+
+There's no picture in this video.
+Walang larawan sa video na ito.
+
+Top left
+Itaas sa kaliwa
+
+Top right
+Itaas sa kanan
+
+Bottom left
+Ibaba sa kaliwa
+
+Bottom right
+Ibaba sa kanan
+
+All apps
+Lahat ng app
+
+Show the desktop
+Ipakita ang desktop
+
+All open windows
+Lahat ng bukas na window
+
+Lock the PC
+I-lock ang PC
+
+Push your mouse into the glowing corner
+Itulak ang mouse sa nagniningning na sulok
+
+Skip
+Laktawan
+
+That's a hot corner!
+Iyan ang hot corner!
+
+You're all set
+Handa na ang lahat
+
+Set more corners
+Magtakda pa ng mga sulok
+
+Looking for the lyrics…
+Hinahanap ang lyrics…
+
+No timed lyrics for this one
+Walang naka-time na lyrics para rito
+
+Looking…
+Naghahanap…
+
+You have the newest version.
+Nasa iyo ang pinakabagong bersyon.
+
+Restarting…
+Nagre-restart…
+
+See if there's a newer Flipside.
+Tingnan kung may mas bagong Flipside.
+
+Update
+I-update
+
+Check
+Tingnan
+
+A new version
+Isang bagong bersyon
+
+Couldn't reach GitHub. Try again later.
+Hindi maabot ang GitHub. Subukan ulit mamaya.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Hindi mabago ng Flipside ang mga file sa folder nito. Kunin na lang ang bagong bersyon sa GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+May sira ang download, kaya walang binago. Subukan ulit.
+
+The download stopped, so nothing was changed. Try again.
+Huminto ang download, kaya walang binago. Subukan ulit.
+
+Flipside will be back in a moment.
+Babalik ang Flipside maya-maya lang.
+
+The update didn't work
+Hindi gumana ang update
+
+Would you like to update?
+Gusto mo bang mag-update?
+
+All your settings are just how you left them.
+Ganoon pa rin ang lahat ng setting mo gaya ng iniwan mo.
+
+Not now
+Hindi muna
+
+Yes, update
+Oo, i-update
+
+Open GitHub
+Buksan ang GitHub
+
+Nice
+Ayos
+
+What's new in Flipside
+Ano ang bago sa Flipside
+
+Welcome to Flipside
+Maligayang pagdating sa Flipside
+
+Continue
+Magpatuloy
+
+Start using Flipside
+Simulang gamitin ang Flipside
+
+How do you want it laid out?
+Paano mo gustong ayusin?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Pumili ng isa at panoorin ang screen na magbago. Puwede mong palitan mamaya sa Mga setting.
+
+Dock and top bar
+Dock at itaas na bar
+
+The full Flipside look
+Ang buong hitsura ng Flipside
+
+Just the dock
+Dock lang
+
+Nothing at the top
+Walang nasa itaas
+
+Just the top bar
+Itaas na bar lang
+
+Keeps the Windows taskbar
+Pinananatili ang taskbar ng Windows
+
+Show it on
+Ipakita sa
+
+Every monitor
+Bawat monitor
+
+My main monitor only
+Pangunahing monitor ko lang
+
+It comes straight back if you quit Flipside.
+Bumabalik ito agad kapag isinara mo ang Flipside.
+
+Your dock
+Ang dock mo
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Pinili mo ang ayos na walang dock, kaya walang itatakda rito.
+
+Show the dock after all
+Ipakita pa rin ang dock
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Nasa ibaba ito ng screen ngayon. Galawin ang mga ito at panoorin, saka padaanin ang mouse sa ibabaw.
+
+How much icons grow
+Gaano lumalaki ang mga icon
+
+When your mouse is over them.
+Kapag nakatapat ang mouse mo.
+
+Show open windows
+Ipakita ang mga bukas na window
+
+Small live pictures when you hover over an app.
+Maliliit na live na larawan kapag itinapat mo sa app.
+
+The Island and widgets
+Ang Isla at mga widget
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Nasa wallpaper ang mga widget, sa likod ng mga window, kaya makikita mo sila pagkatapos mo rito.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Isang kapsula sa itaas na lumalabas para sa musika, volume at mga timer. Itapat ang mouse para buksan. Para sa timer, buksan ang paghahanap at i-type ang “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Naka-lock ang mga ito sa puwesto. I-on ito para mai-drag pagkatapos mo rito, saka i-click ang asul na tsek para i-lock ulit.
+
+Pick your look
+Piliin ang hitsura mo
+
+This changes the dock, the menus and every panel.
+Binabago nito ang dock, mga menu at bawat panel.
+
+Changes Windows and your apps too.
+Binabago rin ang Windows at mga app mo.
+
+Icon colour
+Kulay ng icon
+
+Sound and everyday things
+Tunog at pang-araw-araw na bagay
+
+The volume changes as you move it.
+Nagbabago ang volume habang ginagalaw mo.
+
+Volume
+Volume
+
+Shortcuts like Win+E still work.
+Gumagana pa rin ang mga shortcut tulad ng Win+E.
+
+Red closes, yellow minimises, green fills the screen.
+Pula ang nagsasara, dilaw ang nagmi-minimize, berde ang pumupuno sa screen.
+
+Windows pour into the dock
+Dumadaloy ang mga window papunta sa dock
+
+When you open, close or minimise them.
+Kapag binuksan, isinara o mini-minimize mo.
+
+How to use it
+Paano ito gamitin
+
+Try them now if you like. Click anywhere else to close what opens.
+Subukan ngayon kung gusto mo. Mag-click sa ibang lugar para isara ang bumukas.
+
+Tap the Windows key
+Pindutin ang Windows key
+
+Click the magnifying glass at the top
+I-click ang magnifying glass sa itaas
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+I-click ang app para buksan, i-click ulit para i-minimize. I-drag para ayusin, right-click para sa iba pa.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Ang mga menu sa kaliwa ay sa app na ginagamit mo. Nasa kanan ang musika, volume at orasan.
+
+Control centre
+Control center
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Ang dalawang maliit na switch malapit sa orasan. Tunog, liwanag, dark mode at mga screenshot.
+
+Window buttons
+Mga button ng window
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Sa kanan ng bawat window. Pula ang nagsasara, dilaw ang nagmi-minimize, berde ang pumupuno sa screen.
+
+Ask an AI
+Magtanong sa AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Piliin ang Claude, ChatGPT, Gemini, Muse o isang tumatakbo sa PC mo. Walang ipinapadala hangga't hindi ka nagtatanong.
+
+Settings and quitting
+Mga setting at pagsasara
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Hanapin ang "Flipside" para sa Mga setting, o "Isara ang Flipside" para ibalik ang normal na Windows.
+
+This is what it looks like once you've picked one.
+Ganito ang hitsura kapag nakapili ka na.
+
+Easiest
+Pinakamadali
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Ang Claude app o website ng ChatGPT. Doon bumubukas ang tanong mo, handang ipadala.
+
+Free, right in the bar
+Libre, nasa bar mismo
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini na may libreng key mula sa Google, o Ollama, na tumatakbo sa sarili mong PC.
+
+With your own API key
+Gamit ang sarili mong API key
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT o Muse sa bar. Magbabayad ka sa kanila ayon sa gamit mo.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+I-click ang Magdagdag ng AI sa itaas na bar para pumili. Ayos lang laktawan ito.
+
+Ask your AI
+Tanungin ang AI mo
+
+Allow user tracking?
+Payagan ang pag-track ng user?
+
+It shows the person who makes Flipside how many people are using it.
+Ipinapakita nito sa gumagawa ng Flipside kung ilang tao ang gumagamit nito.
+
+What it sends
+Ang ipinapadala nito
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Na naka-on ang Flipside, isang beses tuwing sampung minuto, kasama ang bersyon at isang random na code na nagbabago sa bawat pagsisimula.
+
+What it never sends
+Ang hindi nito ipinapadala kailanman
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Ang pangalan mo, mga file mo o anumang ginagawa mo sa PC. Hindi sine-save ang internet address mo.
+
+Yes, allow
+Oo, payagan
+
+No thanks
+Hindi, salamat
+
+You can change this any time in Settings, under About.
+Puwede mo itong baguhin anumang oras sa Mga setting, sa Tungkol.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+I-click ang icon ng Flipside sa itaas na kaliwang sulok para sa Mga setting, o para isara at ibalik ang normal na Windows.\nMakikita mo ulit ito sa Mga setting, sa Tungkol.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Hanapin ang "Flipside" para buksan ang Mga setting, o "Isara ang Flipside" para ibalik ang normal na Windows.\nMakikita mo ulit ito sa Mga setting, sa Tungkol.
+
+It didn't send. Check your internet and try again.
+Hindi naipadala. Tingnan ang internet mo at subukan ulit.
+
+Your complaint
+Reklamo mo
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Ipinapadala ang isinulat mo, bersyon ng Flipside at bersyon ng Windows mo. Huwag maglagay ng mga pangalan, password at anumang pribado.
+
+Send
+Ipadala
+
+Write a few words first.
+Magsulat muna ng ilang salita.
+
+Sending…
+Ipinapadala…
+
+Something wrong?
+May mali ba?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Sabihin sa gumagawa ng Flipside. Binabasa ang bawat isa, pero hindi makakasagot mula rito.
+
+Complaints
+Mga reklamo
+
+Test
+Subok
+
+Server and Clients
+Server at mga client
+
+Find in All Scripts
+Hanapin sa lahat ng script
+
+Recent places
+Mga kamakailang lugar
+
+Play
+I-play
+
+Play or Stop
+I-play o ihinto
+
+Pause
+I-pause
+
+Next Frame
+Susunod na frame
+
+Build Settings…
+Mga setting ng build…
+
+Build and Run
+I-build at patakbuhin
+
+Recent projects
+Mga kamakailang proyekto
+
+Start Debugging
+Simulan ang debugging
+
+Run Without Debugging
+Patakbuhin nang walang debugging
+
+Command Palette…
+Command palette…
+
+Go to File…
+Pumunta sa file…
+
+Find in All Files
+Hanapin sa lahat ng file
+
+Render
+I-render
+
+Render Image
+I-render ang larawan
+
+Render Animation
+I-render ang animation
+
+Play Animation
+I-play ang animation
+
+Recent files
+Mga kamakailang file
+
+Speakers
+Mga speaker
+
+Not connected
+Hindi nakakonekta
+
+Data
+Data
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Permanenteng burahin ang lahat sa Recycle Bin? Hindi na ito maibabalik.
+
+Restart your PC now? Save your work first.
+I-restart ang PC mo ngayon? I-save muna ang gawa mo.
+
+Shut down your PC now? Save your work first.
+I-shut down ang PC mo ngayon? I-save muna ang gawa mo.
+
+Stopped.
+Itinigil.
+
+Choose your AI
+Piliin ang AI mo
+
+Switch AI
+Magpalit ng AI
+
+Try again
+Subukan ulit
+
+Settings, AI
+Mga setting, AI
+
+AI settings
+Mga setting ng AI
+
+Google gives you one free.
+Binibigyan ka ng Google ng isa nang libre.
+
+Making one is free, then you pay for what you use.
+Libre ang paggawa, saka ka magbabayad ayon sa gamit mo.
+
+Add key
+Magdagdag ng key
+
+Ask, and it opens in Claude
+Magtanong, at bubukas ito sa Claude
+
+Ask, and it opens in ChatGPT
+Magtanong, at bubukas ito sa ChatGPT
+
+Claude app
+Claude app
+
+Free, no key. Opens your question in the Claude app or website.
+Libre, walang key. Binubuksan ang tanong mo sa Claude app o website.
+
+ChatGPT website
+Website ng ChatGPT
+
+Free, no key. Opens your question in your browser.
+Libre, walang key. Binubuksan ang tanong mo sa browser.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Libre, walang key. Tumatakbo sa sarili mong PC, kaya walang lumalabas dito.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Kailangan ng key. May libreng antas ang Google, at maaaring gamitin ang tina-type mo roon para pahusayin ang mga produkto nito.
+
+Get a key
+Kumuha ng key
+
+Needs an API key. You pay Anthropic for what you use.
+Kailangan ng API key. Magbabayad ka sa Anthropic ayon sa gamit mo.
+
+Needs an API key. You pay OpenAI for what you use.
+Kailangan ng API key. Magbabayad ka sa OpenAI ayon sa gamit mo.
+
+Needs an API key. You pay Meta for what you use.
+Kailangan ng API key. Magbabayad ka sa Meta ayon sa gamit mo.
+
+Counting
+Pagbilang
+
+Count me
+Bilangin ako
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Ipinapakita sa gumagawa ng Flipside na may isa pang kopyang naka-on, at kung anong bersyon. Hindi nito sinasabi kung sino ka.
+
+left
+kaliwa
+
+right
+kanan
+
+bottom
+ibaba
+
+top left
+itaas na kaliwa
+
+top right
+itaas na kanan
+
+bottom left
+ibabang kaliwa
+
+bottom right
+ibabang kanan
+
+Folder
+Folder
+
+Speaks your language
+Nagsasalita ng wika mo
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Piliin ito sa Mga setting, sa Pangkalahatan. At isang beses sa isang araw, may maliit na paalala tungkol sa hindi mo pa nasusubukan.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Sabay-sabay na pinapalitan ng mga setup ang wallpaper, mga kulay, icon, dock at widget. Nasa Mga setting, sa Mga setup, at puwede kang bumalik anumang oras.
+
+Make every part your own
+Gawing sa iyo ang bawat bahagi
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Labing-isang istilo ng icon, walong hugis, at hiwalay na istilo para sa dock, itaas na bar, Isla, mga widget, orasan at font. Mga setting, saka Mga istilo.
+
+See your wallpapers big
+Tingnan nang malaki ang mga wallpaper mo
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+I-click ang logo ng Flipside, saka Mga wallpaper. Naroon din ang sa Wallpaper Engine mo, kung mayroon ka.
+
+Says hello to your AirPods
+Bumabati sa AirPods mo
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Kapag kumonekta ang AirPods, iPhone o anumang nakapares, ipinapakita ito ng Isla, kasama ang baterya kung alam. Mga setting, saka Isla.
+
+Lyrics, and wallpapers that hear music
+Lyrics, at mga wallpaper na nakakarinig ng musika
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Itapat ang mouse sa Isla para sa buong player. Naka-off ang lyrics hanggang i-on mo. Walong bagong wallpaper ang gumagalaw sa musika mo.
+
+Make your own widgets
+Gumawa ng sarili mong mga widget
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Piliin ang ipapakita nila at bigyan ng sariling kulay ang bawat isa. Mayroon ding Tumutugtog ngayon, focus timer, mga orasan ng mundo at larawan.
+
+Dotted icons and folders
+Tuldok-tuldok na mga icon at mga folder
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Umiilaw sa buong kulay ang tuldok-tuldok na mga icon sa ilalim ng mouse. I-drag ang isang app sa ibabaw ng iba sa dock para gumawa ng folder.
+
+For people who make things
+Para sa mga gumagawa ng mga bagay
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+May sariling menu sa itaas na bar ang Roblox Studio, Unity, Blender at VS Code. I-right-click sa dock para sa mga pinakahuli mong proyekto.
+
+AI
+AI
+
+Search languages
+Maghanap ng wika
+
+No language with that name.
+Walang wikang may ganoong pangalan.
+
+Choose your language
+Piliin ang wika mo
+
+You can change it later in Settings, under General.
+Puwede mong palitan mamaya sa Mga setting, sa Pangkalahatan.
+
+Write a script that says hello
+Sumulat ng script na bumabati ng kumusta
+
+Here's one in Python:
+Narito ang isa sa Python:
+
+Save it as *hello.py*, then run it.
+I-save bilang *hello.py*, saka patakbuhin.
+
+Save it as hello.py, then run it.
+I-save bilang hello.py, saka patakbuhin.
+
+Example, not a real answer
+Halimbawa, hindi tunay na sagot
+
+Got an idea for dinner tonight?
+May ideya ka ba para sa hapunan?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Paano kaya ang *garlic butter pasta*? Mga 15 minuto lang ito, at malamang nasa iyo na ang karamihan ng sangkap.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Paano kaya ang garlic butter pasta? Mga 15 minuto lang ito, at malamang nasa iyo na ang karamihan ng sangkap.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Itulak ang mouse sa {0} na sulok anumang oras para sa “{1}”. Para palitan, pumunta sa Mga setting, saka Desktop at Dock.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Nasa {0} ito ng screen ngayon. Galawin ang mga ito at panoorin, saka padaanin ang mouse sa ibabaw.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Pumunta hanggang sa {0} na gilid ng screen at hawakan doon sandali ang mouse.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+Handa na ang {0}. Beta ito, kaya maaaring may ilang bug.
+
+Push your mouse to the {0} edge to bring it back.
+Itulak ang mouse sa {0} na gilid para ibalik ito.
+
+{0} needs a key first. Add one in Settings, AI.
+Kailangan muna ng {0} ng key. Magdagdag sa Mga setting, AI.
+
+{0} is ready. Your settings stay as they are.
+Handa na ang {0}. Mananatili ang mga setting mo.
+
+{0}, then type an app, a file or a setting.
+{0}, saka mag-type ng app, file o setting.
+
+{0} needs a key before it can answer here. 
+Kailangan ng {0} ng key bago ito makasagot dito. 
+
+Tap the Windows key or press {0}
+Pindutin ang Windows key o {0}
+
+What should the {0} corner do?
+Ano ang dapat gawin ng {0} na sulok?
+
+Search “{0}” on the web
+Hanapin ang “{0}” sa web
+
+Windows Settings · {0}
+Mga setting ng Windows · {0}
+
+Clipboard · Copied {0}
+Clipboard · Kinopya {0}
+
+Updated to version {0}
+Na-update sa bersyon {0}
+
+You have {0} monitors.
+Mayroon kang {0} monitor.
+
+Start a timer for {0}
+Magsimula ng timer na {0}
+
+You've tried {0} of {1}
+Nasubukan mo na ang {0} sa {1}
+
+Downloading {0}… {1}%
+Dina-download ang {0}… {1}%
+
+Folder · {0} items
+Folder · {0} item
+
+Ready, {0} models
+Handa, {0} modelo
+
+Close {0} Windows
+Isara ang {0} window
+
+Downloading {0}
+Dina-download ang {0}
+
+Processor {0}%
+Processor {0}%
+
+{0} is out now
+Lumabas na ang {0}
+
+You're on {0}
+Nasa {0} ka
+
+Storage {0}%
+Storage {0}%
+
+Battery {0}%
+Baterya {0}%
+
+Action · {0}
+Aksyon · {0}
+
+Starting {0}
+Sinisimulan ang {0}
+
+Version {0}
+Bersyon {0}
+
+Memory {0}%
+Memory {0}%
+
+{0} minutes
+{0} minuto
+
+{0} widget
+{0} widget
+
+{0} lines
+{0} linya
+
+Press {0}
+Pindutin ang {0}
+
+Hide {0}
+Itago ang {0}
+
+Quit {0}
+Isara ang {0}
+
+Line {0}
+Linya {0}
+
+{0} key
+Key ng {0}
+
+{0} of {1}
+{0} sa {1}
+
+Ask {0}
+Tanungin ang {0}
+
+—  {0}
+—  {0}

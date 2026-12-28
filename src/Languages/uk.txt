@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Скло
+
+Frosted
+Матове
+
+Pills
+Пігулки
+
+Shade
+Тінь
+
+None
+Немає
+
+Solid
+Суцільний
+
+Desktop
+Робочий стіл
+
+File
+Файл
+
+Edit
+Редагування
+
+View
+Вигляд
+
+Go
+Перехід
+
+Window
+Вікно
+
+Add AI
+Додати ШІ
+
+Update Flipside…
+Оновити Flipside…
+
+About Flipside
+Про Flipside
+
+About
+Про програму
+
+Wallpapers…
+Шпалери…
+
+Setups…
+Набори…
+
+Settings…
+Налаштування…
+
+Appearance
+Оформлення
+
+Report a problem…
+Повідомити про проблему…
+
+Windows Settings…
+Параметри Windows…
+
+Task Manager
+Диспетчер завдань
+
+Sleep
+Сон
+
+Restart…
+Перезавантажити…
+
+Shut Down…
+Вимкнути…
+
+Lock Screen
+Заблокувати екран
+
+Quit Flipside
+Вийти з Flipside
+
+New Window
+Нове вікно
+
+Show Desktop
+Показати робочий стіл
+
+New
+Створити
+
+New Tab
+Нова вкладка
+
+Open…
+Відкрити…
+
+Save
+Зберегти
+
+Print…
+Друк…
+
+Close Window
+Закрити вікно
+
+Undo
+Скасувати
+
+Redo
+Повторити
+
+Cut
+Вирізати
+
+Copy
+Копіювати
+
+Paste
+Вставити
+
+Select All
+Вибрати все
+
+Find…
+Знайти…
+
+Emoji & Symbols
+Емодзі та символи
+
+Zoom In
+Збільшити
+
+Zoom Out
+Зменшити
+
+Actual Size
+Реальний розмір
+
+Reload
+Оновити
+
+Full Screen
+На весь екран
+
+All Windows
+Усі вікна
+
+Back
+Назад
+
+Forward
+Вперед
+
+Home
+Додому
+
+Documents
+Документи
+
+Downloads
+Завантаження
+
+Pictures
+Зображення
+
+This PC
+Цей комп'ютер
+
+Recycle Bin
+Кошик
+
+Minimise
+Згорнути
+
+Restore Size
+Відновити розмір
+
+Fill Screen
+Заповнити екран
+
+Left Half
+Ліва половина
+
+Right Half
+Права половина
+
+Try it
+Спробувати
+
+Wallpapers that move
+Шпалери, що рухаються
+
+Twenty of them, and some dance to your music.
+Їх двадцять, і деякі танцюють під вашу музику.
+
+Pick one
+Вибрати
+
+Search everything
+Шукайте будь-що
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Натисніть клавішу Windows і почніть друкувати. Знайдуться програми, файли й налаштування.
+
+Peek at open windows
+Зазирніть у відкриті вікна
+
+Rest your mouse on an app in the dock to see its windows live.
+Затримайте мишу на програмі в доку, щоб побачити її вікна наживо.
+
+Wi-Fi, sound and brightness
+Wi-Fi, звук і яскравість
+
+They're all behind this button, with dark mode and screenshots.
+Усе за цією кнопкою, разом із темним режимом і знімками екрана.
+
+Open it
+Відкрити
+
+A whole new look in one click
+Зовсім новий вигляд одним клацанням
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Набір змінює одразу шпалери, значки, док і віджети.
+
+See them
+Переглянути
+
+Setups
+Набори
+
+Set a timer by typing
+Поставте таймер із клавіатури
+
+Open search and type “timer 10” for ten minutes.
+Відкрийте пошук і введіть «timer 10», щоб засікти десять хвилин.
+
+Put a clock on your desktop
+Поставте годинник на робочий стіл
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Або календар, фото, дані комп'ютера чи те, що зробите самі.
+
+Choose widgets
+Вибрати віджети
+
+Widgets
+Віджети
+
+Make a folder in the dock
+Створіть папку в доку
+
+Drag one app onto another and hold it there for a moment.
+Перетягніть одну програму на іншу й потримайте там мить.
+
+Change every part
+Змініть будь-яку частину
+
+Icons, dock, top bar, clock and font each have their own styles.
+Значки, док, верхня панель, годинник і шрифт мають власні стилі.
+
+Open Styles
+Відкрити стилі
+
+Styles
+Стилі
+
+Transparent
+Прозорий
+
+Normal
+Звичайний
+
+Classic
+Класичний
+
+Scroll to change the volume
+Змінюйте гучність коліщатком
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Наведіть мишу на динамік і крутіть коліщатко. Клацання правою вимикає звук.
+
+Hot corners
+Активні кути
+
+Push your mouse into a corner of the screen to make something happen.
+Заведіть мишу в кут екрана, і щось станеться.
+
+Set one up
+Налаштувати кут
+
+Nothing
+Нічого
+
+Find what you copied earlier
+Знайдіть те, що копіювали раніше
+
+Search looks through the things you've copied too.
+Пошук дивиться й серед скопійованого.
+
+Clipboard
+Буфер обміну
+
+Keep your PC awake
+Не давайте комп'ютеру заснути
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Увімкніть «Не засинати» на час довгого завантаження, і він не засне.
+
+Show me
+Показати
+
+The dock can go on the side
+Док можна поставити збоку
+
+Left or right leaves more room for tall windows.
+Ліворуч або праворуч лишається більше місця для високих вікон.
+
+Move it
+Перемістити
+
+Desktop & Dock
+Робочий стіл і док
+
+Bottom
+Знизу
+
+Do sums in search
+Рахуйте в пошуку
+
+Type something like 18*24 and press Enter to copy the answer.
+Введіть, наприклад, 18*24 і натисніть Enter, щоб скопіювати відповідь.
+
+Sing along
+Підспівуйте
+
+The Island at the top can show the words in time with your music.
+Острів угорі може показувати слова в такт музиці.
+
+Turn on lyrics
+Увімкнути тексти
+
+Island
+Острів
+
+Right-click for more
+Клацніть правою, щоб побачити більше
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Клацніть правою кнопкою будь-що в доку, щоб закріпити, закрити або відкрити нове вікно.
+
+Ask an AI from the top bar
+Запитайте ШІ з верхньої панелі
+
+Connect the one you already use. Nothing is sent until you ask something.
+Під'єднайте той, яким уже користуєтеся. Нічого не надсилається, доки ви щось не запитаєте.
+
+Choose one
+Вибрати ШІ
+
+Another tip
+Ще порада
+
+Got it
+Зрозуміло
+
+Light
+Світлий
+
+Auto
+Авто
+
+General
+Загальні
+
+Wallpaper
+Шпалери
+
+Menu Bar
+Рядок меню
+
+Control Centre
+Центр керування
+
+Spotlight
+Spotlight
+
+Tips
+Поради
+
+Search
+Пошук
+
+Same as Windows
+Як у Windows
+
+Language
+Мова
+
+Flipside's own words. Apps and Windows keep theirs.
+Слова самого Flipside. Програми й Windows залишають свої.
+
+Open Flipside when you sign in
+Відкривати Flipside під час входу
+
+Starts with Windows.
+Запускається разом із Windows.
+
+Hide the Windows taskbar
+Сховати панель завдань Windows
+
+It comes straight back when you quit Flipside.
+Вона одразу повернеться, коли ви вийдете з Flipside.
+
+Show Flipside on every screen
+Показувати Flipside на всіх екранах
+
+The dock and the bar at the top appear on all your monitors.
+Док і верхня панель з'являться на всіх моніторах.
+
+Hide the Windows taskbar on my other screens too
+Сховати панель завдань Windows і на інших екранах
+
+Screenshots
+Знімки екрана
+
+Show Flipside in screenshots and recordings
+Показувати Flipside на знімках і записах
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Поки це ввімкнено, скло тримає нерухому картинку тла й оновлює її, коли ви змінюєте вікно.
+
+Puts your normal taskbar back.
+Повертає звичайну панель завдань.
+
+Quit
+Вийти
+
+Dark
+Темний
+
+Clear to frosted.
+Від прозорого до матового.
+
+Glass opacity
+Непрозорість скла
+
+Everything else
+Усе інше
+
+Icons, dock, top bar, Island, widgets, clock and font
+Значки, док, верхня панель, Острів, віджети, годинник і шрифт
+
+Each one has its own styles, shapes and colours.
+Кожне має власні стилі, форми й кольори.
+
+Dock
+Док
+
+Show the dock
+Показувати док
+
+Size
+Розмір
+
+Where it sits
+Де він стоїть
+
+Left
+Ліворуч
+
+Right
+Праворуч
+
+Magnification
+Збільшення
+
+Hide the dock
+Ховати док
+
+Never
+Ніколи
+
+When a window covers it
+Коли його закриває вікно
+
+Always
+Завжди
+
+Covered
+Закритий
+
+Coloured window buttons
+Кольорові кнопки вікон
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Червона закриває, жовта згортає, зелена розгортає. Програми, які ховають кнопки від інших програм, залишають свої.
+
+Open and close animations
+Анімація відкриття й закриття
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Вікна виростають із дока й вливаються назад. На головному екрані.
+
+Never used them?
+Ще не користувалися?
+
+Try one out, it takes ten seconds.
+Спробуйте, це десять секунд.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Заведіть мишу в кут екрана й потримайте там мить. Кути відпочивають, поки гра чи відео на весь екран.
+
+Apps
+Програми
+
+Show window previews
+Показувати перегляд вікон
+
+Rest the mouse on an app that's open.
+Затримайте мишу на відкритій програмі.
+
+Mark the apps that are open
+Позначати відкриті програми
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Крапки, лінії, сяйво або рамка. Виберіть у стилях.
+
+Show open apps that aren't kept in the dock
+Показувати відкриті програми, не закріплені в доку
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Перетягуйте значки, щоб змінити порядок. Потримайте один над іншим, щоб створити папку. Відтягніть значок далеко від дока, щоб прибрати, або клацніть правою, щоб залишити.
+
+Show the menu bar
+Показувати рядок меню
+
+24-hour clock
+24-годинний формат
+
+Show seconds
+Показувати секунди
+
+Other apps' tray icons
+Значки інших програм у треї
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Клацніть « на панелі, щоб показати або сховати їх. Вимкнення спрацює під час наступного запуску Flipside.
+
+The Island
+Острів
+
+Show the Island
+Показувати Острів
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Маленька пігулка вгорі головного екрана. З'являється для музики та гучності. Затримайте на ній мишу, щоб відкрити.
+
+Lyrics
+Тексти пісень
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Показує слова в такт пісні. Для цього надсилає назву, виконавця й тривалість до lrclib.net, безкоштовної бібліотеки текстів. Типово вимкнено.
+
+When a device connects
+Коли під'єднується пристрій
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad або будь-що сполучене з цим комп'ютером. Показує назву й заряд, якщо він відомий.
+
+Any device
+Будь-який пристрій
+
+Apple only
+Лише Apple
+
+Off
+Вимк.
+
+Timer
+Таймер
+
+Or open search and type “timer 10”.
+Або відкрийте пошук і введіть «timer 10».
+
+Start a timer
+Запустити таймер
+
+1 minute
+1 хвилина
+
+5 minutes
+5 хвилин
+
+10 minutes
+10 хвилин
+
+25 minutes
+25 хвилин
+
+1 hour
+1 година
+
+Music
+Музика
+
+Music wallpapers
+Музичні шпалери
+
+Eight that move to whatever your PC is playing.
+Вісім шпалер, що рухаються під те, що грає.
+
+Browse
+Переглянути
+
+Bars and wallpapers in
+Колір смуг і шпалер
+
+The colour of everything that moves to music.
+Колір усього, що рухається під музику.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Вони слухають звук комп'ютера й ніколи мікрофон. Нічого не записується, не зберігається й не надсилається.
+
+Tiles
+Плитки
+
+Shortcut
+Сполучення клавіш
+
+Opens search from anywhere.
+Відкриває пошук звідусіль.
+
+Another program is using this shortcut. Try a different one.
+Це сполучення використовує інша програма. Спробуйте інше.
+
+Windows key opens search
+Клавіша Windows відкриває пошук
+
+Tap it on its own. Shortcuts like Win+E still work.
+Натисніть її саму. Сполучення на кшталт Win+E працюють далі.
+
+Search files
+Шукати у файлах
+
+Uses Windows' own index of your user folder.
+Використовує індекс Windows для вашої папки користувача.
+
+Search clipboard history
+Шукати в журналі буфера обміну
+
+Only if clipboard history is on in Windows (Win+V).
+Лише якщо журнал буфера обміну ввімкнено у Windows (Win+V).
+
+Web
+Інтернет
+
+Search with
+Шукати в
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Скляний док, рядок меню, центр керування й пошук для Windows 10 і 11.
+
+Welcome screen
+Екран привітання
+
+Set everything up again, and see how it all works.
+Налаштуйте все заново й подивіться, як це працює.
+
+Open
+Відкрити
+
+What's new
+Що нового
+
+The newest things in Flipside, in moving pictures.
+Найновіше у Flipside, у рухомих картинках.
+
+Show
+Показати
+
+Get help, hear about new versions and show off your desktop.
+Отримайте допомогу, дізнайтеся про нові версії й покажіть свій робочий стіл.
+
+Join
+Приєднатися
+
+Its files
+Файли
+
+Your settings and a log. They stay on this PC.
+Ваші налаштування й журнал. Залишаються на цьому комп'ютері.
+
+Updates
+Оновлення
+
+Newer versions
+Новіші версії
+
+Look for new versions
+Шукати нові версії
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Раз на день питає в GitHub, яка версія остання. Нічого не встановлюється, доки ви не натиснете «Оновити».
+
+Everything Flipside can do that's easy to miss.
+Усе, що вміє Flipside і що легко не помітити.
+
+Point things out
+Підказувати мені
+
+A small note about something you haven't used yet. One a day at most.
+Маленька нотатка про те, чим ви ще не користувалися. Щонайбільше одна на день.
+
+Not tried yet
+Ще не пробували
+
+You've used these
+Цим ви вже користувалися
+
+Not chosen yet
+Ще не вибрано
+
+Show the AI button
+Показувати кнопку ШІ
+
+In the bar at the top of the screen.
+На панелі вгорі екрана.
+
+Your AI
+Ваш ШІ
+
+Pick who answers your questions.
+Виберіть, хто відповідає на запитання.
+
+Model
+Модель
+
+Bigger models answer better and use up more.
+Більші моделі відповідають краще й витрачають більше.
+
+Checking…
+Перевірка…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Окрема безкоштовна програма. Модель вибирається клацанням по назві в чаті.
+
+Don't have it?
+Немає її?
+
+Get Ollama
+Завантажити Ollama
+
+Not running
+Не запущено
+
+Running, no models yet
+Запущено, моделей ще немає
+
+Ready, 1 model
+Готово, 1 модель
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Ключі захищені шифруванням Windows, тож відкрити їх може лише ваш обліковий запис на цьому комп'ютері. Ключ надсилається тільки компанії, якій він належить.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside нічого не надсилає, доки ви не запитаєте, і лише вибраному ШІ. Чати він не зберігає, але компанія може зберігати надіслане. Підписка Claude чи ChatGPT не містить ключа, тоді вибирайте програму Claude або сайт ChatGPT.
+
+Saved
+Збережено
+
+Flipside never shows it again.
+Flipside більше його не покаже.
+
+Remove
+Видалити
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Це не схоже на ключ. Скопіюйте його ще раз і вставте повністю.
+
+Windows couldn't save that key.
+Windows не змогла зберегти ключ.
+
+Paste your key
+Вставте ключ
+
+Google gives you a key for free
+Google дає ключ безкоштовно
+
+Make a key
+Створити ключ
+
+Free use has a daily limit.
+Безкоштовне користування має денний ліміт.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Створити його безкоштовно. Ви платите за кожне запитання, зазвичай зовсім мало.
+
+See them big
+Перегляньте їх великими
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Переглядайте все на повному екрані, зокрема з Wallpaper Engine.
+
+Browse everything on the whole screen.
+Переглядайте все на повному екрані.
+
+How a new one arrives
+Як з'являються нові
+
+Between Flipside's own wallpapers.
+Між власними шпалерами Flipside.
+
+Circle
+Коло
+
+Wipe
+Шторка
+
+Slide
+Зсув
+
+Fade
+Розчинення
+
+Motion
+Рух
+
+Turn it off to keep the picture still. That also saves power.
+Вимкніть, щоб картинка не рухалася. Це ще й заощаджує енергію.
+
+Rest when you're away
+Відпочивати, коли вас немає
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Після п'яти хвилин без миші й клавіатури рух завмирає, доки ви не повернетеся. Але не під час музики чи відео.
+
+Flowing colours
+Плинні кольори
+
+Handmade
+Ручна робота
+
+Space
+Космос
+
+Moves to your music
+Рухаються під музику
+
+Colour of the music ones
+Колір музичних
+
+It can follow the cover of the song that's playing.
+Може брати колір з обкладинки пісні, що грає.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Вони слухають звук комп'ютера й ніколи мікрофон. Нічого не записується, не зберігається й не надсилається.
+
+Add a video
+Додати відео
+
+Choose a video
+Вибрати відео
+
+Your videos
+Ваші відео
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Шпалери йдуть без звуку й завмирають, коли екран закриває вікно або гра.
+
+From your Wallpaper Engine
+З вашого Wallpaper Engine
+
+Your Steam wallpapers
+Ваші шпалери зі Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Великими й з назвами. Їх показує Wallpaper Engine, тож перемикач «Рух» на них не діє. Усе, що позначено як для дорослих, пропущено.
+
+From the cover
+З обкладинки
+
+White
+Білий
+
+Blue
+Синій
+
+Green
+Зелений
+
+Amber
+Бурштиновий
+
+Coral
+Кораловий
+
+Pink
+Рожевий
+
+Violet
+Фіолетовий
+
+Remove from this list
+Прибрати зі списку
+
+Move them around
+Переміщувати
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Вони закріплені, доки ви це не ввімкнете. Перетягніть їх куди хочете й натисніть синю галочку.
+
+1 line
+1 рядок
+
+Change
+Змінити
+
+Make your own
+Зробити свій
+
+Pick what it shows, how big and in which colours.
+Виберіть, що він показує, розмір і кольори.
+
+New widget
+Новий віджет
+
+My widget
+Мій віджет
+
+Day
+День
+
+Medium
+Середній
+
+Time
+Час
+
+Huge
+Величезний
+
+Date
+Дата
+
+Small
+Малий
+
+Yours
+Ваші
+
+Ready-made
+Готові
+
+Colours
+Кольори
+
+Photo
+Фото
+
+No photo yet
+Фото ще немає
+
+Choose
+Вибрати
+
+Focus timer
+Таймер фокусу
+
+Minutes
+Хвилини
+
+World clocks
+Світовий час
+
+Middle
+Середина
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Віджети лежать на шпалерах, за вікнами, на головному екрані. Клацніть віджет правою, щоб побачити більше.
+
+Text
+Текст
+
+Six letters and digits, like FF8800
+Шість літер і цифр, наприклад FF8800
+
+Tall
+Високий
+
+Big
+Великий
+
+Name
+Назва
+
+Shape
+Форма
+
+In the middle
+Посередині
+
+Or against the left side.
+Або біля лівого краю.
+
+Your own words
+Ваші слова
+
+Hello
+Привіт
+
+Turn lyrics on under Island to see the words.
+Увімкніть тексти в розділі «Острів», щоб бачити слова.
+
+Line
+Рядок
+
+Up
+Вгору
+
+Down
+Вниз
+
+Add a line
+Додати рядок
+
+Add
+Додати
+
+What it shows
+Що показує
+
+Pick a pair
+Виберіть пару
+
+Or type your own.
+Або введіть свою.
+
+Finished?
+Готово?
+
+It's already on your desktop.
+Він уже на робочому столі.
+
+Delete
+Видалити
+
+Done
+Готово
+
+Changed your mind?
+Передумали?
+
+Puts everything back to how it was before the last setup.
+Повертає все, як було до останнього набору.
+
+Go back
+Повернути
+
+Right-click one of yours to remove it.
+Клацніть свій набір правою, щоб видалити.
+
+Keep the way it looks now
+Зберегти теперішній вигляд
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Зберігає шпалери, кольори, значки, док і віджети.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Набір змінює шпалери, світлий чи темний режим, значки, док і віджети. Програми й усе інше лишаються як є.
+
+Clear
+Прозорі
+
+Outline
+Контур
+
+Default
+Типово
+
+Tinted
+Тоновані
+
+Bold
+Жирний
+
+Pixel
+Пікселі
+
+Pastel
+Пастель
+
+Neon
+Неон
+
+Mono
+Моно
+
+Circles
+Кола
+
+Dotted
+Крапкові
+
+Squares
+Квадрати
+
+Hexagons
+Шестикутники
+
+Flowers
+Квіти
+
+After hours
+Після роботи
+
+Ink
+Чорнило
+
+Sunday paper
+Недільна газета
+
+Glass tiles
+Скляні плитки
+
+Paper
+Папір
+
+Red
+Червоний
+
+Sherbet
+Щербет
+
+Butter
+Масло
+
+Mint
+М'ята
+
+Rose
+Троянда
+
+Lilac
+Бузок
+
+Deep end
+На глибині
+
+Navy
+Темно-синій
+
+Record shop
+Крамниця платівок
+
+Greenhouse
+Теплиця
+
+Forest
+Ліс
+
+Arcade
+Аркада
+
+Far out
+Далеко-далеко
+
+Bare
+Голі
+
+No tile
+Без плитки
+
+Late shift
+Нічна зміна
+
+Glow
+Сяйво
+
+Rings
+Кільця
+
+Black
+Чорний
+
+Cartridge
+Картридж
+
+Lines
+Лінії
+
+Typewriter
+Друкарська машинка
+
+Soft play
+М'які іграшки
+
+Minimal
+Мінімальний
+
+Friendly
+Дружній
+
+Cover
+Обкладинка
+
+Dots
+Крапки
+
+Before
+Раніше
+
+Go back to how it was
+Повернути, як було
+
+Save this one…
+Зберегти цей…
+
+Drops
+Краплі
+
+Leaves
+Листя
+
+Frame
+Рамка
+
+Roman
+Римські
+
+Digital
+Цифрові
+
+Clean
+Чистий
+
+Bookish
+Книжковий
+
+Handwritten
+Рукописний
+
+Comic
+Комікс
+
+Style
+Стиль
+
+Colour
+Колір
+
+No colour
+Без кольору
+
+Corners
+Кути
+
+Square to round.
+Від прямих до круглих.
+
+Surprise me
+Здивуй мене
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Складає новий вигляд. Шпалери й віджети лишаються на місці.
+
+Back to normal
+Повернути звичайний вигляд
+
+Every style on this page, the way Flipside comes.
+Усі стилі на цій сторінці, як від початку у Flipside.
+
+Reset
+Скинути
+
+Icons
+Значки
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+«Крапкові», «Контур» і «Моно» показують кольори під мишею.
+
+Rounded
+Заокруглений
+
+For the Tinted style.
+Для стилю «Тоновані».
+
+Stretch across the screen
+Розтягнути на весь екран
+
+From one side to the other, like a taskbar.
+Від краю до краю, як панель завдань.
+
+Open apps
+Відкриті програми
+
+Mark
+Позначка
+
+Turned off right now. Picking one turns them back on.
+Зараз вимкнено. Вибір позначки знову їх увімкне.
+
+Black or white, whichever shows best
+Чорний або білий, що видно краще
+
+Top bar
+Верхня панель
+
+Not for Shade or None.
+Не для «Тіні» й «Немає».
+
+Cover takes its colour from the song that's playing.
+«Обкладинка» бере колір із пісні, що грає.
+
+Always dark enough to read.
+Завжди досить темний, щоб читати.
+
+Widgets you've given their own colours keep them.
+Віджети з вашими кольорами їх збережуть.
+
+Clock
+Годинник
+
+Menus, search and control centre
+Меню, пошук і центр керування
+
+Letters
+Літери
+
+Font
+Шрифт
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Світлий і темний режим та прозорість скла є в розділі «Оформлення». Увесь вигляд можна зберегти в «Наборах».
+
+The time on a glass dial.
+Час на скляному циферблаті.
+
+PC stats
+Дані комп'ютера
+
+Processor, memory and storage.
+Процесор, пам'ять і диск.
+
+Calendar
+Календар
+
+Today and the month around it.
+Сьогодні й увесь місяць навколо.
+
+Now playing
+Зараз грає
+
+The song, its cover and buttons, with bars that follow the sound.
+Пісня, обкладинка й кнопки, зі смугами в такт звуку.
+
+The words, in time with the song.
+Слова в такт пісні.
+
+Visualizer
+Візуалізатор
+
+Just the bars, moving to your music.
+Лише смуги, під вашу музику.
+
+Click to start. Scroll on it to change the minutes.
+Клацніть, щоб почати. Крутіть коліщатко, щоб змінити хвилини.
+
+The time in three places.
+Час у трьох місцях.
+
+One of your pictures, on your desktop.
+Одна з ваших світлин на робочому столі.
+
+Processor
+Процесор
+
+Memory
+Пам'ять
+
+Storage
+Диск
+
+Done editing
+Готово
+
+Edit widgets
+Змінити віджети
+
+Hide this widget
+Сховати цей віджет
+
+Put widgets back in the corner
+Повернути віджети в кут
+
+Widget Settings…
+Налаштування віджетів…
+
+Sky
+Небо
+
+Your own
+Свій
+
+Square
+Квадрат
+
+Wide
+Широкий
+
+Music bars
+Музичні смуги
+
+Nothing playing
+Нічого не грає
+
+Play something in any app
+Увімкніть щось у будь-якій програмі
+
+Lyrics are off
+Тексти вимкнено
+
+This player doesn't say where it is
+Цей плеєр не повідомляє, де він зараз
+
+Asks lrclib.net for the words of each song
+Запитує слова кожної пісні в lrclib.net
+
+Turn on
+Увімкнути
+
+Click to stop
+Клацніть, щоб зупинити
+
+min focus
+хв фокусу
+
+Tomorrow
+Завтра
+
+Yesterday
+Учора
+
+Today
+Сьогодні
+
+Click to choose a photo
+Клацніть, щоб вибрати фото
+
+That photo isn't there any more
+Цього фото вже немає
+
+Choose a photo
+Вибрати фото
+
+Time with seconds
+Час із секундами
+
+Greeting
+Привітання
+
+Battery
+Батарея
+
+Song
+Пісня
+
+Artist
+Виконавець
+
+Large
+Великий
+
+Good night
+На добраніч
+
+Good morning
+Доброго ранку
+
+Good afternoon
+Добрий день
+
+Good evening
+Добрий вечір
+
+Plugged in
+Під'єднано до мережі
+
+No timer
+Таймера немає
+
+Empty
+Порожньо
+
+Choose a photo…
+Вибрати фото…
+
+Change this widget…
+Змінити цей віджет…
+
+Colour…
+Колір…
+
+Your own…
+Свій…
+
+Bluetooth
+Bluetooth
+
+Network
+Мережа
+
+Now Playing
+Зараз грає
+
+Dark Mode
+Темний режим
+
+Night Light
+Нічне світло
+
+Second Screen
+Другий екран
+
+Screenshot
+Знімок екрана
+
+Screen Recording
+Запис екрана
+
+Keep Awake
+Не засинати
+
+Focus
+Фокус
+
+Display
+Екран
+
+Sound
+Звук
+
+Not available
+Недоступно
+
+On
+Увімк.
+
+This screen can't be dimmed from Windows
+Цей екран не можна затемнити з Windows
+
+Edit Controls
+Змінити елементи
+
+Not Playing
+Нічого не грає
+
+No paired devices
+Немає сполучених пристроїв
+
+Bluetooth is off
+Bluetooth вимкнено
+
+Bluetooth Settings…
+Налаштування Bluetooth…
+
+Output
+Вивід
+
+Looking for speakers…
+Пошук динаміків…
+
+Play something and it shows up here
+Увімкніть щось, і воно з'явиться тут
+
+Time's up
+Час вийшов
+
+Again
+Ще раз
+
+Stop
+Стоп
+
++1 min
++1 хв
+
+This player doesn't say where it is in the song
+Цей плеєр не повідомляє місце в пісні
+
+Stop the timer
+Зупинити таймер
+
+Music wallpapers…
+Музичні шпалери…
+
+Hide the Island
+Сховати Острів
+
+Island Settings…
+Налаштування Острова…
+
+Connected
+Під'єднано
+
+Case
+Футляр
+
+Empty Recycle Bin…
+Очистити кошик…
+
+Rename…
+Перейменувати…
+
+Take it apart
+Розібрати
+
+Remove from Dock
+Прибрати з дока
+
+Keep in Dock
+Залишити в доку
+
+Put in a folder…
+Покласти в папку…
+
+New folder
+Нова папка
+
+Show in File Explorer
+Показати у Провіднику
+
+Dock Settings…
+Налаштування дока…
+
+Take out of the folder
+Вийняти з папки
+
+Name this folder
+Назвіть папку
+
+Cancel
+Скасувати
+
+Settings
+Налаштування
+
+Files
+Файли
+
+Actions
+Дії
+
+Default apps
+Типові програми
+
+Browser, music, player
+Браузер, музика, плеєр
+
+Resolution, scale, HDR
+Роздільність, масштаб, HDR
+
+Sound settings
+Параметри звуку
+
+Speakers, microphone
+Динаміки, мікрофон
+
+Wi-Fi settings
+Параметри Wi-Fi
+
+Networks
+Мережі
+
+Bluetooth & devices
+Bluetooth і пристрої
+
+Headphones, mice, phones
+Навушники, миші, телефони
+
+Background
+Тло
+
+Dark mode, accent
+Темний режим, акцент
+
+Themes
+Теми
+
+Windows themes
+Теми Windows
+
+Lock screen
+Екран блокування
+
+Picture, status
+Зображення, стан
+
+Taskbar
+Панель завдань
+
+Icons, behaviour
+Значки, поведінка
+
+Start menu
+Меню «Пуск»
+
+Layout, folders
+Макет, папки
+
+Installed apps
+Установлені програми
+
+Uninstall, change
+Видалення, зміна
+
+Startup apps
+Автозапуск
+
+What opens at sign-in
+Що відкривається під час входу
+
+Windows Update
+Windows Update
+
+Get updates
+Отримати оновлення
+
+Free up space
+Звільнити місце
+
+Notifications
+Сповіщення
+
+Alerts, do not disturb
+Сповіщення, не турбувати
+
+Power
+Живлення
+
+Screen and sleep times
+Час екрана та сну
+
+Mouse
+Миша
+
+Speed, buttons
+Швидкість, кнопки
+
+Keyboard
+Клавіатура
+
+Typing, shortcuts
+Введення, сполучення клавіш
+
+Date & time
+Дата й час
+
+Time zone, clock
+Часовий пояс, годинник
+
+Region, keyboards
+Регіон, клавіатури
+
+Accounts
+Облікові записи
+
+Your info
+Ваші дані
+
+Privacy
+Конфіденційність
+
+Permissions
+Дозволи
+
+Gaming
+Ігри
+
+Game mode, captures
+Ігровий режим, записи
+
+Night light settings
+Параметри нічного світла
+
+Warmer colours
+Тепліші кольори
+
+Multitasking
+Багатозадачність
+
+Snap, desktops
+Прикріплення, робочі столи
+
+About this PC
+Про цей комп'ютер
+
+Specs, name
+Характеристики, назва
+
+Troubleshoot
+Усунення несправностей
+
+Fix problems
+Виправити проблеми
+
+Fonts
+Шрифти
+
+Add and view fonts
+Додати й переглянути шрифти
+
+Accessibility
+Спеціальні можливості
+
+Text size, contrast
+Розмір тексту, контраст
+
+Printers & scanners
+Принтери та сканери
+
+Add a printer
+Додати принтер
+
+Private networks
+Приватні мережі
+
+Switch light and dark
+Перемкнути світлий і темний
+
+Warmer screen colours
+Тепліші кольори екрана
+
+Lock this PC
+Заблокувати комп'ютер
+
+Put this PC to sleep
+Приспати комп'ютер
+
+Stop this PC sleeping, or let it sleep again
+Не давати комп'ютеру заснути або знову дозволити
+
+Restart
+Перезавантажити
+
+Asks first
+Спершу запитає
+
+Shut Down
+Вимкнути
+
+Empty Recycle Bin
+Очистити кошик
+
+Capture part of the screen
+Зняти частину екрана
+
+Record Screen
+Записати екран
+
+Record a video
+Записати відео
+
+Hide every window
+Сховати всі вікна
+
+See everything that's open
+Побачити все відкрите
+
+Mute
+Вимкнути звук
+
+Turn sound on or off
+Увімкнути або вимкнути звук
+
+Play or Pause
+Відтворити або пауза
+
+Control your music
+Керування музикою
+
+Next Track
+Наступна пісня
+
+Skip this song
+Пропустити цю пісню
+
+5 Minute Timer
+Таймер на 5 хвилин
+
+Counts down at the top
+Зворотний відлік угорі
+
+10 Minute Timer
+Таймер на 10 хвилин
+
+25 Minute Timer
+Таймер на 25 хвилин
+
+Stop Timer
+Зупинити таймер
+
+Ends the countdown
+Завершує відлік
+
+Wallpapers
+Шпалери
+
+Browse them on the whole screen
+Переглядайте їх на повному екрані
+
+Change the whole look with one click
+Змініть увесь вигляд одним клацанням
+
+Undo Setup
+Скасувати набір
+
+Go back to how your desktop was
+Повернути попередній робочий стіл
+
+Put things on your desktop, or make your own
+Поставте щось на робочий стіл або зробіть своє
+
+Show or hide the words of songs
+Показати або сховати слова пісень
+
+Focus Timer
+Таймер фокусу
+
+Starts the minutes you picked for the focus widget
+Запускає хвилини, вибрані для віджета фокусу
+
+Look, dock and bar
+Вигляд, док і панель
+
+Bring back the normal taskbar
+Повернути звичайну панель завдань
+
+Setup, changes the whole look
+Набір, змінює весь вигляд
+
+Calculator · Press Enter to copy
+Калькулятор · Enter, щоб скопіювати
+
+Timer · Press Enter to start
+Таймер · Enter, щоб запустити
+
+Web · Your browser
+Інтернет · Ваш браузер
+
+App
+Програма
+
+Search apps
+Пошук програм
+
+Run
+Виконати
+
+Moving
+Рухомі
+
+Your Windows wallpaper
+Ваші шпалери Windows
+
+Picture
+Картинка
+
+Video
+Відео
+
+Asking Wallpaper Engine…
+Питаю Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+З'являються плавно, бо їх показує сам Wallpaper Engine
+
+Next kind
+Наступний вид
+
+Use it
+Застосувати
+
+Close
+Закрити
+
+Silk
+Шовк
+
+Tide
+Приплив
+
+Dunes
+Дюни
+
+Fern
+Папороть
+
+Petals
+Пелюстки
+
+Graphite
+Графіт
+
+Cut paper
+Витинанка
+
+Marbled ink
+Мармурове чорнило
+
+Retro print
+Ретродрук
+
+Black hole
+Чорна діра
+
+Galaxy
+Галактика
+
+Eclipse
+Затемнення
+
+Bars
+Смуги
+
+Dot matrix
+Точкова матриця
+
+Ring
+Кільце
+
+Wave
+Хвиля
+
+Ridges
+Гребені
+
+Record
+Платівка
+
+Ripples
+Брижі
+
+Skyline
+Обрій міста
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine не захотів показати ці шпалери. Відкрийте Wallpaper Engine і виберіть їх там.
+
+This wallpaper couldn't be shown.
+Не вдалося показати ці шпалери.
+
+That video isn't there any more.
+Цього відео вже немає.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows не може відтворити це відео. Спробуйте MP4 (H.264).
+
+There's no picture in this video.
+У цьому відео немає зображення.
+
+Top left
+Ліворуч угорі
+
+Top right
+Праворуч угорі
+
+Bottom left
+Ліворуч унизу
+
+Bottom right
+Праворуч унизу
+
+All apps
+Усі програми
+
+Show the desktop
+Показати робочий стіл
+
+All open windows
+Усі відкриті вікна
+
+Lock the PC
+Заблокувати комп'ютер
+
+Push your mouse into the glowing corner
+Заведіть мишу в кут, що світиться
+
+Skip
+Пропустити
+
+That's a hot corner!
+Оце й є активний кут!
+
+You're all set
+Усе готово
+
+Set more corners
+Налаштувати інші кути
+
+Looking for the lyrics…
+Шукаю текст…
+
+No timed lyrics for this one
+Для цієї пісні немає тексту в такт
+
+Looking…
+Шукаю…
+
+You have the newest version.
+У вас найновіша версія.
+
+Restarting…
+Перезапуск…
+
+See if there's a newer Flipside.
+Перевірити, чи є новіший Flipside.
+
+Update
+Оновити
+
+Check
+Перевірити
+
+A new version
+Нова версія
+
+Couldn't reach GitHub. Try again later.
+Не вдалося зв'язатися з GitHub. Спробуйте пізніше.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside не може змінювати файли у своїй папці. Завантажте нову версію з GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Завантаження пошкоджене, тож нічого не змінено. Спробуйте ще раз.
+
+The download stopped, so nothing was changed. Try again.
+Завантаження перервалося, тож нічого не змінено. Спробуйте ще раз.
+
+Flipside will be back in a moment.
+Flipside зараз повернеться.
+
+The update didn't work
+Оновити не вдалося
+
+Would you like to update?
+Бажаєте оновити?
+
+All your settings are just how you left them.
+Усі налаштування лишилися, як були.
+
+Not now
+Не зараз
+
+Yes, update
+Так, оновити
+
+Open GitHub
+Відкрити GitHub
+
+Nice
+Чудово
+
+What's new in Flipside
+Що нового у Flipside
+
+Welcome to Flipside
+Вітаємо у Flipside
+
+Continue
+Продовжити
+
+Start using Flipside
+Почати користуватися Flipside
+
+How do you want it laid out?
+Як усе розташувати?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Виберіть і дивіться, як змінюється екран. Пізніше можна передумати в налаштуваннях.
+
+Dock and top bar
+Док і верхня панель
+
+The full Flipside look
+Повний вигляд Flipside
+
+Just the dock
+Лише док
+
+Nothing at the top
+Угорі нічого
+
+Just the top bar
+Лише верхня панель
+
+Keeps the Windows taskbar
+Панель завдань Windows лишається
+
+Show it on
+Показувати на
+
+Every monitor
+Усіх моніторах
+
+My main monitor only
+Лише на головному моніторі
+
+It comes straight back if you quit Flipside.
+Вона одразу повернеться, якщо ви вийдете з Flipside.
+
+Your dock
+Ваш док
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Ви вибрали вигляд без дока, тож тут нічого налаштовувати.
+
+Show the dock after all
+Усе-таки показати док
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Зараз він унизу екрана. Рухайте повзунки й дивіться на нього, потім проведіть по ньому мишею.
+
+How much icons grow
+Наскільки ростуть значки
+
+When your mouse is over them.
+Коли на них миша.
+
+Show open windows
+Показувати відкриті вікна
+
+Small live pictures when you hover over an app.
+Маленькі живі картинки, коли наводите на програму.
+
+The Island and widgets
+Острів і віджети
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Віджети лежать на шпалерах, за вікнами, тож ви побачите їх, коли закінчите тут.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Пігулка вгорі з'являється для музики, гучності й таймерів. Затримайте на ній мишу, щоб відкрити. Для таймера відкрийте пошук і введіть «timer 10».
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Вони закріплені на місці. Увімкніть це, щоб перетягувати їх, коли закінчите тут, а потім натисніть синю галочку, щоб знову закріпити.
+
+Pick your look
+Виберіть свій вигляд
+
+This changes the dock, the menus and every panel.
+Змінює док, меню й усі панелі.
+
+Changes Windows and your apps too.
+Змінює також Windows і ваші програми.
+
+Icon colour
+Колір значків
+
+Sound and everyday things
+Звук і повсякденне
+
+The volume changes as you move it.
+Гучність змінюється, поки ви рухаєте.
+
+Volume
+Гучність
+
+Shortcuts like Win+E still work.
+Сполучення на кшталт Win+E працюють далі.
+
+Red closes, yellow minimises, green fills the screen.
+Червона закриває, жовта згортає, зелена розгортає на весь екран.
+
+Windows pour into the dock
+Вікна вливаються в док
+
+When you open, close or minimise them.
+Коли ви їх відкриваєте, закриваєте або згортаєте.
+
+How to use it
+Як користуватися
+
+Try them now if you like. Click anywhere else to close what opens.
+Спробуйте зараз, якщо хочете. Клацніть деінде, щоб закрити те, що відкрилося.
+
+Tap the Windows key
+Натисніть клавішу Windows
+
+Click the magnifying glass at the top
+Натисніть лупу вгорі
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Клацніть програму, щоб відкрити, ще раз, щоб згорнути. Перетягуйте, щоб змінити порядок, права кнопка покаже більше.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Меню ліворуч належать програмі, якою ви користуєтеся. Музика, гучність і годинник праворуч.
+
+Control centre
+Центр керування
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Два маленькі перемикачі біля годинника. Звук, яскравість, темний режим і знімки екрана.
+
+Window buttons
+Кнопки вікон
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Праворуч на кожному вікні. Червона закриває його, жовта згортає, зелена розгортає на весь екран.
+
+Ask an AI
+Запитайте ШІ
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Виберіть Claude, ChatGPT, Gemini, Muse або той, що працює на вашому комп'ютері. Нічого не надсилається, доки ви не запитаєте.
+
+Settings and quitting
+Налаштування й вихід
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Знайдіть «Flipside», щоб відкрити налаштування, або «Вийти з Flipside», щоб повернути звичайну Windows.
+
+This is what it looks like once you've picked one.
+Ось так це виглядає, коли ШІ вибрано.
+
+Easiest
+Найпростіше
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Програма Claude або сайт ChatGPT. Запитання відкриється там, лишиться надіслати.
+
+Free, right in the bar
+Безкоштовно, просто на панелі
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini з безкоштовним ключем Google або Ollama, що працює на вашому комп'ютері.
+
+With your own API key
+Зі своїм ключем API
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT або Muse на панелі. Ви платите їм за використання.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Натисніть «Додати ШІ» на верхній панелі, щоб вибрати. Можна й пропустити.
+
+Ask your AI
+Запитайте свій ШІ
+
+Allow user tracking?
+Дозволити відстеження користувачів?
+
+It shows the person who makes Flipside how many people are using it.
+Це показує автору Flipside, скільки людей ним користується.
+
+What it sends
+Що надсилається
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Що Flipside увімкнено, раз на десять хвилин, з версією та випадковим кодом, який змінюється під час кожного запуску.
+
+What it never sends
+Що ніколи не надсилається
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Ваше ім'я, файли чи те, що ви робите на комп'ютері. Ваша інтернет-адреса не зберігається.
+
+Yes, allow
+Так, дозволити
+
+No thanks
+Ні, дякую
+
+You can change this any time in Settings, under About.
+Це можна змінити будь-коли в налаштуваннях, у розділі «Про програму».
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Натисніть значок Flipside у лівому верхньому куті, щоб відкрити налаштування або вийти й повернути звичайну Windows.\nПобачити це знову можна в налаштуваннях, у розділі «Про програму».
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Знайдіть «Flipside», щоб відкрити налаштування, або «Вийти з Flipside», щоб повернути звичайну Windows.\nПобачити це знову можна в налаштуваннях, у розділі «Про програму».
+
+It didn't send. Check your internet and try again.
+Не надіслано. Перевірте інтернет і спробуйте ще раз.
+
+Your complaint
+Ваша скарга
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Надсилає ваш текст, версію Flipside і версію Windows. Не пишіть імен, паролів і нічого особистого.
+
+Send
+Надіслати
+
+Write a few words first.
+Спершу напишіть кілька слів.
+
+Sending…
+Надсилання…
+
+Something wrong?
+Щось не так?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Розкажіть автору Flipside. Кожне повідомлення читають, але відповісти звідси не можна.
+
+Complaints
+Скарги
+
+Test
+Тест
+
+Server and Clients
+Сервер і клієнти
+
+Find in All Scripts
+Знайти в усіх скриптах
+
+Recent places
+Недавні місця
+
+Play
+Відтворити
+
+Play or Stop
+Відтворити або зупинити
+
+Pause
+Пауза
+
+Next Frame
+Наступний кадр
+
+Build Settings…
+Параметри збірки…
+
+Build and Run
+Зібрати й запустити
+
+Recent projects
+Недавні проєкти
+
+Start Debugging
+Почати налагодження
+
+Run Without Debugging
+Запустити без налагодження
+
+Command Palette…
+Палітра команд…
+
+Go to File…
+Перейти до файлу…
+
+Find in All Files
+Знайти в усіх файлах
+
+Render
+Рендер
+
+Render Image
+Рендер зображення
+
+Render Animation
+Рендер анімації
+
+Play Animation
+Відтворити анімацію
+
+Recent files
+Недавні файли
+
+Speakers
+Динаміки
+
+Not connected
+Не під'єднано
+
+Data
+Дані
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Назавжди видалити все з кошика? Скасувати це не можна.
+
+Restart your PC now? Save your work first.
+Перезавантажити комп'ютер зараз? Спершу збережіть роботу.
+
+Shut down your PC now? Save your work first.
+Вимкнути комп'ютер зараз? Спершу збережіть роботу.
+
+Stopped.
+Зупинено.
+
+Choose your AI
+Виберіть свій ШІ
+
+Switch AI
+Змінити ШІ
+
+Try again
+Спробувати ще раз
+
+Settings, AI
+Налаштування, ШІ
+
+AI settings
+Налаштування ШІ
+
+Google gives you one free.
+Google дасть його безкоштовно.
+
+Making one is free, then you pay for what you use.
+Створити його безкоштовно, далі ви платите за використання.
+
+Add key
+Додати ключ
+
+Ask, and it opens in Claude
+Запитайте, і відкриється Claude
+
+Ask, and it opens in ChatGPT
+Запитайте, і відкриється ChatGPT
+
+Claude app
+Програма Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Безкоштовно, без ключа. Відкриває запитання у програмі або на сайті Claude.
+
+ChatGPT website
+Сайт ChatGPT
+
+Free, no key. Opens your question in your browser.
+Безкоштовно, без ключа. Відкриває запитання у браузері.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Безкоштовно, без ключа. Працює на вашому комп'ютері, тож нічого не виходить назовні.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Потрібен ключ. Google має безкоштовний рівень і може використовувати введене там для поліпшення своїх продуктів.
+
+Get a key
+Отримати ключ
+
+Needs an API key. You pay Anthropic for what you use.
+Потрібен ключ API. Ви платите Anthropic за використання.
+
+Needs an API key. You pay OpenAI for what you use.
+Потрібен ключ API. Ви платите OpenAI за використання.
+
+Needs an API key. You pay Meta for what you use.
+Потрібен ключ API. Ви платите Meta за використання.
+
+Counting
+Підрахунок
+
+Count me
+Рахувати мене
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Показує автору Flipside, що ввімкнено ще одну копію і якої вона версії. Хто ви, не повідомляється ніколи.
+
+left
+лівий
+
+right
+правий
+
+bottom
+нижній
+
+top left
+лівий верхній
+
+top right
+правий верхній
+
+bottom left
+лівий нижній
+
+bottom right
+правий нижній
+
+Folder
+Папка
+
+Speaks your language
+Говорить вашою мовою
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Виберіть її в налаштуваннях, у розділі «Загальні». А раз на день маленька нотатка підкаже те, чого ви ще не пробували.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Набори змінюють одразу шпалери, кольори, значки, док і віджети. Вони в налаштуваннях, у розділі «Набори», і завжди можна повернутися назад.
+
+Make every part your own
+Зробіть кожну частину своєю
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Одинадцять стилів значків, вісім форм та окремі стилі для дока, верхньої панелі, Острова, віджетів, годинника й шрифту. Налаштування, потім «Стилі».
+
+See your wallpapers big
+Перегляньте шпалери великими
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Натисніть логотип Flipside, потім «Шпалери». Там є й шпалери з Wallpaper Engine, якщо він у вас є.
+
+Says hello to your AirPods
+Вітається з вашими AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Коли під'єднуються AirPods, iPhone чи інший сполучений пристрій, Острів показує його, із зарядом, якщо він відомий. Налаштування, потім «Острів».
+
+Lyrics, and wallpapers that hear music
+Тексти й шпалери, що чують музику
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Затримайте мишу на Острові, щоб відкрити повний плеєр. Тексти вимкнено, доки ви їх не ввімкнете. Вісім нових шпалер рухаються під музику.
+
+Make your own widgets
+Робіть власні віджети
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Виберіть, що вони показують, і дайте кожному свої кольори. Є також «зараз грає», таймер фокусу, світовий час і фото.
+
+Dotted icons and folders
+Крапкові значки й папки
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Крапкові значки спалахують кольором під мишею. Перетягніть одну програму на іншу в доку, щоб створити папку.
+
+For people who make things
+Для тих, хто створює
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender і VS Code отримують власне меню на верхній панелі. Клацніть їх у доку правою, щоб побачити останні проєкти.
+
+AI
+ШІ
+
+Search languages
+Пошук мов
+
+No language with that name.
+Немає мови з такою назвою.
+
+Choose your language
+Виберіть мову
+
+You can change it later in Settings, under General.
+Пізніше її можна змінити в налаштуваннях, у розділі «Загальні».
+
+Write a script that says hello
+Напиши скрипт, який вітається
+
+Here's one in Python:
+Ось один на Python:
+
+Save it as *hello.py*, then run it.
+Збережіть його як *hello.py* і запустіть.
+
+Save it as hello.py, then run it.
+Збережіть його як hello.py і запустіть.
+
+Example, not a real answer
+Приклад, не справжня відповідь
+
+Got an idea for dinner tonight?
+Є ідея для вечері?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Може, *паста з часниковим маслом*? Це десь 15 хвилин, і майже все у вас, мабуть, уже є.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Може, паста з часниковим маслом? Це десь 15 хвилин, і майже все у вас, мабуть, уже є.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Заведіть мишу в {0} кут будь-коли для «{1}». Змінити це можна в налаштуваннях, у розділі «Робочий стіл і док».
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Зараз він біля краю екрана: {0}. Рухайте повзунки й дивіться на нього, потім проведіть по ньому мишею.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Дійдіть до самого краю екрана ({0}) і потримайте там мить.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} готовий. Це бета, тож можуть бути помилки.
+
+Push your mouse to the {0} edge to bring it back.
+Заведіть мишу на {0} край, щоб повернути його.
+
+{0} needs a key first. Add one in Settings, AI.
+Для {0} спершу потрібен ключ. Додайте його в налаштуваннях, ШІ.
+
+{0} is ready. Your settings stay as they are.
+{0} готовий. Ваші налаштування лишаться як є.
+
+{0}, then type an app, a file or a setting.
+{0}, а тоді введіть програму, файл або налаштування.
+
+{0} needs a key before it can answer here. 
+Щоб {0} відповідав тут, потрібен ключ. 
+
+Tap the Windows key or press {0}
+Натисніть клавішу Windows або {0}
+
+What should the {0} corner do?
+Що має робити {0} кут?
+
+Search “{0}” on the web
+Шукати «{0}» в інтернеті
+
+Windows Settings · {0}
+Параметри Windows · {0}
+
+Clipboard · Copied {0}
+Буфер обміну · Скопійовано {0}
+
+Updated to version {0}
+Оновлено до версії {0}
+
+You have {0} monitors.
+Моніторів: {0}.
+
+Start a timer for {0}
+Запустити таймер на {0}
+
+You've tried {0} of {1}
+Ви спробували {0} з {1}
+
+Downloading {0}… {1}%
+Завантаження {0}… {1}%
+
+Folder · {0} items
+Папка · Елементів: {0}
+
+Ready, {0} models
+Готово, моделей: {0}
+
+Close {0} Windows
+Закрити вікна ({0})
+
+Downloading {0}
+Завантаження {0}
+
+Processor {0}%
+Процесор {0}%
+
+{0} is out now
+Вийшла версія {0}
+
+You're on {0}
+У вас {0}
+
+Storage {0}%
+Диск {0}%
+
+Battery {0}%
+Батарея {0}%
+
+Action · {0}
+Дія · {0}
+
+Starting {0}
+Запуск {0}
+
+Version {0}
+Версія {0}
+
+Memory {0}%
+Пам'ять {0}%
+
+{0} minutes
+{0} хв
+
+{0} widget
+Віджет {0}
+
+{0} lines
+Рядків: {0}
+
+Press {0}
+Натисніть {0}
+
+Hide {0}
+Сховати {0}
+
+Quit {0}
+Вийти з {0}
+
+Line {0}
+Рядок {0}
+
+{0} key
+Ключ {0}
+
+{0} of {1}
+{0} з {1}
+
+Ask {0}
+Запитати {0}
+
+—  {0}
+—  {0}

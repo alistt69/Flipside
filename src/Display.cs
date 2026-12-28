@@ -17,7 +17,10 @@ public sealed class Display
     public volatile bool Paused, OneShot;    // Paused: glass keeps its last picture. OneShot: take one picture, then pause.
 
     const int LumMip = 5, Mips = 8; // the softest glass looks at the eighth size
-    ID3D11RenderTargetView[] mipOut; ID3D11ShaderResourceView[] mipIn; ID3D11Texture2D lumTex; byte[] lum; int lumW, lumH; long lastWhole; volatile bool behind; bool started;
+    ID3D11RenderTargetView[] mipOut; ID3D11ShaderResourceView[] mipIn; ID3D11Texture2D lumTex; byte[] lum; int lumW, lumH; long lastWhole; volatile bool behind; bool started; long changedAt;
+    /// <summary>Some wallpapers keep sending the same picture. After two seconds without a difference it looks ten times a second, until something moves again.</summary>
+    bool Calm => Environment.TickCount64 - changedAt > 2000;
+   
     static volatile bool wallSoon; public static void WantWallpaper() => wallSoon = true;
 
     public static float ScaleOf(RECT r) { [DllImport("shcore")] static extern int GetDpiForMonitor(IntPtr m, int t, out uint x, out uint y); return GetDpiForMonitor(N.MonitorFromPoint(new POINT { X = r.L + 5, Y = r.T + 5 }, 2), 0, out uint d, out _) == 0 ? d / 96f : 1; }
@@ -48,7 +51,7 @@ public sealed class Display
         Gpu.Ctx.CopySubresourceRegion(lumTex, 0, 0, 0, 0, Desk, LumMip);
         var m = Gpu.Ctx.Map(lumTex, 0, MapMode.Read); var b = new byte[lumW * lumH * 4];
         for (int y = 0; y < lumH; y++) Marshal.Copy(m.DataPointer + y * (int)m.RowPitch, b, y * lumW * 4, lumW * 4);
-        Gpu.Ctx.Unmap(lumTex, 0); lum = b;
+        Gpu.Ctx.Unmap(lumTex, 0); if (lum == null || !b.AsSpan().SequenceEqual(lum)) changedAt = Environment.TickCount64; lum = b;
     }
 
     // ---------- what the glass here can see ----------
@@ -66,7 +69,7 @@ public sealed class Display
     }
     bool Cares(RECT r) { foreach (var p in Parts(0, 20)) if (r.Hits(p)) return true; return false; }
 
-    bool History => Main && WinAnim.Want;
+    bool History => Main && WinAnim.Want && !Lean.Away;
     /// <summary>Brings the picture up to date, redoing the soft copies only behind the glass unless all of it is wanted. Call with the lock held.</summary>
     void Refresh(ID3D11Texture2D from, bool all)
     {
@@ -86,18 +89,18 @@ public sealed class Display
     /// <summary>A panel is about to open here: bring the picture behind it up to date first. Call with the lock held.</summary>
     public void CatchUp()
     {
-        if (!behind || Paused || Blind) return; var newest = History ? moment[momentNow] : null;
+        if (!behind || Paused || Blind) return; Lean.Moving(); var newest = History ? moment[momentNow] : null;
         if (newest != null) Refresh(newest, true); else { behind = false; Gpu.Ctx.GenerateMips(DeskSrv); }
     }
 
     // ---------- the last few moments of the main screen, for the window animations ----------
 
-    const int Kept = 5; static readonly ID3D11Texture2D[] moment = new ID3D11Texture2D[Kept]; static readonly long[] momentAt = new long[Kept]; static int momentNow; static long turned, wanted;
+    const int Kept = 3; static readonly ID3D11Texture2D[] moment = new ID3D11Texture2D[Kept]; static readonly long[] momentAt = new long[Kept]; static int momentNow; static long turned, wanted;
     /// <summary>Hands the memory back while the window animations can't run, such as during a full-screen game.</summary>
     static void Forget() { if (moment[momentNow] == null || Environment.TickCount64 - wanted < 2000) return; lock (Gpu.Lock) for (int i = 0; i < Kept; i++) { moment[i]?.Dispose(); moment[i] = null; } }
     void Remember(ID3D11Texture2D t, long now)
     {
-        wanted = now; if (now - turned > 70) { momentNow = (momentNow + 1) % Kept; turned = now; } int i = momentNow; moment[i] ??= Gpu.Dev.CreateTexture2D(new Texture2DDescription(Format.B8G8R8A8_UNorm, (uint)Mon.W, (uint)Mon.H, 1, 1, BindFlags.ShaderResource));
+        wanted = now; if (now - turned > 95) { momentNow = (momentNow + 1) % Kept; turned = now; } int i = momentNow; moment[i] ??= Gpu.Dev.CreateTexture2D(new Texture2DDescription(Format.B8G8R8A8_UNorm, (uint)Mon.W, (uint)Mon.H, 1, 1, BindFlags.ShaderResource));
         Gpu.Ctx.CopySubresourceRegion(moment[i], 0, 0, 0, 0, t, 0); momentAt[i] = now;
     }
     /// <summary>The newest picture of the main screen taken before this time. Call with the lock held.</summary>
@@ -121,7 +124,7 @@ public sealed class Display
         {
             try
             {
-                if (Main && !WinAnim.Want) Forget();
+                if (Main && !History) Forget();
                 if (Paused && !OneShot) { Thread.Sleep(60); continue; }
                 if (dup == null)
                 {
@@ -131,7 +134,7 @@ public sealed class Display
                 // Never wait for a new picture inside Windows' own call: it holds on to the graphics card's lock while it waits, and with
                 // the drawing thread holding ours the two can wait for each other for ever. So look, and if there's nothing, sleep a little.
                 SharpGen.Runtime.Result r; OutduplFrameInfo info; IDXGIResource res; lock (Gpu.Lock) r = dup.AcquireNextFrame(0, out info, out res);
-                if (r == Vortice.DXGI.ResultCode.WaitTimeout) { long quiet = Environment.TickCount64 - busyAt; Thread.Sleep(quiet < 400 ? 5 : quiet < 1500 ? 12 : 24); /* the longer the screen has been still, the less often it looks */ continue; }
+                if (r == Vortice.DXGI.ResultCode.WaitTimeout) { long quiet = Environment.TickCount64 - busyAt; Thread.Sleep(Lean.Away && quiet > 1500 ? 250 : quiet < 400 ? 5 : quiet < 1500 ? 12 : quiet < 6000 ? 24 : 45); /* the longer the screen has been still, the less often it looks */ continue; }
                 r.CheckError();
                 bool tiny = false; long t0 = busyAt = Environment.TickCount64; bool wall = Main && wallSoon, news = info.LastPresentTime != 0;
                 bool useful = first || OneShot;
@@ -152,22 +155,22 @@ public sealed class Display
                         bool keeps = History; if (keeps && news && !tiny) { Remember(tex, t0); keptAt = t0; missed = 0; }
                         if (useful)
                         {
-                            bool all = t0 - lastWhole > 400 || first || OneShot || wall; Refresh(tex, all);
+                            bool all = t0 - lastWhole > 400 || Calm || first || OneShot || wall; Refresh(tex, all);
                             if (all) { lastWhole = t0; ReadLum(); if (wall) { wallSoon = false; Gpu.KeepWallpaper(); } }
                         }
-                        else { behind = true; if (!keeps) Gpu.Ctx.CopySubresourceRegion(Desk, 0, 0, 0, 0, tex, 0); }
+                        else { behind = true; if (!keeps && !Lean.Away) Gpu.Ctx.CopySubresourceRegion(Desk, 0, 0, 0, 0, tex, 0); }
                     }
                 }
                 if (useful)
                 {
-                    Gpu.CopyMs += Environment.TickCount64 - t0; first = false; Gpu.Frames++; Seq++;
+                    Lean.Moving(); Gpu.CopyMs += Environment.TickCount64 - t0; first = false; Gpu.Frames++; Seq++;
                     if (OneShot) OneShot = false;
                     N.SetEvent(Gpu.Wake);
                 }
                 else Gpu.Skipped++;
                 lock (Gpu.Lock) { res.Dispose(); dup.ReleaseFrame(); }
-                if (!useful) Thread.Sleep(50); // the next frame still brings everything that changed meanwhile, so nothing is missed
-                if (useful) { int left = 1000 / Math.Max(5, Gpu.Fps) - (int)(Environment.TickCount64 - t0); if (left > 0) Thread.Sleep(left); }
+                if (!useful) Thread.Sleep(Lean.Away ? 400 : 70); // the next frame still brings everything that changed meanwhile, so nothing is missed
+                if (useful) { int left = 1000 / (Calm ? 10 : Math.Max(5, Gpu.Fps)) - (int)(Environment.TickCount64 - t0); if (left > 0) Thread.Sleep(left); }
             }
             catch (Exception e)
             {

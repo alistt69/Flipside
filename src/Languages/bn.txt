@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+কাচ
+
+Frosted
+ঘোলা
+
+Pills
+ক্যাপসুল
+
+Shade
+ছায়া
+
+None
+কিছু না
+
+Solid
+নিরেট
+
+Desktop
+ডেস্কটপ
+
+File
+ফাইল
+
+Edit
+সম্পাদনা
+
+View
+দৃশ্য
+
+Go
+যান
+
+Window
+উইন্ডো
+
+Add AI
+AI যোগ করুন
+
+Update Flipside…
+Flipside আপডেট করুন…
+
+About Flipside
+Flipside সম্পর্কে
+
+About
+সম্পর্কে
+
+Wallpapers…
+ওয়ালপেপার…
+
+Setups…
+সেটআপ…
+
+Settings…
+সেটিংস…
+
+Appearance
+চেহারা
+
+Report a problem…
+সমস্যা জানান…
+
+Windows Settings…
+Windows সেটিংস…
+
+Task Manager
+টাস্ক ম্যানেজার
+
+Sleep
+স্লিপ
+
+Restart…
+রিস্টার্ট…
+
+Shut Down…
+বন্ধ করুন…
+
+Lock Screen
+স্ক্রিন লক করুন
+
+Quit Flipside
+Flipside ছাড়ুন
+
+New Window
+নতুন উইন্ডো
+
+Show Desktop
+ডেস্কটপ দেখান
+
+New
+নতুন
+
+New Tab
+নতুন ট্যাব
+
+Open…
+খুলুন…
+
+Save
+সংরক্ষণ
+
+Print…
+প্রিন্ট…
+
+Close Window
+উইন্ডো বন্ধ করুন
+
+Undo
+পূর্বাবস্থা
+
+Redo
+আবার করুন
+
+Cut
+কাট
+
+Copy
+কপি
+
+Paste
+পেস্ট
+
+Select All
+সব নির্বাচন
+
+Find…
+খুঁজুন…
+
+Emoji & Symbols
+ইমোজি ও চিহ্ন
+
+Zoom In
+বড় করুন
+
+Zoom Out
+ছোট করুন
+
+Actual Size
+আসল আকার
+
+Reload
+আবার লোড করুন
+
+Full Screen
+পুরো স্ক্রিন
+
+All Windows
+সব উইন্ডো
+
+Back
+পেছনে
+
+Forward
+সামনে
+
+Home
+হোম
+
+Documents
+ডকুমেন্ট
+
+Downloads
+ডাউনলোড
+
+Pictures
+ছবি
+
+This PC
+এই PC
+
+Recycle Bin
+রিসাইকেল বিন
+
+Minimise
+মিনিমাইজ
+
+Restore Size
+আগের আকার
+
+Fill Screen
+স্ক্রিন ভরুন
+
+Left Half
+বাম অর্ধেক
+
+Right Half
+ডান অর্ধেক
+
+Try it
+চেষ্টা করুন
+
+Wallpapers that move
+নড়াচড়া করা ওয়ালপেপার
+
+Twenty of them, and some dance to your music.
+মোট বিশটি, কয়েকটি আপনার গানের তালে নাচে।
+
+Pick one
+একটি বাছুন
+
+Search everything
+সবকিছু খুঁজুন
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Windows কী চাপুন আর লিখতে শুরু করুন। অ্যাপ, ফাইল ও সেটিংস সব পাওয়া যায়।
+
+Peek at open windows
+খোলা উইন্ডোতে উঁকি দিন
+
+Rest your mouse on an app in the dock to see its windows live.
+ডকের কোনো অ্যাপে মাউস রাখুন, তার উইন্ডোগুলো লাইভ দেখবেন।
+
+Wi-Fi, sound and brightness
+Wi-Fi, শব্দ ও উজ্জ্বলতা
+
+They're all behind this button, with dark mode and screenshots.
+সব এই বোতামের পেছনে, ডার্ক মোড ও স্ক্রিনশট সহ।
+
+Open it
+খুলুন
+
+A whole new look in one click
+এক ক্লিকে একেবারে নতুন চেহারা
+
+A setup changes the wallpaper, icons, dock and widgets together.
+একটি সেটআপ ওয়ালপেপার, আইকন, ডক ও উইজেট একসঙ্গে বদলায়।
+
+See them
+দেখুন
+
+Setups
+সেটআপ
+
+Set a timer by typing
+লিখেই টাইমার দিন
+
+Open search and type “timer 10” for ten minutes.
+সার্চ খুলে দশ মিনিটের জন্য “timer 10” লিখুন।
+
+Put a clock on your desktop
+ডেস্কটপে একটি ঘড়ি রাখুন
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+অথবা ক্যালেন্ডার, ছবি, PC-র অবস্থা, বা নিজের বানানো কিছু।
+
+Choose widgets
+উইজেট বাছুন
+
+Widgets
+উইজেট
+
+Make a folder in the dock
+ডকে ফোল্ডার বানান
+
+Drag one app onto another and hold it there for a moment.
+একটি অ্যাপ আরেকটির ওপর টেনে এনে একটু ধরে রাখুন।
+
+Change every part
+প্রতিটি অংশ বদলান
+
+Icons, dock, top bar, clock and font each have their own styles.
+আইকন, ডক, ওপরের বার, ঘড়ি ও ফন্টের নিজস্ব স্টাইল আছে।
+
+Open Styles
+স্টাইল খুলুন
+
+Styles
+স্টাইল
+
+Transparent
+স্বচ্ছ
+
+Normal
+সাধারণ
+
+Classic
+ক্লাসিক
+
+Scroll to change the volume
+শব্দ বদলাতে স্ক্রল করুন
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+স্পিকারের ওপর মাউস রেখে চাকা ঘোরান। ডান-ক্লিকে শব্দ বন্ধ হয়।
+
+Hot corners
+হট কর্নার
+
+Push your mouse into a corner of the screen to make something happen.
+মাউস স্ক্রিনের কোণে ঠেলে দিন, কিছু একটা ঘটবে।
+
+Set one up
+একটি সেট করুন
+
+Nothing
+কিছু না
+
+Find what you copied earlier
+আগে কপি করা জিনিস খুঁজুন
+
+Search looks through the things you've copied too.
+আপনার কপি করা জিনিসও সার্চে খোঁজা হয়।
+
+Clipboard
+ক্লিপবোর্ড
+
+Keep your PC awake
+PC জাগিয়ে রাখুন
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+লম্বা ডাউনলোডের সময় “জাগিয়ে রাখুন” চালু করুন, PC ঘুমাবে না।
+
+Show me
+আমাকে দেখান
+
+The dock can go on the side
+ডক পাশেও থাকতে পারে
+
+Left or right leaves more room for tall windows.
+বামে বা ডানে রাখলে লম্বা উইন্ডোর জন্য বেশি জায়গা থাকে।
+
+Move it
+সরান
+
+Desktop & Dock
+ডেস্কটপ ও ডক
+
+Bottom
+নিচে
+
+Do sums in search
+সার্চে হিসাব করুন
+
+Type something like 18*24 and press Enter to copy the answer.
+18*24 এর মতো কিছু লিখে Enter চাপুন, উত্তর কপি হবে।
+
+Sing along
+সঙ্গে গান
+
+The Island at the top can show the words in time with your music.
+ওপরের আইল্যান্ড গানের তালে কথা দেখাতে পারে।
+
+Turn on lyrics
+গানের কথা চালু করুন
+
+Island
+আইল্যান্ড
+
+Right-click for more
+আরও কিছুর জন্য ডান-ক্লিক
+
+Right-click anything in the dock to pin it, close it or open a new window.
+ডকের যেকোনো কিছুতে ডান-ক্লিক করে পিন করুন, বন্ধ করুন বা নতুন উইন্ডো খুলুন।
+
+Ask an AI from the top bar
+ওপরের বার থেকে AI-কে জিজ্ঞাসা করুন
+
+Connect the one you already use. Nothing is sent until you ask something.
+যেটি ব্যবহার করেন সেটিই যুক্ত করুন। জিজ্ঞাসা না করা পর্যন্ত কিছুই পাঠানো হয় না।
+
+Choose one
+একটি বাছুন
+
+Another tip
+আরেকটি পরামর্শ
+
+Got it
+বুঝেছি
+
+Light
+হালকা
+
+Auto
+স্বয়ংক্রিয়
+
+General
+সাধারণ
+
+Wallpaper
+ওয়ালপেপার
+
+Menu Bar
+মেনু বার
+
+Control Centre
+কন্ট্রোল সেন্টার
+
+Spotlight
+Spotlight
+
+Tips
+পরামর্শ
+
+Search
+সার্চ
+
+Same as Windows
+Windows-এর মতো
+
+Language
+ভাষা
+
+Flipside's own words. Apps and Windows keep theirs.
+শুধু Flipside-এর নিজের লেখা। অ্যাপ ও Windows নিজেদেরটাই রাখে।
+
+Open Flipside when you sign in
+সাইন ইন করলে Flipside খুলুক
+
+Starts with Windows.
+Windows-এর সঙ্গে চালু হয়।
+
+Hide the Windows taskbar
+Windows টাস্কবার লুকান
+
+It comes straight back when you quit Flipside.
+Flipside ছাড়লেই সঙ্গে সঙ্গে ফিরে আসে।
+
+Show Flipside on every screen
+সব স্ক্রিনে Flipside দেখান
+
+The dock and the bar at the top appear on all your monitors.
+ডক ও ওপরের বার আপনার সব মনিটরে দেখা যায়।
+
+Hide the Windows taskbar on my other screens too
+অন্য স্ক্রিনেও Windows টাস্কবার লুকান
+
+Screenshots
+স্ক্রিনশট
+
+Show Flipside in screenshots and recordings
+স্ক্রিনশট ও রেকর্ডিংয়ে Flipside দেখান
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+এটি চালু থাকলে কাচ তার পেছনের একটি স্থির ছবি রাখে, আর উইন্ডো বদলালে নতুন হয়।
+
+Puts your normal taskbar back.
+আপনার সাধারণ টাস্কবার ফিরিয়ে আনে।
+
+Quit
+ছাড়ুন
+
+Dark
+গাঢ়
+
+Clear to frosted.
+স্বচ্ছ থেকে ঘোলা।
+
+Glass opacity
+কাচের ঘনত্ব
+
+Everything else
+বাকি সবকিছু
+
+Icons, dock, top bar, Island, widgets, clock and font
+আইকন, ডক, ওপরের বার, আইল্যান্ড, উইজেট, ঘড়ি ও ফন্ট
+
+Each one has its own styles, shapes and colours.
+প্রতিটির নিজের স্টাইল, আকৃতি ও রং আছে।
+
+Dock
+ডক
+
+Show the dock
+ডক দেখান
+
+Size
+আকার
+
+Where it sits
+কোথায় থাকবে
+
+Left
+বাম
+
+Right
+ডান
+
+Magnification
+বড় হওয়া
+
+Hide the dock
+ডক লুকান
+
+Never
+কখনো না
+
+When a window covers it
+কোনো উইন্ডো ঢেকে দিলে
+
+Always
+সবসময়
+
+Covered
+ঢাকা
+
+Coloured window buttons
+রঙিন উইন্ডো বোতাম
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+লাল বন্ধ করে, হলুদ মিনিমাইজ করে, সবুজ বড় করে। যেসব অ্যাপ অন্য প্রোগ্রাম থেকে বোতাম লুকায়, তাদের নিজেরটাই থাকে।
+
+Open and close animations
+খোলা ও বন্ধের অ্যানিমেশন
+
+Windows grow out of the dock and pour back into it. On your main screen.
+উইন্ডো ডক থেকে বেড়ে ওঠে আর আবার তাতেই মিলিয়ে যায়। আপনার প্রধান স্ক্রিনে।
+
+Never used them?
+কখনো ব্যবহার করেননি?
+
+Try one out, it takes ten seconds.
+একটি চেষ্টা করুন, দশ সেকেন্ড লাগবে।
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+মাউস স্ক্রিনের কোণে ঠেলে একটু ধরে রাখুন। গেম বা ভিডিও পুরো স্ক্রিনে চললে এগুলো বিশ্রাম নেয়।
+
+Apps
+অ্যাপ
+
+Show window previews
+উইন্ডোর প্রিভিউ দেখান
+
+Rest the mouse on an app that's open.
+খোলা অ্যাপের ওপর মাউস রাখুন।
+
+Mark the apps that are open
+খোলা অ্যাপ চিহ্নিত করুন
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+বিন্দু, রেখা, আভা বা ফ্রেম। স্টাইল থেকে বাছুন।
+
+Show open apps that aren't kept in the dock
+ডকে রাখা নেই এমন খোলা অ্যাপ দেখান
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+ক্রম বদলাতে আইকন টানুন। ফোল্ডার বানাতে একটির ওপর আরেকটি ধরে রাখুন। সরাতে ডক থেকে দূরে টেনে নিন, রাখতে ডান-ক্লিক করুন।
+
+Show the menu bar
+মেনু বার দেখান
+
+24-hour clock
+২৪ ঘণ্টার ঘড়ি
+
+Show seconds
+সেকেন্ড দেখান
+
+Other apps' tray icons
+অন্য অ্যাপের ট্রে আইকন
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+দেখাতে বা লুকাতে বারে « ক্লিক করুন। এটি বন্ধ করলে Flipside পরেরবার চালু হলে কার্যকর হবে।
+
+The Island
+আইল্যান্ড
+
+Show the Island
+আইল্যান্ড দেখান
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+প্রধান স্ক্রিনের ওপরে একটি ছোট ক্যাপসুল। গান ও শব্দের জন্য বেরিয়ে আসে। খুলতে তার ওপর মাউস রাখুন।
+
+Lyrics
+গানের কথা
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+গানের তালে কথা দেখায়। এজন্য গানের নাম, শিল্পী ও দৈর্ঘ্য lrclib.net-এ পাঠায়, যা গানের কথার একটি বিনামূল্যের লাইব্রেরি। শুরুতে বন্ধ থাকে।
+
+When a device connects
+কোনো ডিভাইস যুক্ত হলে
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad বা এই PC-র সঙ্গে পেয়ার করা যেকোনো কিছু। নাম দেখায়, জানা থাকলে ব্যাটারিও।
+
+Any device
+যেকোনো ডিভাইস
+
+Apple only
+শুধু Apple
+
+Off
+বন্ধ
+
+Timer
+টাইমার
+
+Or open search and type “timer 10”.
+অথবা সার্চ খুলে “timer 10” লিখুন।
+
+Start a timer
+টাইমার শুরু করুন
+
+1 minute
+১ মিনিট
+
+5 minutes
+৫ মিনিট
+
+10 minutes
+১০ মিনিট
+
+25 minutes
+২৫ মিনিট
+
+1 hour
+১ ঘণ্টা
+
+Music
+গান
+
+Music wallpapers
+গানের ওয়ালপেপার
+
+Eight that move to whatever your PC is playing.
+আটটি, যা PC-তে যা বাজছে তার সঙ্গে নড়ে।
+
+Browse
+দেখুন
+
+Bars and wallpapers in
+বার ও ওয়ালপেপারের রং
+
+The colour of everything that moves to music.
+গানের সঙ্গে নড়া সবকিছুর রং।
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+এগুলো আপনার PC-র বাজানো শব্দ শোনে, কখনো মাইক্রোফোন নয়। কিছুই রেকর্ড, সংরক্ষণ বা পাঠানো হয় না।
+
+Tiles
+টাইল
+
+Shortcut
+শর্টকাট
+
+Opens search from anywhere.
+যেকোনো জায়গা থেকে সার্চ খোলে।
+
+Another program is using this shortcut. Try a different one.
+অন্য প্রোগ্রাম এই শর্টকাট ব্যবহার করছে। আরেকটি চেষ্টা করুন।
+
+Windows key opens search
+Windows কী সার্চ খুলবে
+
+Tap it on its own. Shortcuts like Win+E still work.
+শুধু এটিই চাপুন। Win+E এর মতো শর্টকাট আগের মতোই চলে।
+
+Search files
+ফাইল খুঁজুন
+
+Uses Windows' own index of your user folder.
+আপনার ইউজার ফোল্ডারের জন্য Windows-এর নিজের সূচি ব্যবহার করে।
+
+Search clipboard history
+ক্লিপবোর্ডের ইতিহাসে খুঁজুন
+
+Only if clipboard history is on in Windows (Win+V).
+শুধু Windows-এ ক্লিপবোর্ডের ইতিহাস চালু থাকলে (Win+V)।
+
+Web
+ওয়েব
+
+Search with
+যা দিয়ে খুঁজবেন
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Windows 10 ও 11-এর জন্য কাচের ডক, মেনু বার, কন্ট্রোল সেন্টার ও সার্চ।
+
+Welcome screen
+স্বাগত স্ক্রিন
+
+Set everything up again, and see how it all works.
+সবকিছু আবার সেট করুন আর দেখুন কীভাবে কাজ করে।
+
+Open
+খুলুন
+
+What's new
+নতুন কী
+
+The newest things in Flipside, in moving pictures.
+Flipside-এর সবচেয়ে নতুন জিনিস, চলমান ছবিতে।
+
+Show
+দেখান
+
+Get help, hear about new versions and show off your desktop.
+সাহায্য নিন, নতুন ভার্সনের খবর জানুন আর নিজের ডেস্কটপ দেখান।
+
+Join
+যোগ দিন
+
+Its files
+এর ফাইল
+
+Your settings and a log. They stay on this PC.
+আপনার সেটিংস ও একটি লগ। এগুলো এই PC-তেই থাকে।
+
+Updates
+আপডেট
+
+Newer versions
+নতুন ভার্সন
+
+Look for new versions
+নতুন ভার্সন খুঁজুন
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+দিনে একবার GitHub-কে জিজ্ঞাসা করে কোন ভার্সন সবচেয়ে নতুন। আপনি আপডেট না চাপা পর্যন্ত কিছু ইনস্টল হয় না।
+
+Everything Flipside can do that's easy to miss.
+Flipside যা পারে অথচ সহজে চোখ এড়ায়।
+
+Point things out
+আমাকে দেখিয়ে দিন
+
+A small note about something you haven't used yet. One a day at most.
+এখনো ব্যবহার করেননি এমন কিছু নিয়ে ছোট একটি নোট। দিনে সর্বোচ্চ একটি।
+
+Not tried yet
+এখনো চেষ্টা করা হয়নি
+
+You've used these
+এগুলো ব্যবহার করেছেন
+
+Not chosen yet
+এখনো বাছা হয়নি
+
+Show the AI button
+AI বোতাম দেখান
+
+In the bar at the top of the screen.
+স্ক্রিনের ওপরের বারে।
+
+Your AI
+আপনার AI
+
+Pick who answers your questions.
+কে আপনার প্রশ্নের উত্তর দেবে বাছুন।
+
+Model
+মডেল
+
+Bigger models answer better and use up more.
+বড় মডেল ভালো উত্তর দেয় আর বেশি খরচ করে।
+
+Checking…
+যাচাই হচ্ছে…
+
+A separate free app. Pick its model by clicking the name in the chat.
+আলাদা একটি বিনামূল্যের অ্যাপ। চ্যাটে নামের ওপর ক্লিক করে মডেল বাছুন।
+
+Don't have it?
+আপনার কাছে নেই?
+
+Get Ollama
+Ollama নিন
+
+Not running
+চলছে না
+
+Running, no models yet
+চলছে, এখনো মডেল নেই
+
+Ready, 1 model
+প্রস্তুত, ১টি মডেল
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+কী-গুলো Windows-এর নিজের এনক্রিপশনে তালাবদ্ধ, তাই শুধু এই PC-তে আপনার Windows অ্যাকাউন্টই খুলতে পারে। কী শুধু সেই কোম্পানিকেই পাঠানো হয় যার সেটি।
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+আপনি জিজ্ঞাসা না করা পর্যন্ত Flipside কিছু পাঠায় না, আর তখনও শুধু আপনার বাছা AI-কে। এটি চ্যাট সংরক্ষণ করে না, তবে সেই কোম্পানি আপনার পাঠানো কথা রাখতে পারে। Claude বা ChatGPT সাবস্ক্রিপশনে কী থাকে না, তাই সেগুলোর জন্য Claude অ্যাপ বা ChatGPT ওয়েবসাইট বাছুন।
+
+Saved
+সংরক্ষিত
+
+Flipside never shows it again.
+Flipside এটি আর কখনো দেখায় না।
+
+Remove
+সরান
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+এটি কী মনে হচ্ছে না। আবার কপি করে পুরোটা পেস্ট করুন।
+
+Windows couldn't save that key.
+Windows কী-টি সংরক্ষণ করতে পারেনি।
+
+Paste your key
+আপনার কী পেস্ট করুন
+
+Google gives you a key for free
+Google বিনামূল্যে একটি কী দেয়
+
+Make a key
+কী তৈরি করুন
+
+Free use has a daily limit.
+বিনামূল্যের ব্যবহারে দৈনিক সীমা আছে।
+
+Making one is free. You pay for each question, usually a tiny amount.
+তৈরি করা বিনামূল্যে। প্রতিটি প্রশ্নের জন্য দাম দেন, সাধারণত খুব সামান্য।
+
+See them big
+বড় করে দেখুন
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+সবকিছু পুরো স্ক্রিনে দেখুন, আপনার Wallpaper Engine-এরগুলোও।
+
+Browse everything on the whole screen.
+সবকিছু পুরো স্ক্রিনে দেখুন।
+
+How a new one arrives
+নতুনটি কীভাবে আসবে
+
+Between Flipside's own wallpapers.
+Flipside-এর নিজের ওয়ালপেপারের মধ্যে।
+
+Circle
+বৃত্ত
+
+Wipe
+মোছা
+
+Slide
+সরে আসা
+
+Fade
+মিলিয়ে যাওয়া
+
+Motion
+নড়াচড়া
+
+Turn it off to keep the picture still. That also saves power.
+ছবি স্থির রাখতে এটি বন্ধ করুন। এতে বিদ্যুৎও বাঁচে।
+
+Rest when you're away
+আপনি না থাকলে বিশ্রাম
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+পাঁচ মিনিট মাউস বা কীবোর্ড না ছুঁলে নড়াচড়া করা সব থেমে যায়, আপনি ফেরা পর্যন্ত। গান বা ভিডিও চলার সময় নয়।
+
+Flowing colours
+বয়ে চলা রং
+
+Handmade
+হাতে তৈরি
+
+Space
+মহাকাশ
+
+Moves to your music
+আপনার গানের সঙ্গে নড়ে
+
+Colour of the music ones
+গানেরগুলোর রং
+
+It can follow the cover of the song that's playing.
+যে গান বাজছে তার কভারের রং নিতে পারে।
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+এগুলো আপনার PC-র বাজানো শব্দ শোনে, কখনো মাইক্রোফোন নয়। কিছুই রেকর্ড, সংরক্ষণ বা পাঠানো হয় না।
+
+Add a video
+ভিডিও যোগ করুন
+
+Choose a video
+ভিডিও বাছুন
+
+Your videos
+আপনার ভিডিও
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+ওয়ালপেপার শব্দ ছাড়াই চলে আর উইন্ডো বা গেম স্ক্রিন ঢেকে দিলে থামে।
+
+From your Wallpaper Engine
+আপনার Wallpaper Engine থেকে
+
+Your Steam wallpapers
+আপনার Steam ওয়ালপেপার
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+নামসহ বড় করে দেখানো। Wallpaper Engine এগুলো চালায়, তাই নড়াচড়ার সুইচ এগুলো বদলায় না। প্রাপ্তবয়স্ক চিহ্নিত সবকিছু বাদ দেওয়া হয়েছে।
+
+From the cover
+কভার থেকে
+
+White
+সাদা
+
+Blue
+নীল
+
+Green
+সবুজ
+
+Amber
+অ্যাম্বার
+
+Coral
+প্রবাল
+
+Pink
+গোলাপি
+
+Violet
+বেগুনি
+
+Remove from this list
+তালিকা থেকে সরান
+
+Move them around
+এদিক-ওদিক সরান
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+এটি চালু না করা পর্যন্ত এগুলো জায়গায় আটকে থাকে। যেখানে খুশি টেনে নিন, তারপর নীল টিকে ক্লিক করুন।
+
+1 line
+১ লাইন
+
+Change
+বদলান
+
+Make your own
+নিজেরটি বানান
+
+Pick what it shows, how big and in which colours.
+কী দেখাবে, কত বড় আর কোন রঙে, বাছুন।
+
+New widget
+নতুন উইজেট
+
+My widget
+আমার উইজেট
+
+Day
+দিন
+
+Medium
+মাঝারি
+
+Time
+সময়
+
+Huge
+বিশাল
+
+Date
+তারিখ
+
+Small
+ছোট
+
+Yours
+আপনার
+
+Ready-made
+তৈরি করা
+
+Colours
+রং
+
+Photo
+ছবি
+
+No photo yet
+এখনো ছবি নেই
+
+Choose
+বাছুন
+
+Focus timer
+ফোকাস টাইমার
+
+Minutes
+মিনিট
+
+World clocks
+বিশ্ব ঘড়ি
+
+Middle
+মাঝে
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+উইজেট প্রধান স্ক্রিনে ওয়ালপেপারের ওপর, উইন্ডোর পেছনে থাকে। আরও কিছুর জন্য ডান-ক্লিক করুন।
+
+Text
+লেখা
+
+Six letters and digits, like FF8800
+ছয়টি অক্ষর ও সংখ্যা, যেমন FF8800
+
+Tall
+উঁচু
+
+Big
+বড়
+
+Name
+নাম
+
+Shape
+আকৃতি
+
+In the middle
+মাঝখানে
+
+Or against the left side.
+অথবা বাম পাশে।
+
+Your own words
+আপনার নিজের কথা
+
+Hello
+হ্যালো
+
+Turn lyrics on under Island to see the words.
+কথা দেখতে আইল্যান্ডে গানের কথা চালু করুন।
+
+Line
+লাইন
+
+Up
+ওপরে
+
+Down
+নিচে
+
+Add a line
+লাইন যোগ করুন
+
+Add
+যোগ করুন
+
+What it shows
+কী দেখাবে
+
+Pick a pair
+একটি জোড়া বাছুন
+
+Or type your own.
+অথবা নিজেরটি লিখুন।
+
+Finished?
+শেষ?
+
+It's already on your desktop.
+এটি এরই মধ্যে আপনার ডেস্কটপে আছে।
+
+Delete
+মুছুন
+
+Done
+হয়ে গেছে
+
+Changed your mind?
+মত বদলেছে?
+
+Puts everything back to how it was before the last setup.
+শেষ সেটআপের আগে যেমন ছিল সব তেমন করে দেয়।
+
+Go back
+ফিরে যান
+
+Right-click one of yours to remove it.
+নিজেরটি সরাতে তার ওপর ডান-ক্লিক করুন।
+
+Keep the way it looks now
+এখনকার চেহারা রাখুন
+
+Saves the wallpaper, colours, icons, dock and widgets.
+ওয়ালপেপার, রং, আইকন, ডক ও উইজেট সংরক্ষণ করে।
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+সেটআপ ওয়ালপেপার, হালকা বা ডার্ক মোড, আইকন, ডক ও উইজেট বদলায়। আপনার অ্যাপ ও বাকি সব যেমন আছে তেমনই থাকে।
+
+Clear
+স্বচ্ছ
+
+Outline
+রূপরেখা
+
+Default
+ডিফল্ট
+
+Tinted
+রঙিন আভা
+
+Bold
+মোটা
+
+Pixel
+পিক্সেল
+
+Pastel
+প্যাস্টেল
+
+Neon
+নিয়ন
+
+Mono
+মনো
+
+Circles
+বৃত্ত
+
+Dotted
+বিন্দুময়
+
+Squares
+চতুর্ভুজ
+
+Hexagons
+ষড়ভুজ
+
+Flowers
+ফুল
+
+After hours
+বন্ধের পর
+
+Ink
+কালি
+
+Sunday paper
+রবিবারের কাগজ
+
+Glass tiles
+কাচের টাইল
+
+Paper
+কাগজ
+
+Red
+লাল
+
+Sherbet
+শরবত
+
+Butter
+মাখন
+
+Mint
+পুদিনা
+
+Rose
+গোলাপ
+
+Lilac
+লাইলাক
+
+Deep end
+গভীর জল
+
+Navy
+গাঢ় নীল
+
+Record shop
+রেকর্ডের দোকান
+
+Greenhouse
+গ্রিনহাউস
+
+Forest
+বন
+
+Arcade
+আর্কেড
+
+Far out
+বহুদূর
+
+Bare
+সাদামাটা
+
+No tile
+টাইল ছাড়া
+
+Late shift
+রাতের পালা
+
+Glow
+আভা
+
+Rings
+আংটি
+
+Black
+কালো
+
+Cartridge
+কার্ট্রিজ
+
+Lines
+রেখা
+
+Typewriter
+টাইপরাইটার
+
+Soft play
+নরম খেলা
+
+Minimal
+ন্যূনতম
+
+Friendly
+বন্ধুসুলভ
+
+Cover
+কভার
+
+Dots
+বিন্দু
+
+Before
+আগে
+
+Go back to how it was
+আগের মতো করুন
+
+Save this one…
+এটি সংরক্ষণ করুন…
+
+Drops
+ফোঁটা
+
+Leaves
+পাতা
+
+Frame
+ফ্রেম
+
+Roman
+রোমান
+
+Digital
+ডিজিটাল
+
+Clean
+পরিষ্কার
+
+Bookish
+বইয়ের মতো
+
+Handwritten
+হাতে লেখা
+
+Comic
+কমিক
+
+Style
+স্টাইল
+
+Colour
+রং
+
+No colour
+রং ছাড়া
+
+Corners
+কোণ
+
+Square to round.
+চৌকো থেকে গোল।
+
+Surprise me
+আমাকে চমকে দিন
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+নতুন চেহারা তৈরি করে। ওয়ালপেপার ও উইজেট জায়গাতেই থাকে।
+
+Back to normal
+সাধারণে ফিরুন
+
+Every style on this page, the way Flipside comes.
+এই পাতার সব স্টাইল, Flipside যেমন আসে তেমন।
+
+Reset
+রিসেট
+
+Icons
+আইকন
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+মাউস ওপরে থাকলে বিন্দুময়, রূপরেখা ও মনো তাদের রং দেখায়।
+
+Rounded
+গোলাকার
+
+For the Tinted style.
+“রঙিন আভা” স্টাইলের জন্য।
+
+Stretch across the screen
+পুরো স্ক্রিন জুড়ে টানুন
+
+From one side to the other, like a taskbar.
+এক পাশ থেকে আরেক পাশ, টাস্কবারের মতো।
+
+Open apps
+খোলা অ্যাপ
+
+Mark
+চিহ্ন
+
+Turned off right now. Picking one turns them back on.
+এখন বন্ধ। একটি বাছলে আবার চালু হবে।
+
+Black or white, whichever shows best
+কালো বা সাদা, যেটি ভালো দেখা যায়
+
+Top bar
+ওপরের বার
+
+Not for Shade or None.
+“ছায়া” বা “কিছু না”-এর জন্য নয়।
+
+Cover takes its colour from the song that's playing.
+“কভার” যে গান বাজছে তার রং নেয়।
+
+Always dark enough to read.
+সবসময় পড়ার মতো গাঢ়।
+
+Widgets you've given their own colours keep them.
+যেসব উইজেটকে নিজের রং দিয়েছেন, তারা তা রাখে।
+
+Clock
+ঘড়ি
+
+Menus, search and control centre
+মেনু, সার্চ ও কন্ট্রোল সেন্টার
+
+Letters
+অক্ষর
+
+Font
+ফন্ট
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+হালকা ও ডার্ক মোড এবং কাচ কতটা স্বচ্ছ, তা “চেহারা”-তে আছে। পুরো চেহারা “সেটআপ”-এ সংরক্ষণ করুন।
+
+The time on a glass dial.
+কাচের ডায়ালে সময়।
+
+PC stats
+PC-র অবস্থা
+
+Processor, memory and storage.
+প্রসেসর, মেমরি ও স্টোরেজ।
+
+Calendar
+ক্যালেন্ডার
+
+Today and the month around it.
+আজকের দিন ও এই মাস।
+
+Now playing
+এখন বাজছে
+
+The song, its cover and buttons, with bars that follow the sound.
+গান, কভার ও বোতাম, শব্দের সঙ্গে নড়া বার সহ।
+
+The words, in time with the song.
+গানের তালে কথা।
+
+Visualizer
+ভিজ্যুয়ালাইজার
+
+Just the bars, moving to your music.
+শুধু বার, আপনার গানের সঙ্গে নড়ছে।
+
+Click to start. Scroll on it to change the minutes.
+শুরু করতে ক্লিক করুন। মিনিট বদলাতে এর ওপর স্ক্রল করুন।
+
+The time in three places.
+তিন জায়গার সময়।
+
+One of your pictures, on your desktop.
+আপনার একটি ছবি, ডেস্কটপে।
+
+Processor
+প্রসেসর
+
+Memory
+মেমরি
+
+Storage
+স্টোরেজ
+
+Done editing
+সম্পাদনা শেষ
+
+Edit widgets
+উইজেট সম্পাদনা
+
+Hide this widget
+এই উইজেট লুকান
+
+Put widgets back in the corner
+উইজেট আবার কোণে রাখুন
+
+Widget Settings…
+উইজেট সেটিংস…
+
+Sky
+আকাশ
+
+Your own
+নিজের
+
+Square
+চতুর্ভুজ
+
+Wide
+চওড়া
+
+Music bars
+গানের বার
+
+Nothing playing
+কিছু বাজছে না
+
+Play something in any app
+যেকোনো অ্যাপে কিছু চালান
+
+Lyrics are off
+গানের কথা বন্ধ
+
+This player doesn't say where it is
+এই প্লেয়ার জানায় না কোথায় আছে
+
+Asks lrclib.net for the words of each song
+প্রতিটি গানের কথা lrclib.net-এ জিজ্ঞাসা করে
+
+Turn on
+চালু করুন
+
+Click to stop
+থামাতে ক্লিক করুন
+
+min focus
+মিনিট ফোকাস
+
+Tomorrow
+আগামীকাল
+
+Yesterday
+গতকাল
+
+Today
+আজ
+
+Click to choose a photo
+ছবি বাছতে ক্লিক করুন
+
+That photo isn't there any more
+ছবিটি আর সেখানে নেই
+
+Choose a photo
+ছবি বাছুন
+
+Time with seconds
+সেকেন্ডসহ সময়
+
+Greeting
+শুভেচ্ছা
+
+Battery
+ব্যাটারি
+
+Song
+গান
+
+Artist
+শিল্পী
+
+Large
+বড়
+
+Good night
+শুভ রাত্রি
+
+Good morning
+সুপ্রভাত
+
+Good afternoon
+শুভ অপরাহ্ন
+
+Good evening
+শুভ সন্ধ্যা
+
+Plugged in
+চার্জে আছে
+
+No timer
+টাইমার নেই
+
+Empty
+খালি
+
+Choose a photo…
+ছবি বাছুন…
+
+Change this widget…
+এই উইজেট বদলান…
+
+Colour…
+রং…
+
+Your own…
+নিজের…
+
+Bluetooth
+Bluetooth
+
+Network
+নেটওয়ার্ক
+
+Now Playing
+এখন বাজছে
+
+Dark Mode
+ডার্ক মোড
+
+Night Light
+নাইট লাইট
+
+Second Screen
+দ্বিতীয় স্ক্রিন
+
+Screenshot
+স্ক্রিনশট
+
+Screen Recording
+স্ক্রিন রেকর্ডিং
+
+Keep Awake
+জাগিয়ে রাখুন
+
+Focus
+ফোকাস
+
+Display
+ডিসপ্লে
+
+Sound
+শব্দ
+
+Not available
+পাওয়া যাচ্ছে না
+
+On
+চালু
+
+This screen can't be dimmed from Windows
+Windows থেকে এই স্ক্রিনের আলো কমানো যায় না
+
+Edit Controls
+কন্ট্রোল সম্পাদনা
+
+Not Playing
+বাজছে না
+
+No paired devices
+কোনো পেয়ার করা ডিভাইস নেই
+
+Bluetooth is off
+Bluetooth বন্ধ
+
+Bluetooth Settings…
+Bluetooth সেটিংস…
+
+Output
+আউটপুট
+
+Looking for speakers…
+স্পিকার খোঁজা হচ্ছে…
+
+Play something and it shows up here
+কিছু চালান, এখানে দেখা যাবে
+
+Time's up
+সময় শেষ
+
+Again
+আবার
+
+Stop
+থামান
+
++1 min
++১ মিনিট
+
+This player doesn't say where it is in the song
+এই প্লেয়ার জানায় না গানের কোথায় আছে
+
+Stop the timer
+টাইমার থামান
+
+Music wallpapers…
+গানের ওয়ালপেপার…
+
+Hide the Island
+আইল্যান্ড লুকান
+
+Island Settings…
+আইল্যান্ড সেটিংস…
+
+Connected
+যুক্ত হয়েছে
+
+Case
+কেস
+
+Empty Recycle Bin…
+রিসাইকেল বিন খালি করুন…
+
+Rename…
+নাম বদলান…
+
+Take it apart
+ফোল্ডার ভেঙে দিন
+
+Remove from Dock
+ডক থেকে সরান
+
+Keep in Dock
+ডকে রাখুন
+
+Put in a folder…
+ফোল্ডারে রাখুন…
+
+New folder
+নতুন ফোল্ডার
+
+Show in File Explorer
+File Explorer-এ দেখান
+
+Dock Settings…
+ডক সেটিংস…
+
+Take out of the folder
+ফোল্ডার থেকে বের করুন
+
+Name this folder
+ফোল্ডারটির নাম দিন
+
+Cancel
+বাতিল
+
+Settings
+সেটিংস
+
+Files
+ফাইল
+
+Actions
+কাজ
+
+Default apps
+ডিফল্ট অ্যাপ
+
+Browser, music, player
+ব্রাউজার, গান, প্লেয়ার
+
+Resolution, scale, HDR
+রেজোলিউশন, স্কেল, HDR
+
+Sound settings
+শব্দের সেটিংস
+
+Speakers, microphone
+স্পিকার, মাইক্রোফোন
+
+Wi-Fi settings
+Wi-Fi সেটিংস
+
+Networks
+নেটওয়ার্ক
+
+Bluetooth & devices
+Bluetooth ও ডিভাইস
+
+Headphones, mice, phones
+হেডফোন, মাউস, ফোন
+
+Background
+পটভূমি
+
+Dark mode, accent
+ডার্ক মোড, মূল রং
+
+Themes
+থিম
+
+Windows themes
+Windows থিম
+
+Lock screen
+লক স্ক্রিন
+
+Picture, status
+ছবি, অবস্থা
+
+Taskbar
+টাস্কবার
+
+Icons, behaviour
+আইকন, আচরণ
+
+Start menu
+স্টার্ট মেনু
+
+Layout, folders
+বিন্যাস, ফোল্ডার
+
+Installed apps
+ইনস্টল করা অ্যাপ
+
+Uninstall, change
+আনইনস্টল, বদল
+
+Startup apps
+স্টার্টআপ অ্যাপ
+
+What opens at sign-in
+সাইন ইন করলে যা খোলে
+
+Windows Update
+Windows Update
+
+Get updates
+আপডেট নিন
+
+Free up space
+জায়গা খালি করুন
+
+Notifications
+নোটিফিকেশন
+
+Alerts, do not disturb
+সতর্কতা, বিরক্ত করবেন না
+
+Power
+পাওয়ার
+
+Screen and sleep times
+স্ক্রিন ও স্লিপের সময়
+
+Mouse
+মাউস
+
+Speed, buttons
+গতি, বোতাম
+
+Keyboard
+কীবোর্ড
+
+Typing, shortcuts
+টাইপিং, শর্টকাট
+
+Date & time
+তারিখ ও সময়
+
+Time zone, clock
+টাইম জোন, ঘড়ি
+
+Region, keyboards
+অঞ্চল, কীবোর্ড
+
+Accounts
+অ্যাকাউন্ট
+
+Your info
+আপনার তথ্য
+
+Privacy
+গোপনীয়তা
+
+Permissions
+অনুমতি
+
+Gaming
+গেমিং
+
+Game mode, captures
+গেম মোড, ক্যাপচার
+
+Night light settings
+নাইট লাইট সেটিংস
+
+Warmer colours
+উষ্ণ রং
+
+Multitasking
+মাল্টিটাস্কিং
+
+Snap, desktops
+স্ন্যাপ, ডেস্কটপ
+
+About this PC
+এই PC সম্পর্কে
+
+Specs, name
+স্পেসিফিকেশন, নাম
+
+Troubleshoot
+সমস্যা সমাধান
+
+Fix problems
+সমস্যা ঠিক করুন
+
+Fonts
+ফন্ট
+
+Add and view fonts
+ফন্ট যোগ ও দেখুন
+
+Accessibility
+অ্যাক্সেসিবিলিটি
+
+Text size, contrast
+লেখার আকার, কনট্রাস্ট
+
+Printers & scanners
+প্রিন্টার ও স্ক্যানার
+
+Add a printer
+প্রিন্টার যোগ করুন
+
+Private networks
+প্রাইভেট নেটওয়ার্ক
+
+Switch light and dark
+হালকা ও গাঢ় বদলান
+
+Warmer screen colours
+স্ক্রিনের উষ্ণ রং
+
+Lock this PC
+এই PC লক করুন
+
+Put this PC to sleep
+এই PC ঘুম পাড়ান
+
+Stop this PC sleeping, or let it sleep again
+PC-র ঘুম আটকান, বা আবার ঘুমাতে দিন
+
+Restart
+রিস্টার্ট
+
+Asks first
+আগে জিজ্ঞাসা করে
+
+Shut Down
+বন্ধ করুন
+
+Empty Recycle Bin
+রিসাইকেল বিন খালি করুন
+
+Capture part of the screen
+স্ক্রিনের অংশ তুলুন
+
+Record Screen
+স্ক্রিন রেকর্ড করুন
+
+Record a video
+ভিডিও রেকর্ড করুন
+
+Hide every window
+সব উইন্ডো লুকান
+
+See everything that's open
+যা যা খোলা সব দেখুন
+
+Mute
+শব্দ বন্ধ
+
+Turn sound on or off
+শব্দ চালু বা বন্ধ করুন
+
+Play or Pause
+চালান বা থামান
+
+Control your music
+গান নিয়ন্ত্রণ করুন
+
+Next Track
+পরের গান
+
+Skip this song
+এই গান বাদ দিন
+
+5 Minute Timer
+৫ মিনিটের টাইমার
+
+Counts down at the top
+ওপরে উল্টো গোনে
+
+10 Minute Timer
+১০ মিনিটের টাইমার
+
+25 Minute Timer
+২৫ মিনিটের টাইমার
+
+Stop Timer
+টাইমার থামান
+
+Ends the countdown
+গণনা শেষ করে
+
+Wallpapers
+ওয়ালপেপার
+
+Browse them on the whole screen
+পুরো স্ক্রিনে দেখুন
+
+Change the whole look with one click
+এক ক্লিকে পুরো চেহারা বদলান
+
+Undo Setup
+সেটআপ বাতিল করুন
+
+Go back to how your desktop was
+ডেস্কটপ আগের মতো করুন
+
+Put things on your desktop, or make your own
+ডেস্কটপে জিনিস রাখুন বা নিজে বানান
+
+Show or hide the words of songs
+গানের কথা দেখান বা লুকান
+
+Focus Timer
+ফোকাস টাইমার
+
+Starts the minutes you picked for the focus widget
+ফোকাস উইজেটের জন্য বাছা মিনিট শুরু করে
+
+Look, dock and bar
+চেহারা, ডক ও বার
+
+Bring back the normal taskbar
+সাধারণ টাস্কবার ফিরিয়ে আনুন
+
+Setup, changes the whole look
+সেটআপ, পুরো চেহারা বদলায়
+
+Calculator · Press Enter to copy
+ক্যালকুলেটর · কপি করতে Enter চাপুন
+
+Timer · Press Enter to start
+টাইমার · শুরু করতে Enter চাপুন
+
+Web · Your browser
+ওয়েব · আপনার ব্রাউজার
+
+App
+অ্যাপ
+
+Search apps
+অ্যাপ খুঁজুন
+
+Run
+চালান
+
+Moving
+চলমান
+
+Your Windows wallpaper
+আপনার Windows ওয়ালপেপার
+
+Picture
+ছবি
+
+Video
+ভিডিও
+
+Asking Wallpaper Engine…
+Wallpaper Engine-কে জিজ্ঞাসা করা হচ্ছে…
+
+Fades in, as Wallpaper Engine shows this one itself
+ধীরে আসে, কারণ Wallpaper Engine নিজেই এটি দেখায়
+
+Next kind
+পরের ধরন
+
+Use it
+ব্যবহার করুন
+
+Close
+বন্ধ করুন
+
+Silk
+রেশম
+
+Tide
+জোয়ার
+
+Dunes
+বালিয়াড়ি
+
+Fern
+ফার্ন
+
+Petals
+পাপড়ি
+
+Graphite
+গ্রাফাইট
+
+Cut paper
+কাটা কাগজ
+
+Marbled ink
+মার্বেল কালি
+
+Retro print
+পুরোনো ছাপা
+
+Black hole
+কৃষ্ণগহ্বর
+
+Galaxy
+ছায়াপথ
+
+Eclipse
+গ্রহণ
+
+Bars
+বার
+
+Dot matrix
+বিন্দুর ছক
+
+Ring
+আংটি
+
+Wave
+ঢেউ
+
+Ridges
+শৈলশিরা
+
+Record
+রেকর্ড
+
+Ripples
+মৃদু ঢেউ
+
+Skyline
+শহরের রেখা
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine সেটি দেখাতে চায়নি। Wallpaper Engine খুলে সেখান থেকে বাছুন।
+
+This wallpaper couldn't be shown.
+এই ওয়ালপেপার দেখানো গেল না।
+
+That video isn't there any more.
+ভিডিওটি আর সেখানে নেই।
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows এই ভিডিও চালাতে পারে না। MP4 (H.264) চেষ্টা করুন।
+
+There's no picture in this video.
+এই ভিডিওতে ছবি নেই।
+
+Top left
+ওপরে বামে
+
+Top right
+ওপরে ডানে
+
+Bottom left
+নিচে বামে
+
+Bottom right
+নিচে ডানে
+
+All apps
+সব অ্যাপ
+
+Show the desktop
+ডেস্কটপ দেখান
+
+All open windows
+সব খোলা উইন্ডো
+
+Lock the PC
+PC লক করুন
+
+Push your mouse into the glowing corner
+জ্বলতে থাকা কোণে মাউস ঠেলুন
+
+Skip
+বাদ দিন
+
+That's a hot corner!
+এটাই হট কর্নার!
+
+You're all set
+সব প্রস্তুত
+
+Set more corners
+আরও কোণ সেট করুন
+
+Looking for the lyrics…
+গানের কথা খোঁজা হচ্ছে…
+
+No timed lyrics for this one
+এটির সময় মেলানো কথা নেই
+
+Looking…
+খোঁজা হচ্ছে…
+
+You have the newest version.
+আপনার ভার্সনই সবচেয়ে নতুন।
+
+Restarting…
+রিস্টার্ট হচ্ছে…
+
+See if there's a newer Flipside.
+নতুন Flipside আছে কি না দেখুন।
+
+Update
+আপডেট
+
+Check
+যাচাই
+
+A new version
+একটি নতুন ভার্সন
+
+Couldn't reach GitHub. Try again later.
+GitHub-এ পৌঁছানো গেল না। পরে আবার চেষ্টা করুন।
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside নিজের ফোল্ডারের ফাইল বদলাতে পারে না। নতুন ভার্সন GitHub থেকে নিন।
+
+The download came through damaged, so nothing was changed. Try again.
+ডাউনলোড নষ্ট হয়ে এসেছে, তাই কিছুই বদলানো হয়নি। আবার চেষ্টা করুন।
+
+The download stopped, so nothing was changed. Try again.
+ডাউনলোড থেমে গেছে, তাই কিছুই বদলানো হয়নি। আবার চেষ্টা করুন।
+
+Flipside will be back in a moment.
+Flipside একটু পরেই ফিরবে।
+
+The update didn't work
+আপডেট হয়নি
+
+Would you like to update?
+আপডেট করতে চান?
+
+All your settings are just how you left them.
+আপনার সব সেটিংস ঠিক যেমন রেখেছিলেন তেমনই আছে।
+
+Not now
+এখন না
+
+Yes, update
+হ্যাঁ, আপডেট করুন
+
+Open GitHub
+GitHub খুলুন
+
+Nice
+দারুণ
+
+What's new in Flipside
+Flipside-এ নতুন কী
+
+Welcome to Flipside
+Flipside-এ স্বাগতম
+
+Continue
+চালিয়ে যান
+
+Start using Flipside
+Flipside ব্যবহার শুরু করুন
+
+How do you want it laid out?
+কীভাবে সাজাতে চান?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+একটি বাছুন আর স্ক্রিন বদলাতে দেখুন। পরে সেটিংসে বদলাতে পারবেন।
+
+Dock and top bar
+ডক ও ওপরের বার
+
+The full Flipside look
+Flipside-এর পুরো চেহারা
+
+Just the dock
+শুধু ডক
+
+Nothing at the top
+ওপরে কিছু নেই
+
+Just the top bar
+শুধু ওপরের বার
+
+Keeps the Windows taskbar
+Windows টাস্কবার থাকে
+
+Show it on
+যেখানে দেখাবে
+
+Every monitor
+সব মনিটর
+
+My main monitor only
+শুধু প্রধান মনিটর
+
+It comes straight back if you quit Flipside.
+Flipside ছাড়লে সঙ্গে সঙ্গে ফিরে আসে।
+
+Your dock
+আপনার ডক
+
+You've chosen the layout without a dock, so there's nothing to set here.
+আপনি ডক ছাড়া বিন্যাস বেছেছেন, তাই এখানে সেট করার কিছু নেই।
+
+Show the dock after all
+তবুও ডক দেখান
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+এখন এটি স্ক্রিনের নিচে। এগুলো নাড়িয়ে দেখুন, তারপর এর ওপর মাউস চালান।
+
+How much icons grow
+আইকন কতটা বড় হবে
+
+When your mouse is over them.
+যখন মাউস তাদের ওপর থাকে।
+
+Show open windows
+খোলা উইন্ডো দেখান
+
+Small live pictures when you hover over an app.
+অ্যাপের ওপর মাউস আনলে ছোট লাইভ ছবি।
+
+The Island and widgets
+আইল্যান্ড ও উইজেট
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+উইজেট ওয়ালপেপারের ওপর, উইন্ডোর পেছনে থাকে, তাই এখানে শেষ করলে দেখতে পাবেন।
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+ওপরে একটি ক্যাপসুল যা গান, শব্দ ও টাইমারের জন্য বেরিয়ে আসে। খুলতে তার ওপর মাউস রাখুন। টাইমারের জন্য সার্চ খুলে “timer 10” লিখুন।
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+এগুলো জায়গায় আটকে থাকে। এখানে শেষ করার পর টেনে সরাতে এটি চালু করুন, তারপর আবার আটকাতে নীল টিকে ক্লিক করুন।
+
+Pick your look
+আপনার চেহারা বাছুন
+
+This changes the dock, the menus and every panel.
+এটি ডক, মেনু ও সব প্যানেল বদলায়।
+
+Changes Windows and your apps too.
+Windows ও আপনার অ্যাপও বদলায়।
+
+Icon colour
+আইকনের রং
+
+Sound and everyday things
+শব্দ ও রোজকার জিনিস
+
+The volume changes as you move it.
+নাড়ালেই শব্দ বদলায়।
+
+Volume
+শব্দের মাত্রা
+
+Shortcuts like Win+E still work.
+Win+E এর মতো শর্টকাট আগের মতোই চলে।
+
+Red closes, yellow minimises, green fills the screen.
+লাল বন্ধ করে, হলুদ মিনিমাইজ করে, সবুজ স্ক্রিন ভরে।
+
+Windows pour into the dock
+উইন্ডো ডকে মিলিয়ে যায়
+
+When you open, close or minimise them.
+যখন আপনি খোলেন, বন্ধ করেন বা মিনিমাইজ করেন।
+
+How to use it
+কীভাবে ব্যবহার করবেন
+
+Try them now if you like. Click anywhere else to close what opens.
+চাইলে এখনই চেষ্টা করুন। যা খোলে তা বন্ধ করতে অন্য কোথাও ক্লিক করুন।
+
+Tap the Windows key
+Windows কী চাপুন
+
+Click the magnifying glass at the top
+ওপরের আতশ কাচে ক্লিক করুন
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+অ্যাপ খুলতে ক্লিক করুন, মিনিমাইজ করতে আবার ক্লিক করুন। সাজাতে টানুন, আরও কিছুর জন্য ডান-ক্লিক।
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+বাম পাশের মেনুগুলো আপনি যে অ্যাপ ব্যবহার করছেন তার। গান, শব্দ ও ঘড়ি ডানে।
+
+Control centre
+কন্ট্রোল সেন্টার
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+ঘড়ির পাশের দুটি ছোট সুইচ। শব্দ, উজ্জ্বলতা, ডার্ক মোড ও স্ক্রিনশট।
+
+Window buttons
+উইন্ডোর বোতাম
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+প্রতিটি উইন্ডোর ডানে। লাল বন্ধ করে, হলুদ মিনিমাইজ করে, সবুজ স্ক্রিন ভরে।
+
+Ask an AI
+AI-কে জিজ্ঞাসা করুন
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude, ChatGPT, Gemini, Muse বা আপনার PC-তে চলে এমন একটি বাছুন। জিজ্ঞাসা না করা পর্যন্ত কিছু পাঠানো হয় না।
+
+Settings and quitting
+সেটিংস ও ছাড়া
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+সেটিংস পেতে "Flipside" খুঁজুন, বা সাধারণ Windows ফিরে পেতে "Flipside ছাড়ুন" খুঁজুন।
+
+This is what it looks like once you've picked one.
+একটি বাছার পর এমন দেখায়।
+
+Easiest
+সবচেয়ে সহজ
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude অ্যাপ বা ChatGPT-র ওয়েবসাইট। আপনার প্রশ্ন সেখানে খোলে, পাঠানোর জন্য তৈরি।
+
+Free, right in the bar
+বিনামূল্যে, বারের মধ্যেই
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Google-এর বিনামূল্যের কী দিয়ে Gemini, বা Ollama, যা আপনার নিজের PC-তে চলে।
+
+With your own API key
+আপনার নিজের API কী দিয়ে
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+বারে Claude, ChatGPT বা Muse। যতটা ব্যবহার করেন তাদের ততটা দাম দেন।
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+বাছতে ওপরের বারে “AI যোগ করুন”-এ ক্লিক করুন। এটি বাদ দিলেও চলে।
+
+Ask your AI
+আপনার AI-কে জিজ্ঞাসা করুন
+
+Allow user tracking?
+ব্যবহারকারী ট্র্যাকিংয়ের অনুমতি দেবেন?
+
+It shows the person who makes Flipside how many people are using it.
+যিনি Flipside বানান তাঁকে দেখায় কতজন এটি ব্যবহার করছে।
+
+What it sends
+যা পাঠায়
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+যে Flipside চালু আছে, দশ মিনিটে একবার, ভার্সন ও একটি এলোমেলো কোডসহ, যা প্রতিবার চালু হলে বদলায়।
+
+What it never sends
+যা কখনো পাঠায় না
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+আপনার নাম, ফাইল বা PC-তে আপনি যা করেন। আপনার ইন্টারনেট ঠিকানা সংরক্ষণ করা হয় না।
+
+Yes, allow
+হ্যাঁ, অনুমতি দিন
+
+No thanks
+না, ধন্যবাদ
+
+You can change this any time in Settings, under About.
+সেটিংসে “সম্পর্কে” থেকে যেকোনো সময় বদলাতে পারবেন।
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+সেটিংসের জন্য, বা ছেড়ে সাধারণ Windows ফিরে পেতে, ওপরে বাম কোণে Flipside আইকনে ক্লিক করুন।\nসেটিংসে “সম্পর্কে” থেকে এটি আবার দেখতে পারবেন।
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+সেটিংস খুলতে "Flipside" খুঁজুন, বা সাধারণ Windows ফিরে পেতে "Flipside ছাড়ুন" খুঁজুন।\nসেটিংসে “সম্পর্কে” থেকে এটি আবার দেখতে পারবেন।
+
+It didn't send. Check your internet and try again.
+পাঠানো যায়নি। ইন্টারনেট দেখে আবার চেষ্টা করুন।
+
+Your complaint
+আপনার অভিযোগ
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+আপনি যা লেখেন, আপনার Flipside ভার্সন ও Windows ভার্সন পাঠায়। নাম, পাসওয়ার্ড বা ব্যক্তিগত কিছু লিখবেন না।
+
+Send
+পাঠান
+
+Write a few words first.
+আগে কয়েকটি শব্দ লিখুন।
+
+Sending…
+পাঠানো হচ্ছে…
+
+Something wrong?
+কিছু সমস্যা?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+যিনি Flipside বানান তাঁকে জানান। প্রতিটি পড়া হয়, তবে এখান থেকে উত্তর দেওয়া যায় না।
+
+Complaints
+অভিযোগ
+
+Test
+পরীক্ষা
+
+Server and Clients
+সার্ভার ও ক্লায়েন্ট
+
+Find in All Scripts
+সব স্ক্রিপ্টে খুঁজুন
+
+Recent places
+সাম্প্রতিক জায়গা
+
+Play
+চালান
+
+Play or Stop
+চালান বা বন্ধ করুন
+
+Pause
+থামান
+
+Next Frame
+পরের ফ্রেম
+
+Build Settings…
+বিল্ড সেটিংস…
+
+Build and Run
+বিল্ড করে চালান
+
+Recent projects
+সাম্প্রতিক প্রজেক্ট
+
+Start Debugging
+ডিবাগিং শুরু করুন
+
+Run Without Debugging
+ডিবাগিং ছাড়া চালান
+
+Command Palette…
+কমান্ড প্যালেট…
+
+Go to File…
+ফাইলে যান…
+
+Find in All Files
+সব ফাইলে খুঁজুন
+
+Render
+রেন্ডার
+
+Render Image
+ছবি রেন্ডার করুন
+
+Render Animation
+অ্যানিমেশন রেন্ডার করুন
+
+Play Animation
+অ্যানিমেশন চালান
+
+Recent files
+সাম্প্রতিক ফাইল
+
+Speakers
+স্পিকার
+
+Not connected
+যুক্ত নয়
+
+Data
+ডেটা
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+রিসাইকেল বিনের সবকিছু স্থায়ীভাবে মুছবেন? এটি ফেরানো যাবে না।
+
+Restart your PC now? Save your work first.
+এখন PC রিস্টার্ট করবেন? আগে কাজ সংরক্ষণ করুন।
+
+Shut down your PC now? Save your work first.
+এখন PC বন্ধ করবেন? আগে কাজ সংরক্ষণ করুন।
+
+Stopped.
+থেমেছে।
+
+Choose your AI
+আপনার AI বাছুন
+
+Switch AI
+AI বদলান
+
+Try again
+আবার চেষ্টা করুন
+
+Settings, AI
+সেটিংস, AI
+
+AI settings
+AI সেটিংস
+
+Google gives you one free.
+Google একটি বিনামূল্যে দেয়।
+
+Making one is free, then you pay for what you use.
+তৈরি করা বিনামূল্যে, তারপর যতটা ব্যবহার ততটা দাম।
+
+Add key
+কী যোগ করুন
+
+Ask, and it opens in Claude
+জিজ্ঞাসা করুন, Claude-এ খুলবে
+
+Ask, and it opens in ChatGPT
+জিজ্ঞাসা করুন, ChatGPT-তে খুলবে
+
+Claude app
+Claude অ্যাপ
+
+Free, no key. Opens your question in the Claude app or website.
+বিনামূল্যে, কী লাগে না। আপনার প্রশ্ন Claude অ্যাপ বা ওয়েবসাইটে খোলে।
+
+ChatGPT website
+ChatGPT ওয়েবসাইট
+
+Free, no key. Opens your question in your browser.
+বিনামূল্যে, কী লাগে না। আপনার প্রশ্ন ব্রাউজারে খোলে।
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+বিনামূল্যে, কী লাগে না। আপনার নিজের PC-তে চলে, তাই কিছুই বাইরে যায় না।
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+কী লাগে। Google-এর বিনামূল্যের স্তর আছে, আর সেখানে লেখা কথা তাদের পণ্য উন্নত করতে ব্যবহার করতে পারে।
+
+Get a key
+কী নিন
+
+Needs an API key. You pay Anthropic for what you use.
+API কী লাগে। যতটা ব্যবহার করেন Anthropic-কে ততটা দাম দেন।
+
+Needs an API key. You pay OpenAI for what you use.
+API কী লাগে। যতটা ব্যবহার করেন OpenAI-কে ততটা দাম দেন।
+
+Needs an API key. You pay Meta for what you use.
+API কী লাগে। যতটা ব্যবহার করেন Meta-কে ততটা দাম দেন।
+
+Counting
+গণনা
+
+Count me
+আমাকে গুনুন
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+যিনি Flipside বানান তাঁকে দেখায় যে আরও একটি কপি চালু আছে, আর কোন ভার্সন। আপনি কে তা কখনো বলে না।
+
+left
+বাম
+
+right
+ডান
+
+bottom
+নিচের
+
+top left
+ওপরের বাম
+
+top right
+ওপরের ডান
+
+bottom left
+নিচের বাম
+
+bottom right
+নিচের ডান
+
+Folder
+ফোল্ডার
+
+Speaks your language
+আপনার ভাষায় কথা বলে
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+সেটিংসে “সাধারণ” থেকে বাছুন। আর দিনে একবার একটি ছোট নোট এমন কিছু দেখায় যা এখনো চেষ্টা করেননি।
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+সেটআপ ওয়ালপেপার, রং, আইকন, ডক ও উইজেট একসঙ্গে বদলায়। সেটিংসে “সেটআপ”-এ পাবেন, যেকোনো সময় ফিরেও যেতে পারবেন।
+
+Make every part your own
+প্রতিটি অংশ নিজের মতো করুন
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+এগারোটি আইকন স্টাইল, আটটি আকৃতি, আর ডক, ওপরের বার, আইল্যান্ড, উইজেট, ঘড়ি ও ফন্টের আলাদা স্টাইল। সেটিংস, তারপর স্টাইল।
+
+See your wallpapers big
+আপনার ওয়ালপেপার বড় করে দেখুন
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Flipside লোগোতে ক্লিক করুন, তারপর ওয়ালপেপার। Wallpaper Engine থাকলে সেগুলোও ওখানে আছে।
+
+Says hello to your AirPods
+আপনার AirPods-কে হ্যালো বলে
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods, iPhone বা পেয়ার করা কিছু যুক্ত হলে আইল্যান্ড তা দেখায়, জানা থাকলে ব্যাটারিসহ। সেটিংস, তারপর আইল্যান্ড।
+
+Lyrics, and wallpapers that hear music
+গানের কথা, আর গান শোনা ওয়ালপেপার
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+পুরো প্লেয়ারের জন্য আইল্যান্ডে মাউস রাখুন। গানের কথা চালু না করা পর্যন্ত বন্ধ থাকে। আটটি নতুন ওয়ালপেপার আপনার গানের সঙ্গে নড়ে।
+
+Make your own widgets
+নিজের উইজেট বানান
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+কী দেখাবে বাছুন আর প্রতিটিকে নিজের রং দিন। এখন বাজছে, ফোকাস টাইমার, বিশ্ব ঘড়ি ও ছবিও আছে।
+
+Dotted icons and folders
+বিন্দুময় আইকন ও ফোল্ডার
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+মাউসের নিচে বিন্দুময় আইকন পুরো রঙে জ্বলে ওঠে। ফোল্ডার বানাতে ডকে একটি অ্যাপ আরেকটির ওপর টানুন।
+
+For people who make things
+যারা কিছু তৈরি করেন তাদের জন্য
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender ও VS Code ওপরের বারে নিজের মেনু পায়। সাম্প্রতিক প্রজেক্ট দেখতে ডকে সেগুলোতে ডান-ক্লিক করুন।
+
+AI
+AI
+
+Search languages
+ভাষা খুঁজুন
+
+No language with that name.
+এই নামে কোনো ভাষা নেই।
+
+Choose your language
+আপনার ভাষা বাছুন
+
+You can change it later in Settings, under General.
+পরে সেটিংসে “সাধারণ” থেকে বদলাতে পারবেন।
+
+Write a script that says hello
+হ্যালো বলে এমন একটি স্ক্রিপ্ট লেখো
+
+Here's one in Python:
+Python-এ একটি এখানে:
+
+Save it as *hello.py*, then run it.
+এটি *hello.py* নামে সংরক্ষণ করে চালান।
+
+Save it as hello.py, then run it.
+এটি hello.py নামে সংরক্ষণ করে চালান।
+
+Example, not a real answer
+উদাহরণ, আসল উত্তর নয়
+
+Got an idea for dinner tonight?
+আজ রাতের খাবারের কোনো আইডিয়া?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*রসুন-মাখনের পাস্তা* কেমন হয়? প্রায় ১৫ মিনিট লাগে, আর বেশিরভাগ জিনিস হয়তো আপনার কাছেই আছে।
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+রসুন-মাখনের পাস্তা কেমন হয়? প্রায় ১৫ মিনিট লাগে, আর বেশিরভাগ জিনিস হয়তো আপনার কাছেই আছে।
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+“{1}”-এর জন্য যেকোনো সময় {0} কোণে মাউস ঠেলুন। বদলাতে সেটিংস, তারপর ডেস্কটপ ও ডকে যান।
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+এখন এটি স্ক্রিনের {0} পাশে। এগুলো নাড়িয়ে দেখুন, তারপর এর ওপর মাউস চালান।
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+স্ক্রিনের {0} প্রান্ত পর্যন্ত যান আর মাউস একটু ধরে রাখুন।
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} প্রস্তুত। এটি বেটা, তাই কিছু ত্রুটি থাকতে পারে।
+
+Push your mouse to the {0} edge to bring it back.
+ফিরিয়ে আনতে মাউস {0} প্রান্তে ঠেলুন।
+
+{0} needs a key first. Add one in Settings, AI.
+{0}-এর আগে একটি কী লাগবে। সেটিংস, AI-তে যোগ করুন।
+
+{0} is ready. Your settings stay as they are.
+{0} প্রস্তুত। আপনার সেটিংস যেমন আছে তেমনই থাকবে।
+
+{0}, then type an app, a file or a setting.
+{0}, তারপর একটি অ্যাপ, ফাইল বা সেটিং লিখুন।
+
+{0} needs a key before it can answer here. 
+এখানে উত্তর দিতে {0}-এর একটি কী লাগবে। 
+
+Tap the Windows key or press {0}
+Windows কী বা {0} চাপুন
+
+What should the {0} corner do?
+{0} কোণ কী করবে?
+
+Search “{0}” on the web
+ওয়েবে “{0}” খুঁজুন
+
+Windows Settings · {0}
+Windows সেটিংস · {0}
+
+Clipboard · Copied {0}
+ক্লিপবোর্ড · কপি হয়েছে {0}
+
+Updated to version {0}
+ভার্সন {0}-এ আপডেট হয়েছে
+
+You have {0} monitors.
+আপনার {0}টি মনিটর আছে।
+
+Start a timer for {0}
+{0}-এর টাইমার শুরু করুন
+
+You've tried {0} of {1}
+{1}টির মধ্যে {0}টি চেষ্টা করেছেন
+
+Downloading {0}… {1}%
+{0} ডাউনলোড হচ্ছে… {1}%
+
+Folder · {0} items
+ফোল্ডার · {0}টি জিনিস
+
+Ready, {0} models
+প্রস্তুত, {0}টি মডেল
+
+Close {0} Windows
+{0}টি উইন্ডো বন্ধ করুন
+
+Downloading {0}
+{0} ডাউনলোড হচ্ছে
+
+Processor {0}%
+প্রসেসর {0}%
+
+{0} is out now
+{0} এসে গেছে
+
+You're on {0}
+আপনার আছে {0}
+
+Storage {0}%
+স্টোরেজ {0}%
+
+Battery {0}%
+ব্যাটারি {0}%
+
+Action · {0}
+কাজ · {0}
+
+Starting {0}
+{0} চালু হচ্ছে
+
+Version {0}
+ভার্সন {0}
+
+Memory {0}%
+মেমরি {0}%
+
+{0} minutes
+{0} মিনিট
+
+{0} widget
+{0} উইজেট
+
+{0} lines
+{0} লাইন
+
+Press {0}
+{0} চাপুন
+
+Hide {0}
+{0} লুকান
+
+Quit {0}
+{0} ছাড়ুন
+
+Line {0}
+লাইন {0}
+
+{0} key
+{0} কী
+
+{0} of {1}
+{1}-এর মধ্যে {0}
+
+Ask {0}
+{0}-কে জিজ্ঞাসা করুন
+
+—  {0}
+—  {0}

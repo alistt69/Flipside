@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Beira
+
+Frosted
+Izoztua
+
+Pills
+Kapsula
+
+Shade
+Itzala
+
+None
+Bat ere ez
+
+Solid
+Trinkoa
+
+Desktop
+Mahaigaina
+
+File
+Fitxategia
+
+Edit
+Editatu
+
+View
+Ikusi
+
+Go
+Joan
+
+Window
+Leihoa
+
+Add AI
+Gehitu AA
+
+Update Flipside…
+Eguneratu Flipside…
+
+About Flipside
+Flipsideri buruz
+
+About
+Honi buruz
+
+Wallpapers…
+Horma-paperak…
+
+Setups…
+Konbinazioak…
+
+Settings…
+Ezarpenak…
+
+Appearance
+Itxura
+
+Report a problem…
+Jakinarazi arazo bat…
+
+Windows Settings…
+Windowsen ezarpenak…
+
+Task Manager
+Ataza-kudeatzailea
+
+Sleep
+Lo egin
+
+Restart…
+Berrabiarazi…
+
+Shut Down…
+Itzali…
+
+Lock Screen
+Blokeatu pantaila
+
+Quit Flipside
+Irten Flipsidetik
+
+New Window
+Leiho berria
+
+Show Desktop
+Erakutsi mahaigaina
+
+New
+Berria
+
+New Tab
+Fitxa berria
+
+Open…
+Ireki…
+
+Save
+Gorde
+
+Print…
+Inprimatu…
+
+Close Window
+Itxi leihoa
+
+Undo
+Desegin
+
+Redo
+Berregin
+
+Cut
+Ebaki
+
+Copy
+Kopiatu
+
+Paste
+Itsatsi
+
+Select All
+Hautatu dena
+
+Find…
+Bilatu…
+
+Emoji & Symbols
+Emojiak eta ikurrak
+
+Zoom In
+Handiagotu
+
+Zoom Out
+Txikiagotu
+
+Actual Size
+Benetako tamaina
+
+Reload
+Berriz kargatu
+
+Full Screen
+Pantaila osoa
+
+All Windows
+Leiho guztiak
+
+Back
+Atzera
+
+Forward
+Aurrera
+
+Home
+Hasiera
+
+Documents
+Dokumentuak
+
+Downloads
+Deskargak
+
+Pictures
+Irudiak
+
+This PC
+PC hau
+
+Recycle Bin
+Zakarrontzia
+
+Minimise
+Ikonotu
+
+Restore Size
+Leheneratu tamaina
+
+Fill Screen
+Bete pantaila
+
+Left Half
+Ezkerreko erdia
+
+Right Half
+Eskuineko erdia
+
+Try it
+Probatu
+
+Wallpapers that move
+Mugitzen diren horma-paperak
+
+Twenty of them, and some dance to your music.
+Hogei dira, eta batzuek zure musikarekin dantzatzen dute.
+
+Pick one
+Aukeratu bat
+
+Search everything
+Bilatu edozer
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Sakatu Windows tekla eta hasi idazten. Aplikazioak, fitxategiak eta ezarpenak, denak agertzen dira.
+
+Peek at open windows
+Eman begiratua leiho irekiei
+
+Rest your mouse on an app in the dock to see its windows live.
+Utzi sagua dockeko aplikazio baten gainean, haren leihoak zuzenean ikusteko.
+
+Wi-Fi, sound and brightness
+Wi-Fia, soinua eta distira
+
+They're all behind this button, with dark mode and screenshots.
+Denak botoi honen atzean daude, modu iluna eta pantaila-argazkiak barne.
+
+Open it
+Ireki
+
+A whole new look in one click
+Itxura guztiz berria klik bakarrean
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Konbinazio batek horma-papera, ikonoak, docka eta widgetak batera aldatzen ditu.
+
+See them
+Begiratu
+
+Setups
+Konbinazioak
+
+Set a timer by typing
+Jarri tenporizadorea idatziz
+
+Open search and type “timer 10” for ten minutes.
+Ireki bilaketa eta idatzi “timer 10” hamar minuturako.
+
+Put a clock on your desktop
+Jarri erloju bat mahaigainean
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Edo egutegi bat, argazki bat, PCaren egoera, edo zuk egindako bat.
+
+Choose widgets
+Aukeratu widgetak
+
+Widgets
+Widgetak
+
+Make a folder in the dock
+Egin karpeta bat dockean
+
+Drag one app onto another and hold it there for a moment.
+Arrastatu aplikazio bat beste baten gainera eta eutsi une batez.
+
+Change every part
+Aldatu zati bakoitza
+
+Icons, dock, top bar, clock and font each have their own styles.
+Ikonoek, dockak, goiko barrak, erlojuak eta letra-tipoak beren estiloak dituzte.
+
+Open Styles
+Ireki Estiloak
+
+Styles
+Estiloak
+
+Transparent
+Zeharrargia
+
+Normal
+Arrunta
+
+Classic
+Klasikoa
+
+Scroll to change the volume
+Biratu bolumena aldatzeko
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Jarri sagua bozgorailuaren gainean eta biratu gurpila. Eskuineko klikak isiltzen du.
+
+Hot corners
+Izkina aktiboak
+
+Push your mouse into a corner of the screen to make something happen.
+Bultzatu sagua pantailaren izkina batera eta zerbait gertatuko da.
+
+Set one up
+Konfiguratu bat
+
+Nothing
+Ezer ez
+
+Find what you copied earlier
+Aurkitu lehen kopiatu duzuna
+
+Search looks through the things you've copied too.
+Bilaketak kopiatu dituzun gauzetan ere begiratzen du.
+
+Clipboard
+Arbela
+
+Keep your PC awake
+Mantendu PCa esna
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Piztu Esna egon deskarga luze baterako, eta ez da lokartuko.
+
+Show me
+Erakutsi
+
+The dock can go on the side
+Docka alboan egon daiteke
+
+Left or right leaves more room for tall windows.
+Ezkerrean edo eskuinean leku gehiago uzten die leiho altuei.
+
+Move it
+Mugitu
+
+Desktop & Dock
+Mahaigaina eta docka
+
+Bottom
+Behean
+
+Do sums in search
+Egin kalkuluak bilaketan
+
+Type something like 18*24 and press Enter to copy the answer.
+Idatzi 18*24 bezalako zerbait eta sakatu Enter erantzuna kopiatzeko.
+
+Sing along
+Abestu batera
+
+The Island at the top can show the words in time with your music.
+Goiko Uharteak letra erakuts dezake musikarekin batera.
+
+Turn on lyrics
+Piztu letrak
+
+Island
+Uhartea
+
+Right-click for more
+Egin klik eskuinarekin gehiagorako
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Egin klik eskuinarekin dockeko edozeri, ainguratzeko, ixteko edo leiho berri bat irekitzeko.
+
+Ask an AI from the top bar
+Galdetu AA bati goiko barratik
+
+Connect the one you already use. Nothing is sent until you ask something.
+Konektatu dagoeneko erabiltzen duzuna. Ez da ezer bidaltzen galdetu arte.
+
+Choose one
+Aukeratu bat
+
+Another tip
+Beste aholku bat
+
+Got it
+Ulertuta
+
+Light
+Argia
+
+Auto
+Automatikoa
+
+General
+Orokorra
+
+Wallpaper
+Horma-papera
+
+Menu Bar
+Menu-barra
+
+Control Centre
+Kontrol-zentroa
+
+Spotlight
+Spotlight
+
+Tips
+Aholkuak
+
+Search
+Bilaketa
+
+Same as Windows
+Windows bezala
+
+Language
+Hizkuntza
+
+Flipside's own words. Apps and Windows keep theirs.
+Flipsideren hitzak bakarrik. Aplikazioek eta Windowsek berea dute.
+
+Open Flipside when you sign in
+Ireki Flipside saioa hastean
+
+Starts with Windows.
+Windowsekin batera abiatzen da.
+
+Hide the Windows taskbar
+Ezkutatu Windowsen ataza-barra
+
+It comes straight back when you quit Flipside.
+Flipsidetik irten bezain laster itzultzen da.
+
+Show Flipside on every screen
+Erakutsi Flipside pantaila guztietan
+
+The dock and the bar at the top appear on all your monitors.
+Docka eta goiko barra zure monitore guztietan agertzen dira.
+
+Hide the Windows taskbar on my other screens too
+Ezkutatu Windowsen ataza-barra beste pantailetan ere
+
+Screenshots
+Pantaila-argazkiak
+
+Show Flipside in screenshots and recordings
+Erakutsi Flipside pantaila-argazki eta grabazioetan
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Hau piztuta dagoenean, beirak atzean duenaren irudi finko bat gordetzen du, eta leihoz aldatzean freskatzen da.
+
+Puts your normal taskbar back.
+Zure ohiko ataza-barra itzultzen du.
+
+Quit
+Irten
+
+Dark
+Iluna
+
+Clear to frosted.
+Gardenetik izoztura.
+
+Glass opacity
+Beiraren lodiera
+
+Everything else
+Gainerako guztia
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ikonoak, docka, goiko barra, Uhartea, widgetak, erlojua eta letra-tipoa
+
+Each one has its own styles, shapes and colours.
+Bakoitzak bere estiloak, formak eta koloreak ditu.
+
+Dock
+Docka
+
+Show the dock
+Erakutsi docka
+
+Size
+Tamaina
+
+Where it sits
+Non dagoen
+
+Left
+Ezkerrean
+
+Right
+Eskuinean
+
+Magnification
+Handitzea
+
+Hide the dock
+Ezkutatu docka
+
+Never
+Inoiz ez
+
+When a window covers it
+Leiho batek estaltzen duenean
+
+Always
+Beti
+
+Covered
+Estalita
+
+Coloured window buttons
+Leiho-botoi koloreztatuak
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Gorriak ixten du, horiak ikonotzen du, berdeak maximizatzen du. Botoiak beste programei ezkutatzen dizkieten aplikazioek bereak mantentzen dituzte.
+
+Open and close animations
+Irekitzeko eta ixteko animazioak
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Leihoak docketik hazten dira eta berriro bertara isurtzen dira. Zure pantaila nagusian.
+
+Never used them?
+Inoiz ez duzu erabili?
+
+Try one out, it takes ten seconds.
+Probatu bat, hamar segundo dira.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Bultzatu sagua pantailaren izkina batera eta eutsi une batez. Atseden hartzen dute joko edo bideo batek pantaila betetzen duenean.
+
+Apps
+Aplikazioak
+
+Show window previews
+Erakutsi leihoen aurrebista
+
+Rest the mouse on an app that's open.
+Utzi sagua aplikazio ireki baten gainean.
+
+Mark the apps that are open
+Markatu aplikazio irekiak
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Puntuak, marrak, distira edo markoa. Aukeratu Estiloak atalean.
+
+Show open apps that aren't kept in the dock
+Erakutsi dockean gordeta ez dauden aplikazio irekiak
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Arrastatu ikonoak berrordenatzeko. Eutsi bati beste baten gainean karpeta egiteko. Arrastatu docketik kanpora kentzeko, edo egin klik eskuinarekin gordetzeko.
+
+Show the menu bar
+Erakutsi menu-barra
+
+24-hour clock
+24 orduko erlojua
+
+Show seconds
+Erakutsi segundoak
+
+Other apps' tray icons
+Beste aplikazioen erretiluko ikonoak
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Egin klik barrako « ikurrean erakusteko edo ezkutatzeko. Hau itzaltzeak Flipside hurrengoan abiatzean izango du eragina.
+
+The Island
+Uhartea
+
+Show the Island
+Erakutsi Uhartea
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Kapsula txiki bat pantaila nagusiaren goialdean. Musikarako eta bolumenerako ateratzen da. Utzi sagua gainean irekitzeko.
+
+Lyrics
+Letrak
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Letra abestiarekin batera erakusten du. Horretarako abestiaren izena, artista eta iraupena lrclib.net-era bidaltzen ditu, doako letra-liburutegi batera. Hasieran itzalita.
+
+When a device connects
+Gailu bat konektatzean
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPodak, iPhone edo iPad bat, edo PC honekin parekatutako edozer. Izena erakusten du, eta bateria, jakinez gero.
+
+Any device
+Edozein gailu
+
+Apple only
+Apple bakarrik
+
+Off
+Itzalita
+
+Timer
+Tenporizadorea
+
+Or open search and type “timer 10”.
+Edo ireki bilaketa eta idatzi “timer 10”.
+
+Start a timer
+Hasi tenporizadorea
+
+1 minute
+Minutu 1
+
+5 minutes
+5 minutu
+
+10 minutes
+10 minutu
+
+25 minutes
+25 minutu
+
+1 hour
+Ordu 1
+
+Music
+Musika
+
+Music wallpapers
+Musika-horma-paperak
+
+Eight that move to whatever your PC is playing.
+Zortzi, zure PCak jotzen duenarekin mugitzen direnak.
+
+Browse
+Arakatu
+
+Bars and wallpapers in
+Barren eta horma-paperen kolorea
+
+The colour of everything that moves to music.
+Musikarekin mugitzen den guztiaren kolorea.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Zure PCak jotzen duen soinua entzuten dute, inoiz ez mikrofonoa. Ez da ezer grabatzen, gordetzen edo bidaltzen.
+
+Tiles
+Lauzak
+
+Shortcut
+Lasterbidea
+
+Opens search from anywhere.
+Bilaketa edonondik irekitzen du.
+
+Another program is using this shortcut. Try a different one.
+Beste programa batek lasterbide hau darabil. Probatu beste bat.
+
+Windows key opens search
+Windows teklak bilaketa irekitzen du
+
+Tap it on its own. Shortcuts like Win+E still work.
+Sakatu bakarrik. Win+E bezalako lasterbideek berdin funtzionatzen dute.
+
+Search files
+Bilatu fitxategiak
+
+Uses Windows' own index of your user folder.
+Windowsen beraren indizea darabil zure erabiltzaile-karpetarako.
+
+Search clipboard history
+Bilatu arbelaren historian
+
+Only if clipboard history is on in Windows (Win+V).
+Arbelaren historia Windowsen piztuta badago soilik (Win+V).
+
+Web
+Weba
+
+Search with
+Bilatu honekin
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Beirazko docka, menu-barra, kontrol-zentroa eta bilaketa Windows 10 eta 11rako.
+
+Welcome screen
+Ongietorri-pantaila
+
+Set everything up again, and see how it all works.
+Konfiguratu dena berriro, eta ikusi nola dabilen.
+
+Open
+Ireki
+
+What's new
+Zer berri
+
+The newest things in Flipside, in moving pictures.
+Flipsideko gauzarik berrienak, mugitzen diren irudietan.
+
+Show
+Erakutsi
+
+Get help, hear about new versions and show off your desktop.
+Jaso laguntza, izan bertsio berrien berri eta erakutsi zure mahaigaina.
+
+Join
+Batu
+
+Its files
+Bere fitxategiak
+
+Your settings and a log. They stay on this PC.
+Zure ezarpenak eta erregistro bat. PC honetan geratzen dira.
+
+Updates
+Eguneraketak
+
+Newer versions
+Bertsio berriagoak
+
+Look for new versions
+Bilatu bertsio berriak
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Egunean behin GitHubi galdetzen dio zein den bertsiorik berriena. Ez da ezer instalatzen Eguneratu sakatu arte.
+
+Everything Flipside can do that's easy to miss.
+Flipsidek egin dezakeen guztia, oharkabean erraz pasatzen dena.
+
+Point things out
+Erakutsi gauzak niri
+
+A small note about something you haven't used yet. One a day at most.
+Ohar txiki bat oraindik erabili ez duzun zerbaiti buruz. Gehienez egunean bat.
+
+Not tried yet
+Oraindik probatu gabe
+
+You've used these
+Hauek erabili dituzu
+
+Not chosen yet
+Oraindik aukeratu gabe
+
+Show the AI button
+Erakutsi AA botoia
+
+In the bar at the top of the screen.
+Pantailaren goiko barran.
+
+Your AI
+Zure AA
+
+Pick who answers your questions.
+Aukeratu nork erantzungo dien zure galderei.
+
+Model
+Eredua
+
+Bigger models answer better and use up more.
+Eredu handiagoek hobeto erantzuten dute eta gehiago kontsumitzen dute.
+
+Checking…
+Egiaztatzen…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Doako aplikazio bereizi bat. Aukeratu eredua txateko izenean klik eginez.
+
+Don't have it?
+Ez duzu?
+
+Get Ollama
+Lortu Ollama
+
+Not running
+Ez dago martxan
+
+Running, no models yet
+Martxan, oraindik eredurik gabe
+
+Ready, 1 model
+Prest, eredu 1
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Gakoak Windowsen beraren enkriptatzearekin blokeatzen dira, beraz PC honetako zure Windows kontuak bakarrik ireki ditzake. Gakoa jabe duen enpresari bakarrik bidaltzen zaio.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipsidek ez du ezer bidaltzen zerbait galdetu arte, eta orduan ere aukeratu duzun AAri bakarrik. Ez ditu zure txatak gordetzen, baina enpresa horrek gorde dezake bidaltzen duzuna. Claude edo ChatGPT harpidetzak ez du gakorik, beraz aukeratu Claude aplikazioa edo ChatGPTren webgunea horietarako.
+
+Saved
+Gordeta
+
+Flipside never shows it again.
+Flipsidek ez du inoiz gehiago erakusten.
+
+Remove
+Kendu
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Horrek ez du gako baten antzik. Kopiatu berriro eta itsatsi osorik.
+
+Windows couldn't save that key.
+Windowsek ezin izan du gako hori gorde.
+
+Paste your key
+Itsatsi zure gakoa
+
+Google gives you a key for free
+Googlek doako gako bat ematen dizu
+
+Make a key
+Sortu gako bat
+
+Free use has a daily limit.
+Doako erabilerak eguneko muga du.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Doan sortzen da. Galdera bakoitzeko ordaintzen duzu, normalean oso gutxi.
+
+See them big
+Ikusi handian
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Arakatu denak pantaila osoan, zure Wallpaper Enginekoak barne.
+
+Browse everything on the whole screen.
+Arakatu denak pantaila osoan.
+
+How a new one arrives
+Nola sartzen den berria
+
+Between Flipside's own wallpapers.
+Flipsideren beraren horma-paperen artean.
+
+Circle
+Zirkulua
+
+Wipe
+Garbiketa
+
+Slide
+Irristatzea
+
+Fade
+Desagertzea
+
+Motion
+Mugimendua
+
+Turn it off to keep the picture still. That also saves power.
+Itzali irudia geldi edukitzeko. Horrek energia ere aurrezten du.
+
+Rest when you're away
+Atseden hartu kanpoan zaudenean
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Sagurik edo teklaturik gabeko bost minuturen ondoren, mugitzen diren gauzak geldirik geratzen dira itzuli arte. Ez musika edo bideo bat martxan dagoenean.
+
+Flowing colours
+Kolore jariakorrak
+
+Handmade
+Eskuz eginak
+
+Space
+Espazioa
+
+Moves to your music
+Zure musikarekin mugitzen dira
+
+Colour of the music ones
+Musikakoen kolorea
+
+It can follow the cover of the song that's playing.
+Jotzen ari den abestiaren azalari jarrai diezaioke.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Hauek zure PCak jotzen duen soinua entzuten dute, inoiz ez mikrofonoa. Ez da ezer grabatzen, gordetzen edo bidaltzen.
+
+Add a video
+Gehitu bideo bat
+
+Choose a video
+Aukeratu bideo bat
+
+Your videos
+Zure bideoak
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Horma-paperak soinurik gabe erreproduzitzen dira eta pausatu egiten dira leiho edo joko batek pantaila estaltzean.
+
+From your Wallpaper Engine
+Zure Wallpaper Enginetik
+
+Your Steam wallpapers
+Zure Steameko horma-paperak
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Handian erakutsita, izenekin. Wallpaper Enginek erreproduzitzen ditu, beraz Mugimendua etengailuak ez ditu aldatzen. Helduentzat markatutako guztia kanpoan utzi da.
+
+From the cover
+Azaletik
+
+White
+Zuria
+
+Blue
+Urdina
+
+Green
+Berdea
+
+Amber
+Anbarra
+
+Coral
+Korala
+
+Pink
+Arrosa
+
+Violet
+Bioleta
+
+Remove from this list
+Kendu zerrenda honetatik
+
+Move them around
+Mugitu lekuz
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Beren lekuan blokeatuta daude hau piztu arte. Arrastatu nahi duzun lekura, eta egin klik marka urdinean.
+
+1 line
+Lerro 1
+
+Change
+Aldatu
+
+Make your own
+Egin zurea
+
+Pick what it shows, how big and in which colours.
+Aukeratu zer erakusten duen, zein tamainatan eta zein koloretan.
+
+New widget
+Widget berria
+
+My widget
+Nire widgeta
+
+Day
+Eguna
+
+Medium
+Ertaina
+
+Time
+Ordua
+
+Huge
+Erraldoia
+
+Date
+Data
+
+Small
+Txikia
+
+Yours
+Zureak
+
+Ready-made
+Prest eginak
+
+Colours
+Koloreak
+
+Photo
+Argazkia
+
+No photo yet
+Argazkirik ez oraindik
+
+Choose
+Aukeratu
+
+Focus timer
+Fokatze-tenporizadorea
+
+Minutes
+Minutuak
+
+World clocks
+Munduko erlojuak
+
+Middle
+Erdia
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widgetak horma-paperaren gainean daude, leihoen atzean, pantaila nagusian. Egin klik eskuinarekin gehiagorako.
+
+Text
+Testua
+
+Six letters and digits, like FF8800
+Sei letra eta zifra, adibidez FF8800
+
+Tall
+Altua
+
+Big
+Handia
+
+Name
+Izena
+
+Shape
+Forma
+
+In the middle
+Erdian
+
+Or against the left side.
+Edo ezkerreko aldean.
+
+Your own words
+Zure hitzak
+
+Hello
+Kaixo
+
+Turn lyrics on under Island to see the words.
+Piztu letrak Uhartea atalean hitzak ikusteko.
+
+Line
+Lerroa
+
+Up
+Gora
+
+Down
+Behera
+
+Add a line
+Gehitu lerro bat
+
+Add
+Gehitu
+
+What it shows
+Zer erakusten duen
+
+Pick a pair
+Aukeratu pare bat
+
+Or type your own.
+Edo idatzi zurea.
+
+Finished?
+Bukatuta?
+
+It's already on your desktop.
+Dagoeneko zure mahaigainean dago.
+
+Delete
+Ezabatu
+
+Done
+Eginda
+
+Changed your mind?
+Iritziz aldatu zara?
+
+Puts everything back to how it was before the last setup.
+Dena azken konbinazioaren aurretik zegoen bezala uzten du.
+
+Go back
+Itzuli
+
+Right-click one of yours to remove it.
+Egin klik eskuinarekin zure batean kentzeko.
+
+Keep the way it looks now
+Gorde oraingo itxura
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Horma-papera, koloreak, ikonoak, docka eta widgetak gordetzen ditu.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Konbinazio batek horma-papera, modu argia edo iluna, ikonoak, docka eta widgetak aldatzen ditu. Zure aplikazioak eta gainerako guztia dauden bezala geratzen dira.
+
+Clear
+Gardena
+
+Outline
+Ingerada
+
+Default
+Lehenetsia
+
+Tinted
+Tindatua
+
+Bold
+Lodia
+
+Pixel
+Pixela
+
+Pastel
+Pastela
+
+Neon
+Neoia
+
+Mono
+Mono
+
+Circles
+Zirkuluak
+
+Dotted
+Puntukatua
+
+Squares
+Karratuak
+
+Hexagons
+Hexagonoak
+
+Flowers
+Loreak
+
+After hours
+Ordutegiz kanpo
+
+Ink
+Tinta
+
+Sunday paper
+Igandeko egunkaria
+
+Glass tiles
+Beirazko lauzak
+
+Paper
+Papera
+
+Red
+Gorria
+
+Sherbet
+Sorbetea
+
+Butter
+Gurina
+
+Mint
+Menda
+
+Rose
+Arrosa lorea
+
+Lilac
+Lila
+
+Deep end
+Ur sakona
+
+Navy
+Urdin iluna
+
+Record shop
+Disko-denda
+
+Greenhouse
+Berotegia
+
+Forest
+Basoa
+
+Arcade
+Joko-aretoa
+
+Far out
+Oso urrun
+
+Bare
+Soila
+
+No tile
+Lauzarik ez
+
+Late shift
+Gaueko txanda
+
+Glow
+Distira
+
+Rings
+Eraztunak
+
+Black
+Beltza
+
+Cartridge
+Kartutxoa
+
+Lines
+Marrak
+
+Typewriter
+Idazmakina
+
+Soft play
+Joko biguna
+
+Minimal
+Minimoa
+
+Friendly
+Atsegina
+
+Cover
+Azala
+
+Dots
+Puntuak
+
+Before
+Lehen
+
+Go back to how it was
+Utzi lehen bezala
+
+Save this one…
+Gorde hau…
+
+Drops
+Tantak
+
+Leaves
+Hostoak
+
+Frame
+Markoa
+
+Roman
+Erromatarra
+
+Digital
+Digitala
+
+Clean
+Garbia
+
+Bookish
+Liburukoa
+
+Handwritten
+Eskuz idatzia
+
+Comic
+Komikia
+
+Style
+Estiloa
+
+Colour
+Kolorea
+
+No colour
+Kolorerik ez
+
+Corners
+Izkinak
+
+Square to round.
+Karratutik biribilera.
+
+Surprise me
+Harritu nazazu
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Itxura berri bat nahasten du. Horma-papera eta widgetak dauden lekuan geratzen dira.
+
+Back to normal
+Itzuli ohikora
+
+Every style on this page, the way Flipside comes.
+Orri honetako estilo guztiak, Flipside datorren bezala.
+
+Reset
+Berrezarri
+
+Icons
+Ikonoak
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Puntukatua, Ingerada eta Mono estiloek koloreak erakusten dituzte sagua gainean dagoenean.
+
+Rounded
+Biribildua
+
+For the Tinted style.
+Tindatua estilorako.
+
+Stretch across the screen
+Luzatu pantaila osora
+
+From one side to the other, like a taskbar.
+Alde batetik bestera, ataza-barra bat bezala.
+
+Open apps
+Aplikazio irekiak
+
+Mark
+Marka
+
+Turned off right now. Picking one turns them back on.
+Orain itzalita. Bat aukeratzeak berriro pizten du.
+
+Black or white, whichever shows best
+Beltza edo zuria, hobeto ikusten dena
+
+Top bar
+Goiko barra
+
+Not for Shade or None.
+Ez Itzala edo Bat ere ez aukeretarako.
+
+Cover takes its colour from the song that's playing.
+Azalak jotzen ari den abestitik hartzen du kolorea.
+
+Always dark enough to read.
+Beti irakurtzeko bezain iluna.
+
+Widgets you've given their own colours keep them.
+Kolore propioak eman dizkiezun widgetek mantendu egiten dituzte.
+
+Clock
+Erlojua
+
+Menus, search and control centre
+Menuak, bilaketa eta kontrol-zentroa
+
+Letters
+Letrak
+
+Font
+Letra-tipoa
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Modu argia eta iluna eta beiraren gardentasuna Itxura atalean daude. Gorde itxura oso bat Konbinazioak atalean.
+
+The time on a glass dial.
+Ordua beirazko erloju-aurpegi batean.
+
+PC stats
+PCaren egoera
+
+Processor, memory and storage.
+Prozesadorea, memoria eta biltegiratzea.
+
+Calendar
+Egutegia
+
+Today and the month around it.
+Gaur, eta dagokion hila.
+
+Now playing
+Orain jotzen
+
+The song, its cover and buttons, with bars that follow the sound.
+Abestia, azala eta botoiak, soinuari jarraitzen dioten barrekin.
+
+The words, in time with the song.
+Letra, abestiarekin batera.
+
+Visualizer
+Bistaratzailea
+
+Just the bars, moving to your music.
+Barrak bakarrik, zure musikarekin mugitzen.
+
+Click to start. Scroll on it to change the minutes.
+Egin klik hasteko. Biratu gurpila gainean minutuak aldatzeko.
+
+The time in three places.
+Ordua hiru lekutan.
+
+One of your pictures, on your desktop.
+Zure argazkietako bat, mahaigainean.
+
+Processor
+Prozesadorea
+
+Memory
+Memoria
+
+Storage
+Biltegiratzea
+
+Done editing
+Amaitu edizioa
+
+Edit widgets
+Editatu widgetak
+
+Hide this widget
+Ezkutatu widget hau
+
+Put widgets back in the corner
+Itzuli widgetak izkinara
+
+Widget Settings…
+Widgetaren ezarpenak…
+
+Sky
+Zerua
+
+Your own
+Zure aukera
+
+Square
+Karratua
+
+Wide
+Zabala
+
+Music bars
+Musika-barrak
+
+Nothing playing
+Ez da ezer jotzen ari
+
+Play something in any app
+Jarri zerbait edozein aplikaziotan
+
+Lyrics are off
+Letrak itzalita daude
+
+This player doesn't say where it is
+Erreproduzigailu honek ez du esaten non dagoen
+
+Asks lrclib.net for the words of each song
+Abesti bakoitzaren letra lrclib.net-i eskatzen dio
+
+Turn on
+Piztu
+
+Click to stop
+Egin klik gelditzeko
+
+min focus
+min fokatze
+
+Tomorrow
+Bihar
+
+Yesterday
+Atzo
+
+Today
+Gaur
+
+Click to choose a photo
+Egin klik argazkia aukeratzeko
+
+That photo isn't there any more
+Argazki hori ez dago jada hor
+
+Choose a photo
+Aukeratu argazkia
+
+Time with seconds
+Ordua segundoekin
+
+Greeting
+Agurra
+
+Battery
+Bateria
+
+Song
+Abestia
+
+Artist
+Artista
+
+Large
+Handia
+
+Good night
+Gabon
+
+Good morning
+Egun on
+
+Good afternoon
+Arratsalde on
+
+Good evening
+Arratsalde on
+
+Plugged in
+Kargatzen
+
+No timer
+Tenporizadorerik ez
+
+Empty
+Hutsik
+
+Choose a photo…
+Aukeratu argazkia…
+
+Change this widget…
+Aldatu widget hau…
+
+Colour…
+Kolorea…
+
+Your own…
+Zure aukera…
+
+Bluetooth
+Bluetootha
+
+Network
+Sarea
+
+Now Playing
+Orain jotzen
+
+Dark Mode
+Modu iluna
+
+Night Light
+Gaueko argia
+
+Second Screen
+Bigarren pantaila
+
+Screenshot
+Pantaila-argazkia
+
+Screen Recording
+Pantaila-grabazioa
+
+Keep Awake
+Esna egon
+
+Focus
+Fokatzea
+
+Display
+Pantaila
+
+Sound
+Soinua
+
+Not available
+Ez dago erabilgarri
+
+On
+Piztuta
+
+This screen can't be dimmed from Windows
+Pantaila hau ezin da Windowsetik ilundu
+
+Edit Controls
+Editatu kontrolak
+
+Not Playing
+Ez da jotzen ari
+
+No paired devices
+Ez dago parekatutako gailurik
+
+Bluetooth is off
+Bluetootha itzalita dago
+
+Bluetooth Settings…
+Bluetooth ezarpenak…
+
+Output
+Irteera
+
+Looking for speakers…
+Bozgorailuak bilatzen…
+
+Play something and it shows up here
+Jarri zerbait eta hemen agertuko da
+
+Time's up
+Denbora amaitu da
+
+Again
+Berriro
+
+Stop
+Gelditu
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Erreproduzigailu honek ez du esaten abestian non dagoen
+
+Stop the timer
+Gelditu tenporizadorea
+
+Music wallpapers…
+Musika-horma-paperak…
+
+Hide the Island
+Ezkutatu Uhartea
+
+Island Settings…
+Uhartearen ezarpenak…
+
+Connected
+Konektatuta
+
+Case
+Kaxa
+
+Empty Recycle Bin…
+Hustu zakarrontzia…
+
+Rename…
+Aldatu izena…
+
+Take it apart
+Desegin karpeta
+
+Remove from Dock
+Kendu docketik
+
+Keep in Dock
+Gorde dockean
+
+Put in a folder…
+Sartu karpeta batean…
+
+New folder
+Karpeta berria
+
+Show in File Explorer
+Erakutsi File Exploreren
+
+Dock Settings…
+Dockaren ezarpenak…
+
+Take out of the folder
+Atera karpetatik
+
+Name this folder
+Eman izena karpetari
+
+Cancel
+Utzi
+
+Settings
+Ezarpenak
+
+Files
+Fitxategiak
+
+Actions
+Ekintzak
+
+Default apps
+Aplikazio lehenetsiak
+
+Browser, music, player
+Nabigatzailea, musika, erreproduzigailua
+
+Resolution, scale, HDR
+Bereizmena, eskala, HDR
+
+Sound settings
+Soinu-ezarpenak
+
+Speakers, microphone
+Bozgorailuak, mikrofonoa
+
+Wi-Fi settings
+Wi-Fi ezarpenak
+
+Networks
+Sareak
+
+Bluetooth & devices
+Bluetootha eta gailuak
+
+Headphones, mice, phones
+Entzungailuak, sagua, telefonoa
+
+Background
+Atzeko planoa
+
+Dark mode, accent
+Modu iluna, azentu-kolorea
+
+Themes
+Gaiak
+
+Windows themes
+Windowsen gaiak
+
+Lock screen
+Blokeo-pantaila
+
+Picture, status
+Irudia, egoera
+
+Taskbar
+Ataza-barra
+
+Icons, behaviour
+Ikonoak, portaera
+
+Start menu
+Hasi menua
+
+Layout, folders
+Diseinua, karpetak
+
+Installed apps
+Instalatutako aplikazioak
+
+Uninstall, change
+Desinstalatu, aldatu
+
+Startup apps
+Abioko aplikazioak
+
+What opens at sign-in
+Saioa hastean irekitzen dena
+
+Windows Update
+Windows Update
+
+Get updates
+Lortu eguneraketak
+
+Free up space
+Egin lekua
+
+Notifications
+Jakinarazpenak
+
+Alerts, do not disturb
+Alertak, ez molestatu
+
+Power
+Energia
+
+Screen and sleep times
+Pantailaren eta loaren denborak
+
+Mouse
+Sagua
+
+Speed, buttons
+Abiadura, botoiak
+
+Keyboard
+Teklatua
+
+Typing, shortcuts
+Idaztea, lasterbideak
+
+Date & time
+Data eta ordua
+
+Time zone, clock
+Ordu-zona, erlojua
+
+Region, keyboards
+Eskualdea, teklatuak
+
+Accounts
+Kontuak
+
+Your info
+Zure informazioa
+
+Privacy
+Pribatutasuna
+
+Permissions
+Baimenak
+
+Gaming
+Jokoak
+
+Game mode, captures
+Joko modua, grabazioak
+
+Night light settings
+Gaueko argiaren ezarpenak
+
+Warmer colours
+Kolore epelagoak
+
+Multitasking
+Ataza anitz
+
+Snap, desktops
+Leihoak doitu, mahaigainak
+
+About this PC
+PC honi buruz
+
+Specs, name
+Ezaugarriak, izena
+
+Troubleshoot
+Konpondu arazoak
+
+Fix problems
+Arazoen konponketa
+
+Fonts
+Letra-tipoak
+
+Add and view fonts
+Gehitu eta ikusi letra-tipoak
+
+Accessibility
+Irisgarritasuna
+
+Text size, contrast
+Testuaren tamaina, kontrastea
+
+Printers & scanners
+Inprimagailuak eta eskanerrak
+
+Add a printer
+Gehitu inprimagailua
+
+Private networks
+Sare pribatuak
+
+Switch light and dark
+Aldatu argia eta iluna
+
+Warmer screen colours
+Pantaila-kolore epelagoak
+
+Lock this PC
+Blokeatu PC hau
+
+Put this PC to sleep
+Jarri PC hau lotan
+
+Stop this PC sleeping, or let it sleep again
+Eragotzi PCa lokartzea, edo utzi berriro
+
+Restart
+Berrabiarazi
+
+Asks first
+Lehenik galdetzen du
+
+Shut Down
+Itzali
+
+Empty Recycle Bin
+Hustu zakarrontzia
+
+Capture part of the screen
+Kapturatu pantailaren zati bat
+
+Record Screen
+Grabatu pantaila
+
+Record a video
+Grabatu bideo bat
+
+Hide every window
+Ezkutatu leiho guztiak
+
+See everything that's open
+Ikusi irekita duzun guztia
+
+Mute
+Isildu
+
+Turn sound on or off
+Piztu edo itzali soinua
+
+Play or Pause
+Erreproduzitu edo pausatu
+
+Control your music
+Kontrolatu zure musika
+
+Next Track
+Hurrengo abestia
+
+Skip this song
+Saltatu abesti hau
+
+5 Minute Timer
+5 minutuko tenporizadorea
+
+Counts down at the top
+Goian atzera kontatzen du
+
+10 Minute Timer
+10 minutuko tenporizadorea
+
+25 Minute Timer
+25 minutuko tenporizadorea
+
+Stop Timer
+Gelditu tenporizadorea
+
+Ends the countdown
+Atzerako kontaketa amaitzen du
+
+Wallpapers
+Horma-paperak
+
+Browse them on the whole screen
+Arakatu pantaila osoan
+
+Change the whole look with one click
+Aldatu itxura osoa klik bakarrean
+
+Undo Setup
+Desegin konbinazioa
+
+Go back to how your desktop was
+Utzi mahaigaina lehen bezala
+
+Put things on your desktop, or make your own
+Jarri gauzak mahaigainean, edo egin zureak
+
+Show or hide the words of songs
+Erakutsi edo ezkutatu abestien letrak
+
+Focus Timer
+Fokatze-tenporizadorea
+
+Starts the minutes you picked for the focus widget
+Fokatze-widgeterako aukeratu dituzun minutuak hasten ditu
+
+Look, dock and bar
+Itxura, docka eta barra
+
+Bring back the normal taskbar
+Itzuli ohiko ataza-barra
+
+Setup, changes the whole look
+Konbinazioa, itxura osoa aldatzen du
+
+Calculator · Press Enter to copy
+Kalkulagailua · Sakatu Enter kopiatzeko
+
+Timer · Press Enter to start
+Tenporizadorea · Sakatu Enter hasteko
+
+Web · Your browser
+Weba · Zure nabigatzailea
+
+App
+Aplikazioa
+
+Search apps
+Bilatu aplikazioak
+
+Run
+Exekutatu
+
+Moving
+Mugikorra
+
+Your Windows wallpaper
+Zure Windowseko horma-papera
+
+Picture
+Irudia
+
+Video
+Bideoa
+
+Asking Wallpaper Engine…
+Wallpaper Engineri galdetzen…
+
+Fades in, as Wallpaper Engine shows this one itself
+Poliki agertzen da, Wallpaper Enginek berak erakusten duelako
+
+Next kind
+Hurrengo mota
+
+Use it
+Erabili
+
+Close
+Itxi
+
+Silk
+Zeta
+
+Tide
+Marea
+
+Dunes
+Dunak
+
+Fern
+Iratzea
+
+Petals
+Petaloak
+
+Graphite
+Grafitoa
+
+Cut paper
+Paper moztua
+
+Marbled ink
+Tinta marmolatua
+
+Retro print
+Retro inprimaketa
+
+Black hole
+Zulo beltza
+
+Galaxy
+Galaxia
+
+Eclipse
+Eklipsea
+
+Bars
+Barrak
+
+Dot matrix
+Puntu-matrizea
+
+Ring
+Eraztuna
+
+Wave
+Uhina
+
+Ridges
+Mendilerroak
+
+Record
+Diskoa
+
+Ripples
+Uhinxkak
+
+Skyline
+Hiriaren silueta
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Enginek ez du hori erakutsi nahi izan. Ireki Wallpaper Engine eta aukeratu bertan.
+
+This wallpaper couldn't be shown.
+Horma-paper hau ezin izan da erakutsi.
+
+That video isn't there any more.
+Bideo hori ez dago jada hor.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windowsek ezin du bideo hau erreproduzitu. Probatu MP4 bat (H.264).
+
+There's no picture in this video.
+Bideo honek ez du irudirik.
+
+Top left
+Goian ezkerrean
+
+Top right
+Goian eskuinean
+
+Bottom left
+Behean ezkerrean
+
+Bottom right
+Behean eskuinean
+
+All apps
+Aplikazio guztiak
+
+Show the desktop
+Erakutsi mahaigaina
+
+All open windows
+Leiho ireki guztiak
+
+Lock the PC
+Blokeatu PCa
+
+Push your mouse into the glowing corner
+Bultzatu sagua distira duen izkinara
+
+Skip
+Saltatu
+
+That's a hot corner!
+Hori da izkina aktibo bat!
+
+You're all set
+Dena prest
+
+Set more corners
+Ezarri izkina gehiago
+
+Looking for the lyrics…
+Letrak bilatzen…
+
+No timed lyrics for this one
+Honek ez du denborarekin sinkronizatutako letrarik
+
+Looking…
+Bilatzen…
+
+You have the newest version.
+Bertsiorik berriena duzu.
+
+Restarting…
+Berrabiarazten…
+
+See if there's a newer Flipside.
+Ikusi Flipside berriagorik dagoen.
+
+Update
+Eguneratu
+
+Check
+Egiaztatu
+
+A new version
+Bertsio berri bat
+
+Couldn't reach GitHub. Try again later.
+Ezin izan da GitHubera iritsi. Saiatu geroago.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipsidek ezin ditu bere karpetako fitxategiak aldatu. Hartu bertsio berria GitHubetik.
+
+The download came through damaged, so nothing was changed. Try again.
+Deskarga hondatuta iritsi da, beraz ez da ezer aldatu. Saiatu berriro.
+
+The download stopped, so nothing was changed. Try again.
+Deskarga gelditu egin da, beraz ez da ezer aldatu. Saiatu berriro.
+
+Flipside will be back in a moment.
+Flipside une batean itzuliko da.
+
+The update didn't work
+Eguneraketak ez du funtzionatu
+
+Would you like to update?
+Eguneratu nahi duzu?
+
+All your settings are just how you left them.
+Zure ezarpen guztiak utzi dituzun bezala daude.
+
+Not now
+Orain ez
+
+Yes, update
+Bai, eguneratu
+
+Open GitHub
+Ireki GitHub
+
+Nice
+Ederki
+
+What's new in Flipside
+Zer berri Flipsiden
+
+Welcome to Flipside
+Ongi etorri Flipsidera
+
+Continue
+Jarraitu
+
+Start using Flipside
+Hasi Flipside erabiltzen
+
+How do you want it laid out?
+Nola antolatu nahi duzu?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Aukeratu bat eta ikusi pantaila aldatzen. Geroago alda dezakezu Ezarpenetan.
+
+Dock and top bar
+Docka eta goiko barra
+
+The full Flipside look
+Flipsideren itxura osoa
+
+Just the dock
+Docka bakarrik
+
+Nothing at the top
+Goian ezer ez
+
+Just the top bar
+Goiko barra bakarrik
+
+Keeps the Windows taskbar
+Windowsen ataza-barra mantentzen du
+
+Show it on
+Non erakutsi
+
+Every monitor
+Monitore guztietan
+
+My main monitor only
+Nire monitore nagusian bakarrik
+
+It comes straight back if you quit Flipside.
+Berehala itzultzen da Flipsidetik irtenez gero.
+
+Your dock
+Zure docka
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Dockik gabeko antolaera aukeratu duzu, beraz hemen ez dago ezer ezartzekorik.
+
+Show the dock after all
+Erakutsi docka hala ere
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Orain pantailaren behealdean dago. Mugitu hauek eta begiratu, gero pasatu sagua gainetik.
+
+How much icons grow
+Zenbat hazten diren ikonoak
+
+When your mouse is over them.
+Sagua gainean dagoenean.
+
+Show open windows
+Erakutsi leiho irekiak
+
+Small live pictures when you hover over an app.
+Zuzeneko irudi txikiak aplikazio bat seinalatzean.
+
+The Island and widgets
+Uhartea eta widgetak
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widgetak horma-paperaren gainean daude, leihoen atzean, beraz hemen amaitzean ikusiko dituzu.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Goiko kapsula bat, musikarako, bolumenerako eta tenporizadoreetarako ateratzen dena. Utzi sagua gainean irekitzeko. Tenporizadorerako, ireki bilaketa eta idatzi “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Beren lekuan blokeatuta daude. Piztu hau hemen amaitu ondoren arrastatzeko, eta egin klik marka urdinean berriro blokeatzeko.
+
+Pick your look
+Aukeratu zure itxura
+
+This changes the dock, the menus and every panel.
+Honek docka, menuak eta panel guztiak aldatzen ditu.
+
+Changes Windows and your apps too.
+Windows eta zure aplikazioak ere aldatzen ditu.
+
+Icon colour
+Ikonoen kolorea
+
+Sound and everyday things
+Soinua eta eguneroko gauzak
+
+The volume changes as you move it.
+Bolumena mugitu ahala aldatzen da.
+
+Volume
+Bolumena
+
+Shortcuts like Win+E still work.
+Win+E bezalako lasterbideek berdin funtzionatzen dute.
+
+Red closes, yellow minimises, green fills the screen.
+Gorriak ixten du, horiak ikonotzen du, berdeak pantaila betetzen du.
+
+Windows pour into the dock
+Leihoak dockera isurtzen dira
+
+When you open, close or minimise them.
+Irekitzean, ixtean edo ikonotzean.
+
+How to use it
+Nola erabili
+
+Try them now if you like. Click anywhere else to close what opens.
+Probatu orain nahi baduzu. Egin klik beste leku batean irekitzen dena ixteko.
+
+Tap the Windows key
+Sakatu Windows tekla
+
+Click the magnifying glass at the top
+Egin klik goiko lupan
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Egin klik aplikazio batean irekitzeko, berriro ikonotzeko. Arrastatu berrordenatzeko, eskuineko klika gehiagorako.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Ezkerreko menuak erabiltzen ari zaren aplikazioarenak dira. Musika, bolumena eta erlojua eskuinean daude.
+
+Control centre
+Kontrol-zentroa
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Erlojuaren ondoko bi etengailu txikiak. Soinua, distira, modu iluna eta pantaila-argazkiak.
+
+Window buttons
+Leihoaren botoiak
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Leiho bakoitzaren eskuinean. Gorriak ixten du, horiak ikonotzen du, berdeak pantaila betetzen du.
+
+Ask an AI
+Galdetu AA bati
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Aukeratu Claude, ChatGPT, Gemini, Muse edo zure PCan dabilen bat. Ez da ezer bidaltzen galdetu arte.
+
+Settings and quitting
+Ezarpenak eta irtetea
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Bilatu "Flipside" Ezarpenak aurkitzeko, edo "Irten Flipsidetik" Windows arrunta berreskuratzeko.
+
+This is what it looks like once you've picked one.
+Horrela ikusten da bat aukeratu ondoren.
+
+Easiest
+Errazena
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude aplikazioa edo ChatGPTren webgunea. Zure galdera han irekitzen da, bidaltzeko prest.
+
+Free, right in the bar
+Doan, barran bertan
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini Googleren doako gako batekin, edo Ollama, zure PCan bertan dabilena.
+
+With your own API key
+Zure API gakoarekin
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT edo Muse barran. Erabiltzen duzunaren arabera ordaintzen diezu.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Egin klik goiko barrako Gehitu AA aukeran aukeratzeko. Hau saltatzea ere ondo dago.
+
+Ask your AI
+Galdetu zure AAri
+
+Allow user tracking?
+Erabiltzaileen jarraipena baimendu?
+
+It shows the person who makes Flipside how many people are using it.
+Flipsideren egileari zenbat jendek erabiltzen duen erakusten dio.
+
+What it sends
+Zer bidaltzen duen
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Flipside piztuta dagoela, hamar minuturo behin, bertsioarekin eta abiatzen den bakoitzean aldatzen den ausazko kode batekin.
+
+What it never sends
+Zer ez duen inoiz bidaltzen
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Zure izena, fitxategiak edo PCan egiten duzun ezer. Zure interneteko helbidea ez da gordetzen.
+
+Yes, allow
+Bai, baimendu
+
+No thanks
+Ez, eskerrik asko
+
+You can change this any time in Settings, under About.
+Edozein unetan alda dezakezu Ezarpenetan, Honi buruz atalean.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Egin klik goiko ezkerreko izkinako Flipside ikonoan Ezarpenetarako, edo irten eta Windows arrunta berreskuratzeko.\nHau berriro ikus dezakezu Ezarpenetan, Honi buruz atalean.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Bilatu "Flipside" Ezarpenak irekitzeko, edo "Irten Flipsidetik" Windows arrunta berreskuratzeko.\nHau berriro ikus dezakezu Ezarpenetan, Honi buruz atalean.
+
+It didn't send. Check your internet and try again.
+Ez da bidali. Egiaztatu internet eta saiatu berriro.
+
+Your complaint
+Zure kexa
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Idazten duzuna, Flipsideren bertsioa eta Windowsen bertsioa bidaltzen ditu. Mesedez, ez jarri izenik, pasahitzik edo ezer pribaturik.
+
+Send
+Bidali
+
+Write a few words first.
+Idatzi hitz batzuk lehenik.
+
+Sending…
+Bidaltzen…
+
+Something wrong?
+Zerbait gaizki?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Esan Flipsideren egileari. Guztiak irakurtzen dira, baina ezin zaie hemendik erantzun.
+
+Complaints
+Kexak
+
+Test
+Proba
+
+Server and Clients
+Zerbitzaria eta bezeroak
+
+Find in All Scripts
+Bilatu script guztietan
+
+Recent places
+Azken lekuak
+
+Play
+Erreproduzitu
+
+Play or Stop
+Erreproduzitu edo gelditu
+
+Pause
+Pausatu
+
+Next Frame
+Hurrengo fotograma
+
+Build Settings…
+Eraikitze-ezarpenak…
+
+Build and Run
+Eraiki eta exekutatu
+
+Recent projects
+Azken proiektuak
+
+Start Debugging
+Hasi arazketa
+
+Run Without Debugging
+Exekutatu arazketarik gabe
+
+Command Palette…
+Komandoen paleta…
+
+Go to File…
+Joan fitxategira…
+
+Find in All Files
+Bilatu fitxategi guztietan
+
+Render
+Errendatu
+
+Render Image
+Errendatu irudia
+
+Render Animation
+Errendatu animazioa
+
+Play Animation
+Erreproduzitu animazioa
+
+Recent files
+Azken fitxategiak
+
+Speakers
+Bozgorailuak
+
+Not connected
+Konektatu gabe
+
+Data
+Datuak
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Zakarrontziko guztia betiko ezabatu? Hau ezin da desegin.
+
+Restart your PC now? Save your work first.
+PCa orain berrabiarazi? Gorde zure lana lehenik.
+
+Shut down your PC now? Save your work first.
+PCa orain itzali? Gorde zure lana lehenik.
+
+Stopped.
+Geldituta.
+
+Choose your AI
+Aukeratu zure AA
+
+Switch AI
+Aldatu AA
+
+Try again
+Saiatu berriro
+
+Settings, AI
+Ezarpenak, AA
+
+AI settings
+AA ezarpenak
+
+Google gives you one free.
+Googlek bat doan ematen dizu.
+
+Making one is free, then you pay for what you use.
+Doan sortzen da, gero erabiltzen duzunagatik ordaintzen duzu.
+
+Add key
+Gehitu gakoa
+
+Ask, and it opens in Claude
+Galdetu, eta Clauden irekiko da
+
+Ask, and it opens in ChatGPT
+Galdetu, eta ChatGPTn irekiko da
+
+Claude app
+Claude aplikazioa
+
+Free, no key. Opens your question in the Claude app or website.
+Doan, gakorik gabe. Zure galdera Clauderen aplikazioan edo webgunean irekitzen du.
+
+ChatGPT website
+ChatGPTren webgunea
+
+Free, no key. Opens your question in your browser.
+Doan, gakorik gabe. Zure galdera nabigatzailean irekitzen du.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Doan, gakorik gabe. Zure PCan bertan dabil, beraz ez da ezer ateratzen.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Gakoa behar du. Googlek doako maila bat du, eta han idazten duzuna bere produktuak hobetzeko erabil dezake.
+
+Get a key
+Lortu gako bat
+
+Needs an API key. You pay Anthropic for what you use.
+API gakoa behar du. Anthropici erabiltzen duzunagatik ordaintzen diozu.
+
+Needs an API key. You pay OpenAI for what you use.
+API gakoa behar du. OpenAIri erabiltzen duzunagatik ordaintzen diozu.
+
+Needs an API key. You pay Meta for what you use.
+API gakoa behar du. Metari erabiltzen duzunagatik ordaintzen diozu.
+
+Counting
+Zenbaketa
+
+Count me
+Zenbatu ni
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Flipsideren egileari beste kopia bat piztuta dagoela erakusten dio, eta zein bertsio. Ez du inoiz esaten nor zaren.
+
+left
+ezkerreko
+
+right
+eskuineko
+
+bottom
+beheko
+
+top left
+goiko ezkerreko
+
+top right
+goiko eskuineko
+
+bottom left
+beheko ezkerreko
+
+bottom right
+beheko eskuineko
+
+Folder
+Karpeta
+
+Speaks your language
+Zure hizkuntzan mintzo da
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Aukeratu Ezarpenetan, Orokorra atalean. Eta egunean behin ohar txiki batek oraindik probatu ez duzun zerbait erakusten du.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Konbinazioek horma-papera, koloreak, ikonoak, docka eta widgetak batera aldatzen dituzte. Ezarpenetan daude, Konbinazioak atalean, eta edozein unetan itzul zaitezke.
+
+Make every part your own
+Egin zati bakoitza zure
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Hamaika ikono-estilo, zortzi forma, eta estilo bereiziak dock, goiko barra, Uharte, widget, erloju eta letra-tiporako. Ezarpenak, gero Estiloak.
+
+See your wallpapers big
+Ikusi zure horma-paperak handian
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Egin klik Flipsideren logotipoan, gero Horma-paperak. Zure Wallpaper Enginekoak ere hor daude, baduzu.
+
+Says hello to your AirPods
+Zure AirPodak agurtzen ditu
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPodak, iPhone bat edo parekatutako edozer konektatzean, Uharteak erakusten du, bateriarekin, jakinez gero. Ezarpenak, gero Uhartea.
+
+Lyrics, and wallpapers that hear music
+Letrak, eta musika entzuten duten horma-paperak
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Utzi sagua Uhartearen gainean erreproduzigailu osorako. Letrak itzalita daude piztu arte. Zortzi horma-paper berri mugitzen dira zure musikarekin.
+
+Make your own widgets
+Egin zure widgetak
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Aukeratu zer erakusten duten eta eman bakoitzari bere koloreak. Orain jotzen, fokatze-tenporizadorea, munduko erlojuak eta argazkia ere badaude.
+
+Dotted icons and folders
+Ikono puntukatuak eta karpetak
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Ikono puntukatuak kolore osoz pizten dira saguaren azpian. Arrastatu aplikazio bat beste baten gainera dockean karpeta egiteko.
+
+For people who make things
+Gauzak sortzen dituen jendearentzat
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studiok, Unityk, Blenderrek eta VS Codek beren menua dute goiko barran. Egin klik eskuinarekin dockean zure azken proiektuetarako.
+
+AI
+AA
+
+Search languages
+Bilatu hizkuntzak
+
+No language with that name.
+Ez dago izen horretako hizkuntzarik.
+
+Choose your language
+Aukeratu zure hizkuntza
+
+You can change it later in Settings, under General.
+Geroago alda dezakezu Ezarpenetan, Orokorra atalean.
+
+Write a script that says hello
+Idatzi kaixo esaten duen script bat
+
+Here's one in Python:
+Hona bat Pythonen:
+
+Save it as *hello.py*, then run it.
+Gorde *hello.py* izenarekin, eta exekutatu.
+
+Save it as hello.py, then run it.
+Gorde hello.py izenarekin, eta exekutatu.
+
+Example, not a real answer
+Adibidea, ez benetako erantzuna
+
+Got an idea for dinner tonight?
+Gaur afaltzeko ideiarik?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Zer iruditzen *baratxuri-gurinezko pasta*? 15 minutu inguru behar ditu, eta seguruenik osagai gehienak badituzu.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Zer iruditzen baratxuri-gurinezko pasta? 15 minutu inguru behar ditu, eta seguruenik osagai gehienak badituzu.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Bultzatu sagua {0} izkinara edozein unetan “{1}” egiteko. Aldatzeko, joan Ezarpenak, gero Mahaigaina eta docka atalera.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Orain pantailaren {0} aldean dago. Mugitu hauek eta begiratu, gero pasatu sagua gainetik.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Joan pantailaren {0} ertzeraino eta eutsi sagua han une batez.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} prest dago. Beta bat da, beraz akats batzuk izan ditzake.
+
+Push your mouse to the {0} edge to bring it back.
+Bultzatu sagua {0} ertzera berriro ekartzeko.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} erabiltzeko gakoa behar da lehenik. Gehitu bat Ezarpenak, AA atalean.
+
+{0} is ready. Your settings stay as they are.
+{0} prest dago. Zure ezarpenak dauden bezala geratzen dira.
+
+{0}, then type an app, a file or a setting.
+{0}, gero idatzi aplikazio, fitxategi edo ezarpen bat.
+
+{0} needs a key before it can answer here. 
+{0} hemen erantzuteko, gakoa behar da. 
+
+Tap the Windows key or press {0}
+Sakatu Windows tekla edo {0}
+
+What should the {0} corner do?
+Zer egin behar du {0} izkinak?
+
+Search “{0}” on the web
+Bilatu webean “{0}”
+
+Windows Settings · {0}
+Windowsen ezarpenak · {0}
+
+Clipboard · Copied {0}
+Arbela · Kopiatuta {0}
+
+Updated to version {0}
+{0} bertsiora eguneratuta
+
+You have {0} monitors.
+{0} monitore dituzu.
+
+Start a timer for {0}
+Hasi tenporizadorea: {0}
+
+You've tried {0} of {1}
+{1} gauzatik {0} probatu dituzu
+
+Downloading {0}… {1}%
+{0} deskargatzen… %{1}
+
+Folder · {0} items
+Karpeta · {0} elementu
+
+Ready, {0} models
+Prest, {0} eredu
+
+Close {0} Windows
+Itxi {0} leiho
+
+Downloading {0}
+{0} deskargatzen
+
+Processor {0}%
+Prozesadorea %{0}
+
+{0} is out now
+{0} atera da
+
+You're on {0}
+{0} duzu
+
+Storage {0}%
+Biltegiratzea %{0}
+
+Battery {0}%
+Bateria %{0}
+
+Action · {0}
+Ekintza · {0}
+
+Starting {0}
+{0} abiatzen
+
+Version {0}
+{0} bertsioa
+
+Memory {0}%
+Memoria %{0}
+
+{0} minutes
+{0} minutu
+
+{0} widget
+{0} widgeta
+
+{0} lines
+{0} lerro
+
+Press {0}
+Sakatu {0}
+
+Hide {0}
+Ezkutatu {0}
+
+Quit {0}
+Irten: {0}
+
+Line {0}
+{0}. lerroa
+
+{0} key
+{0} gakoa
+
+{0} of {1}
+{0} / {1}
+
+Ask {0}
+Galdetu: {0}
+
+—  {0}
+—  {0}

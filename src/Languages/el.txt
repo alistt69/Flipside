@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Γυαλί
+
+Frosted
+Θαμπό
+
+Pills
+Χάπια
+
+Shade
+Σκιά
+
+None
+Κανένα
+
+Solid
+Συμπαγές
+
+Desktop
+Επιφάνεια εργασίας
+
+File
+Αρχείο
+
+Edit
+Επεξεργασία
+
+View
+Προβολή
+
+Go
+Μετάβαση
+
+Window
+Παράθυρο
+
+Add AI
+Προσθήκη AI
+
+Update Flipside…
+Ενημέρωση Flipside…
+
+About Flipside
+Σχετικά με το Flipside
+
+About
+Σχετικά
+
+Wallpapers…
+Ταπετσαρίες…
+
+Setups…
+Συνδυασμοί…
+
+Settings…
+Ρυθμίσεις…
+
+Appearance
+Εμφάνιση
+
+Report a problem…
+Αναφορά προβλήματος…
+
+Windows Settings…
+Ρυθμίσεις Windows…
+
+Task Manager
+Διαχείριση Εργασιών
+
+Sleep
+Αναστολή
+
+Restart…
+Επανεκκίνηση…
+
+Shut Down…
+Τερματισμός…
+
+Lock Screen
+Κλείδωμα οθόνης
+
+Quit Flipside
+Έξοδος από το Flipside
+
+New Window
+Νέο παράθυρο
+
+Show Desktop
+Εμφάνιση επιφάνειας εργασίας
+
+New
+Νέο
+
+New Tab
+Νέα καρτέλα
+
+Open…
+Άνοιγμα…
+
+Save
+Αποθήκευση
+
+Print…
+Εκτύπωση…
+
+Close Window
+Κλείσιμο παραθύρου
+
+Undo
+Αναίρεση
+
+Redo
+Επανάληψη
+
+Cut
+Αποκοπή
+
+Copy
+Αντιγραφή
+
+Paste
+Επικόλληση
+
+Select All
+Επιλογή όλων
+
+Find…
+Εύρεση…
+
+Emoji & Symbols
+Emoji και σύμβολα
+
+Zoom In
+Μεγέθυνση
+
+Zoom Out
+Σμίκρυνση
+
+Actual Size
+Πραγματικό μέγεθος
+
+Reload
+Επαναφόρτωση
+
+Full Screen
+Πλήρης οθόνη
+
+All Windows
+Όλα τα παράθυρα
+
+Back
+Πίσω
+
+Forward
+Εμπρός
+
+Home
+Αρχική
+
+Documents
+Έγγραφα
+
+Downloads
+Λήψεις
+
+Pictures
+Εικόνες
+
+This PC
+Αυτός ο υπολογιστής
+
+Recycle Bin
+Κάδος Ανακύκλωσης
+
+Minimise
+Ελαχιστοποίηση
+
+Restore Size
+Επαναφορά μεγέθους
+
+Fill Screen
+Γέμισμα οθόνης
+
+Left Half
+Αριστερό μισό
+
+Right Half
+Δεξί μισό
+
+Try it
+Δοκίμασέ το
+
+Wallpapers that move
+Ταπετσαρίες που κινούνται
+
+Twenty of them, and some dance to your music.
+Είκοσι συνολικά, και μερικές χορεύουν με τη μουσική σου.
+
+Pick one
+Διάλεξε μία
+
+Search everything
+Αναζήτησε τα πάντα
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Πάτα το πλήκτρο Windows και άρχισε να γράφεις. Εφαρμογές, αρχεία και ρυθμίσεις εμφανίζονται όλα.
+
+Peek at open windows
+Ρίξε μια ματιά στα ανοιχτά παράθυρα
+
+Rest your mouse on an app in the dock to see its windows live.
+Άφησε το ποντίκι σε μια εφαρμογή στο dock για να δεις τα παράθυρά της ζωντανά.
+
+Wi-Fi, sound and brightness
+Wi-Fi, ήχος και φωτεινότητα
+
+They're all behind this button, with dark mode and screenshots.
+Όλα βρίσκονται πίσω από αυτό το κουμπί, μαζί με τη σκούρα λειτουργία και τα στιγμιότυπα.
+
+Open it
+Άνοιξέ το
+
+A whole new look in one click
+Ολοκαίνουργια εμφάνιση με ένα κλικ
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Ένας συνδυασμός αλλάζει μαζί ταπετσαρία, εικονίδια, dock και widget.
+
+See them
+Δες τους
+
+Setups
+Συνδυασμοί
+
+Set a timer by typing
+Βάλε χρονόμετρο γράφοντας
+
+Open search and type “timer 10” for ten minutes.
+Άνοιξε την αναζήτηση και γράψε «timer 10» για δέκα λεπτά.
+
+Put a clock on your desktop
+Βάλε ένα ρολόι στην επιφάνεια εργασίας
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Ή ημερολόγιο, φωτογραφία, στοιχεία του υπολογιστή ή κάτι δικό σου.
+
+Choose widgets
+Διάλεξε widget
+
+Widgets
+Widget
+
+Make a folder in the dock
+Φτιάξε φάκελο στο dock
+
+Drag one app onto another and hold it there for a moment.
+Σύρε μια εφαρμογή πάνω σε άλλη και κράτα την εκεί για λίγο.
+
+Change every part
+Άλλαξε κάθε κομμάτι
+
+Icons, dock, top bar, clock and font each have their own styles.
+Εικονίδια, dock, πάνω μπάρα, ρολόι και γραμματοσειρά έχουν τα δικά τους στυλ.
+
+Open Styles
+Άνοιγμα στυλ
+
+Styles
+Στυλ
+
+Transparent
+Διάφανο
+
+Normal
+Κανονικό
+
+Classic
+Κλασικό
+
+Scroll to change the volume
+Κύλησε για να αλλάξεις την ένταση
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Βάλε το ποντίκι στο ηχείο και γύρνα τη ροδέλα. Το δεξί κλικ κάνει σίγαση.
+
+Hot corners
+Ενεργές γωνίες
+
+Push your mouse into a corner of the screen to make something happen.
+Σπρώξε το ποντίκι σε μια γωνία της οθόνης για να συμβεί κάτι.
+
+Set one up
+Ρύθμισε μία
+
+Nothing
+Τίποτα
+
+Find what you copied earlier
+Βρες ό,τι αντέγραψες πριν
+
+Search looks through the things you've copied too.
+Η αναζήτηση ψάχνει και σε όσα έχεις αντιγράψει.
+
+Clipboard
+Πρόχειρο
+
+Keep your PC awake
+Κράτα τον υπολογιστή ξύπνιο
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Άνοιξε το «Μένει ξύπνιος» σε μεγάλη λήψη και δεν θα μπει σε αναστολή.
+
+Show me
+Δείξε μου
+
+The dock can go on the side
+Το dock μπορεί να πάει στο πλάι
+
+Left or right leaves more room for tall windows.
+Αριστερά ή δεξιά αφήνει περισσότερο χώρο για ψηλά παράθυρα.
+
+Move it
+Μετακίνησέ το
+
+Desktop & Dock
+Επιφάνεια εργασίας και dock
+
+Bottom
+Κάτω
+
+Do sums in search
+Κάνε πράξεις στην αναζήτηση
+
+Type something like 18*24 and press Enter to copy the answer.
+Γράψε κάτι σαν 18*24 και πάτα Enter για να αντιγράψεις την απάντηση.
+
+Sing along
+Τραγούδα κι εσύ
+
+The Island at the top can show the words in time with your music.
+Το Νησί στην κορυφή μπορεί να δείχνει τους στίχους μαζί με τη μουσική.
+
+Turn on lyrics
+Ενεργοποίηση στίχων
+
+Island
+Νησί
+
+Right-click for more
+Δεξί κλικ για περισσότερα
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Κάνε δεξί κλικ σε οτιδήποτε στο dock για να το καρφιτσώσεις, να το κλείσεις ή να ανοίξεις νέο παράθυρο.
+
+Ask an AI from the top bar
+Ρώτα ένα AI από την πάνω μπάρα
+
+Connect the one you already use. Nothing is sent until you ask something.
+Σύνδεσε αυτό που ήδη χρησιμοποιείς. Τίποτα δεν στέλνεται μέχρι να ρωτήσεις κάτι.
+
+Choose one
+Διάλεξε ένα
+
+Another tip
+Άλλη συμβουλή
+
+Got it
+Εντάξει
+
+Light
+Ανοιχτό
+
+Auto
+Αυτόματα
+
+General
+Γενικά
+
+Wallpaper
+Ταπετσαρία
+
+Menu Bar
+Γραμμή μενού
+
+Control Centre
+Κέντρο ελέγχου
+
+Spotlight
+Spotlight
+
+Tips
+Συμβουλές
+
+Search
+Αναζήτηση
+
+Same as Windows
+Όπως στα Windows
+
+Language
+Γλώσσα
+
+Flipside's own words. Apps and Windows keep theirs.
+Μόνο οι λέξεις του Flipside. Οι εφαρμογές και τα Windows κρατούν τις δικές τους.
+
+Open Flipside when you sign in
+Άνοιγμα του Flipside κατά τη σύνδεση
+
+Starts with Windows.
+Ξεκινά μαζί με τα Windows.
+
+Hide the Windows taskbar
+Απόκρυψη της γραμμής εργασιών των Windows
+
+It comes straight back when you quit Flipside.
+Επιστρέφει αμέσως όταν κλείσεις το Flipside.
+
+Show Flipside on every screen
+Εμφάνιση του Flipside σε κάθε οθόνη
+
+The dock and the bar at the top appear on all your monitors.
+Το dock και η πάνω μπάρα εμφανίζονται σε όλες τις οθόνες σου.
+
+Hide the Windows taskbar on my other screens too
+Απόκρυψη της γραμμής εργασιών των Windows και στις άλλες οθόνες
+
+Screenshots
+Στιγμιότυπα οθόνης
+
+Show Flipside in screenshots and recordings
+Εμφάνιση του Flipside σε στιγμιότυπα και εγγραφές
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Όσο είναι ενεργό, το γυαλί κρατά μια ακίνητη εικόνα από ό,τι έχει πίσω του και ανανεώνεται όταν αλλάζεις παράθυρο.
+
+Puts your normal taskbar back.
+Επαναφέρει την κανονική γραμμή εργασιών.
+
+Quit
+Έξοδος
+
+Dark
+Σκούρο
+
+Clear to frosted.
+Από διάφανο έως θαμπό.
+
+Glass opacity
+Αδιαφάνεια γυαλιού
+
+Everything else
+Όλα τα υπόλοιπα
+
+Icons, dock, top bar, Island, widgets, clock and font
+Εικονίδια, dock, πάνω μπάρα, Νησί, widget, ρολόι και γραμματοσειρά
+
+Each one has its own styles, shapes and colours.
+Το καθένα έχει δικά του στυλ, σχήματα και χρώματα.
+
+Dock
+Dock
+
+Show the dock
+Εμφάνιση του dock
+
+Size
+Μέγεθος
+
+Where it sits
+Θέση
+
+Left
+Αριστερά
+
+Right
+Δεξιά
+
+Magnification
+Μεγέθυνση
+
+Hide the dock
+Απόκρυψη του dock
+
+Never
+Ποτέ
+
+When a window covers it
+Όταν το καλύπτει παράθυρο
+
+Always
+Πάντα
+
+Covered
+Καλυμμένο
+
+Coloured window buttons
+Χρωματιστά κουμπιά παραθύρων
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Το κόκκινο κλείνει, το κίτρινο ελαχιστοποιεί, το πράσινο μεγιστοποιεί. Όσες εφαρμογές κρύβουν τα κουμπιά τους από άλλα προγράμματα κρατούν τα δικά τους.
+
+Open and close animations
+Κινήσεις ανοίγματος και κλεισίματος
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Τα παράθυρα μεγαλώνουν από το dock και χύνονται πίσω σε αυτό. Στην κύρια οθόνη.
+
+Never used them?
+Δεν τις έχεις χρησιμοποιήσει;
+
+Try one out, it takes ten seconds.
+Δοκίμασε μία, θέλει δέκα δευτερόλεπτα.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Σπρώξε το ποντίκι σε μια γωνία της οθόνης και κράτα το εκεί για λίγο. Ξεκουράζονται όσο ένα παιχνίδι ή βίντεο γεμίζει την οθόνη.
+
+Apps
+Εφαρμογές
+
+Show window previews
+Εμφάνιση προεπισκόπησης παραθύρων
+
+Rest the mouse on an app that's open.
+Άφησε το ποντίκι σε μια ανοιχτή εφαρμογή.
+
+Mark the apps that are open
+Σημάδεμα των ανοιχτών εφαρμογών
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Τελείες, γραμμές, λάμψη ή πλαίσιο. Διάλεξε στα Στυλ.
+
+Show open apps that aren't kept in the dock
+Εμφάνιση ανοιχτών εφαρμογών που δεν μένουν στο dock
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Σύρε εικονίδια για να αλλάξεις τη σειρά. Κράτα ένα πάνω σε άλλο για φάκελο. Σύρε ένα μακριά από το dock για να το αφαιρέσεις, ή κάνε δεξί κλικ για να το κρατήσεις.
+
+Show the menu bar
+Εμφάνιση της γραμμής μενού
+
+24-hour clock
+Ρολόι 24 ωρών
+
+Show seconds
+Εμφάνιση δευτερολέπτων
+
+Other apps' tray icons
+Εικονίδια δίσκου άλλων εφαρμογών
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Κάνε κλικ στο « στην μπάρα για να τα δείξεις ή να τα κρύψεις. Η απενεργοποίηση ισχύει την επόμενη φορά που θα ξεκινήσει το Flipside.
+
+The Island
+Το Νησί
+
+Show the Island
+Εμφάνιση του Νησιού
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Ένα μικρό χάπι στην κορυφή της κύριας οθόνης. Βγαίνει για μουσική και ένταση. Άφησε το ποντίκι πάνω του για να ανοίξει.
+
+Lyrics
+Στίχοι
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Δείχνει τους στίχους μαζί με το τραγούδι. Για αυτό στέλνει το όνομα, τον καλλιτέχνη και τη διάρκεια στο lrclib.net, μια δωρεάν βιβλιοθήκη στίχων. Αρχικά κλειστό.
+
+When a device connects
+Όταν συνδέεται μια συσκευή
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad ή ό,τι άλλο είναι συζευγμένο με αυτόν τον υπολογιστή. Δείχνει το όνομα, και την μπαταρία αν είναι γνωστή.
+
+Any device
+Κάθε συσκευή
+
+Apple only
+Μόνο Apple
+
+Off
+Κλειστό
+
+Timer
+Χρονόμετρο
+
+Or open search and type “timer 10”.
+Ή άνοιξε την αναζήτηση και γράψε «timer 10».
+
+Start a timer
+Έναρξη χρονομέτρου
+
+1 minute
+1 λεπτό
+
+5 minutes
+5 λεπτά
+
+10 minutes
+10 λεπτά
+
+25 minutes
+25 λεπτά
+
+1 hour
+1 ώρα
+
+Music
+Μουσική
+
+Music wallpapers
+Μουσικές ταπετσαρίες
+
+Eight that move to whatever your PC is playing.
+Οκτώ που κινούνται με ό,τι παίζει ο υπολογιστής σου.
+
+Browse
+Περιήγηση
+
+Bars and wallpapers in
+Χρώμα για μπάρες και ταπετσαρίες
+
+The colour of everything that moves to music.
+Το χρώμα για ό,τι κινείται με τη μουσική.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Ακούν τον ήχο που παίζει ο υπολογιστής, ποτέ το μικρόφωνο. Τίποτα δεν εγγράφεται, αποθηκεύεται ή στέλνεται.
+
+Tiles
+Πλακίδια
+
+Shortcut
+Συντόμευση
+
+Opens search from anywhere.
+Ανοίγει την αναζήτηση από οπουδήποτε.
+
+Another program is using this shortcut. Try a different one.
+Άλλο πρόγραμμα χρησιμοποιεί αυτή τη συντόμευση. Δοκίμασε άλλη.
+
+Windows key opens search
+Το πλήκτρο Windows ανοίγει την αναζήτηση
+
+Tap it on its own. Shortcuts like Win+E still work.
+Πάτα το μόνο του. Συντομεύσεις όπως Win+E συνεχίζουν να λειτουργούν.
+
+Search files
+Αναζήτηση αρχείων
+
+Uses Windows' own index of your user folder.
+Χρησιμοποιεί το ευρετήριο των Windows για τον φάκελο χρήστη σου.
+
+Search clipboard history
+Αναζήτηση στο ιστορικό προχείρου
+
+Only if clipboard history is on in Windows (Win+V).
+Μόνο αν το ιστορικό προχείρου είναι ενεργό στα Windows (Win+V).
+
+Web
+Ιστός
+
+Search with
+Αναζήτηση με
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Γυάλινο dock, γραμμή μενού, κέντρο ελέγχου και αναζήτηση για Windows 10 και 11.
+
+Welcome screen
+Οθόνη καλωσορίσματος
+
+Set everything up again, and see how it all works.
+Ρύθμισε ξανά τα πάντα και δες πώς λειτουργούν.
+
+Open
+Άνοιγμα
+
+What's new
+Τι νέο υπάρχει
+
+The newest things in Flipside, in moving pictures.
+Τα πιο πρόσφατα στο Flipside, με κινούμενες εικόνες.
+
+Show
+Εμφάνιση
+
+Get help, hear about new versions and show off your desktop.
+Βρες βοήθεια, μάθε για νέες εκδόσεις και δείξε την επιφάνεια εργασίας σου.
+
+Join
+Συμμετοχή
+
+Its files
+Τα αρχεία του
+
+Your settings and a log. They stay on this PC.
+Οι ρυθμίσεις σου και ένα αρχείο καταγραφής. Μένουν σε αυτόν τον υπολογιστή.
+
+Updates
+Ενημερώσεις
+
+Newer versions
+Νεότερες εκδόσεις
+
+Look for new versions
+Έλεγχος για νέες εκδόσεις
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Ρωτά το GitHub μία φορά τη μέρα ποια έκδοση είναι η νεότερη. Τίποτα δεν εγκαθίσταται μέχρι να πατήσεις Ενημέρωση.
+
+Everything Flipside can do that's easy to miss.
+Όλα όσα κάνει το Flipside και εύκολα σου ξεφεύγουν.
+
+Point things out
+Να μου δείχνει πράγματα
+
+A small note about something you haven't used yet. One a day at most.
+Ένα μικρό σημείωμα για κάτι που δεν έχεις χρησιμοποιήσει. Το πολύ ένα τη μέρα.
+
+Not tried yet
+Δεν το δοκίμασες ακόμα
+
+You've used these
+Αυτά τα έχεις χρησιμοποιήσει
+
+Not chosen yet
+Δεν επιλέχθηκε ακόμα
+
+Show the AI button
+Εμφάνιση του κουμπιού AI
+
+In the bar at the top of the screen.
+Στην μπάρα στην κορυφή της οθόνης.
+
+Your AI
+Το AI σου
+
+Pick who answers your questions.
+Διάλεξε ποιος απαντά στις ερωτήσεις σου.
+
+Model
+Μοντέλο
+
+Bigger models answer better and use up more.
+Τα μεγαλύτερα μοντέλα απαντούν καλύτερα και ξοδεύουν περισσότερο.
+
+Checking…
+Έλεγχος…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Ξεχωριστή δωρεάν εφαρμογή. Διάλεξε μοντέλο κάνοντας κλικ στο όνομα στη συνομιλία.
+
+Don't have it?
+Δεν το έχεις;
+
+Get Ollama
+Απόκτησε το Ollama
+
+Not running
+Δεν εκτελείται
+
+Running, no models yet
+Εκτελείται, κανένα μοντέλο ακόμα
+
+Ready, 1 model
+Έτοιμο, 1 μοντέλο
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Τα κλειδιά κλειδώνονται με την κρυπτογράφηση των Windows, ώστε να τα ανοίγει μόνο ο λογαριασμός σου σε αυτόν τον υπολογιστή. Ένα κλειδί στέλνεται μόνο στην εταιρεία στην οποία ανήκει.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Το Flipside δεν στέλνει τίποτα μέχρι να ρωτήσεις κάτι, και τότε μόνο στο AI που διάλεξες. Δεν αποθηκεύει τις συνομιλίες, αλλά η εταιρεία ίσως κρατήσει ό,τι στείλεις. Η συνδρομή Claude ή ChatGPT δεν περιλαμβάνει κλειδί, οπότε διάλεξε την εφαρμογή Claude ή τον ιστότοπο ChatGPT.
+
+Saved
+Αποθηκεύτηκε
+
+Flipside never shows it again.
+Το Flipside δεν θα το ξαναδείξει.
+
+Remove
+Αφαίρεση
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Αυτό δεν μοιάζει με κλειδί. Αντέγραψέ το ξανά και επικόλλησέ το ολόκληρο.
+
+Windows couldn't save that key.
+Τα Windows δεν μπόρεσαν να αποθηκεύσουν το κλειδί.
+
+Paste your key
+Επικόλλησε το κλειδί σου
+
+Google gives you a key for free
+Η Google σου δίνει δωρεάν κλειδί
+
+Make a key
+Δημιουργία κλειδιού
+
+Free use has a daily limit.
+Η δωρεάν χρήση έχει ημερήσιο όριο.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Η δημιουργία είναι δωρεάν. Πληρώνεις για κάθε ερώτηση, συνήθως ελάχιστα.
+
+See them big
+Δες τις μεγάλες
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Περιηγήσου σε όλες σε πλήρη οθόνη, και σε αυτές του Wallpaper Engine.
+
+Browse everything on the whole screen.
+Περιηγήσου σε όλες σε πλήρη οθόνη.
+
+How a new one arrives
+Πώς εμφανίζεται μια νέα
+
+Between Flipside's own wallpapers.
+Ανάμεσα στις ταπετσαρίες του Flipside.
+
+Circle
+Κύκλος
+
+Wipe
+Σκούπισμα
+
+Slide
+Ολίσθηση
+
+Fade
+Σβήσιμο
+
+Motion
+Κίνηση
+
+Turn it off to keep the picture still. That also saves power.
+Κλείσε την για να μένει ακίνητη η εικόνα. Εξοικονομεί και ρεύμα.
+
+Rest when you're away
+Ξεκούραση όταν λείπεις
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Μετά από πέντε λεπτά χωρίς ποντίκι ή πληκτρολόγιο, ό,τι κινείται σταματά μέχρι να γυρίσεις. Όχι όσο παίζει μουσική ή βίντεο.
+
+Flowing colours
+Χρώματα που ρέουν
+
+Handmade
+Χειροποίητες
+
+Space
+Διάστημα
+
+Moves to your music
+Κινούνται με τη μουσική σου
+
+Colour of the music ones
+Χρώμα των μουσικών
+
+It can follow the cover of the song that's playing.
+Μπορεί να ακολουθεί το εξώφυλλο του τραγουδιού που παίζει.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Ακούν τον ήχο που παίζει ο υπολογιστής, ποτέ το μικρόφωνο. Τίποτα δεν εγγράφεται, αποθηκεύεται ή στέλνεται.
+
+Add a video
+Προσθήκη βίντεο
+
+Choose a video
+Επιλογή βίντεο
+
+Your videos
+Τα βίντεό σου
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Οι ταπετσαρίες παίζουν χωρίς ήχο και σταματούν όταν ένα παράθυρο ή παιχνίδι καλύπτει την οθόνη.
+
+From your Wallpaper Engine
+Από το Wallpaper Engine σου
+
+Your Steam wallpapers
+Οι ταπετσαρίες σου από το Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Φαίνονται μεγάλες, με τα ονόματά τους. Τις παίζει το Wallpaper Engine, οπότε ο διακόπτης Κίνηση δεν τις αλλάζει. Ό,τι έχει σήμανση για ενηλίκους μένει έξω.
+
+From the cover
+Από το εξώφυλλο
+
+White
+Λευκό
+
+Blue
+Μπλε
+
+Green
+Πράσινο
+
+Amber
+Κεχριμπάρι
+
+Coral
+Κοραλλί
+
+Pink
+Ροζ
+
+Violet
+Βιολετί
+
+Remove from this list
+Αφαίρεση από τη λίστα
+
+Move them around
+Μετακίνησέ τα
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Μένουν κλειδωμένα στη θέση τους μέχρι να ανοίξεις αυτό. Σύρε τα όπου θέλεις και μετά κάνε κλικ στο μπλε τικ.
+
+1 line
+1 γραμμή
+
+Change
+Αλλαγή
+
+Make your own
+Φτιάξε το δικό σου
+
+Pick what it shows, how big and in which colours.
+Διάλεξε τι δείχνει, πόσο μεγάλο και με ποια χρώματα.
+
+New widget
+Νέο widget
+
+My widget
+Το widget μου
+
+Day
+Ημέρα
+
+Medium
+Μεσαίο
+
+Time
+Ώρα
+
+Huge
+Τεράστιο
+
+Date
+Ημερομηνία
+
+Small
+Μικρό
+
+Yours
+Δικά σου
+
+Ready-made
+Έτοιμα
+
+Colours
+Χρώματα
+
+Photo
+Φωτογραφία
+
+No photo yet
+Καμία φωτογραφία ακόμα
+
+Choose
+Επιλογή
+
+Focus timer
+Χρονόμετρο συγκέντρωσης
+
+Minutes
+Λεπτά
+
+World clocks
+Ρολόγια κόσμου
+
+Middle
+Μέση
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Τα widget βρίσκονται πάνω στην ταπετσαρία, πίσω από τα παράθυρα, στην κύρια οθόνη. Κάνε δεξί κλικ σε ένα για περισσότερα.
+
+Text
+Κείμενο
+
+Six letters and digits, like FF8800
+Έξι γράμματα και ψηφία, όπως FF8800
+
+Tall
+Ψηλό
+
+Big
+Μεγάλο
+
+Name
+Όνομα
+
+Shape
+Σχήμα
+
+In the middle
+Στη μέση
+
+Or against the left side.
+Ή στην αριστερή πλευρά.
+
+Your own words
+Δικά σου λόγια
+
+Hello
+Γεια
+
+Turn lyrics on under Island to see the words.
+Άνοιξε τους στίχους στο Νησί για να δεις τα λόγια.
+
+Line
+Γραμμή
+
+Up
+Πάνω
+
+Down
+Κάτω
+
+Add a line
+Προσθήκη γραμμής
+
+Add
+Προσθήκη
+
+What it shows
+Τι δείχνει
+
+Pick a pair
+Διάλεξε ένα ζευγάρι
+
+Or type your own.
+Ή γράψε δικά σου.
+
+Finished?
+Τελείωσες;
+
+It's already on your desktop.
+Είναι ήδη στην επιφάνεια εργασίας σου.
+
+Delete
+Διαγραφή
+
+Done
+Τέλος
+
+Changed your mind?
+Άλλαξες γνώμη;
+
+Puts everything back to how it was before the last setup.
+Επαναφέρει τα πάντα όπως ήταν πριν από τον τελευταίο συνδυασμό.
+
+Go back
+Επιστροφή
+
+Right-click one of yours to remove it.
+Κάνε δεξί κλικ σε έναν δικό σου για να τον αφαιρέσεις.
+
+Keep the way it looks now
+Κράτα τη σημερινή εμφάνιση
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Αποθηκεύει ταπετσαρία, χρώματα, εικονίδια, dock και widget.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Ένας συνδυασμός αλλάζει ταπετσαρία, ανοιχτή ή σκούρα λειτουργία, εικονίδια, dock και widget. Οι εφαρμογές σου και όλα τα άλλα μένουν όπως είναι.
+
+Clear
+Διαυγές
+
+Outline
+Περίγραμμα
+
+Default
+Προεπιλογή
+
+Tinted
+Με απόχρωση
+
+Bold
+Έντονο
+
+Pixel
+Pixel
+
+Pastel
+Παστέλ
+
+Neon
+Νέον
+
+Mono
+Μονόχρωμο
+
+Circles
+Κύκλοι
+
+Dotted
+Με κουκκίδες
+
+Squares
+Τετράγωνα
+
+Hexagons
+Εξάγωνα
+
+Flowers
+Λουλούδια
+
+After hours
+Μετά το ωράριο
+
+Ink
+Μελάνι
+
+Sunday paper
+Κυριακάτικη εφημερίδα
+
+Glass tiles
+Γυάλινα πλακίδια
+
+Paper
+Χαρτί
+
+Red
+Κόκκινο
+
+Sherbet
+Σορμπέ
+
+Butter
+Βούτυρο
+
+Mint
+Μέντα
+
+Rose
+Τριαντάφυλλο
+
+Lilac
+Λιλά
+
+Deep end
+Στα βαθιά
+
+Navy
+Ναυτικό μπλε
+
+Record shop
+Δισκάδικο
+
+Greenhouse
+Θερμοκήπιο
+
+Forest
+Δάσος
+
+Arcade
+Ουφάδικο
+
+Far out
+Πολύ μακριά
+
+Bare
+Γυμνό
+
+No tile
+Χωρίς πλακίδιο
+
+Late shift
+Νυχτερινή βάρδια
+
+Glow
+Λάμψη
+
+Rings
+Δαχτυλίδια
+
+Black
+Μαύρο
+
+Cartridge
+Κασέτα
+
+Lines
+Γραμμές
+
+Typewriter
+Γραφομηχανή
+
+Soft play
+Απαλό παιχνίδι
+
+Minimal
+Μινιμαλιστικό
+
+Friendly
+Φιλικό
+
+Cover
+Εξώφυλλο
+
+Dots
+Τελείες
+
+Before
+Πριν
+
+Go back to how it was
+Επιστροφή όπως ήταν
+
+Save this one…
+Αποθήκευση αυτού…
+
+Drops
+Σταγόνες
+
+Leaves
+Φύλλα
+
+Frame
+Πλαίσιο
+
+Roman
+Ρωμαϊκό
+
+Digital
+Ψηφιακό
+
+Clean
+Καθαρό
+
+Bookish
+Βιβλίου
+
+Handwritten
+Χειρόγραφο
+
+Comic
+Κόμικ
+
+Style
+Στυλ
+
+Colour
+Χρώμα
+
+No colour
+Χωρίς χρώμα
+
+Corners
+Γωνίες
+
+Square to round.
+Από τετράγωνες έως στρογγυλές.
+
+Surprise me
+Κάνε μου έκπληξη
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Φτιάχνει μια νέα εμφάνιση. Η ταπετσαρία και τα widget μένουν στη θέση τους.
+
+Back to normal
+Πίσω στα κανονικά
+
+Every style on this page, the way Flipside comes.
+Κάθε στυλ σε αυτή τη σελίδα, όπως έρχεται το Flipside.
+
+Reset
+Επαναφορά
+
+Icons
+Εικονίδια
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Τα Με κουκκίδες, Περίγραμμα και Μονόχρωμο δείχνουν τα χρώματά τους όταν το ποντίκι είναι πάνω τους.
+
+Rounded
+Στρογγυλεμένο
+
+For the Tinted style.
+Για το στυλ Με απόχρωση.
+
+Stretch across the screen
+Τέντωμα σε όλη την οθόνη
+
+From one side to the other, like a taskbar.
+Από τη μια πλευρά στην άλλη, σαν γραμμή εργασιών.
+
+Open apps
+Ανοιχτές εφαρμογές
+
+Mark
+Σημάδι
+
+Turned off right now. Picking one turns them back on.
+Τώρα είναι κλειστό. Αν διαλέξεις ένα, ανοίγει ξανά.
+
+Black or white, whichever shows best
+Μαύρο ή λευκό, όποιο φαίνεται καλύτερα
+
+Top bar
+Πάνω μπάρα
+
+Not for Shade or None.
+Όχι για Σκιά ή Κανένα.
+
+Cover takes its colour from the song that's playing.
+Το Εξώφυλλο παίρνει χρώμα από το τραγούδι που παίζει.
+
+Always dark enough to read.
+Πάντα αρκετά σκούρο για ανάγνωση.
+
+Widgets you've given their own colours keep them.
+Όσα widget έχουν δικά τους χρώματα τα κρατούν.
+
+Clock
+Ρολόι
+
+Menus, search and control centre
+Μενού, αναζήτηση και κέντρο ελέγχου
+
+Letters
+Γράμματα
+
+Font
+Γραμματοσειρά
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Η ανοιχτή και σκούρα λειτουργία και η διαύγεια του γυαλιού είναι στην Εμφάνιση. Αποθήκευσε όλη την εμφάνιση στους Συνδυασμούς.
+
+The time on a glass dial.
+Η ώρα σε γυάλινο καντράν.
+
+PC stats
+Στοιχεία υπολογιστή
+
+Processor, memory and storage.
+Επεξεργαστής, μνήμη και αποθήκευση.
+
+Calendar
+Ημερολόγιο
+
+Today and the month around it.
+Σήμερα και ο μήνας γύρω του.
+
+Now playing
+Παίζει τώρα
+
+The song, its cover and buttons, with bars that follow the sound.
+Το τραγούδι, το εξώφυλλο και τα κουμπιά, με μπάρες που ακολουθούν τον ήχο.
+
+The words, in time with the song.
+Οι στίχοι, μαζί με το τραγούδι.
+
+Visualizer
+Οπτικοποίηση
+
+Just the bars, moving to your music.
+Μόνο οι μπάρες, που κινούνται με τη μουσική σου.
+
+Click to start. Scroll on it to change the minutes.
+Κλικ για έναρξη. Κύλησε πάνω του για να αλλάξεις τα λεπτά.
+
+The time in three places.
+Η ώρα σε τρία μέρη.
+
+One of your pictures, on your desktop.
+Μία από τις φωτογραφίες σου στην επιφάνεια εργασίας.
+
+Processor
+Επεξεργαστής
+
+Memory
+Μνήμη
+
+Storage
+Αποθήκευση
+
+Done editing
+Τέλος επεξεργασίας
+
+Edit widgets
+Επεξεργασία widget
+
+Hide this widget
+Απόκρυψη αυτού του widget
+
+Put widgets back in the corner
+Επιστροφή των widget στη γωνία
+
+Widget Settings…
+Ρυθμίσεις widget…
+
+Sky
+Ουρανός
+
+Your own
+Δικό σου
+
+Square
+Τετράγωνο
+
+Wide
+Πλατύ
+
+Music bars
+Μουσικές μπάρες
+
+Nothing playing
+Δεν παίζει τίποτα
+
+Play something in any app
+Παίξε κάτι σε οποιαδήποτε εφαρμογή
+
+Lyrics are off
+Οι στίχοι είναι κλειστοί
+
+This player doesn't say where it is
+Αυτό το πρόγραμμα δεν λέει πού βρίσκεται
+
+Asks lrclib.net for the words of each song
+Ζητά από το lrclib.net τους στίχους κάθε τραγουδιού
+
+Turn on
+Ενεργοποίηση
+
+Click to stop
+Κλικ για διακοπή
+
+min focus
+λεπτά συγκέντρωσης
+
+Tomorrow
+Αύριο
+
+Yesterday
+Χθες
+
+Today
+Σήμερα
+
+Click to choose a photo
+Κλικ για επιλογή φωτογραφίας
+
+That photo isn't there any more
+Αυτή η φωτογραφία δεν υπάρχει πια
+
+Choose a photo
+Επιλογή φωτογραφίας
+
+Time with seconds
+Ώρα με δευτερόλεπτα
+
+Greeting
+Χαιρετισμός
+
+Battery
+Μπαταρία
+
+Song
+Τραγούδι
+
+Artist
+Καλλιτέχνης
+
+Large
+Μεγάλο
+
+Good night
+Καληνύχτα
+
+Good morning
+Καλημέρα
+
+Good afternoon
+Καλό απόγευμα
+
+Good evening
+Καλησπέρα
+
+Plugged in
+Στο ρεύμα
+
+No timer
+Κανένα χρονόμετρο
+
+Empty
+Κενό
+
+Choose a photo…
+Επιλογή φωτογραφίας…
+
+Change this widget…
+Αλλαγή αυτού του widget…
+
+Colour…
+Χρώμα…
+
+Your own…
+Δικό σου…
+
+Bluetooth
+Bluetooth
+
+Network
+Δίκτυο
+
+Now Playing
+Παίζει τώρα
+
+Dark Mode
+Σκούρα λειτουργία
+
+Night Light
+Νυχτερινός φωτισμός
+
+Second Screen
+Δεύτερη οθόνη
+
+Screenshot
+Στιγμιότυπο
+
+Screen Recording
+Εγγραφή οθόνης
+
+Keep Awake
+Μένει ξύπνιος
+
+Focus
+Συγκέντρωση
+
+Display
+Οθόνη
+
+Sound
+Ήχος
+
+Not available
+Μη διαθέσιμο
+
+On
+Ανοιχτό
+
+This screen can't be dimmed from Windows
+Η φωτεινότητα αυτής της οθόνης δεν αλλάζει από τα Windows
+
+Edit Controls
+Επεξεργασία στοιχείων ελέγχου
+
+Not Playing
+Δεν παίζει
+
+No paired devices
+Καμία συζευγμένη συσκευή
+
+Bluetooth is off
+Το Bluetooth είναι κλειστό
+
+Bluetooth Settings…
+Ρυθμίσεις Bluetooth…
+
+Output
+Έξοδος ήχου
+
+Looking for speakers…
+Αναζήτηση ηχείων…
+
+Play something and it shows up here
+Παίξε κάτι και θα εμφανιστεί εδώ
+
+Time's up
+Τέλος χρόνου
+
+Again
+Ξανά
+
+Stop
+Διακοπή
+
++1 min
++1 λεπτό
+
+This player doesn't say where it is in the song
+Αυτό το πρόγραμμα δεν λέει πού βρίσκεται το τραγούδι
+
+Stop the timer
+Διακοπή χρονομέτρου
+
+Music wallpapers…
+Μουσικές ταπετσαρίες…
+
+Hide the Island
+Απόκρυψη του Νησιού
+
+Island Settings…
+Ρυθμίσεις Νησιού…
+
+Connected
+Συνδέθηκε
+
+Case
+Θήκη
+
+Empty Recycle Bin…
+Άδειασμα Κάδου…
+
+Rename…
+Μετονομασία…
+
+Take it apart
+Διάλυση φακέλου
+
+Remove from Dock
+Αφαίρεση από το dock
+
+Keep in Dock
+Διατήρηση στο dock
+
+Put in a folder…
+Τοποθέτηση σε φάκελο…
+
+New folder
+Νέος φάκελος
+
+Show in File Explorer
+Εμφάνιση στην Εξερεύνηση αρχείων
+
+Dock Settings…
+Ρυθμίσεις dock…
+
+Take out of the folder
+Έξοδος από τον φάκελο
+
+Name this folder
+Δώσε όνομα στον φάκελο
+
+Cancel
+Άκυρο
+
+Settings
+Ρυθμίσεις
+
+Files
+Αρχεία
+
+Actions
+Ενέργειες
+
+Default apps
+Προεπιλεγμένες εφαρμογές
+
+Browser, music, player
+Πρόγραμμα περιήγησης, μουσική, αναπαραγωγή
+
+Resolution, scale, HDR
+Ανάλυση, κλίμακα, HDR
+
+Sound settings
+Ρυθμίσεις ήχου
+
+Speakers, microphone
+Ηχεία, μικρόφωνο
+
+Wi-Fi settings
+Ρυθμίσεις Wi-Fi
+
+Networks
+Δίκτυα
+
+Bluetooth & devices
+Bluetooth και συσκευές
+
+Headphones, mice, phones
+Ακουστικά, ποντίκια, τηλέφωνα
+
+Background
+Φόντο
+
+Dark mode, accent
+Σκούρα λειτουργία, χρώμα έμφασης
+
+Themes
+Θέματα
+
+Windows themes
+Θέματα των Windows
+
+Lock screen
+Οθόνη κλειδώματος
+
+Picture, status
+Εικόνα, κατάσταση
+
+Taskbar
+Γραμμή εργασιών
+
+Icons, behaviour
+Εικονίδια, συμπεριφορά
+
+Start menu
+Μενού Έναρξη
+
+Layout, folders
+Διάταξη, φάκελοι
+
+Installed apps
+Εγκατεστημένες εφαρμογές
+
+Uninstall, change
+Απεγκατάσταση, αλλαγή
+
+Startup apps
+Εφαρμογές εκκίνησης
+
+What opens at sign-in
+Τι ανοίγει κατά τη σύνδεση
+
+Windows Update
+Windows Update
+
+Get updates
+Λήψη ενημερώσεων
+
+Free up space
+Απελευθέρωση χώρου
+
+Notifications
+Ειδοποιήσεις
+
+Alerts, do not disturb
+Ειδοποιήσεις, μην ενοχλείτε
+
+Power
+Ενέργεια
+
+Screen and sleep times
+Χρόνοι οθόνης και αναστολής
+
+Mouse
+Ποντίκι
+
+Speed, buttons
+Ταχύτητα, κουμπιά
+
+Keyboard
+Πληκτρολόγιο
+
+Typing, shortcuts
+Πληκτρολόγηση, συντομεύσεις
+
+Date & time
+Ημερομηνία και ώρα
+
+Time zone, clock
+Ζώνη ώρας, ρολόι
+
+Region, keyboards
+Περιοχή, πληκτρολόγια
+
+Accounts
+Λογαριασμοί
+
+Your info
+Τα στοιχεία σου
+
+Privacy
+Απόρρητο
+
+Permissions
+Δικαιώματα
+
+Gaming
+Παιχνίδια
+
+Game mode, captures
+Λειτουργία παιχνιδιού, εγγραφές
+
+Night light settings
+Ρυθμίσεις νυχτερινού φωτισμού
+
+Warmer colours
+Πιο ζεστά χρώματα
+
+Multitasking
+Πολλαπλές εργασίες
+
+Snap, desktops
+Στοίχιση, επιφάνειες εργασίας
+
+About this PC
+Πληροφορίες υπολογιστή
+
+Specs, name
+Προδιαγραφές, όνομα
+
+Troubleshoot
+Αντιμετώπιση προβλημάτων
+
+Fix problems
+Διόρθωση προβλημάτων
+
+Fonts
+Γραμματοσειρές
+
+Add and view fonts
+Προσθήκη και προβολή γραμματοσειρών
+
+Accessibility
+Προσβασιμότητα
+
+Text size, contrast
+Μέγεθος κειμένου, αντίθεση
+
+Printers & scanners
+Εκτυπωτές και σαρωτές
+
+Add a printer
+Προσθήκη εκτυπωτή
+
+Private networks
+Ιδιωτικά δίκτυα
+
+Switch light and dark
+Εναλλαγή ανοιχτού και σκούρου
+
+Warmer screen colours
+Πιο ζεστά χρώματα οθόνης
+
+Lock this PC
+Κλείδωμα του υπολογιστή
+
+Put this PC to sleep
+Αναστολή του υπολογιστή
+
+Stop this PC sleeping, or let it sleep again
+Να μη μπαίνει σε αναστολή, ή να μπαίνει ξανά
+
+Restart
+Επανεκκίνηση
+
+Asks first
+Ρωτά πρώτα
+
+Shut Down
+Τερματισμός
+
+Empty Recycle Bin
+Άδειασμα Κάδου Ανακύκλωσης
+
+Capture part of the screen
+Στιγμιότυπο μέρους της οθόνης
+
+Record Screen
+Εγγραφή οθόνης
+
+Record a video
+Εγγραφή βίντεο
+
+Hide every window
+Απόκρυψη κάθε παραθύρου
+
+See everything that's open
+Δες ό,τι είναι ανοιχτό
+
+Mute
+Σίγαση
+
+Turn sound on or off
+Άνοιγμα ή κλείσιμο ήχου
+
+Play or Pause
+Αναπαραγωγή ή παύση
+
+Control your music
+Έλεγχος της μουσικής σου
+
+Next Track
+Επόμενο κομμάτι
+
+Skip this song
+Παράλειψη τραγουδιού
+
+5 Minute Timer
+Χρονόμετρο 5 λεπτών
+
+Counts down at the top
+Μετρά αντίστροφα στην κορυφή
+
+10 Minute Timer
+Χρονόμετρο 10 λεπτών
+
+25 Minute Timer
+Χρονόμετρο 25 λεπτών
+
+Stop Timer
+Διακοπή χρονομέτρου
+
+Ends the countdown
+Τερματίζει την αντίστροφη μέτρηση
+
+Wallpapers
+Ταπετσαρίες
+
+Browse them on the whole screen
+Περιηγήσου σε πλήρη οθόνη
+
+Change the whole look with one click
+Άλλαξε όλη την εμφάνιση με ένα κλικ
+
+Undo Setup
+Αναίρεση συνδυασμού
+
+Go back to how your desktop was
+Επιστροφή στην προηγούμενη επιφάνεια εργασίας
+
+Put things on your desktop, or make your own
+Βάλε πράγματα στην επιφάνεια εργασίας ή φτιάξε δικά σου
+
+Show or hide the words of songs
+Εμφάνιση ή απόκρυψη στίχων
+
+Focus Timer
+Χρονόμετρο συγκέντρωσης
+
+Starts the minutes you picked for the focus widget
+Ξεκινά τα λεπτά που διάλεξες στο widget συγκέντρωσης
+
+Look, dock and bar
+Εμφάνιση, dock και μπάρα
+
+Bring back the normal taskbar
+Επαναφορά της κανονικής γραμμής εργασιών
+
+Setup, changes the whole look
+Συνδυασμός, αλλάζει όλη την εμφάνιση
+
+Calculator · Press Enter to copy
+Αριθμομηχανή · Enter για αντιγραφή
+
+Timer · Press Enter to start
+Χρονόμετρο · Enter για έναρξη
+
+Web · Your browser
+Ιστός · Το πρόγραμμα περιήγησής σου
+
+App
+Εφαρμογή
+
+Search apps
+Αναζήτηση εφαρμογών
+
+Run
+Εκτέλεση
+
+Moving
+Κινούμενες
+
+Your Windows wallpaper
+Η ταπετσαρία σου στα Windows
+
+Picture
+Εικόνα
+
+Video
+Βίντεο
+
+Asking Wallpaper Engine…
+Ερώτηση στο Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Εμφανίζεται σταδιακά, γιατί τη δείχνει το ίδιο το Wallpaper Engine
+
+Next kind
+Επόμενο είδος
+
+Use it
+Χρήση
+
+Close
+Κλείσιμο
+
+Silk
+Μετάξι
+
+Tide
+Παλίρροια
+
+Dunes
+Αμμόλοφοι
+
+Fern
+Φτέρη
+
+Petals
+Πέταλα
+
+Graphite
+Γραφίτης
+
+Cut paper
+Κομμένο χαρτί
+
+Marbled ink
+Μαρμαρωμένο μελάνι
+
+Retro print
+Ρετρό εκτύπωση
+
+Black hole
+Μαύρη τρύπα
+
+Galaxy
+Γαλαξίας
+
+Eclipse
+Έκλειψη
+
+Bars
+Μπάρες
+
+Dot matrix
+Πίνακας κουκκίδων
+
+Ring
+Δαχτυλίδι
+
+Wave
+Κύμα
+
+Ridges
+Κορυφογραμμές
+
+Record
+Δίσκος
+
+Ripples
+Κυματισμοί
+
+Skyline
+Ορίζοντας πόλης
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Το Wallpaper Engine δεν ήθελε να τη δείξει. Άνοιξε το Wallpaper Engine και διάλεξέ την εκεί.
+
+This wallpaper couldn't be shown.
+Δεν ήταν δυνατή η εμφάνιση αυτής της ταπετσαρίας.
+
+That video isn't there any more.
+Αυτό το βίντεο δεν υπάρχει πια.
+
+Windows can't play this video. Try an MP4 (H.264).
+Τα Windows δεν μπορούν να παίξουν αυτό το βίντεο. Δοκίμασε MP4 (H.264).
+
+There's no picture in this video.
+Αυτό το βίντεο δεν έχει εικόνα.
+
+Top left
+Πάνω αριστερά
+
+Top right
+Πάνω δεξιά
+
+Bottom left
+Κάτω αριστερά
+
+Bottom right
+Κάτω δεξιά
+
+All apps
+Όλες οι εφαρμογές
+
+Show the desktop
+Εμφάνιση επιφάνειας εργασίας
+
+All open windows
+Όλα τα ανοιχτά παράθυρα
+
+Lock the PC
+Κλείδωμα υπολογιστή
+
+Push your mouse into the glowing corner
+Σπρώξε το ποντίκι στη γωνία που λάμπει
+
+Skip
+Παράλειψη
+
+That's a hot corner!
+Αυτή είναι ενεργή γωνία!
+
+You're all set
+Όλα έτοιμα
+
+Set more corners
+Ρύθμισε κι άλλες γωνίες
+
+Looking for the lyrics…
+Αναζήτηση στίχων…
+
+No timed lyrics for this one
+Δεν υπάρχουν συγχρονισμένοι στίχοι
+
+Looking…
+Αναζήτηση…
+
+You have the newest version.
+Έχεις τη νεότερη έκδοση.
+
+Restarting…
+Επανεκκίνηση…
+
+See if there's a newer Flipside.
+Δες αν υπάρχει νεότερο Flipside.
+
+Update
+Ενημέρωση
+
+Check
+Έλεγχος
+
+A new version
+Νέα έκδοση
+
+Couldn't reach GitHub. Try again later.
+Δεν ήταν δυνατή η σύνδεση με το GitHub. Δοκίμασε αργότερα.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Το Flipside δεν μπορεί να αλλάξει αρχεία στον φάκελό του. Πάρε τη νέα έκδοση από το GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Η λήψη ήρθε κατεστραμμένη, οπότε δεν άλλαξε τίποτα. Δοκίμασε ξανά.
+
+The download stopped, so nothing was changed. Try again.
+Η λήψη σταμάτησε, οπότε δεν άλλαξε τίποτα. Δοκίμασε ξανά.
+
+Flipside will be back in a moment.
+Το Flipside θα επιστρέψει σε λίγο.
+
+The update didn't work
+Η ενημέρωση δεν πέτυχε
+
+Would you like to update?
+Θέλεις να ενημερώσεις;
+
+All your settings are just how you left them.
+Όλες οι ρυθμίσεις σου είναι όπως τις άφησες.
+
+Not now
+Όχι τώρα
+
+Yes, update
+Ναι, ενημέρωση
+
+Open GitHub
+Άνοιγμα του GitHub
+
+Nice
+Ωραία
+
+What's new in Flipside
+Τι νέο υπάρχει στο Flipside
+
+Welcome to Flipside
+Καλώς ήρθες στο Flipside
+
+Continue
+Συνέχεια
+
+Start using Flipside
+Άρχισε να χρησιμοποιείς το Flipside
+
+How do you want it laid out?
+Πώς θέλεις τη διάταξη;
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Διάλεξε μία και δες την οθόνη σου να αλλάζει. Μπορείς να το αλλάξεις αργότερα στις Ρυθμίσεις.
+
+Dock and top bar
+Dock και πάνω μπάρα
+
+The full Flipside look
+Η πλήρης εμφάνιση του Flipside
+
+Just the dock
+Μόνο το dock
+
+Nothing at the top
+Τίποτα στην κορυφή
+
+Just the top bar
+Μόνο η πάνω μπάρα
+
+Keeps the Windows taskbar
+Κρατά τη γραμμή εργασιών των Windows
+
+Show it on
+Εμφάνιση σε
+
+Every monitor
+Κάθε οθόνη
+
+My main monitor only
+Μόνο στην κύρια οθόνη μου
+
+It comes straight back if you quit Flipside.
+Επιστρέφει αμέσως αν κλείσεις το Flipside.
+
+Your dock
+Το dock σου
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Διάλεξες διάταξη χωρίς dock, οπότε δεν υπάρχει κάτι να ρυθμίσεις εδώ.
+
+Show the dock after all
+Εμφάνιση του dock τελικά
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Τώρα είναι στο κάτω μέρος της οθόνης. Μετακίνησε αυτά και παρατήρησέ το, μετά πέρασε το ποντίκι από πάνω του.
+
+How much icons grow
+Πόσο μεγαλώνουν τα εικονίδια
+
+When your mouse is over them.
+Όταν το ποντίκι είναι πάνω τους.
+
+Show open windows
+Εμφάνιση ανοιχτών παραθύρων
+
+Small live pictures when you hover over an app.
+Μικρές ζωντανές εικόνες όταν περνάς πάνω από μια εφαρμογή.
+
+The Island and widgets
+Το Νησί και τα widget
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Τα widget βρίσκονται πάνω στην ταπετσαρία, πίσω από τα παράθυρα, οπότε θα τα δεις όταν τελειώσεις εδώ.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Ένα χάπι στην κορυφή που βγαίνει για μουσική, ένταση και χρονόμετρα. Άφησε το ποντίκι πάνω του για να ανοίξει. Για χρονόμετρο, άνοιξε την αναζήτηση και γράψε «timer 10».
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Μένουν κλειδωμένα στη θέση τους. Άνοιξε αυτό για να τα σύρεις όταν τελειώσεις εδώ, μετά κάνε κλικ στο μπλε τικ για να κλειδώσουν ξανά.
+
+Pick your look
+Διάλεξε την εμφάνισή σου
+
+This changes the dock, the menus and every panel.
+Αλλάζει το dock, τα μενού και κάθε πλαίσιο.
+
+Changes Windows and your apps too.
+Αλλάζει και τα Windows και τις εφαρμογές σου.
+
+Icon colour
+Χρώμα εικονιδίων
+
+Sound and everyday things
+Ήχος και καθημερινά
+
+The volume changes as you move it.
+Η ένταση αλλάζει καθώς τη μετακινείς.
+
+Volume
+Ένταση
+
+Shortcuts like Win+E still work.
+Συντομεύσεις όπως Win+E συνεχίζουν να λειτουργούν.
+
+Red closes, yellow minimises, green fills the screen.
+Το κόκκινο κλείνει, το κίτρινο ελαχιστοποιεί, το πράσινο γεμίζει την οθόνη.
+
+Windows pour into the dock
+Τα παράθυρα χύνονται στο dock
+
+When you open, close or minimise them.
+Όταν τα ανοίγεις, τα κλείνεις ή τα ελαχιστοποιείς.
+
+How to use it
+Πώς το χρησιμοποιείς
+
+Try them now if you like. Click anywhere else to close what opens.
+Δοκίμασέ τα τώρα αν θέλεις. Κάνε κλικ οπουδήποτε αλλού για να κλείσει ό,τι ανοίξει.
+
+Tap the Windows key
+Πάτα το πλήκτρο Windows
+
+Click the magnifying glass at the top
+Κάνε κλικ στον μεγεθυντικό φακό στην κορυφή
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Κλικ σε μια εφαρμογή για άνοιγμα, ξανά κλικ για ελαχιστοποίηση. Σύρε για αναδιάταξη, δεξί κλικ για περισσότερα.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Τα μενού αριστερά ανήκουν στην εφαρμογή που χρησιμοποιείς. Μουσική, ένταση και ρολόι είναι δεξιά.
+
+Control centre
+Κέντρο ελέγχου
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Οι δύο μικροί διακόπτες κοντά στο ρολόι. Ήχος, φωτεινότητα, σκούρα λειτουργία και στιγμιότυπα.
+
+Window buttons
+Κουμπιά παραθύρου
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Στα δεξιά κάθε παραθύρου. Το κόκκινο το κλείνει, το κίτρινο το ελαχιστοποιεί, το πράσινο γεμίζει την οθόνη.
+
+Ask an AI
+Ρώτα ένα AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Διάλεξε Claude, ChatGPT, Gemini, Muse ή ένα που τρέχει στον υπολογιστή σου. Τίποτα δεν στέλνεται μέχρι να ρωτήσεις.
+
+Settings and quitting
+Ρυθμίσεις και έξοδος
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Αναζήτησε "Flipside" για τις Ρυθμίσεις ή "Έξοδος από το Flipside" για να γυρίσουν τα κανονικά Windows.
+
+This is what it looks like once you've picked one.
+Έτσι φαίνεται αφού διαλέξεις ένα.
+
+Easiest
+Το πιο εύκολο
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Η εφαρμογή Claude ή ο ιστότοπος του ChatGPT. Η ερώτησή σου ανοίγει εκεί, έτοιμη να σταλεί.
+
+Free, right in the bar
+Δωρεάν, μέσα στην μπάρα
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini με δωρεάν κλειδί από την Google, ή Ollama, που τρέχει στον δικό σου υπολογιστή.
+
+With your own API key
+Με δικό σου κλειδί API
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT ή Muse στην μπάρα. Τους πληρώνεις για ό,τι χρησιμοποιείς.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Κάνε κλικ στο Προσθήκη AI στην πάνω μπάρα για να διαλέξεις. Μπορείς και να το παραλείψεις.
+
+Ask your AI
+Ρώτα το AI σου
+
+Allow user tracking?
+Να επιτρέπεται η παρακολούθηση χρηστών;
+
+It shows the person who makes Flipside how many people are using it.
+Δείχνει σε όποιον φτιάχνει το Flipside πόσα άτομα το χρησιμοποιούν.
+
+What it sends
+Τι στέλνει
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Ότι το Flipside είναι ανοιχτό, μία φορά κάθε δέκα λεπτά, με την έκδοση και έναν τυχαίο κωδικό που αλλάζει σε κάθε εκκίνηση.
+
+What it never sends
+Τι δεν στέλνει ποτέ
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Το όνομά σου, τα αρχεία σου ή ό,τι κάνεις στον υπολογιστή. Η διεύθυνσή σου στο διαδίκτυο δεν αποθηκεύεται.
+
+Yes, allow
+Ναι, να επιτρέπεται
+
+No thanks
+Όχι, ευχαριστώ
+
+You can change this any time in Settings, under About.
+Μπορείς να το αλλάξεις όποτε θέλεις στις Ρυθμίσεις, στο Σχετικά.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Κάνε κλικ στο εικονίδιο Flipside πάνω αριστερά για τις Ρυθμίσεις ή για έξοδο και επιστροφή στα κανονικά Windows.\nΜπορείς να το ξαναδείς από τις Ρυθμίσεις, στο Σχετικά.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Αναζήτησε "Flipside" για να ανοίξεις τις Ρυθμίσεις ή "Έξοδος από το Flipside" για να γυρίσουν τα κανονικά Windows.\nΜπορείς να το ξαναδείς από τις Ρυθμίσεις, στο Σχετικά.
+
+It didn't send. Check your internet and try again.
+Δεν στάλθηκε. Έλεγξε το διαδίκτυο και δοκίμασε ξανά.
+
+Your complaint
+Το παράπονό σου
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Στέλνει ό,τι γράψεις, την έκδοση του Flipside και την έκδοση των Windows. Μη γράψεις ονόματα, κωδικούς ή κάτι προσωπικό.
+
+Send
+Αποστολή
+
+Write a few words first.
+Γράψε πρώτα λίγες λέξεις.
+
+Sending…
+Αποστολή…
+
+Something wrong?
+Κάτι δεν πάει καλά;
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Πες το σε όποιον φτιάχνει το Flipside. Διαβάζονται όλα, αλλά δεν γίνεται απάντηση από εδώ.
+
+Complaints
+Παράπονα
+
+Test
+Δοκιμή
+
+Server and Clients
+Διακομιστής και πελάτες
+
+Find in All Scripts
+Εύρεση σε όλα τα script
+
+Recent places
+Πρόσφατα μέρη
+
+Play
+Αναπαραγωγή
+
+Play or Stop
+Αναπαραγωγή ή διακοπή
+
+Pause
+Παύση
+
+Next Frame
+Επόμενο καρέ
+
+Build Settings…
+Ρυθμίσεις build…
+
+Build and Run
+Build και εκτέλεση
+
+Recent projects
+Πρόσφατα έργα
+
+Start Debugging
+Έναρξη εντοπισμού σφαλμάτων
+
+Run Without Debugging
+Εκτέλεση χωρίς εντοπισμό σφαλμάτων
+
+Command Palette…
+Παλέτα εντολών…
+
+Go to File…
+Μετάβαση σε αρχείο…
+
+Find in All Files
+Εύρεση σε όλα τα αρχεία
+
+Render
+Απόδοση
+
+Render Image
+Απόδοση εικόνας
+
+Render Animation
+Απόδοση κίνησης
+
+Play Animation
+Αναπαραγωγή κίνησης
+
+Recent files
+Πρόσφατα αρχεία
+
+Speakers
+Ηχεία
+
+Not connected
+Δεν συνδέθηκε
+
+Data
+Δεδομένα
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Οριστική διαγραφή όλων στον Κάδο Ανακύκλωσης; Δεν αναιρείται.
+
+Restart your PC now? Save your work first.
+Επανεκκίνηση τώρα; Αποθήκευσε πρώτα τη δουλειά σου.
+
+Shut down your PC now? Save your work first.
+Τερματισμός τώρα; Αποθήκευσε πρώτα τη δουλειά σου.
+
+Stopped.
+Σταμάτησε.
+
+Choose your AI
+Διάλεξε το AI σου
+
+Switch AI
+Αλλαγή AI
+
+Try again
+Δοκίμασε ξανά
+
+Settings, AI
+Ρυθμίσεις, AI
+
+AI settings
+Ρυθμίσεις AI
+
+Google gives you one free.
+Η Google σου δίνει ένα δωρεάν.
+
+Making one is free, then you pay for what you use.
+Η δημιουργία είναι δωρεάν, μετά πληρώνεις για ό,τι χρησιμοποιείς.
+
+Add key
+Προσθήκη κλειδιού
+
+Ask, and it opens in Claude
+Ρώτα, και ανοίγει στο Claude
+
+Ask, and it opens in ChatGPT
+Ρώτα, και ανοίγει στο ChatGPT
+
+Claude app
+Εφαρμογή Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Δωρεάν, χωρίς κλειδί. Ανοίγει την ερώτησή σου στην εφαρμογή ή τον ιστότοπο του Claude.
+
+ChatGPT website
+Ιστότοπος ChatGPT
+
+Free, no key. Opens your question in your browser.
+Δωρεάν, χωρίς κλειδί. Ανοίγει την ερώτησή σου στο πρόγραμμα περιήγησης.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Δωρεάν, χωρίς κλειδί. Τρέχει στον δικό σου υπολογιστή, οπότε τίποτα δεν φεύγει.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Θέλει κλειδί. Η Google έχει δωρεάν επίπεδο και ίσως χρησιμοποιήσει ό,τι γράφεις εκεί για να βελτιώσει τα προϊόντα της.
+
+Get a key
+Απόκτησε κλειδί
+
+Needs an API key. You pay Anthropic for what you use.
+Θέλει κλειδί API. Πληρώνεις την Anthropic για ό,τι χρησιμοποιείς.
+
+Needs an API key. You pay OpenAI for what you use.
+Θέλει κλειδί API. Πληρώνεις την OpenAI για ό,τι χρησιμοποιείς.
+
+Needs an API key. You pay Meta for what you use.
+Θέλει κλειδί API. Πληρώνεις τη Meta για ό,τι χρησιμοποιείς.
+
+Counting
+Καταμέτρηση
+
+Count me
+Μέτρα κι εμένα
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Δείχνει σε όποιον φτιάχνει το Flipside ότι ένα ακόμα αντίγραφο είναι ανοιχτό, και ποια έκδοση. Ποτέ δεν λέει ποιος είσαι.
+
+left
+αριστερή
+
+right
+δεξιά
+
+bottom
+κάτω
+
+top left
+πάνω αριστερή
+
+top right
+πάνω δεξιά
+
+bottom left
+κάτω αριστερή
+
+bottom right
+κάτω δεξιά
+
+Folder
+Φάκελος
+
+Speaks your language
+Μιλά τη γλώσσα σου
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Διάλεξέ την στις Ρυθμίσεις, στα Γενικά. Και μία φορά τη μέρα, ένα μικρό σημείωμα δείχνει κάτι που δεν έχεις δοκιμάσει ακόμα.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Οι συνδυασμοί αλλάζουν μαζί ταπετσαρία, χρώματα, εικονίδια, dock και widget. Είναι στις Ρυθμίσεις, στους Συνδυασμούς, και γυρνάς πίσω όποτε θέλεις.
+
+Make every part your own
+Κάνε κάθε κομμάτι δικό σου
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Έντεκα στυλ εικονιδίων, οκτώ σχήματα και ξεχωριστά στυλ για dock, πάνω μπάρα, Νησί, widget, ρολόι και γραμματοσειρά. Ρυθμίσεις, μετά Στυλ.
+
+See your wallpapers big
+Δες τις ταπετσαρίες σου μεγάλες
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Κάνε κλικ στο λογότυπο Flipside, μετά Ταπετσαρίες. Εκεί είναι και αυτές του Wallpaper Engine, αν το έχεις.
+
+Says hello to your AirPods
+Χαιρετά τα AirPods σου
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Όταν συνδεθούν AirPods, iPhone ή ό,τι άλλο έχεις συζεύξει, το Νησί το δείχνει, με την μπαταρία αν είναι γνωστή. Ρυθμίσεις, μετά Νησί.
+
+Lyrics, and wallpapers that hear music
+Στίχοι, και ταπετσαρίες που ακούν μουσική
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Άφησε το ποντίκι στο Νησί για πλήρη αναπαραγωγή. Οι στίχοι είναι κλειστοί μέχρι να τους ανοίξεις. Οκτώ νέες ταπετσαρίες κινούνται με τη μουσική σου.
+
+Make your own widgets
+Φτιάξε δικά σου widget
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Διάλεξε τι δείχνουν και δώσε στο καθένα δικά του χρώματα. Υπάρχουν επίσης Παίζει τώρα, χρονόμετρο συγκέντρωσης, ρολόγια κόσμου και φωτογραφία.
+
+Dotted icons and folders
+Εικονίδια με κουκκίδες και φάκελοι
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Τα εικονίδια με κουκκίδες παίρνουν όλα τους τα χρώματα κάτω από το ποντίκι. Σύρε μια εφαρμογή πάνω σε άλλη στο dock για φάκελο.
+
+For people who make things
+Για όσους φτιάχνουν πράγματα
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Τα Roblox Studio, Unity, Blender και VS Code έχουν δικό τους μενού στην πάνω μπάρα. Κάνε δεξί κλικ σε ένα στο dock για τα τελευταία σου έργα.
+
+AI
+AI
+
+Search languages
+Αναζήτηση γλωσσών
+
+No language with that name.
+Δεν υπάρχει γλώσσα με αυτό το όνομα.
+
+Choose your language
+Διάλεξε τη γλώσσα σου
+
+You can change it later in Settings, under General.
+Μπορείς να την αλλάξεις αργότερα στις Ρυθμίσεις, στα Γενικά.
+
+Write a script that says hello
+Γράψε ένα script που λέει γεια
+
+Here's one in Python:
+Ορίστε ένα σε Python:
+
+Save it as *hello.py*, then run it.
+Αποθήκευσέ το ως *hello.py* και μετά τρέξε το.
+
+Save it as hello.py, then run it.
+Αποθήκευσέ το ως hello.py και μετά τρέξε το.
+
+Example, not a real answer
+Παράδειγμα, όχι πραγματική απάντηση
+
+Got an idea for dinner tonight?
+Έχεις καμιά ιδέα για βραδινό;
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Τι λες για *μακαρόνια με σκορδοβούτυρο*; Θέλουν περίπου 15 λεπτά, και μάλλον έχεις ήδη τα περισσότερα υλικά.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Τι λες για μακαρόνια με σκορδοβούτυρο; Θέλουν περίπου 15 λεπτά, και μάλλον έχεις ήδη τα περισσότερα υλικά.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Σπρώξε στην {0} γωνία όποτε θέλεις για «{1}». Για αλλαγή, πήγαινε στις Ρυθμίσεις, μετά Επιφάνεια εργασίας και dock.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Τώρα είναι στην {0} πλευρά της οθόνης. Μετακίνησε αυτά και παρατήρησέ το, μετά πέρασε το ποντίκι από πάνω του.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Πήγαινε μέχρι την {0} άκρη της οθόνης και κράτα το εκεί για λίγο.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+Η έκδοση {0} είναι έτοιμη. Είναι beta, οπότε ίσως έχει μερικά σφάλματα.
+
+Push your mouse to the {0} edge to bring it back.
+Σπρώξε το ποντίκι στην {0} άκρη για να το επαναφέρεις.
+
+{0} needs a key first. Add one in Settings, AI.
+Το {0} χρειάζεται πρώτα κλειδί. Πρόσθεσε ένα στις Ρυθμίσεις, AI.
+
+{0} is ready. Your settings stay as they are.
+Η έκδοση {0} είναι έτοιμη. Οι ρυθμίσεις σου μένουν όπως είναι.
+
+{0}, then type an app, a file or a setting.
+{0}, μετά γράψε εφαρμογή, αρχείο ή ρύθμιση.
+
+{0} needs a key before it can answer here. 
+Το {0} χρειάζεται κλειδί για να απαντήσει εδώ. 
+
+Tap the Windows key or press {0}
+Πάτα το πλήκτρο Windows ή {0}
+
+What should the {0} corner do?
+Τι να κάνει η {0} γωνία;
+
+Search “{0}” on the web
+Αναζήτηση «{0}» στον ιστό
+
+Windows Settings · {0}
+Ρυθμίσεις Windows · {0}
+
+Clipboard · Copied {0}
+Πρόχειρο · Αντιγράφηκε {0}
+
+Updated to version {0}
+Ενημερώθηκε στην έκδοση {0}
+
+You have {0} monitors.
+Έχεις {0} οθόνες.
+
+Start a timer for {0}
+Έναρξη χρονομέτρου για {0}
+
+You've tried {0} of {1}
+Έχεις δοκιμάσει {0} από {1}
+
+Downloading {0}… {1}%
+Λήψη {0}… {1}%
+
+Folder · {0} items
+Φάκελος · {0} στοιχεία
+
+Ready, {0} models
+Έτοιμο, {0} μοντέλα
+
+Close {0} Windows
+Κλείσιμο {0} παραθύρων
+
+Downloading {0}
+Λήψη {0}
+
+Processor {0}%
+Επεξεργαστής {0}%
+
+{0} is out now
+Κυκλοφόρησε το {0}
+
+You're on {0}
+Έχεις το {0}
+
+Storage {0}%
+Αποθήκευση {0}%
+
+Battery {0}%
+Μπαταρία {0}%
+
+Action · {0}
+Ενέργεια · {0}
+
+Starting {0}
+Εκκίνηση {0}
+
+Version {0}
+Έκδοση {0}
+
+Memory {0}%
+Μνήμη {0}%
+
+{0} minutes
+{0} λεπτά
+
+{0} widget
+Widget {0}
+
+{0} lines
+{0} γραμμές
+
+Press {0}
+Πάτα {0}
+
+Hide {0}
+Απόκρυψη {0}
+
+Quit {0}
+Έξοδος από {0}
+
+Line {0}
+Γραμμή {0}
+
+{0} key
+Κλειδί {0}
+
+{0} of {1}
+{0} από {1}
+
+Ask {0}
+Ρώτα το {0}
+
+—  {0}
+—  {0}

@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+ガラス
+
+Frosted
+すりガラス
+
+Pills
+ピル
+
+Shade
+シェード
+
+None
+なし
+
+Solid
+単色
+
+Desktop
+デスクトップ
+
+File
+ファイル
+
+Edit
+編集
+
+View
+表示
+
+Go
+移動
+
+Window
+ウィンドウ
+
+Add AI
+AIを追加
+
+Update Flipside…
+Flipsideを更新…
+
+About Flipside
+Flipsideについて
+
+About
+情報
+
+Wallpapers…
+壁紙…
+
+Setups…
+セットアップ…
+
+Settings…
+設定…
+
+Appearance
+外観
+
+Report a problem…
+問題を報告…
+
+Windows Settings…
+Windowsの設定…
+
+Task Manager
+タスク マネージャー
+
+Sleep
+スリープ
+
+Restart…
+再起動…
+
+Shut Down…
+シャットダウン…
+
+Lock Screen
+画面をロック
+
+Quit Flipside
+Flipsideを終了
+
+New Window
+新しいウィンドウ
+
+Show Desktop
+デスクトップを表示
+
+New
+新規
+
+New Tab
+新しいタブ
+
+Open…
+開く…
+
+Save
+保存
+
+Print…
+印刷…
+
+Close Window
+ウィンドウを閉じる
+
+Undo
+元に戻す
+
+Redo
+やり直す
+
+Cut
+切り取り
+
+Copy
+コピー
+
+Paste
+貼り付け
+
+Select All
+すべて選択
+
+Find…
+検索…
+
+Emoji & Symbols
+絵文字と記号
+
+Zoom In
+拡大
+
+Zoom Out
+縮小
+
+Actual Size
+実際のサイズ
+
+Reload
+再読み込み
+
+Full Screen
+全画面表示
+
+All Windows
+すべてのウィンドウ
+
+Back
+戻る
+
+Forward
+進む
+
+Home
+ホーム
+
+Documents
+ドキュメント
+
+Downloads
+ダウンロード
+
+Pictures
+ピクチャ
+
+This PC
+PC
+
+Recycle Bin
+ごみ箱
+
+Minimise
+最小化
+
+Restore Size
+元のサイズに戻す
+
+Fill Screen
+画面いっぱいに広げる
+
+Left Half
+左半分
+
+Right Half
+右半分
+
+Try it
+試す
+
+Wallpapers that move
+動く壁紙
+
+Twenty of them, and some dance to your music.
+全部で20種類。音楽に合わせて踊るものもあります。
+
+Pick one
+選ぶ
+
+Search everything
+何でも検索
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Windowsキーを押して入力するだけ。アプリ、ファイル、設定が見つかります。
+
+Peek at open windows
+開いているウィンドウをのぞく
+
+Rest your mouse on an app in the dock to see its windows live.
+Dockのアプリにマウスを置くと、ウィンドウがそのまま見えます。
+
+Wi-Fi, sound and brightness
+Wi-Fi、音、明るさ
+
+They're all behind this button, with dark mode and screenshots.
+ダークモードやスクリーンショットと一緒に、このボタンの中にあります。
+
+Open it
+開く
+
+A whole new look in one click
+ワンクリックで見た目を一新
+
+A setup changes the wallpaper, icons, dock and widgets together.
+セットアップは、壁紙、アイコン、Dock、ウィジェットをまとめて変えます。
+
+See them
+見てみる
+
+Setups
+セットアップ
+
+Set a timer by typing
+入力してタイマーをセット
+
+Open search and type “timer 10” for ten minutes.
+検索を開いて「timer 10」と入力すると、10分のタイマーになります。
+
+Put a clock on your desktop
+デスクトップに時計を置く
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+カレンダー、写真、PCの状態、自作のものも置けます。
+
+Choose widgets
+ウィジェットを選ぶ
+
+Widgets
+ウィジェット
+
+Make a folder in the dock
+Dockにフォルダーを作る
+
+Drag one app onto another and hold it there for a moment.
+アプリを別のアプリの上にドラッグして、少し待ちます。
+
+Change every part
+すべてを変えられる
+
+Icons, dock, top bar, clock and font each have their own styles.
+アイコン、Dock、トップバー、時計、フォントには、それぞれスタイルがあります。
+
+Open Styles
+スタイルを開く
+
+Styles
+スタイル
+
+Transparent
+透明
+
+Normal
+標準
+
+Classic
+クラシック
+
+Scroll to change the volume
+スクロールで音量を変える
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+スピーカーにマウスを置いてホイールを回します。右クリックで消音します。
+
+Hot corners
+ホットコーナー
+
+Push your mouse into a corner of the screen to make something happen.
+マウスを画面の角に押し込むと、何かが起こります。
+
+Set one up
+設定する
+
+Nothing
+何もしない
+
+Find what you copied earlier
+前にコピーしたものを探す
+
+Search looks through the things you've copied too.
+検索では、コピーしたものも探せます。
+
+Clipboard
+クリップボード
+
+Keep your PC awake
+PCをスリープさせない
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+長いダウンロードのときは「スリープさせない」をオンにすると、PCが眠りません。
+
+Show me
+見せて
+
+The dock can go on the side
+Dockは横にも置けます
+
+Left or right leaves more room for tall windows.
+左か右に置くと、縦長のウィンドウを広く使えます。
+
+Move it
+移動する
+
+Desktop & Dock
+デスクトップとDock
+
+Bottom
+下
+
+Do sums in search
+検索で計算する
+
+Type something like 18*24 and press Enter to copy the answer.
+18*24のように入力してEnterを押すと、答えがコピーされます。
+
+Sing along
+一緒に歌う
+
+The Island at the top can show the words in time with your music.
+上のアイランドに、音楽に合わせて歌詞を表示できます。
+
+Turn on lyrics
+歌詞をオンにする
+
+Island
+アイランド
+
+Right-click for more
+右クリックでもっと
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Dockの中のものを右クリックすると、固定、終了、新しいウィンドウを開くことができます。
+
+Ask an AI from the top bar
+トップバーからAIに聞く
+
+Connect the one you already use. Nothing is sent until you ask something.
+いつも使っているAIをつなぎます。質問するまで何も送信されません。
+
+Choose one
+選ぶ
+
+Another tip
+別のヒント
+
+Got it
+わかりました
+
+Light
+ライト
+
+Auto
+自動
+
+General
+一般
+
+Wallpaper
+壁紙
+
+Menu Bar
+メニューバー
+
+Control Centre
+コントロールセンター
+
+Spotlight
+Spotlight
+
+Tips
+ヒント
+
+Search
+検索
+
+Same as Windows
+Windowsと同じ
+
+Language
+言語
+
+Flipside's own words. Apps and Windows keep theirs.
+Flipsideの表示だけが変わります。アプリやWindowsはそのままです。
+
+Open Flipside when you sign in
+サインイン時にFlipsideを開く
+
+Starts with Windows.
+Windowsと一緒に起動します。
+
+Hide the Windows taskbar
+Windowsのタスクバーを隠す
+
+It comes straight back when you quit Flipside.
+Flipsideを終了するとすぐに戻ります。
+
+Show Flipside on every screen
+すべての画面にFlipsideを表示
+
+The dock and the bar at the top appear on all your monitors.
+Dockと上のバーがすべてのモニターに表示されます。
+
+Hide the Windows taskbar on my other screens too
+ほかの画面でもWindowsのタスクバーを隠す
+
+Screenshots
+スクリーンショット
+
+Show Flipside in screenshots and recordings
+スクリーンショットや録画にFlipsideを写す
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+オンの間、ガラスは背景の静止画を映し、ウィンドウを切り替えると更新されます。
+
+Puts your normal taskbar back.
+いつものタスクバーに戻します。
+
+Quit
+終了
+
+Dark
+ダーク
+
+Clear to frosted.
+クリアからすりガラスまで。
+
+Glass opacity
+ガラスの不透明度
+
+Everything else
+その他すべて
+
+Icons, dock, top bar, Island, widgets, clock and font
+アイコン、Dock、トップバー、アイランド、ウィジェット、時計、フォント
+
+Each one has its own styles, shapes and colours.
+それぞれにスタイル、形、色があります。
+
+Dock
+Dock
+
+Show the dock
+Dockを表示
+
+Size
+サイズ
+
+Where it sits
+位置
+
+Left
+左
+
+Right
+右
+
+Magnification
+拡大
+
+Hide the dock
+Dockを隠す
+
+Never
+しない
+
+When a window covers it
+ウィンドウが重なったとき
+
+Always
+常に
+
+Covered
+重なったとき
+
+Coloured window buttons
+色付きのウィンドウボタン
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+赤で閉じ、黄で最小化、緑で最大化します。ボタンをほかのプログラムに見せないアプリは、元のボタンのままです。
+
+Open and close animations
+開閉のアニメーション
+
+Windows grow out of the dock and pour back into it. On your main screen.
+ウィンドウがDockから広がり、Dockへ流れ込みます。メイン画面で動きます。
+
+Never used them?
+使ったことがない？
+
+Try one out, it takes ten seconds.
+試してみましょう。10秒で終わります。
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+マウスを画面の角に押し込み、少しそのままにします。ゲームや動画が全画面のときは休みます。
+
+Apps
+アプリ
+
+Show window previews
+ウィンドウのプレビューを表示
+
+Rest the mouse on an app that's open.
+開いているアプリにマウスを置きます。
+
+Mark the apps that are open
+開いているアプリに印を付ける
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+点、線、光、枠。スタイルで選べます。
+
+Show open apps that aren't kept in the dock
+Dockに固定していない開いているアプリも表示
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+アイコンをドラッグして並べ替えます。別のアイコンの上で止めるとフォルダーになります。Dockから遠くへドラッグすると外れ、右クリックで固定できます。
+
+Show the menu bar
+メニューバーを表示
+
+24-hour clock
+24時間表示
+
+Show seconds
+秒を表示
+
+Other apps' tray icons
+ほかのアプリのトレイアイコン
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+バーの « をクリックすると表示、非表示を切り替えます。オフにすると次回のFlipside起動時から反映されます。
+
+The Island
+アイランド
+
+Show the Island
+アイランドを表示
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+メイン画面の上にある小さなピルです。音楽や音量のときに出てきます。マウスを置くと開きます。
+
+Lyrics
+歌詞
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+曲に合わせて歌詞を表示します。そのために曲名、アーティスト、長さを無料の歌詞ライブラリ lrclib.net に送信します。初期設定はオフです。
+
+When a device connects
+デバイスがつながったとき
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods、iPhone、iPadなど、このPCとペアリングしたもの。名前と、わかればバッテリーを表示します。
+
+Any device
+すべてのデバイス
+
+Apple only
+Appleのみ
+
+Off
+オフ
+
+Timer
+タイマー
+
+Or open search and type “timer 10”.
+または検索を開いて「timer 10」と入力します。
+
+Start a timer
+タイマーを開始
+
+1 minute
+1分
+
+5 minutes
+5分
+
+10 minutes
+10分
+
+25 minutes
+25分
+
+1 hour
+1時間
+
+Music
+音楽
+
+Music wallpapers
+音楽の壁紙
+
+Eight that move to whatever your PC is playing.
+PCで再生中の音に合わせて動く8種類。
+
+Browse
+見る
+
+Bars and wallpapers in
+バーと壁紙の色
+
+The colour of everything that moves to music.
+音楽に合わせて動くものすべての色です。
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+PCで再生中の音だけを聞き、マイクは使いません。録音も保存も送信もしません。
+
+Tiles
+タイル
+
+Shortcut
+ショートカット
+
+Opens search from anywhere.
+どこからでも検索を開きます。
+
+Another program is using this shortcut. Try a different one.
+このショートカットは別のプログラムが使っています。ほかのものを試してください。
+
+Windows key opens search
+Windowsキーで検索を開く
+
+Tap it on its own. Shortcuts like Win+E still work.
+単独で押します。Win+Eなどのショートカットはそのまま使えます。
+
+Search files
+ファイルを検索
+
+Uses Windows' own index of your user folder.
+ユーザーフォルダーのWindowsインデックスを使います。
+
+Search clipboard history
+クリップボードの履歴を検索
+
+Only if clipboard history is on in Windows (Win+V).
+Windowsでクリップボードの履歴がオンのときだけ（Win+V）。
+
+Web
+ウェブ
+
+Search with
+検索エンジン
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Windows 10と11のための、ガラスのDock、メニューバー、コントロールセンター、検索。
+
+Welcome screen
+ようこそ画面
+
+Set everything up again, and see how it all works.
+最初から設定し直し、使い方を見ます。
+
+Open
+開く
+
+What's new
+新機能
+
+The newest things in Flipside, in moving pictures.
+Flipsideの最新機能を動く絵で紹介します。
+
+Show
+表示
+
+Get help, hear about new versions and show off your desktop.
+質問したり、新しいバージョンを知ったり、デスクトップを見せたりできます。
+
+Join
+参加
+
+Its files
+ファイル
+
+Your settings and a log. They stay on this PC.
+設定とログです。このPCの中だけに残ります。
+
+Updates
+更新
+
+Newer versions
+新しいバージョン
+
+Look for new versions
+新しいバージョンを確認
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+1日1回、最新バージョンをGitHubに問い合わせます。「更新」を押すまで何もインストールされません。
+
+Everything Flipside can do that's easy to miss.
+見逃しやすいFlipsideの機能のすべて。
+
+Point things out
+使い方を教える
+
+A small note about something you haven't used yet. One a day at most.
+まだ使っていない機能を知らせる小さなメモ。多くても1日1つです。
+
+Not tried yet
+まだ試していない
+
+You've used these
+使ったことがある
+
+Not chosen yet
+まだ選んでいません
+
+Show the AI button
+AIボタンを表示
+
+In the bar at the top of the screen.
+画面上のバーに表示します。
+
+Your AI
+使うAI
+
+Pick who answers your questions.
+質問に答えるAIを選びます。
+
+Model
+モデル
+
+Bigger models answer better and use up more.
+大きいモデルほど答えが良く、使用量も増えます。
+
+Checking…
+確認中…
+
+A separate free app. Pick its model by clicking the name in the chat.
+別の無料アプリです。モデルはチャットの名前をクリックして選びます。
+
+Don't have it?
+持っていない？
+
+Get Ollama
+Ollamaを入手
+
+Not running
+起動していません
+
+Running, no models yet
+起動中、モデルはまだありません
+
+Ready, 1 model
+準備完了、モデル1個
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+キーはWindowsの暗号化で保護され、このPCのあなたのWindowsアカウントだけが開けます。キーはそのキーの会社以外には送られません。
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipsideは質問するまで何も送らず、送り先は選んだAIだけです。チャットは保存しませんが、送った内容をその会社が保管することはあります。ClaudeやChatGPTの定期購入にキーは含まれないので、その場合はClaudeアプリかChatGPTのサイトを選んでください。
+
+Saved
+保存しました
+
+Flipside never shows it again.
+Flipsideが再び表示することはありません。
+
+Remove
+削除
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+キーではないようです。もう一度コピーして、全体を貼り付けてください。
+
+Windows couldn't save that key.
+Windowsがそのキーを保存できませんでした。
+
+Paste your key
+キーを貼り付け
+
+Google gives you a key for free
+Googleのキーは無料です
+
+Make a key
+キーを作る
+
+Free use has a daily limit.
+無料で使える量には1日の上限があります。
+
+Making one is free. You pay for each question, usually a tiny amount.
+作るのは無料です。質問ごとに料金がかかりますが、たいていごくわずかです。
+
+See them big
+大きく見る
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Wallpaper Engineのものも含め、全画面ですべて見られます。
+
+Browse everything on the whole screen.
+全画面ですべて見られます。
+
+How a new one arrives
+新しい壁紙の現れ方
+
+Between Flipside's own wallpapers.
+Flipsideの壁紙どうしで切り替わるときです。
+
+Circle
+円
+
+Wipe
+ワイプ
+
+Slide
+スライド
+
+Fade
+フェード
+
+Motion
+動き
+
+Turn it off to keep the picture still. That also saves power.
+オフにすると絵が止まり、電力も節約できます。
+
+Rest when you're away
+離れているときは休む
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+マウスもキーボードも5分間使わないと、戻るまで動きが止まります。音楽や動画の再生中は止まりません。
+
+Flowing colours
+流れる色
+
+Handmade
+手作り
+
+Space
+宇宙
+
+Moves to your music
+音楽に合わせて動く
+
+Colour of the music ones
+音楽の壁紙の色
+
+It can follow the cover of the song that's playing.
+再生中の曲のジャケットに合わせることもできます。
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+PCで再生中の音だけを聞き、マイクは使いません。録音も保存も送信もしません。
+
+Add a video
+動画を追加
+
+Choose a video
+動画を選ぶ
+
+Your videos
+あなたの動画
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+壁紙は音なしで再生され、ウィンドウやゲームが画面を覆うと一時停止します。
+
+From your Wallpaper Engine
+あなたのWallpaper Engineから
+
+Your Steam wallpapers
+Steamの壁紙
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+大きく名前付きで表示します。再生するのはWallpaper Engineなので、「動き」のスイッチは効きません。成人向けとされたものは除いています。
+
+From the cover
+ジャケットから
+
+White
+白
+
+Blue
+青
+
+Green
+緑
+
+Amber
+琥珀
+
+Coral
+コーラル
+
+Pink
+ピンク
+
+Violet
+紫
+
+Remove from this list
+一覧から外す
+
+Move them around
+動かす
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+オンにするまで位置は固定されています。好きな場所へドラッグしてから、青いチェックをクリックします。
+
+1 line
+1行
+
+Change
+変更
+
+Make your own
+自分で作る
+
+Pick what it shows, how big and in which colours.
+表示するもの、大きさ、色を選びます。
+
+New widget
+新しいウィジェット
+
+My widget
+マイウィジェット
+
+Day
+日
+
+Medium
+中
+
+Time
+時刻
+
+Huge
+特大
+
+Date
+日付
+
+Small
+小
+
+Yours
+あなたの
+
+Ready-made
+用意されたもの
+
+Colours
+色
+
+Photo
+写真
+
+No photo yet
+まだ写真がありません
+
+Choose
+選ぶ
+
+Focus timer
+集中タイマー
+
+Minutes
+分
+
+World clocks
+世界時計
+
+Middle
+中央
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+ウィジェットはメイン画面で、壁紙の上、ウィンドウの後ろに置かれます。右クリックでメニューが出ます。
+
+Text
+テキスト
+
+Six letters and digits, like FF8800
+FF8800のような6桁の英数字
+
+Tall
+縦長
+
+Big
+大
+
+Name
+名前
+
+Shape
+形
+
+In the middle
+中央
+
+Or against the left side.
+または左寄せ。
+
+Your own words
+好きな言葉
+
+Hello
+こんにちは
+
+Turn lyrics on under Island to see the words.
+歌詞を見るには、「アイランド」で歌詞をオンにします。
+
+Line
+行
+
+Up
+上へ
+
+Down
+下へ
+
+Add a line
+行を追加
+
+Add
+追加
+
+What it shows
+表示するもの
+
+Pick a pair
+組み合わせを選ぶ
+
+Or type your own.
+または自分で入力します。
+
+Finished?
+できましたか？
+
+It's already on your desktop.
+もうデスクトップに出ています。
+
+Delete
+削除
+
+Done
+完了
+
+Changed your mind?
+気が変わりましたか？
+
+Puts everything back to how it was before the last setup.
+最後のセットアップの前の状態にすべて戻します。
+
+Go back
+戻す
+
+Right-click one of yours to remove it.
+自分のものを右クリックすると削除できます。
+
+Keep the way it looks now
+今の見た目を残す
+
+Saves the wallpaper, colours, icons, dock and widgets.
+壁紙、色、アイコン、Dock、ウィジェットを保存します。
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+セットアップは、壁紙、ライト／ダークモード、アイコン、Dock、ウィジェットを変えます。アプリやそのほかはそのままです。
+
+Clear
+クリア
+
+Outline
+アウトライン
+
+Default
+標準
+
+Tinted
+ティント
+
+Bold
+太字
+
+Pixel
+ピクセル
+
+Pastel
+パステル
+
+Neon
+ネオン
+
+Mono
+モノ
+
+Circles
+円
+
+Dotted
+ドット
+
+Squares
+四角
+
+Hexagons
+六角形
+
+Flowers
+花
+
+After hours
+閉店後
+
+Ink
+インク
+
+Sunday paper
+日曜の新聞
+
+Glass tiles
+ガラスのタイル
+
+Paper
+紙
+
+Red
+赤
+
+Sherbet
+シャーベット
+
+Butter
+バター
+
+Mint
+ミント
+
+Rose
+ローズ
+
+Lilac
+ライラック
+
+Deep end
+深い水
+
+Navy
+ネイビー
+
+Record shop
+レコード店
+
+Greenhouse
+温室
+
+Forest
+森
+
+Arcade
+ゲームセンター
+
+Far out
+はるか彼方
+
+Bare
+むき出し
+
+No tile
+タイルなし
+
+Late shift
+夜勤
+
+Glow
+グロー
+
+Rings
+リング
+
+Black
+黒
+
+Cartridge
+カートリッジ
+
+Lines
+線
+
+Typewriter
+タイプライター
+
+Soft play
+やわらか
+
+Minimal
+ミニマル
+
+Friendly
+フレンドリー
+
+Cover
+ジャケット
+
+Dots
+点
+
+Before
+前
+
+Go back to how it was
+元に戻す
+
+Save this one…
+これを保存…
+
+Drops
+しずく
+
+Leaves
+葉
+
+Frame
+枠
+
+Roman
+ローマ数字
+
+Digital
+デジタル
+
+Clean
+すっきり
+
+Bookish
+書籍風
+
+Handwritten
+手書き
+
+Comic
+コミック
+
+Style
+スタイル
+
+Colour
+色
+
+No colour
+色なし
+
+Corners
+角
+
+Square to round.
+四角から丸まで。
+
+Surprise me
+おまかせ
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+新しい見た目を組み合わせます。壁紙とウィジェットはそのままです。
+
+Back to normal
+標準に戻す
+
+Every style on this page, the way Flipside comes.
+このページのすべてのスタイルを、Flipsideの初期状態に戻します。
+
+Reset
+リセット
+
+Icons
+アイコン
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+ドット、アウトライン、モノは、マウスを置くと色が出ます。
+
+Rounded
+角丸
+
+For the Tinted style.
+ティントのスタイル用です。
+
+Stretch across the screen
+画面いっぱいに伸ばす
+
+From one side to the other, like a taskbar.
+タスクバーのように端から端まで。
+
+Open apps
+開いているアプリ
+
+Mark
+印
+
+Turned off right now. Picking one turns them back on.
+今はオフです。選ぶとオンに戻ります。
+
+Black or white, whichever shows best
+見やすいほうの黒か白
+
+Top bar
+トップバー
+
+Not for Shade or None.
+シェードとなしには使えません。
+
+Cover takes its colour from the song that's playing.
+ジャケットは再生中の曲から色を取ります。
+
+Always dark enough to read.
+いつでも読める暗さです。
+
+Widgets you've given their own colours keep them.
+自分で色を付けたウィジェットは、その色のままです。
+
+Clock
+時計
+
+Menus, search and control centre
+メニュー、検索、コントロールセンター
+
+Letters
+文字
+
+Font
+フォント
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+ライト／ダークモードとガラスの透明度は「外観」にあります。見た目全体は「セットアップ」で保存できます。
+
+The time on a glass dial.
+ガラスの文字盤の時刻です。
+
+PC stats
+PCの状態
+
+Processor, memory and storage.
+プロセッサ、メモリ、ストレージ。
+
+Calendar
+カレンダー
+
+Today and the month around it.
+今日と、その月全体。
+
+Now playing
+再生中
+
+The song, its cover and buttons, with bars that follow the sound.
+曲、ジャケット、ボタンと、音に合わせて動くバー。
+
+The words, in time with the song.
+曲に合わせて出る歌詞。
+
+Visualizer
+ビジュアライザー
+
+Just the bars, moving to your music.
+音楽に合わせて動くバーだけ。
+
+Click to start. Scroll on it to change the minutes.
+クリックで開始。スクロールで分を変えます。
+
+The time in three places.
+3か所の時刻。
+
+One of your pictures, on your desktop.
+あなたの写真をデスクトップに。
+
+Processor
+プロセッサ
+
+Memory
+メモリ
+
+Storage
+ストレージ
+
+Done editing
+編集を完了
+
+Edit widgets
+ウィジェットを編集
+
+Hide this widget
+このウィジェットを隠す
+
+Put widgets back in the corner
+ウィジェットを隅に戻す
+
+Widget Settings…
+ウィジェットの設定…
+
+Sky
+空
+
+Your own
+自分で決める
+
+Square
+正方形
+
+Wide
+横長
+
+Music bars
+音楽バー
+
+Nothing playing
+何も再生していません
+
+Play something in any app
+どのアプリでもいいので再生してください
+
+Lyrics are off
+歌詞はオフです
+
+This player doesn't say where it is
+このプレーヤーは再生位置を知らせません
+
+Asks lrclib.net for the words of each song
+曲ごとに lrclib.net へ歌詞を問い合わせます
+
+Turn on
+オンにする
+
+Click to stop
+クリックで停止
+
+min focus
+分 集中
+
+Tomorrow
+明日
+
+Yesterday
+昨日
+
+Today
+今日
+
+Click to choose a photo
+クリックして写真を選ぶ
+
+That photo isn't there any more
+その写真はもうありません
+
+Choose a photo
+写真を選ぶ
+
+Time with seconds
+秒付きの時刻
+
+Greeting
+あいさつ
+
+Battery
+バッテリー
+
+Song
+曲
+
+Artist
+アーティスト
+
+Large
+大
+
+Good night
+おやすみなさい
+
+Good morning
+おはようございます
+
+Good afternoon
+こんにちは
+
+Good evening
+こんばんは
+
+Plugged in
+電源接続中
+
+No timer
+タイマーなし
+
+Empty
+空き
+
+Choose a photo…
+写真を選ぶ…
+
+Change this widget…
+このウィジェットを変更…
+
+Colour…
+色…
+
+Your own…
+自分で決める…
+
+Bluetooth
+Bluetooth
+
+Network
+ネットワーク
+
+Now Playing
+再生中
+
+Dark Mode
+ダークモード
+
+Night Light
+夜間モード
+
+Second Screen
+2つ目の画面
+
+Screenshot
+スクリーンショット
+
+Screen Recording
+画面録画
+
+Keep Awake
+スリープさせない
+
+Focus
+集中
+
+Display
+ディスプレイ
+
+Sound
+サウンド
+
+Not available
+利用できません
+
+On
+オン
+
+This screen can't be dimmed from Windows
+この画面はWindowsから暗くできません
+
+Edit Controls
+コントロールを編集
+
+Not Playing
+再生していません
+
+No paired devices
+ペアリング済みのデバイスなし
+
+Bluetooth is off
+Bluetoothはオフです
+
+Bluetooth Settings…
+Bluetoothの設定…
+
+Output
+出力
+
+Looking for speakers…
+スピーカーを探しています…
+
+Play something and it shows up here
+何か再生するとここに出ます
+
+Time's up
+時間です
+
+Again
+もう一度
+
+Stop
+停止
+
++1 min
++1分
+
+This player doesn't say where it is in the song
+このプレーヤーは曲の位置を知らせません
+
+Stop the timer
+タイマーを停止
+
+Music wallpapers…
+音楽の壁紙…
+
+Hide the Island
+アイランドを隠す
+
+Island Settings…
+アイランドの設定…
+
+Connected
+接続しました
+
+Case
+ケース
+
+Empty Recycle Bin…
+ごみ箱を空にする…
+
+Rename…
+名前を変更…
+
+Take it apart
+フォルダーを解除
+
+Remove from Dock
+Dockから外す
+
+Keep in Dock
+Dockに固定
+
+Put in a folder…
+フォルダーに入れる…
+
+New folder
+新しいフォルダー
+
+Show in File Explorer
+エクスプローラーで表示
+
+Dock Settings…
+Dockの設定…
+
+Take out of the folder
+フォルダーから出す
+
+Name this folder
+フォルダーに名前を付ける
+
+Cancel
+キャンセル
+
+Settings
+設定
+
+Files
+ファイル
+
+Actions
+操作
+
+Default apps
+既定のアプリ
+
+Browser, music, player
+ブラウザー、音楽、プレーヤー
+
+Resolution, scale, HDR
+解像度、拡大率、HDR
+
+Sound settings
+サウンドの設定
+
+Speakers, microphone
+スピーカー、マイク
+
+Wi-Fi settings
+Wi-Fiの設定
+
+Networks
+ネットワーク
+
+Bluetooth & devices
+Bluetoothとデバイス
+
+Headphones, mice, phones
+ヘッドホン、マウス、スマホ
+
+Background
+背景
+
+Dark mode, accent
+ダークモード、アクセント
+
+Themes
+テーマ
+
+Windows themes
+Windowsのテーマ
+
+Lock screen
+ロック画面
+
+Picture, status
+画像、状態
+
+Taskbar
+タスクバー
+
+Icons, behaviour
+アイコン、動作
+
+Start menu
+スタートメニュー
+
+Layout, folders
+レイアウト、フォルダー
+
+Installed apps
+インストール済みアプリ
+
+Uninstall, change
+アンインストール、変更
+
+Startup apps
+スタートアップ アプリ
+
+What opens at sign-in
+サインイン時に開くもの
+
+Windows Update
+Windows Update
+
+Get updates
+更新を入手
+
+Free up space
+空き容量を増やす
+
+Notifications
+通知
+
+Alerts, do not disturb
+アラート、応答不可
+
+Power
+電源
+
+Screen and sleep times
+画面とスリープの時間
+
+Mouse
+マウス
+
+Speed, buttons
+速度、ボタン
+
+Keyboard
+キーボード
+
+Typing, shortcuts
+入力、ショートカット
+
+Date & time
+日付と時刻
+
+Time zone, clock
+タイムゾーン、時計
+
+Region, keyboards
+地域、キーボード
+
+Accounts
+アカウント
+
+Your info
+あなたの情報
+
+Privacy
+プライバシー
+
+Permissions
+アクセス許可
+
+Gaming
+ゲーム
+
+Game mode, captures
+ゲームモード、キャプチャ
+
+Night light settings
+夜間モードの設定
+
+Warmer colours
+暖かい色
+
+Multitasking
+マルチタスク
+
+Snap, desktops
+スナップ、デスクトップ
+
+About this PC
+このPCについて
+
+Specs, name
+仕様、名前
+
+Troubleshoot
+トラブルシューティング
+
+Fix problems
+問題を解決
+
+Fonts
+フォント
+
+Add and view fonts
+フォントの追加と表示
+
+Accessibility
+アクセシビリティ
+
+Text size, contrast
+文字サイズ、コントラスト
+
+Printers & scanners
+プリンターとスキャナー
+
+Add a printer
+プリンターを追加
+
+Private networks
+プライベートネットワーク
+
+Switch light and dark
+ライトとダークを切り替え
+
+Warmer screen colours
+画面を暖かい色に
+
+Lock this PC
+このPCをロック
+
+Put this PC to sleep
+このPCをスリープ
+
+Stop this PC sleeping, or let it sleep again
+PCのスリープを止める、または元に戻す
+
+Restart
+再起動
+
+Asks first
+先に確認します
+
+Shut Down
+シャットダウン
+
+Empty Recycle Bin
+ごみ箱を空にする
+
+Capture part of the screen
+画面の一部を撮る
+
+Record Screen
+画面を録画
+
+Record a video
+動画を録画
+
+Hide every window
+すべてのウィンドウを隠す
+
+See everything that's open
+開いているものをすべて見る
+
+Mute
+消音
+
+Turn sound on or off
+音をオン、オフする
+
+Play or Pause
+再生または一時停止
+
+Control your music
+音楽を操作
+
+Next Track
+次の曲
+
+Skip this song
+この曲をスキップ
+
+5 Minute Timer
+5分タイマー
+
+Counts down at the top
+上でカウントダウン
+
+10 Minute Timer
+10分タイマー
+
+25 Minute Timer
+25分タイマー
+
+Stop Timer
+タイマーを停止
+
+Ends the countdown
+カウントダウンを終了
+
+Wallpapers
+壁紙
+
+Browse them on the whole screen
+全画面で見る
+
+Change the whole look with one click
+ワンクリックで見た目を一新
+
+Undo Setup
+セットアップを元に戻す
+
+Go back to how your desktop was
+前のデスクトップに戻す
+
+Put things on your desktop, or make your own
+デスクトップに置く、または自作する
+
+Show or hide the words of songs
+歌詞の表示を切り替え
+
+Focus Timer
+集中タイマー
+
+Starts the minutes you picked for the focus widget
+集中ウィジェットで選んだ分数で開始
+
+Look, dock and bar
+見た目、Dock、バー
+
+Bring back the normal taskbar
+いつものタスクバーに戻す
+
+Setup, changes the whole look
+セットアップ、見た目全体を変更
+
+Calculator · Press Enter to copy
+電卓 · Enterでコピー
+
+Timer · Press Enter to start
+タイマー · Enterで開始
+
+Web · Your browser
+ウェブ · お使いのブラウザー
+
+App
+アプリ
+
+Search apps
+アプリを検索
+
+Run
+実行
+
+Moving
+動く
+
+Your Windows wallpaper
+Windowsの壁紙
+
+Picture
+画像
+
+Video
+動画
+
+Asking Wallpaper Engine…
+Wallpaper Engineに問い合わせ中…
+
+Fades in, as Wallpaper Engine shows this one itself
+Wallpaper Engineが表示するため、ゆっくり現れます
+
+Next kind
+次の種類
+
+Use it
+使う
+
+Close
+閉じる
+
+Silk
+シルク
+
+Tide
+潮
+
+Dunes
+砂丘
+
+Fern
+シダ
+
+Petals
+花びら
+
+Graphite
+グラファイト
+
+Cut paper
+切り絵
+
+Marbled ink
+マーブルインク
+
+Retro print
+レトロ印刷
+
+Black hole
+ブラックホール
+
+Galaxy
+銀河
+
+Eclipse
+日食
+
+Bars
+バー
+
+Dot matrix
+ドットマトリクス
+
+Ring
+リング
+
+Wave
+波
+
+Ridges
+尾根
+
+Record
+レコード
+
+Ripples
+波紋
+
+Skyline
+スカイライン
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engineが表示できませんでした。Wallpaper Engineを開いて、そこで選んでください。
+
+This wallpaper couldn't be shown.
+この壁紙を表示できませんでした。
+
+That video isn't there any more.
+その動画はもうありません。
+
+Windows can't play this video. Try an MP4 (H.264).
+Windowsはこの動画を再生できません。MP4（H.264）を試してください。
+
+There's no picture in this video.
+この動画には映像がありません。
+
+Top left
+左上
+
+Top right
+右上
+
+Bottom left
+左下
+
+Bottom right
+右下
+
+All apps
+すべてのアプリ
+
+Show the desktop
+デスクトップを表示
+
+All open windows
+開いているすべてのウィンドウ
+
+Lock the PC
+PCをロック
+
+Push your mouse into the glowing corner
+光っている角にマウスを押し込んでください
+
+Skip
+スキップ
+
+That's a hot corner!
+これがホットコーナーです！
+
+You're all set
+準備完了です
+
+Set more corners
+ほかの角も設定
+
+Looking for the lyrics…
+歌詞を探しています…
+
+No timed lyrics for this one
+この曲には時間付きの歌詞がありません
+
+Looking…
+探しています…
+
+You have the newest version.
+最新バージョンです。
+
+Restarting…
+再起動中…
+
+See if there's a newer Flipside.
+新しいFlipsideがあるか確認します。
+
+Update
+更新
+
+Check
+確認
+
+A new version
+新しいバージョン
+
+Couldn't reach GitHub. Try again later.
+GitHubに接続できませんでした。後でもう一度お試しください。
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipsideは自分のフォルダーのファイルを変更できません。GitHubから新しいバージョンを入手してください。
+
+The download came through damaged, so nothing was changed. Try again.
+ダウンロードが壊れていたため、何も変更していません。もう一度お試しください。
+
+The download stopped, so nothing was changed. Try again.
+ダウンロードが止まったため、何も変更していません。もう一度お試しください。
+
+Flipside will be back in a moment.
+Flipsideはすぐに戻ります。
+
+The update didn't work
+更新できませんでした
+
+Would you like to update?
+更新しますか？
+
+All your settings are just how you left them.
+設定はすべて元のままです。
+
+Not now
+今はしない
+
+Yes, update
+更新する
+
+Open GitHub
+GitHubを開く
+
+Nice
+いいね
+
+What's new in Flipside
+Flipsideの新機能
+
+Welcome to Flipside
+Flipsideへようこそ
+
+Continue
+続ける
+
+Start using Flipside
+Flipsideを使い始める
+
+How do you want it laid out?
+どんな配置にしますか？
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+選ぶと画面が変わります。後から設定で変えられます。
+
+Dock and top bar
+Dockとトップバー
+
+The full Flipside look
+Flipsideのフルスタイル
+
+Just the dock
+Dockだけ
+
+Nothing at the top
+上には何もなし
+
+Just the top bar
+トップバーだけ
+
+Keeps the Windows taskbar
+Windowsのタスクバーを残します
+
+Show it on
+表示する場所
+
+Every monitor
+すべてのモニター
+
+My main monitor only
+メインモニターのみ
+
+It comes straight back if you quit Flipside.
+Flipsideを終了するとすぐに戻ります。
+
+Your dock
+あなたのDock
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Dockなしの配置を選んだので、ここで設定するものはありません。
+
+Show the dock after all
+やっぱりDockを表示
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+今は画面の下にあります。ここを動かして様子を見てから、マウスを上で動かしてみてください。
+
+How much icons grow
+アイコンが大きくなる量
+
+When your mouse is over them.
+マウスが上にあるとき。
+
+Show open windows
+開いているウィンドウを表示
+
+Small live pictures when you hover over an app.
+アプリにマウスを置くと、小さな画面がそのまま見えます。
+
+The Island and widgets
+アイランドとウィジェット
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+ウィジェットは壁紙の上、ウィンドウの後ろにあるので、ここが終わると見えます。
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+音楽、音量、タイマーのときに上に出るピルです。マウスを置くと開きます。タイマーは、検索を開いて「timer 10」と入力します。
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+位置は固定されています。ここが終わったら動かせるようにオンにし、青いチェックをクリックすると再び固定されます。
+
+Pick your look
+見た目を選ぶ
+
+This changes the dock, the menus and every panel.
+Dock、メニュー、すべてのパネルが変わります。
+
+Changes Windows and your apps too.
+Windowsとアプリも変わります。
+
+Icon colour
+アイコンの色
+
+Sound and everyday things
+音と普段使うもの
+
+The volume changes as you move it.
+動かすと音量が変わります。
+
+Volume
+音量
+
+Shortcuts like Win+E still work.
+Win+Eなどのショートカットはそのまま使えます。
+
+Red closes, yellow minimises, green fills the screen.
+赤で閉じ、黄で最小化、緑で画面いっぱいに。
+
+Windows pour into the dock
+ウィンドウがDockに流れ込む
+
+When you open, close or minimise them.
+開く、閉じる、最小化するとき。
+
+How to use it
+使い方
+
+Try them now if you like. Click anywhere else to close what opens.
+よければ今試してください。開いたものは、ほかの場所をクリックすると閉じます。
+
+Tap the Windows key
+Windowsキーを押す
+
+Click the magnifying glass at the top
+上の虫めがねをクリック
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+アプリをクリックすると開き、もう一度クリックすると最小化します。ドラッグで並べ替え、右クリックでメニュー。
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+左のメニューは使用中のアプリのものです。音楽、音量、時計は右にあります。
+
+Control centre
+コントロールセンター
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+時計のそばにある2つの小さなスイッチです。音、明るさ、ダークモード、スクリーンショット。
+
+Window buttons
+ウィンドウボタン
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+各ウィンドウの右にあります。赤で閉じ、黄で最小化、緑で画面いっぱいに。
+
+Ask an AI
+AIに聞く
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude、ChatGPT、Gemini、Muse、または自分のPCで動くものを選びます。質問するまで何も送信されません。
+
+Settings and quitting
+設定と終了
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+「Flipside」で検索すると設定が、「Flipsideを終了」でいつものWindowsに戻せます。
+
+This is what it looks like once you've picked one.
+選ぶとこのように見えます。
+
+Easiest
+いちばん簡単
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+ClaudeアプリかChatGPTのサイト。質問が入力された状態で開きます。
+
+Free, right in the bar
+無料でバーの中に
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Googleの無料キーで使うGemini、または自分のPCで動くOllama。
+
+With your own API key
+自分のAPIキーで
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+バーの中でClaude、ChatGPT、またはMuse。使った分をそれぞれに支払います。
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+トップバーの「AIを追加」をクリックして選びます。飛ばしてもかまいません。
+
+Ask your AI
+AIに聞く
+
+Allow user tracking?
+ユーザートラッキングを許可しますか？
+
+It shows the person who makes Flipside how many people are using it.
+Flipsideの作者に、何人が使っているかを知らせます。
+
+What it sends
+送信するもの
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Flipsideがオンであること、バージョン、起動のたびに変わるランダムなコードを、10分に1回。
+
+What it never sends
+決して送信しないもの
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+名前、ファイル、PCでしていること。インターネットのアドレスは保存しません。
+
+Yes, allow
+はい、許可します
+
+No thanks
+いいえ
+
+You can change this any time in Settings, under About.
+設定の「情報」でいつでも変えられます。
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+左上のFlipsideアイコンから設定を開いたり、終了していつものWindowsに戻したりできます。\nこの画面は設定の「情報」からまた見られます。
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+「Flipside」で検索すると設定が開き、「Flipsideを終了」でいつものWindowsに戻ります。\nこの画面は設定の「情報」からまた見られます。
+
+It didn't send. Check your internet and try again.
+送信できませんでした。インターネットを確認して、もう一度お試しください。
+
+Your complaint
+ご意見
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+書いた内容、Flipsideのバージョン、Windowsのバージョンを送ります。名前、パスワード、個人的なことは書かないでください。
+
+Send
+送信
+
+Write a few words first.
+先に少し書いてください。
+
+Sending…
+送信中…
+
+Something wrong?
+何かおかしいですか？
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Flipsideの作者に伝えてください。すべて読みますが、ここから返事はできません。
+
+Complaints
+ご意見
+
+Test
+テスト
+
+Server and Clients
+サーバーとクライアント
+
+Find in All Scripts
+すべてのスクリプトで検索
+
+Recent places
+最近のプレース
+
+Play
+再生
+
+Play or Stop
+再生または停止
+
+Pause
+一時停止
+
+Next Frame
+次のフレーム
+
+Build Settings…
+ビルド設定…
+
+Build and Run
+ビルドして実行
+
+Recent projects
+最近のプロジェクト
+
+Start Debugging
+デバッグを開始
+
+Run Without Debugging
+デバッグなしで実行
+
+Command Palette…
+コマンドパレット…
+
+Go to File…
+ファイルへ移動…
+
+Find in All Files
+すべてのファイルで検索
+
+Render
+レンダー
+
+Render Image
+画像をレンダリング
+
+Render Animation
+アニメーションをレンダリング
+
+Play Animation
+アニメーションを再生
+
+Recent files
+最近のファイル
+
+Speakers
+スピーカー
+
+Not connected
+未接続
+
+Data
+データ
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+ごみ箱の中身をすべて完全に削除しますか？元に戻せません。
+
+Restart your PC now? Save your work first.
+今PCを再起動しますか？先に作業を保存してください。
+
+Shut down your PC now? Save your work first.
+今PCをシャットダウンしますか？先に作業を保存してください。
+
+Stopped.
+停止しました。
+
+Choose your AI
+AIを選ぶ
+
+Switch AI
+AIを切り替え
+
+Try again
+もう一度
+
+Settings, AI
+設定、AI
+
+AI settings
+AIの設定
+
+Google gives you one free.
+Googleが無料でくれます。
+
+Making one is free, then you pay for what you use.
+作るのは無料で、使った分だけ支払います。
+
+Add key
+キーを追加
+
+Ask, and it opens in Claude
+質問するとClaudeで開きます
+
+Ask, and it opens in ChatGPT
+質問するとChatGPTで開きます
+
+Claude app
+Claudeアプリ
+
+Free, no key. Opens your question in the Claude app or website.
+無料、キー不要。質問をClaudeのアプリかサイトで開きます。
+
+ChatGPT website
+ChatGPTのサイト
+
+Free, no key. Opens your question in your browser.
+無料、キー不要。質問をブラウザーで開きます。
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+無料、キー不要。自分のPCで動くので、何も外に出ません。
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+キーが必要です。Googleには無料枠があり、入力した内容が製品の改善に使われることがあります。
+
+Get a key
+キーを入手
+
+Needs an API key. You pay Anthropic for what you use.
+APIキーが必要です。使った分をAnthropicに支払います。
+
+Needs an API key. You pay OpenAI for what you use.
+APIキーが必要です。使った分をOpenAIに支払います。
+
+Needs an API key. You pay Meta for what you use.
+APIキーが必要です。使った分をMetaに支払います。
+
+Counting
+カウント
+
+Count me
+私を数える
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Flipsideの作者に、1つ多く動いていることとバージョンを知らせます。あなたが誰かは決して伝えません。
+
+left
+左
+
+right
+右
+
+bottom
+下
+
+top left
+左上
+
+top right
+右上
+
+bottom left
+左下
+
+bottom right
+右下
+
+Folder
+フォルダー
+
+Speaks your language
+あなたの言葉で話します
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+設定の「一般」で選べます。さらに1日1回、まだ試していないものを小さなメモが教えてくれます。
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+セットアップは壁紙、色、アイコン、Dock、ウィジェットをまとめて変えます。設定の「セットアップ」にあり、いつでも戻せます。
+
+Make every part your own
+すべてを自分らしく
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+アイコンのスタイルは11種類、形は8種類。Dock、トップバー、アイランド、ウィジェット、時計、フォントにも別々のスタイルがあります。設定の「スタイル」へ。
+
+See your wallpapers big
+壁紙を大きく見る
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Flipsideのロゴ、次に「壁紙」をクリックします。Wallpaper Engineがあれば、その壁紙も並びます。
+
+Says hello to your AirPods
+AirPodsにごあいさつ
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPodsやiPhoneなど、ペアリングしたものがつながるとアイランドに表示されます。わかればバッテリーも。設定の「アイランド」へ。
+
+Lyrics, and wallpapers that hear music
+歌詞と、音楽を聞く壁紙
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+アイランドにマウスを置くとプレーヤーが開きます。歌詞はオンにするまで出ません。8種類の新しい壁紙が音楽に合わせて動きます。
+
+Make your own widgets
+自分のウィジェットを作る
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+表示するものを選び、それぞれに色を付けられます。再生中、集中タイマー、世界時計、写真もあります。
+
+Dotted icons and folders
+ドットのアイコンとフォルダー
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+ドットのアイコンは、マウスを置くと色が付きます。Dockでアプリを別のアプリに重ねるとフォルダーになります。
+
+For people who make things
+ものを作る人へ
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio、Unity、Blender、VS Codeは、トップバーに専用メニューが出ます。Dockで右クリックすると最近のプロジェクトが見えます。
+
+AI
+AI
+
+Search languages
+言語を検索
+
+No language with that name.
+その名前の言語はありません。
+
+Choose your language
+言語を選んでください
+
+You can change it later in Settings, under General.
+後から設定の「一般」で変えられます。
+
+Write a script that says hello
+あいさつをするスクリプトを書いて
+
+Here's one in Python:
+Pythonだとこうなります：
+
+Save it as *hello.py*, then run it.
+*hello.py* として保存し、実行してください。
+
+Save it as hello.py, then run it.
+hello.py として保存し、実行してください。
+
+Example, not a real answer
+これは例で、実際の答えではありません
+
+Got an idea for dinner tonight?
+今夜の夕食、何かいい案ある？
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*ガーリックバターパスタ*はどうですか？15分ほどででき、材料もほとんど家にあるはずです。
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+ガーリックバターパスタはどうですか？15分ほどででき、材料もほとんど家にあるはずです。
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+{0}の角に押し込むと、いつでも「{1}」になります。変えるには、設定の「デスクトップとDock」へ。
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+今は画面の{0}にあります。ここを動かして様子を見てから、マウスを上で動かしてみてください。
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+画面の{0}端までマウスを動かし、少しそのままにします。
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0}の準備ができました。ベータ版なので、不具合があるかもしれません。
+
+Push your mouse to the {0} edge to bring it back.
+{0}端にマウスを押し当てると戻ります。
+
+{0} needs a key first. Add one in Settings, AI.
+{0}には先にキーが必要です。設定の「AI」で追加してください。
+
+{0} is ready. Your settings stay as they are.
+{0}の準備ができました。設定はそのままです。
+
+{0}, then type an app, a file or a setting.
+{0}、それからアプリ、ファイル、設定を入力します。
+
+{0} needs a key before it can answer here. 
+{0}がここで答えるにはキーが必要です。 
+
+Tap the Windows key or press {0}
+Windowsキーか{0}を押します
+
+What should the {0} corner do?
+{0}の角で何をしますか？
+
+Search “{0}” on the web
+「{0}」をウェブで検索
+
+Windows Settings · {0}
+Windowsの設定 · {0}
+
+Clipboard · Copied {0}
+クリップボード · {0}にコピー
+
+Updated to version {0}
+バージョン{0}に更新しました
+
+You have {0} monitors.
+モニターは{0}台あります。
+
+Start a timer for {0}
+{0}のタイマーを開始
+
+You've tried {0} of {1}
+{1}個中{0}個を試しました
+
+Downloading {0}… {1}%
+{0}をダウンロード中… {1}%
+
+Folder · {0} items
+フォルダー · {0}個
+
+Ready, {0} models
+準備完了、モデル{0}個
+
+Close {0} Windows
+{0}個のウィンドウを閉じる
+
+Downloading {0}
+{0}をダウンロード中
+
+Processor {0}%
+プロセッサ {0}%
+
+{0} is out now
+{0}が出ました
+
+You're on {0}
+お使いのバージョン：{0}
+
+Storage {0}%
+ストレージ {0}%
+
+Battery {0}%
+バッテリー {0}%
+
+Action · {0}
+操作 · {0}
+
+Starting {0}
+{0}を起動中
+
+Version {0}
+バージョン {0}
+
+Memory {0}%
+メモリ {0}%
+
+{0} minutes
+{0}分
+
+{0} widget
+{0}ウィジェット
+
+{0} lines
+{0}行
+
+Press {0}
+{0}を押す
+
+Hide {0}
+{0}を隠す
+
+Quit {0}
+{0}を終了
+
+Line {0}
+行 {0}
+
+{0} key
+{0}のキー
+
+{0} of {1}
+{0} / {1}
+
+Ask {0}
+{0}に聞く
+
+—  {0}
+—  {0}

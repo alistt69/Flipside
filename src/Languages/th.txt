@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+กระจก
+
+Frosted
+ฝ้า
+
+Pills
+แคปซูล
+
+Shade
+เงา
+
+None
+ไม่มี
+
+Solid
+ทึบ
+
+Desktop
+เดสก์ท็อป
+
+File
+ไฟล์
+
+Edit
+แก้ไข
+
+View
+มุมมอง
+
+Go
+ไป
+
+Window
+หน้าต่าง
+
+Add AI
+เพิ่ม AI
+
+Update Flipside…
+อัปเดต Flipside…
+
+About Flipside
+เกี่ยวกับ Flipside
+
+About
+เกี่ยวกับ
+
+Wallpapers…
+วอลเปเปอร์…
+
+Setups…
+ชุดแต่ง…
+
+Settings…
+การตั้งค่า…
+
+Appearance
+ลักษณะ
+
+Report a problem…
+แจ้งปัญหา…
+
+Windows Settings…
+การตั้งค่า Windows…
+
+Task Manager
+ตัวจัดการงาน
+
+Sleep
+สลีป
+
+Restart…
+รีสตาร์ท…
+
+Shut Down…
+ปิดเครื่อง…
+
+Lock Screen
+ล็อกหน้าจอ
+
+Quit Flipside
+ออกจาก Flipside
+
+New Window
+หน้าต่างใหม่
+
+Show Desktop
+แสดงเดสก์ท็อป
+
+New
+ใหม่
+
+New Tab
+แท็บใหม่
+
+Open…
+เปิด…
+
+Save
+บันทึก
+
+Print…
+พิมพ์…
+
+Close Window
+ปิดหน้าต่าง
+
+Undo
+เลิกทำ
+
+Redo
+ทำซ้ำ
+
+Cut
+ตัด
+
+Copy
+คัดลอก
+
+Paste
+วาง
+
+Select All
+เลือกทั้งหมด
+
+Find…
+ค้นหา…
+
+Emoji & Symbols
+อิโมจิและสัญลักษณ์
+
+Zoom In
+ซูมเข้า
+
+Zoom Out
+ซูมออก
+
+Actual Size
+ขนาดจริง
+
+Reload
+โหลดใหม่
+
+Full Screen
+เต็มหน้าจอ
+
+All Windows
+หน้าต่างทั้งหมด
+
+Back
+ย้อนกลับ
+
+Forward
+ไปข้างหน้า
+
+Home
+หน้าแรก
+
+Documents
+เอกสาร
+
+Downloads
+ดาวน์โหลด
+
+Pictures
+รูปภาพ
+
+This PC
+พีซีเครื่องนี้
+
+Recycle Bin
+ถังรีไซเคิล
+
+Minimise
+ย่อ
+
+Restore Size
+คืนขนาดเดิม
+
+Fill Screen
+เต็มจอ
+
+Left Half
+ครึ่งซ้าย
+
+Right Half
+ครึ่งขวา
+
+Try it
+ลองเลย
+
+Wallpapers that move
+วอลเปเปอร์ที่ขยับได้
+
+Twenty of them, and some dance to your music.
+มียี่สิบแบบ และบางแบบเต้นตามเพลงของคุณ
+
+Pick one
+เลือกสักแบบ
+
+Search everything
+ค้นหาได้ทุกอย่าง
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+แตะปุ่ม Windows แล้วเริ่มพิมพ์ แอป ไฟล์ และการตั้งค่าจะขึ้นมาให้หมด
+
+Peek at open windows
+แอบดูหน้าต่างที่เปิดอยู่
+
+Rest your mouse on an app in the dock to see its windows live.
+วางเมาส์ค้างบนแอปในด็อกเพื่อดูหน้าต่างแบบสด
+
+Wi-Fi, sound and brightness
+Wi-Fi เสียง และความสว่าง
+
+They're all behind this button, with dark mode and screenshots.
+ทั้งหมดอยู่หลังปุ่มนี้ พร้อมโหมดมืดและภาพหน้าจอ
+
+Open it
+เปิดดู
+
+A whole new look in one click
+ลุคใหม่ทั้งหมดในคลิกเดียว
+
+A setup changes the wallpaper, icons, dock and widgets together.
+ชุดแต่งเปลี่ยนวอลเปเปอร์ ไอคอน ด็อก และวิดเจ็ตพร้อมกัน
+
+See them
+ดูเลย
+
+Setups
+ชุดแต่ง
+
+Set a timer by typing
+ตั้งเวลาด้วยการพิมพ์
+
+Open search and type “timer 10” for ten minutes.
+เปิดการค้นหาแล้วพิมพ์ “timer 10” สำหรับสิบนาที
+
+Put a clock on your desktop
+วางนาฬิกาบนเดสก์ท็อป
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+หรือปฏิทิน รูปถ่าย สถานะเครื่อง หรือแบบที่คุณทำเอง
+
+Choose widgets
+เลือกวิดเจ็ต
+
+Widgets
+วิดเจ็ต
+
+Make a folder in the dock
+สร้างโฟลเดอร์ในด็อก
+
+Drag one app onto another and hold it there for a moment.
+ลากแอปหนึ่งไปวางบนอีกแอปแล้วค้างไว้สักครู่
+
+Change every part
+เปลี่ยนได้ทุกส่วน
+
+Icons, dock, top bar, clock and font each have their own styles.
+ไอคอน ด็อก แถบบน นาฬิกา และฟอนต์ มีสไตล์ของตัวเอง
+
+Open Styles
+เปิดสไตล์
+
+Styles
+สไตล์
+
+Transparent
+โปร่งใส
+
+Normal
+ปกติ
+
+Classic
+คลาสสิก
+
+Scroll to change the volume
+เลื่อนเพื่อปรับเสียง
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+วางเมาส์บนลำโพงแล้วหมุนล้อ คลิกขวาเพื่อปิดเสียง
+
+Hot corners
+มุมลัด
+
+Push your mouse into a corner of the screen to make something happen.
+ดันเมาส์ไปที่มุมหน้าจอเพื่อสั่งให้เกิดบางอย่าง
+
+Set one up
+ตั้งสักมุม
+
+Nothing
+ไม่ทำอะไร
+
+Find what you copied earlier
+หาสิ่งที่คัดลอกไว้ก่อนหน้านี้
+
+Search looks through the things you've copied too.
+การค้นหาจะดูในสิ่งที่คุณเคยคัดลอกด้วย
+
+Clipboard
+คลิปบอร์ด
+
+Keep your PC awake
+ไม่ให้เครื่องหลับ
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+เปิด “ไม่ให้หลับ” ตอนดาวน์โหลดนาน ๆ แล้วเครื่องจะไม่เข้าสู่สลีป
+
+Show me
+แสดงให้ดู
+
+The dock can go on the side
+ด็อกอยู่ด้านข้างก็ได้
+
+Left or right leaves more room for tall windows.
+ซ้ายหรือขวาจะเหลือที่ให้หน้าต่างทรงสูงมากขึ้น
+
+Move it
+ย้ายเลย
+
+Desktop & Dock
+เดสก์ท็อปและด็อก
+
+Bottom
+ล่าง
+
+Do sums in search
+คิดเลขในการค้นหา
+
+Type something like 18*24 and press Enter to copy the answer.
+พิมพ์อย่าง 18*24 แล้วกด Enter เพื่อคัดลอกคำตอบ
+
+Sing along
+ร้องตาม
+
+The Island at the top can show the words in time with your music.
+เกาะด้านบนแสดงเนื้อเพลงตามจังหวะเพลงของคุณได้
+
+Turn on lyrics
+เปิดเนื้อเพลง
+
+Island
+เกาะ
+
+Right-click for more
+คลิกขวาเพื่อดูเพิ่มเติม
+
+Right-click anything in the dock to pin it, close it or open a new window.
+คลิกขวาที่อะไรก็ได้ในด็อกเพื่อปักหมุด ปิด หรือเปิดหน้าต่างใหม่
+
+Ask an AI from the top bar
+ถาม AI จากแถบบน
+
+Connect the one you already use. Nothing is sent until you ask something.
+เชื่อมต่อตัวที่คุณใช้อยู่แล้ว ไม่มีอะไรถูกส่งจนกว่าคุณจะถาม
+
+Choose one
+เลือกหนึ่งตัว
+
+Another tip
+เคล็ดลับอื่น
+
+Got it
+เข้าใจแล้ว
+
+Light
+สว่าง
+
+Auto
+อัตโนมัติ
+
+General
+ทั่วไป
+
+Wallpaper
+วอลเปเปอร์
+
+Menu Bar
+แถบเมนู
+
+Control Centre
+ศูนย์ควบคุม
+
+Spotlight
+Spotlight
+
+Tips
+เคล็ดลับ
+
+Search
+ค้นหา
+
+Same as Windows
+เหมือน Windows
+
+Language
+ภาษา
+
+Flipside's own words. Apps and Windows keep theirs.
+เฉพาะคำของ Flipside แอปและ Windows ยังเป็นภาษาเดิม
+
+Open Flipside when you sign in
+เปิด Flipside เมื่อลงชื่อเข้าใช้
+
+Starts with Windows.
+เริ่มพร้อม Windows
+
+Hide the Windows taskbar
+ซ่อนแถบงาน Windows
+
+It comes straight back when you quit Flipside.
+จะกลับมาทันทีเมื่อคุณออกจาก Flipside
+
+Show Flipside on every screen
+แสดง Flipside ทุกหน้าจอ
+
+The dock and the bar at the top appear on all your monitors.
+ด็อกและแถบด้านบนจะอยู่บนทุกจอของคุณ
+
+Hide the Windows taskbar on my other screens too
+ซ่อนแถบงาน Windows บนจออื่นด้วย
+
+Screenshots
+ภาพหน้าจอ
+
+Show Flipside in screenshots and recordings
+แสดง Flipside ในภาพหน้าจอและการบันทึก
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+ระหว่างที่เปิดอยู่ กระจกจะแสดงภาพนิ่งของสิ่งที่อยู่ข้างหลัง และรีเฟรชเมื่อคุณสลับหน้าต่าง
+
+Puts your normal taskbar back.
+นำแถบงานปกติกลับมา
+
+Quit
+ออก
+
+Dark
+มืด
+
+Clear to frosted.
+จากใสถึงฝ้า
+
+Glass opacity
+ความทึบของกระจก
+
+Everything else
+อย่างอื่นทั้งหมด
+
+Icons, dock, top bar, Island, widgets, clock and font
+ไอคอน ด็อก แถบบน เกาะ วิดเจ็ต นาฬิกา และฟอนต์
+
+Each one has its own styles, shapes and colours.
+แต่ละอย่างมีสไตล์ รูปทรง และสีของตัวเอง
+
+Dock
+ด็อก
+
+Show the dock
+แสดงด็อก
+
+Size
+ขนาด
+
+Where it sits
+ตำแหน่ง
+
+Left
+ซ้าย
+
+Right
+ขวา
+
+Magnification
+การขยาย
+
+Hide the dock
+ซ่อนด็อก
+
+Never
+ไม่เลย
+
+When a window covers it
+เมื่อมีหน้าต่างบัง
+
+Always
+เสมอ
+
+Covered
+ถูกบัง
+
+Coloured window buttons
+ปุ่มหน้าต่างแบบมีสี
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+แดงปิด เหลืองย่อ เขียวขยาย แอปที่ซ่อนปุ่มจากโปรแกรมอื่นจะใช้ปุ่มของตัวเอง
+
+Open and close animations
+แอนิเมชันเปิดและปิด
+
+Windows grow out of the dock and pour back into it. On your main screen.
+หน้าต่างขยายออกจากด็อกและไหลกลับเข้าไป บนจอหลัก
+
+Never used them?
+ไม่เคยใช้?
+
+Try one out, it takes ten seconds.
+ลองสักมุม ใช้เวลาแค่สิบวินาที
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+ดันเมาส์ไปที่มุมหน้าจอแล้วค้างไว้สักครู่ มุมลัดจะพักเมื่อเกมหรือวิดีโอเต็มจอ
+
+Apps
+แอป
+
+Show window previews
+แสดงตัวอย่างหน้าต่าง
+
+Rest the mouse on an app that's open.
+วางเมาส์ค้างบนแอปที่เปิดอยู่
+
+Mark the apps that are open
+ทำเครื่องหมายแอปที่เปิดอยู่
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+จุด เส้น แสง หรือกรอบ เลือกได้ในสไตล์
+
+Show open apps that aren't kept in the dock
+แสดงแอปที่เปิดอยู่แต่ไม่ได้เก็บไว้ในด็อก
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+ลากไอคอนเพื่อจัดลำดับ ค้างไว้บนอีกอันเพื่อสร้างโฟลเดอร์ ลากออกห่างจากด็อกเพื่อเอาออก หรือคลิกขวาเพื่อเก็บไว้
+
+Show the menu bar
+แสดงแถบเมนู
+
+24-hour clock
+นาฬิกา 24 ชั่วโมง
+
+Show seconds
+แสดงวินาที
+
+Other apps' tray icons
+ไอคอนถาดของแอปอื่น
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+คลิก « บนแถบเพื่อแสดงหรือซ่อน การปิดจะมีผลเมื่อ Flipside เริ่มครั้งถัดไป
+
+The Island
+เกาะ
+
+Show the Island
+แสดงเกาะ
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+แคปซูลเล็ก ๆ ด้านบนจอหลัก จะโผล่มาเมื่อมีเพลงหรือปรับเสียง วางเมาส์ค้างเพื่อเปิด
+
+Lyrics
+เนื้อเพลง
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+แสดงเนื้อตามจังหวะเพลง โดยส่งชื่อเพลง ศิลปิน และความยาวไปที่ lrclib.net คลังเนื้อเพลงฟรี ปิดไว้ตั้งแต่แรก
+
+When a device connects
+เมื่อมีอุปกรณ์เชื่อมต่อ
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad หรืออะไรก็ตามที่จับคู่กับพีซีเครื่องนี้ แสดงชื่อ และแบตเตอรี่ถ้าทราบ
+
+Any device
+ทุกอุปกรณ์
+
+Apple only
+เฉพาะ Apple
+
+Off
+ปิด
+
+Timer
+ตัวจับเวลา
+
+Or open search and type “timer 10”.
+หรือเปิดการค้นหาแล้วพิมพ์ “timer 10”
+
+Start a timer
+เริ่มจับเวลา
+
+1 minute
+1 นาที
+
+5 minutes
+5 นาที
+
+10 minutes
+10 นาที
+
+25 minutes
+25 นาที
+
+1 hour
+1 ชั่วโมง
+
+Music
+เพลง
+
+Music wallpapers
+วอลเปเปอร์ดนตรี
+
+Eight that move to whatever your PC is playing.
+แปดแบบที่ขยับตามเสียงจากเครื่องคุณ
+
+Browse
+เรียกดู
+
+Bars and wallpapers in
+สีของแท่งและวอลเปเปอร์
+
+The colour of everything that moves to music.
+สีของทุกอย่างที่ขยับตามเพลง
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+ฟังเฉพาะเสียงที่เครื่องกำลังเล่น ไม่เคยฟังไมโครโฟน ไม่มีการบันทึก เก็บ หรือส่งอะไร
+
+Tiles
+ไทล์
+
+Shortcut
+ทางลัด
+
+Opens search from anywhere.
+เปิดการค้นหาจากที่ไหนก็ได้
+
+Another program is using this shortcut. Try a different one.
+โปรแกรมอื่นใช้ทางลัดนี้อยู่ ลองแบบอื่น
+
+Windows key opens search
+ปุ่ม Windows เปิดการค้นหา
+
+Tap it on its own. Shortcuts like Win+E still work.
+แตะปุ่มเดียว ทางลัดอย่าง Win+E ยังใช้ได้
+
+Search files
+ค้นหาไฟล์
+
+Uses Windows' own index of your user folder.
+ใช้ดัชนีของ Windows สำหรับโฟลเดอร์ผู้ใช้ของคุณ
+
+Search clipboard history
+ค้นหาในประวัติคลิปบอร์ด
+
+Only if clipboard history is on in Windows (Win+V).
+เฉพาะเมื่อเปิดประวัติคลิปบอร์ดใน Windows (Win+V)
+
+Web
+เว็บ
+
+Search with
+ค้นหาด้วย
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+ด็อกกระจก แถบเมนู ศูนย์ควบคุม และการค้นหาสำหรับ Windows 10 และ 11
+
+Welcome screen
+หน้าจอต้อนรับ
+
+Set everything up again, and see how it all works.
+ตั้งค่าทุกอย่างใหม่ และดูว่าทำงานอย่างไร
+
+Open
+เปิด
+
+What's new
+มีอะไรใหม่
+
+The newest things in Flipside, in moving pictures.
+สิ่งใหม่ล่าสุดใน Flipside เป็นภาพเคลื่อนไหว
+
+Show
+แสดง
+
+Get help, hear about new versions and show off your desktop.
+ขอความช่วยเหลือ ฟังข่าวเวอร์ชันใหม่ และอวดเดสก์ท็อปของคุณ
+
+Join
+เข้าร่วม
+
+Its files
+ไฟล์ของโปรแกรม
+
+Your settings and a log. They stay on this PC.
+การตั้งค่าและบันทึกการทำงาน อยู่บนพีซีเครื่องนี้เท่านั้น
+
+Updates
+อัปเดต
+
+Newer versions
+เวอร์ชันที่ใหม่กว่า
+
+Look for new versions
+มองหาเวอร์ชันใหม่
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+ถาม GitHub วันละครั้งว่าเวอร์ชันไหนใหม่สุด ไม่มีการติดตั้งจนกว่าคุณจะกดอัปเดต
+
+Everything Flipside can do that's easy to miss.
+ทุกอย่างที่ Flipside ทำได้แต่มองข้ามได้ง่าย
+
+Point things out
+คอยชี้ให้ดู
+
+A small note about something you haven't used yet. One a day at most.
+โน้ตเล็ก ๆ เกี่ยวกับสิ่งที่คุณยังไม่เคยใช้ อย่างมากวันละหนึ่ง
+
+Not tried yet
+ยังไม่ได้ลอง
+
+You've used these
+คุณเคยใช้แล้ว
+
+Not chosen yet
+ยังไม่ได้เลือก
+
+Show the AI button
+แสดงปุ่ม AI
+
+In the bar at the top of the screen.
+ในแถบด้านบนหน้าจอ
+
+Your AI
+AI ของคุณ
+
+Pick who answers your questions.
+เลือกว่าใครจะตอบคำถามของคุณ
+
+Model
+โมเดล
+
+Bigger models answer better and use up more.
+โมเดลใหญ่ตอบได้ดีกว่าและใช้มากกว่า
+
+Checking…
+กำลังตรวจสอบ…
+
+A separate free app. Pick its model by clicking the name in the chat.
+แอปฟรีแยกต่างหาก เลือกโมเดลโดยคลิกชื่อในแชต
+
+Don't have it?
+ยังไม่มี?
+
+Get Ollama
+รับ Ollama
+
+Not running
+ไม่ได้ทำงาน
+
+Running, no models yet
+กำลังทำงาน ยังไม่มีโมเดล
+
+Ready, 1 model
+พร้อม 1 โมเดล
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+คีย์ถูกล็อกด้วยการเข้ารหัสของ Windows จึงเปิดได้เฉพาะบัญชี Windows ของคุณบนเครื่องนี้ และคีย์จะถูกส่งไปยังบริษัทเจ้าของคีย์เท่านั้น
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside ไม่ส่งอะไรจนกว่าคุณจะถาม และส่งไปยัง AI ที่คุณเลือกเท่านั้น ไม่มีการเก็บแชต แต่บริษัทนั้นอาจเก็บสิ่งที่คุณส่ง การสมัคร Claude หรือ ChatGPT ไม่ได้รวมคีย์ไว้ จึงควรเลือกแอป Claude หรือเว็บไซต์ ChatGPT แทน
+
+Saved
+บันทึกแล้ว
+
+Flipside never shows it again.
+Flipside จะไม่แสดงอีก
+
+Remove
+เอาออก
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+ดูไม่เหมือนคีย์ คัดลอกใหม่แล้ววางให้ครบ
+
+Windows couldn't save that key.
+Windows บันทึกคีย์นั้นไม่ได้
+
+Paste your key
+วางคีย์ของคุณ
+
+Google gives you a key for free
+Google ให้คีย์ฟรี
+
+Make a key
+สร้างคีย์
+
+Free use has a daily limit.
+การใช้ฟรีมีขีดจำกัดต่อวัน
+
+Making one is free. You pay for each question, usually a tiny amount.
+สร้างได้ฟรี จ่ายตามแต่ละคำถาม ปกติน้อยมาก
+
+See them big
+ดูแบบใหญ่
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+เรียกดูทุกแบบเต็มจอ รวมถึงของ Wallpaper Engine
+
+Browse everything on the whole screen.
+เรียกดูทุกแบบเต็มจอ
+
+How a new one arrives
+แบบใหม่ปรากฏอย่างไร
+
+Between Flipside's own wallpapers.
+ระหว่างวอลเปเปอร์ของ Flipside เอง
+
+Circle
+วงกลม
+
+Wipe
+ปาด
+
+Slide
+เลื่อน
+
+Fade
+จาง
+
+Motion
+การเคลื่อนไหว
+
+Turn it off to keep the picture still. That also saves power.
+ปิดเพื่อให้ภาพนิ่ง ช่วยประหยัดไฟด้วย
+
+Rest when you're away
+พักเมื่อคุณไม่อยู่
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+หลังห้านาทีที่ไม่ใช้เมาส์หรือคีย์บอร์ด สิ่งที่ขยับจะหยุดจนกว่าคุณจะกลับมา ยกเว้นตอนเล่นเพลงหรือวิดีโอ
+
+Flowing colours
+สีที่ไหลลื่น
+
+Handmade
+ทำมือ
+
+Space
+อวกาศ
+
+Moves to your music
+ขยับตามเพลงของคุณ
+
+Colour of the music ones
+สีของแบบดนตรี
+
+It can follow the cover of the song that's playing.
+ใช้สีตามปกเพลงที่กำลังเล่นได้
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+ฟังเฉพาะเสียงที่เครื่องกำลังเล่น ไม่เคยฟังไมโครโฟน ไม่มีการบันทึก เก็บ หรือส่งอะไร
+
+Add a video
+เพิ่มวิดีโอ
+
+Choose a video
+เลือกวิดีโอ
+
+Your videos
+วิดีโอของคุณ
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+วอลเปเปอร์เล่นแบบไม่มีเสียง และหยุดเมื่อหน้าต่างหรือเกมบังหน้าจอ
+
+From your Wallpaper Engine
+จาก Wallpaper Engine ของคุณ
+
+Your Steam wallpapers
+วอลเปเปอร์ Steam ของคุณ
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+แสดงแบบใหญ่พร้อมชื่อ Wallpaper Engine เป็นตัวเล่น สวิตช์การเคลื่อนไหวจึงไม่มีผล และตัดทุกอย่างที่ระบุว่าสำหรับผู้ใหญ่ออก
+
+From the cover
+จากปกเพลง
+
+White
+ขาว
+
+Blue
+น้ำเงิน
+
+Green
+เขียว
+
+Amber
+อำพัน
+
+Coral
+ปะการัง
+
+Pink
+ชมพู
+
+Violet
+ม่วง
+
+Remove from this list
+เอาออกจากรายการนี้
+
+Move them around
+ย้ายตำแหน่ง
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+จะล็อกอยู่กับที่จนกว่าคุณจะเปิดตัวเลือกนี้ ลากไปที่ที่ชอบ แล้วคลิกเครื่องหมายถูกสีน้ำเงิน
+
+1 line
+1 บรรทัด
+
+Change
+เปลี่ยน
+
+Make your own
+ทำของคุณเอง
+
+Pick what it shows, how big and in which colours.
+เลือกว่าจะแสดงอะไร ขนาดเท่าไร และสีอะไร
+
+New widget
+วิดเจ็ตใหม่
+
+My widget
+วิดเจ็ตของฉัน
+
+Day
+วัน
+
+Medium
+กลาง
+
+Time
+เวลา
+
+Huge
+ใหญ่มาก
+
+Date
+วันที่
+
+Small
+เล็ก
+
+Yours
+ของคุณ
+
+Ready-made
+สำเร็จรูป
+
+Colours
+สี
+
+Photo
+รูปถ่าย
+
+No photo yet
+ยังไม่มีรูป
+
+Choose
+เลือก
+
+Focus timer
+ตัวจับเวลาโฟกัส
+
+Minutes
+นาที
+
+World clocks
+นาฬิกาโลก
+
+Middle
+กลาง
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+วิดเจ็ตอยู่บนวอลเปเปอร์ หลังหน้าต่าง บนจอหลัก คลิกขวาที่วิดเจ็ตเพื่อดูเพิ่มเติม
+
+Text
+ข้อความ
+
+Six letters and digits, like FF8800
+ตัวอักษรและตัวเลขหกตัว เช่น FF8800
+
+Tall
+สูง
+
+Big
+ใหญ่
+
+Name
+ชื่อ
+
+Shape
+รูปทรง
+
+In the middle
+ตรงกลาง
+
+Or against the left side.
+หรือชิดซ้าย
+
+Your own words
+คำของคุณเอง
+
+Hello
+สวัสดี
+
+Turn lyrics on under Island to see the words.
+เปิดเนื้อเพลงในหัวข้อเกาะเพื่อดูเนื้อเพลง
+
+Line
+บรรทัด
+
+Up
+ขึ้น
+
+Down
+ลง
+
+Add a line
+เพิ่มบรรทัด
+
+Add
+เพิ่ม
+
+What it shows
+แสดงอะไร
+
+Pick a pair
+เลือกคู่สี
+
+Or type your own.
+หรือพิมพ์เอง
+
+Finished?
+เสร็จแล้วใช่ไหม
+
+It's already on your desktop.
+อยู่บนเดสก์ท็อปของคุณแล้ว
+
+Delete
+ลบ
+
+Done
+เสร็จ
+
+Changed your mind?
+เปลี่ยนใจ?
+
+Puts everything back to how it was before the last setup.
+คืนทุกอย่างให้เหมือนก่อนใช้ชุดแต่งล่าสุด
+
+Go back
+ย้อนกลับ
+
+Right-click one of yours to remove it.
+คลิกขวาที่ชุดของคุณเพื่อลบ
+
+Keep the way it looks now
+เก็บลุคตอนนี้ไว้
+
+Saves the wallpaper, colours, icons, dock and widgets.
+บันทึกวอลเปเปอร์ สี ไอคอน ด็อก และวิดเจ็ต
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+ชุดแต่งเปลี่ยนวอลเปเปอร์ โหมดสว่างหรือมืด ไอคอน ด็อก และวิดเจ็ต แอปและอย่างอื่นยังเหมือนเดิม
+
+Clear
+ใส
+
+Outline
+เส้นขอบ
+
+Default
+ค่าเริ่มต้น
+
+Tinted
+แต้มสี
+
+Bold
+หนา
+
+Pixel
+พิกเซล
+
+Pastel
+พาสเทล
+
+Neon
+นีออน
+
+Mono
+โมโน
+
+Circles
+วงกลม
+
+Dotted
+ลายจุด
+
+Squares
+สี่เหลี่ยม
+
+Hexagons
+หกเหลี่ยม
+
+Flowers
+ดอกไม้
+
+After hours
+หลังเลิกงาน
+
+Ink
+หมึก
+
+Sunday paper
+หนังสือพิมพ์วันอาทิตย์
+
+Glass tiles
+ไทล์กระจก
+
+Paper
+กระดาษ
+
+Red
+แดง
+
+Sherbet
+เชอร์เบต
+
+Butter
+เนย
+
+Mint
+มินต์
+
+Rose
+กุหลาบ
+
+Lilac
+ไลแลค
+
+Deep end
+น้ำลึก
+
+Navy
+กรมท่า
+
+Record shop
+ร้านแผ่นเสียง
+
+Greenhouse
+เรือนกระจก
+
+Forest
+ป่า
+
+Arcade
+ตู้เกม
+
+Far out
+ไกลสุดขอบฟ้า
+
+Bare
+เปล่า ๆ
+
+No tile
+ไม่มีไทล์
+
+Late shift
+กะดึก
+
+Glow
+เรืองแสง
+
+Rings
+วงแหวน
+
+Black
+ดำ
+
+Cartridge
+ตลับเกม
+
+Lines
+เส้น
+
+Typewriter
+พิมพ์ดีด
+
+Soft play
+ของเล่นนุ่ม
+
+Minimal
+เรียบง่าย
+
+Friendly
+เป็นมิตร
+
+Cover
+ปกเพลง
+
+Dots
+จุด
+
+Before
+ก่อนหน้า
+
+Go back to how it was
+กลับไปเป็นแบบเดิม
+
+Save this one…
+บันทึกแบบนี้…
+
+Drops
+หยดน้ำ
+
+Leaves
+ใบไม้
+
+Frame
+กรอบ
+
+Roman
+โรมัน
+
+Digital
+ดิจิทัล
+
+Clean
+สะอาดตา
+
+Bookish
+แบบหนังสือ
+
+Handwritten
+ลายมือ
+
+Comic
+การ์ตูน
+
+Style
+สไตล์
+
+Colour
+สี
+
+No colour
+ไม่มีสี
+
+Corners
+มุม
+
+Square to round.
+จากเหลี่ยมถึงมน
+
+Surprise me
+ทำให้ฉันแปลกใจ
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+ผสมลุคใหม่ให้ วอลเปเปอร์และวิดเจ็ตอยู่ที่เดิม
+
+Back to normal
+กลับเป็นปกติ
+
+Every style on this page, the way Flipside comes.
+ทุกสไตล์ในหน้านี้ แบบที่มากับ Flipside
+
+Reset
+รีเซ็ต
+
+Icons
+ไอคอน
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+ลายจุด เส้นขอบ และโมโน จะแสดงสีเมื่อเมาส์อยู่บนไอคอน
+
+Rounded
+มุมมน
+
+For the Tinted style.
+สำหรับสไตล์แต้มสี
+
+Stretch across the screen
+ยืดเต็มความกว้างจอ
+
+From one side to the other, like a taskbar.
+จากด้านหนึ่งถึงอีกด้าน เหมือนแถบงาน
+
+Open apps
+แอปที่เปิดอยู่
+
+Mark
+เครื่องหมาย
+
+Turned off right now. Picking one turns them back on.
+ตอนนี้ปิดอยู่ เลือกสักแบบเพื่อเปิดอีกครั้ง
+
+Black or white, whichever shows best
+ดำหรือขาว แล้วแต่ว่าแบบไหนเห็นชัดกว่า
+
+Top bar
+แถบบน
+
+Not for Shade or None.
+ใช้กับเงาหรือไม่มีไม่ได้
+
+Cover takes its colour from the song that's playing.
+ปกเพลงใช้สีจากเพลงที่กำลังเล่น
+
+Always dark enough to read.
+มืดพอให้อ่านได้เสมอ
+
+Widgets you've given their own colours keep them.
+วิดเจ็ตที่คุณกำหนดสีเองจะใช้สีนั้นต่อไป
+
+Clock
+นาฬิกา
+
+Menus, search and control centre
+เมนู การค้นหา และศูนย์ควบคุม
+
+Letters
+ตัวอักษร
+
+Font
+ฟอนต์
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+โหมดสว่างและมืดกับความใสของกระจกอยู่ในลักษณะ บันทึกลุคทั้งหมดได้ในชุดแต่ง
+
+The time on a glass dial.
+เวลาบนหน้าปัดกระจก
+
+PC stats
+สถานะเครื่อง
+
+Processor, memory and storage.
+โปรเซสเซอร์ หน่วยความจำ และพื้นที่จัดเก็บ
+
+Calendar
+ปฏิทิน
+
+Today and the month around it.
+วันนี้และทั้งเดือน
+
+Now playing
+กำลังเล่น
+
+The song, its cover and buttons, with bars that follow the sound.
+เพลง ปก และปุ่ม พร้อมแท่งที่ขยับตามเสียง
+
+The words, in time with the song.
+เนื้อเพลงตามจังหวะเพลง
+
+Visualizer
+ภาพเสียง
+
+Just the bars, moving to your music.
+เฉพาะแท่งที่ขยับตามเพลงของคุณ
+
+Click to start. Scroll on it to change the minutes.
+คลิกเพื่อเริ่ม เลื่อนบนวิดเจ็ตเพื่อเปลี่ยนนาที
+
+The time in three places.
+เวลาในสามที่
+
+One of your pictures, on your desktop.
+รูปของคุณหนึ่งรูปบนเดสก์ท็อป
+
+Processor
+โปรเซสเซอร์
+
+Memory
+หน่วยความจำ
+
+Storage
+พื้นที่จัดเก็บ
+
+Done editing
+แก้ไขเสร็จแล้ว
+
+Edit widgets
+แก้ไขวิดเจ็ต
+
+Hide this widget
+ซ่อนวิดเจ็ตนี้
+
+Put widgets back in the corner
+นำวิดเจ็ตกลับไปที่มุม
+
+Widget Settings…
+การตั้งค่าวิดเจ็ต…
+
+Sky
+ท้องฟ้า
+
+Your own
+ของคุณเอง
+
+Square
+จัตุรัส
+
+Wide
+กว้าง
+
+Music bars
+แท่งดนตรี
+
+Nothing playing
+ไม่มีอะไรเล่นอยู่
+
+Play something in any app
+เล่นอะไรสักอย่างในแอปไหนก็ได้
+
+Lyrics are off
+เนื้อเพลงปิดอยู่
+
+This player doesn't say where it is
+ตัวเล่นนี้ไม่บอกตำแหน่ง
+
+Asks lrclib.net for the words of each song
+ขอเนื้อเพลงแต่ละเพลงจาก lrclib.net
+
+Turn on
+เปิด
+
+Click to stop
+คลิกเพื่อหยุด
+
+min focus
+นาทีโฟกัส
+
+Tomorrow
+พรุ่งนี้
+
+Yesterday
+เมื่อวาน
+
+Today
+วันนี้
+
+Click to choose a photo
+คลิกเพื่อเลือกรูป
+
+That photo isn't there any more
+รูปนั้นไม่อยู่แล้ว
+
+Choose a photo
+เลือกรูป
+
+Time with seconds
+เวลาพร้อมวินาที
+
+Greeting
+คำทักทาย
+
+Battery
+แบตเตอรี่
+
+Song
+เพลง
+
+Artist
+ศิลปิน
+
+Large
+ใหญ่
+
+Good night
+ราตรีสวัสดิ์
+
+Good morning
+อรุณสวัสดิ์
+
+Good afternoon
+สวัสดีตอนบ่าย
+
+Good evening
+สวัสดีตอนเย็น
+
+Plugged in
+เสียบปลั๊กอยู่
+
+No timer
+ไม่มีการจับเวลา
+
+Empty
+ว่าง
+
+Choose a photo…
+เลือกรูป…
+
+Change this widget…
+เปลี่ยนวิดเจ็ตนี้…
+
+Colour…
+สี…
+
+Your own…
+ของคุณเอง…
+
+Bluetooth
+Bluetooth
+
+Network
+เครือข่าย
+
+Now Playing
+กำลังเล่น
+
+Dark Mode
+โหมดมืด
+
+Night Light
+แสงกลางคืน
+
+Second Screen
+จอที่สอง
+
+Screenshot
+ภาพหน้าจอ
+
+Screen Recording
+บันทึกหน้าจอ
+
+Keep Awake
+ไม่ให้หลับ
+
+Focus
+โฟกัส
+
+Display
+จอแสดงผล
+
+Sound
+เสียง
+
+Not available
+ใช้ไม่ได้
+
+On
+เปิด
+
+This screen can't be dimmed from Windows
+หรี่จอนี้จาก Windows ไม่ได้
+
+Edit Controls
+แก้ไขตัวควบคุม
+
+Not Playing
+ไม่ได้เล่น
+
+No paired devices
+ไม่มีอุปกรณ์ที่จับคู่
+
+Bluetooth is off
+Bluetooth ปิดอยู่
+
+Bluetooth Settings…
+การตั้งค่า Bluetooth…
+
+Output
+เอาต์พุต
+
+Looking for speakers…
+กำลังหาลำโพง…
+
+Play something and it shows up here
+เล่นอะไรสักอย่างแล้วจะขึ้นที่นี่
+
+Time's up
+หมดเวลา
+
+Again
+อีกครั้ง
+
+Stop
+หยุด
+
++1 min
++1 นาที
+
+This player doesn't say where it is in the song
+ตัวเล่นนี้ไม่บอกว่าเพลงถึงไหน
+
+Stop the timer
+หยุดจับเวลา
+
+Music wallpapers…
+วอลเปเปอร์ดนตรี…
+
+Hide the Island
+ซ่อนเกาะ
+
+Island Settings…
+การตั้งค่าเกาะ…
+
+Connected
+เชื่อมต่อแล้ว
+
+Case
+เคส
+
+Empty Recycle Bin…
+ล้างถังรีไซเคิล…
+
+Rename…
+เปลี่ยนชื่อ…
+
+Take it apart
+แยกโฟลเดอร์
+
+Remove from Dock
+เอาออกจากด็อก
+
+Keep in Dock
+เก็บไว้ในด็อก
+
+Put in a folder…
+ใส่ในโฟลเดอร์…
+
+New folder
+โฟลเดอร์ใหม่
+
+Show in File Explorer
+แสดงใน File Explorer
+
+Dock Settings…
+การตั้งค่าด็อก…
+
+Take out of the folder
+นำออกจากโฟลเดอร์
+
+Name this folder
+ตั้งชื่อโฟลเดอร์นี้
+
+Cancel
+ยกเลิก
+
+Settings
+การตั้งค่า
+
+Files
+ไฟล์
+
+Actions
+การทำงาน
+
+Default apps
+แอปเริ่มต้น
+
+Browser, music, player
+เบราว์เซอร์ เพลง ตัวเล่น
+
+Resolution, scale, HDR
+ความละเอียด สเกล HDR
+
+Sound settings
+การตั้งค่าเสียง
+
+Speakers, microphone
+ลำโพง ไมโครโฟน
+
+Wi-Fi settings
+การตั้งค่า Wi-Fi
+
+Networks
+เครือข่าย
+
+Bluetooth & devices
+Bluetooth และอุปกรณ์
+
+Headphones, mice, phones
+หูฟัง เมาส์ โทรศัพท์
+
+Background
+พื้นหลัง
+
+Dark mode, accent
+โหมดมืด สีเน้น
+
+Themes
+ธีม
+
+Windows themes
+ธีม Windows
+
+Lock screen
+หน้าจอล็อก
+
+Picture, status
+รูปภาพ สถานะ
+
+Taskbar
+แถบงาน
+
+Icons, behaviour
+ไอคอน ลักษณะการทำงาน
+
+Start menu
+เมนูเริ่ม
+
+Layout, folders
+เค้าโครง โฟลเดอร์
+
+Installed apps
+แอปที่ติดตั้ง
+
+Uninstall, change
+ถอนการติดตั้ง เปลี่ยน
+
+Startup apps
+แอปเริ่มต้นระบบ
+
+What opens at sign-in
+สิ่งที่เปิดเมื่อลงชื่อเข้าใช้
+
+Windows Update
+Windows Update
+
+Get updates
+รับอัปเดต
+
+Free up space
+เพิ่มพื้นที่ว่าง
+
+Notifications
+การแจ้งเตือน
+
+Alerts, do not disturb
+การเตือน ห้ามรบกวน
+
+Power
+พลังงาน
+
+Screen and sleep times
+เวลาหน้าจอและสลีป
+
+Mouse
+เมาส์
+
+Speed, buttons
+ความเร็ว ปุ่ม
+
+Keyboard
+คีย์บอร์ด
+
+Typing, shortcuts
+การพิมพ์ ทางลัด
+
+Date & time
+วันที่และเวลา
+
+Time zone, clock
+เขตเวลา นาฬิกา
+
+Region, keyboards
+ภูมิภาค คีย์บอร์ด
+
+Accounts
+บัญชี
+
+Your info
+ข้อมูลของคุณ
+
+Privacy
+ความเป็นส่วนตัว
+
+Permissions
+สิทธิ์
+
+Gaming
+เกม
+
+Game mode, captures
+โหมดเกม การบันทึก
+
+Night light settings
+การตั้งค่าแสงกลางคืน
+
+Warmer colours
+สีอุ่นขึ้น
+
+Multitasking
+การทำงานหลายอย่าง
+
+Snap, desktops
+จัดหน้าต่าง เดสก์ท็อป
+
+About this PC
+เกี่ยวกับพีซีนี้
+
+Specs, name
+สเปก ชื่อ
+
+Troubleshoot
+แก้ปัญหา
+
+Fix problems
+แก้ไขข้อผิดพลาด
+
+Fonts
+ฟอนต์
+
+Add and view fonts
+เพิ่มและดูฟอนต์
+
+Accessibility
+การช่วยการเข้าถึง
+
+Text size, contrast
+ขนาดข้อความ คอนทราสต์
+
+Printers & scanners
+เครื่องพิมพ์และสแกนเนอร์
+
+Add a printer
+เพิ่มเครื่องพิมพ์
+
+Private networks
+เครือข่ายส่วนตัว
+
+Switch light and dark
+สลับสว่างและมืด
+
+Warmer screen colours
+สีหน้าจออุ่นขึ้น
+
+Lock this PC
+ล็อกพีซีนี้
+
+Put this PC to sleep
+ให้พีซีนี้หลับ
+
+Stop this PC sleeping, or let it sleep again
+ไม่ให้พีซีหลับ หรือให้หลับได้อีกครั้ง
+
+Restart
+รีสตาร์ท
+
+Asks first
+ถามก่อน
+
+Shut Down
+ปิดเครื่อง
+
+Empty Recycle Bin
+ล้างถังรีไซเคิล
+
+Capture part of the screen
+จับภาพบางส่วนของหน้าจอ
+
+Record Screen
+บันทึกหน้าจอ
+
+Record a video
+บันทึกวิดีโอ
+
+Hide every window
+ซ่อนทุกหน้าต่าง
+
+See everything that's open
+ดูทุกอย่างที่เปิดอยู่
+
+Mute
+ปิดเสียง
+
+Turn sound on or off
+เปิดหรือปิดเสียง
+
+Play or Pause
+เล่นหรือหยุดชั่วคราว
+
+Control your music
+ควบคุมเพลงของคุณ
+
+Next Track
+เพลงถัดไป
+
+Skip this song
+ข้ามเพลงนี้
+
+5 Minute Timer
+จับเวลา 5 นาที
+
+Counts down at the top
+นับถอยหลังด้านบน
+
+10 Minute Timer
+จับเวลา 10 นาที
+
+25 Minute Timer
+จับเวลา 25 นาที
+
+Stop Timer
+หยุดจับเวลา
+
+Ends the countdown
+จบการนับถอยหลัง
+
+Wallpapers
+วอลเปเปอร์
+
+Browse them on the whole screen
+เรียกดูแบบเต็มจอ
+
+Change the whole look with one click
+เปลี่ยนลุคทั้งหมดในคลิกเดียว
+
+Undo Setup
+เลิกใช้ชุดแต่ง
+
+Go back to how your desktop was
+กลับไปเป็นเดสก์ท็อปแบบเดิม
+
+Put things on your desktop, or make your own
+วางของบนเดสก์ท็อป หรือทำเอง
+
+Show or hide the words of songs
+แสดงหรือซ่อนเนื้อเพลง
+
+Focus Timer
+ตัวจับเวลาโฟกัส
+
+Starts the minutes you picked for the focus widget
+เริ่มตามนาทีที่เลือกไว้ในวิดเจ็ตโฟกัส
+
+Look, dock and bar
+ลุค ด็อก และแถบ
+
+Bring back the normal taskbar
+นำแถบงานปกติกลับมา
+
+Setup, changes the whole look
+ชุดแต่ง เปลี่ยนลุคทั้งหมด
+
+Calculator · Press Enter to copy
+เครื่องคิดเลข · กด Enter เพื่อคัดลอก
+
+Timer · Press Enter to start
+จับเวลา · กด Enter เพื่อเริ่ม
+
+Web · Your browser
+เว็บ · เบราว์เซอร์ของคุณ
+
+App
+แอป
+
+Search apps
+ค้นหาแอป
+
+Run
+รัน
+
+Moving
+แบบขยับ
+
+Your Windows wallpaper
+วอลเปเปอร์ Windows ของคุณ
+
+Picture
+รูปภาพ
+
+Video
+วิดีโอ
+
+Asking Wallpaper Engine…
+กำลังถาม Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+ค่อย ๆ ปรากฏ เพราะ Wallpaper Engine เป็นตัวแสดงเอง
+
+Next kind
+ชนิดถัดไป
+
+Use it
+ใช้แบบนี้
+
+Close
+ปิด
+
+Silk
+ผ้าไหม
+
+Tide
+กระแสน้ำ
+
+Dunes
+เนินทราย
+
+Fern
+เฟิร์น
+
+Petals
+กลีบดอก
+
+Graphite
+กราไฟต์
+
+Cut paper
+กระดาษตัด
+
+Marbled ink
+หมึกลายหินอ่อน
+
+Retro print
+งานพิมพ์ย้อนยุค
+
+Black hole
+หลุมดำ
+
+Galaxy
+กาแล็กซี
+
+Eclipse
+สุริยุปราคา
+
+Bars
+แท่ง
+
+Dot matrix
+ดอตเมทริกซ์
+
+Ring
+วงแหวน
+
+Wave
+คลื่น
+
+Ridges
+สันเขา
+
+Record
+แผ่นเสียง
+
+Ripples
+ระลอกน้ำ
+
+Skyline
+เส้นขอบฟ้าเมือง
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine ไม่ยอมแสดงแบบนี้ เปิด Wallpaper Engine แล้วเลือกจากที่นั่น
+
+This wallpaper couldn't be shown.
+แสดงวอลเปเปอร์นี้ไม่ได้
+
+That video isn't there any more.
+วิดีโอนั้นไม่อยู่แล้ว
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows เล่นวิดีโอนี้ไม่ได้ ลอง MP4 (H.264)
+
+There's no picture in this video.
+วิดีโอนี้ไม่มีภาพ
+
+Top left
+บนซ้าย
+
+Top right
+บนขวา
+
+Bottom left
+ล่างซ้าย
+
+Bottom right
+ล่างขวา
+
+All apps
+แอปทั้งหมด
+
+Show the desktop
+แสดงเดสก์ท็อป
+
+All open windows
+หน้าต่างที่เปิดทั้งหมด
+
+Lock the PC
+ล็อกพีซี
+
+Push your mouse into the glowing corner
+ดันเมาส์ไปที่มุมที่เรืองแสง
+
+Skip
+ข้าม
+
+That's a hot corner!
+นั่นแหละมุมลัด!
+
+You're all set
+พร้อมแล้ว
+
+Set more corners
+ตั้งมุมเพิ่ม
+
+Looking for the lyrics…
+กำลังหาเนื้อเพลง…
+
+No timed lyrics for this one
+เพลงนี้ไม่มีเนื้อแบบจับเวลา
+
+Looking…
+กำลังหา…
+
+You have the newest version.
+คุณใช้เวอร์ชันล่าสุดแล้ว
+
+Restarting…
+กำลังรีสตาร์ท…
+
+See if there's a newer Flipside.
+ดูว่ามี Flipside ใหม่กว่านี้ไหม
+
+Update
+อัปเดต
+
+Check
+ตรวจสอบ
+
+A new version
+เวอร์ชันใหม่
+
+Couldn't reach GitHub. Try again later.
+ติดต่อ GitHub ไม่ได้ ลองใหม่ภายหลัง
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside เปลี่ยนไฟล์ในโฟลเดอร์ของตัวเองไม่ได้ ให้รับเวอร์ชันใหม่จาก GitHub แทน
+
+The download came through damaged, so nothing was changed. Try again.
+ไฟล์ดาวน์โหลดเสียหาย จึงไม่มีอะไรเปลี่ยน ลองอีกครั้ง
+
+The download stopped, so nothing was changed. Try again.
+การดาวน์โหลดหยุดลง จึงไม่มีอะไรเปลี่ยน ลองอีกครั้ง
+
+Flipside will be back in a moment.
+Flipside จะกลับมาในอีกสักครู่
+
+The update didn't work
+อัปเดตไม่สำเร็จ
+
+Would you like to update?
+ต้องการอัปเดตไหม
+
+All your settings are just how you left them.
+การตั้งค่าทั้งหมดยังเหมือนที่คุณทิ้งไว้
+
+Not now
+ยังไม่ใช่ตอนนี้
+
+Yes, update
+ใช่ อัปเดตเลย
+
+Open GitHub
+เปิด GitHub
+
+Nice
+เยี่ยม
+
+What's new in Flipside
+มีอะไรใหม่ใน Flipside
+
+Welcome to Flipside
+ยินดีต้อนรับสู่ Flipside
+
+Continue
+ดำเนินการต่อ
+
+Start using Flipside
+เริ่มใช้ Flipside
+
+How do you want it laid out?
+อยากจัดวางแบบไหน
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+เลือกแล้วดูหน้าจอเปลี่ยน เปลี่ยนใจทีหลังได้ในการตั้งค่า
+
+Dock and top bar
+ด็อกและแถบบน
+
+The full Flipside look
+ลุค Flipside เต็มรูปแบบ
+
+Just the dock
+เฉพาะด็อก
+
+Nothing at the top
+ไม่มีอะไรด้านบน
+
+Just the top bar
+เฉพาะแถบบน
+
+Keeps the Windows taskbar
+เก็บแถบงาน Windows ไว้
+
+Show it on
+แสดงบน
+
+Every monitor
+ทุกจอ
+
+My main monitor only
+เฉพาะจอหลัก
+
+It comes straight back if you quit Flipside.
+จะกลับมาทันทีถ้าคุณออกจาก Flipside
+
+Your dock
+ด็อกของคุณ
+
+You've chosen the layout without a dock, so there's nothing to set here.
+คุณเลือกแบบไม่มีด็อก จึงไม่มีอะไรให้ตั้งที่นี่
+
+Show the dock after all
+แสดงด็อกอยู่ดี
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+ตอนนี้อยู่ด้านล่างของจอ ปรับพวกนี้แล้วดูผล จากนั้นลากเมาส์ผ่านด็อก
+
+How much icons grow
+ไอคอนขยายแค่ไหน
+
+When your mouse is over them.
+เมื่อเมาส์อยู่บนไอคอน
+
+Show open windows
+แสดงหน้าต่างที่เปิด
+
+Small live pictures when you hover over an app.
+ภาพสดขนาดเล็กเมื่อวางเมาส์บนแอป
+
+The Island and widgets
+เกาะและวิดเจ็ต
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+วิดเจ็ตอยู่บนวอลเปเปอร์ หลังหน้าต่าง คุณจะเห็นเมื่อเสร็จจากตรงนี้
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+แคปซูลด้านบนที่โผล่มาเมื่อมีเพลง ปรับเสียง หรือจับเวลา วางเมาส์ค้างเพื่อเปิด ถ้าจะจับเวลา เปิดการค้นหาแล้วพิมพ์ “timer 10”
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+จะล็อกอยู่กับที่ เปิดตัวเลือกนี้เพื่อลากหลังจากเสร็จตรงนี้ แล้วคลิกเครื่องหมายถูกสีน้ำเงินเพื่อล็อกอีกครั้ง
+
+Pick your look
+เลือกลุคของคุณ
+
+This changes the dock, the menus and every panel.
+เปลี่ยนด็อก เมนู และทุกแผง
+
+Changes Windows and your apps too.
+เปลี่ยน Windows และแอปของคุณด้วย
+
+Icon colour
+สีไอคอน
+
+Sound and everyday things
+เสียงและเรื่องประจำวัน
+
+The volume changes as you move it.
+เสียงเปลี่ยนไปขณะที่คุณเลื่อน
+
+Volume
+ระดับเสียง
+
+Shortcuts like Win+E still work.
+ทางลัดอย่าง Win+E ยังใช้ได้
+
+Red closes, yellow minimises, green fills the screen.
+แดงปิด เหลืองย่อ เขียวเต็มจอ
+
+Windows pour into the dock
+หน้าต่างไหลเข้าด็อก
+
+When you open, close or minimise them.
+เมื่อคุณเปิด ปิด หรือย่อ
+
+How to use it
+วิธีใช้
+
+Try them now if you like. Click anywhere else to close what opens.
+ลองตอนนี้ได้เลย คลิกที่อื่นเพื่อปิดสิ่งที่เปิดขึ้นมา
+
+Tap the Windows key
+แตะปุ่ม Windows
+
+Click the magnifying glass at the top
+คลิกแว่นขยายด้านบน
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+คลิกแอปเพื่อเปิด คลิกอีกครั้งเพื่อย่อ ลากเพื่อจัดเรียง คลิกขวาเพื่อดูเพิ่มเติม
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+เมนูทางซ้ายเป็นของแอปที่คุณใช้อยู่ เพลง เสียง และนาฬิกาอยู่ทางขวา
+
+Control centre
+ศูนย์ควบคุม
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+สวิตช์เล็กสองอันใกล้นาฬิกา เสียง ความสว่าง โหมดมืด และภาพหน้าจอ
+
+Window buttons
+ปุ่มหน้าต่าง
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+อยู่ทางขวาของทุกหน้าต่าง แดงปิด เหลืองย่อ เขียวเต็มจอ
+
+Ask an AI
+ถาม AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+เลือก Claude, ChatGPT, Gemini, Muse หรือตัวที่ทำงานบนเครื่องคุณ ไม่มีอะไรถูกส่งจนกว่าคุณจะถาม
+
+Settings and quitting
+การตั้งค่าและการออก
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+ค้นหา "Flipside" เพื่อเปิดการตั้งค่า หรือ "ออกจาก Flipside" เพื่อกลับไปใช้ Windows ปกติ
+
+This is what it looks like once you've picked one.
+หน้าตาเป็นแบบนี้เมื่อคุณเลือกแล้ว
+
+Easiest
+ง่ายที่สุด
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+แอป Claude หรือเว็บไซต์ ChatGPT คำถามของคุณจะเปิดที่นั่น พร้อมส่ง
+
+Free, right in the bar
+ฟรี ในแถบเลย
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini ด้วยคีย์ฟรีจาก Google หรือ Ollama ที่ทำงานบนเครื่องคุณเอง
+
+With your own API key
+ใช้คีย์ API ของคุณเอง
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT หรือ Muse ในแถบ คุณจ่ายให้พวกเขาตามที่ใช้
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+คลิก เพิ่ม AI ในแถบบนเพื่อเลือก จะข้ามก็ได้
+
+Ask your AI
+ถาม AI ของคุณ
+
+Allow user tracking?
+อนุญาตการติดตามผู้ใช้ไหม
+
+It shows the person who makes Flipside how many people are using it.
+ช่วยให้ผู้สร้าง Flipside รู้ว่ามีคนใช้อยู่กี่คน
+
+What it sends
+ส่งอะไรบ้าง
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+แจ้งว่า Flipside เปิดอยู่ ทุกสิบนาที พร้อมเวอร์ชันและรหัสสุ่มที่เปลี่ยนทุกครั้งที่เริ่ม
+
+What it never sends
+ไม่เคยส่งอะไร
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+ชื่อ ไฟล์ หรือสิ่งที่คุณทำบนเครื่อง ที่อยู่อินเทอร์เน็ตของคุณไม่ถูกบันทึก
+
+Yes, allow
+ใช่ อนุญาต
+
+No thanks
+ไม่ ขอบคุณ
+
+You can change this any time in Settings, under About.
+เปลี่ยนได้ทุกเมื่อในการตั้งค่า หัวข้อเกี่ยวกับ
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+คลิกไอคอน Flipside ที่มุมซ้ายบนเพื่อเปิดการตั้งค่า หรือเพื่อออกและกลับไปใช้ Windows ปกติ\nดูหน้านี้อีกครั้งได้จากการตั้งค่า หัวข้อเกี่ยวกับ
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+ค้นหา "Flipside" เพื่อเปิดการตั้งค่า หรือ "ออกจาก Flipside" เพื่อกลับไปใช้ Windows ปกติ\nดูหน้านี้อีกครั้งได้จากการตั้งค่า หัวข้อเกี่ยวกับ
+
+It didn't send. Check your internet and try again.
+ส่งไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง
+
+Your complaint
+เรื่องร้องเรียนของคุณ
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+ส่งสิ่งที่คุณเขียน เวอร์ชัน Flipside และเวอร์ชัน Windows โปรดอย่าใส่ชื่อ รหัสผ่าน หรือเรื่องส่วนตัว
+
+Send
+ส่ง
+
+Write a few words first.
+เขียนสักสองสามคำก่อน
+
+Sending…
+กำลังส่ง…
+
+Something wrong?
+มีอะไรผิดปกติไหม
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+บอกผู้สร้าง Flipside ได้เลย อ่านทุกข้อความ แต่ตอบกลับจากที่นี่ไม่ได้
+
+Complaints
+เรื่องร้องเรียน
+
+Test
+ทดสอบ
+
+Server and Clients
+เซิร์ฟเวอร์และไคลเอนต์
+
+Find in All Scripts
+ค้นหาในทุกสคริปต์
+
+Recent places
+Place ล่าสุด
+
+Play
+เล่น
+
+Play or Stop
+เล่นหรือหยุด
+
+Pause
+หยุดชั่วคราว
+
+Next Frame
+เฟรมถัดไป
+
+Build Settings…
+การตั้งค่าบิลด์…
+
+Build and Run
+บิลด์และรัน
+
+Recent projects
+โปรเจกต์ล่าสุด
+
+Start Debugging
+เริ่มดีบัก
+
+Run Without Debugging
+รันโดยไม่ดีบัก
+
+Command Palette…
+ชุดคำสั่ง…
+
+Go to File…
+ไปที่ไฟล์…
+
+Find in All Files
+ค้นหาในทุกไฟล์
+
+Render
+เรนเดอร์
+
+Render Image
+เรนเดอร์ภาพ
+
+Render Animation
+เรนเดอร์แอนิเมชัน
+
+Play Animation
+เล่นแอนิเมชัน
+
+Recent files
+ไฟล์ล่าสุด
+
+Speakers
+ลำโพง
+
+Not connected
+ไม่ได้เชื่อมต่อ
+
+Data
+ข้อมูล
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+ลบทุกอย่างในถังรีไซเคิลถาวรไหม ย้อนกลับไม่ได้
+
+Restart your PC now? Save your work first.
+รีสตาร์ทเครื่องตอนนี้ไหม บันทึกงานก่อน
+
+Shut down your PC now? Save your work first.
+ปิดเครื่องตอนนี้ไหม บันทึกงานก่อน
+
+Stopped.
+หยุดแล้ว
+
+Choose your AI
+เลือก AI ของคุณ
+
+Switch AI
+เปลี่ยน AI
+
+Try again
+ลองอีกครั้ง
+
+Settings, AI
+การตั้งค่า, AI
+
+AI settings
+การตั้งค่า AI
+
+Google gives you one free.
+Google ให้ฟรีหนึ่งอัน
+
+Making one is free, then you pay for what you use.
+สร้างฟรี จากนั้นจ่ายตามที่ใช้
+
+Add key
+เพิ่มคีย์
+
+Ask, and it opens in Claude
+ถามแล้วจะเปิดใน Claude
+
+Ask, and it opens in ChatGPT
+ถามแล้วจะเปิดใน ChatGPT
+
+Claude app
+แอป Claude
+
+Free, no key. Opens your question in the Claude app or website.
+ฟรี ไม่ต้องใช้คีย์ เปิดคำถามในแอปหรือเว็บไซต์ Claude
+
+ChatGPT website
+เว็บไซต์ ChatGPT
+
+Free, no key. Opens your question in your browser.
+ฟรี ไม่ต้องใช้คีย์ เปิดคำถามในเบราว์เซอร์
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+ฟรี ไม่ต้องใช้คีย์ ทำงานบนเครื่องคุณเอง ไม่มีอะไรออกไปข้างนอก
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+ต้องใช้คีย์ Google มีระดับฟรี และอาจใช้สิ่งที่คุณพิมพ์เพื่อปรับปรุงผลิตภัณฑ์
+
+Get a key
+รับคีย์
+
+Needs an API key. You pay Anthropic for what you use.
+ต้องใช้คีย์ API คุณจ่ายให้ Anthropic ตามที่ใช้
+
+Needs an API key. You pay OpenAI for what you use.
+ต้องใช้คีย์ API คุณจ่ายให้ OpenAI ตามที่ใช้
+
+Needs an API key. You pay Meta for what you use.
+ต้องใช้คีย์ API คุณจ่ายให้ Meta ตามที่ใช้
+
+Counting
+การนับ
+
+Count me
+นับฉันด้วย
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+แสดงให้ผู้สร้าง Flipside เห็นว่ามีอีกหนึ่งเครื่องเปิดอยู่ และเป็นเวอร์ชันใด ไม่เคยบอกว่าคุณเป็นใคร
+
+left
+ซ้าย
+
+right
+ขวา
+
+bottom
+ล่าง
+
+top left
+ซ้ายบน
+
+top right
+ขวาบน
+
+bottom left
+ซ้ายล่าง
+
+bottom right
+ขวาล่าง
+
+Folder
+โฟลเดอร์
+
+Speaks your language
+พูดภาษาของคุณ
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+เลือกในการตั้งค่า หัวข้อทั่วไป และวันละครั้งจะมีโน้ตเล็ก ๆ ชี้สิ่งที่คุณยังไม่ได้ลอง
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+ชุดแต่งเปลี่ยนวอลเปเปอร์ สี ไอคอน ด็อก และวิดเจ็ตพร้อมกัน อยู่ในการตั้งค่า หัวข้อชุดแต่ง และย้อนกลับได้ทุกเมื่อ
+
+Make every part your own
+ทำให้ทุกส่วนเป็นของคุณ
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+ไอคอนสิบเอ็ดสไตล์ แปดรูปทรง และสไตล์แยกสำหรับด็อก แถบบน เกาะ วิดเจ็ต นาฬิกา และฟอนต์ ไปที่การตั้งค่า แล้วสไตล์
+
+See your wallpapers big
+ดูวอลเปเปอร์แบบใหญ่
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+คลิกโลโก้ Flipside แล้ววอลเปเปอร์ ของ Wallpaper Engine ก็อยู่ที่นั่นด้วยถ้าคุณมี
+
+Says hello to your AirPods
+ทักทาย AirPods ของคุณ
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+เมื่อ AirPods, iPhone หรืออุปกรณ์ที่จับคู่ไว้เชื่อมต่อ เกาะจะแสดงให้เห็น พร้อมแบตเตอรี่ถ้าทราบ ไปที่การตั้งค่า แล้วเกาะ
+
+Lyrics, and wallpapers that hear music
+เนื้อเพลง และวอลเปเปอร์ที่ได้ยินเพลง
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+วางเมาส์ค้างบนเกาะเพื่อเปิดตัวเล่นเต็ม เนื้อเพลงปิดอยู่จนกว่าคุณจะเปิด วอลเปเปอร์ใหม่แปดแบบขยับตามเพลง
+
+Make your own widgets
+ทำวิดเจ็ตของคุณเอง
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+เลือกสิ่งที่แสดงและให้สีเฉพาะแต่ละอัน ยังมีกำลังเล่น ตัวจับเวลาโฟกัส นาฬิกาโลก และรูปถ่าย
+
+Dotted icons and folders
+ไอคอนลายจุดและโฟลเดอร์
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+ไอคอนลายจุดจะสว่างเต็มสีใต้เมาส์ ลากแอปหนึ่งไปบนอีกแอปในด็อกเพื่อสร้างโฟลเดอร์
+
+For people who make things
+สำหรับคนที่สร้างสรรค์สิ่งต่าง ๆ
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender และ VS Code มีเมนูของตัวเองในแถบบน คลิกขวาในด็อกเพื่อดูโปรเจกต์ล่าสุด
+
+AI
+AI
+
+Search languages
+ค้นหาภาษา
+
+No language with that name.
+ไม่มีภาษาชื่อนี้
+
+Choose your language
+เลือกภาษาของคุณ
+
+You can change it later in Settings, under General.
+เปลี่ยนทีหลังได้ในการตั้งค่า หัวข้อทั่วไป
+
+Write a script that says hello
+เขียนสคริปต์ที่พูดว่าสวัสดี
+
+Here's one in Python:
+นี่คือตัวอย่างใน Python:
+
+Save it as *hello.py*, then run it.
+บันทึกเป็น *hello.py* แล้วรัน
+
+Save it as hello.py, then run it.
+บันทึกเป็น hello.py แล้วรัน
+
+Example, not a real answer
+ตัวอย่าง ไม่ใช่คำตอบจริง
+
+Got an idea for dinner tonight?
+คืนนี้กินอะไรดี มีไอเดียไหม
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*พาสต้าเนยกระเทียม*ดีไหม ใช้เวลาราว 15 นาที และคุณน่าจะมีของเกือบครบแล้ว
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+พาสต้าเนยกระเทียมดีไหม ใช้เวลาราว 15 นาที และคุณน่าจะมีของเกือบครบแล้ว
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+ดันไปที่มุม{0}เมื่อไรก็ได้เพื่อ “{1}” ถ้าจะเปลี่ยน ไปที่การตั้งค่า แล้วเดสก์ท็อปและด็อก
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+ตอนนี้อยู่ด้าน{0}ของจอ ปรับพวกนี้แล้วดูผล จากนั้นลากเมาส์ผ่านด็อก
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+ไปให้สุดขอบ{0}ของจอแล้วค้างไว้สักครู่
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} พร้อมแล้ว เป็นรุ่นเบต้า อาจมีบั๊กบ้าง
+
+Push your mouse to the {0} edge to bring it back.
+ดันเมาส์ไปที่ขอบ{0}เพื่อเรียกกลับมา
+
+{0} needs a key first. Add one in Settings, AI.
+{0} ต้องมีคีย์ก่อน เพิ่มในการตั้งค่า, AI
+
+{0} is ready. Your settings stay as they are.
+{0} พร้อมแล้ว การตั้งค่าของคุณยังเหมือนเดิม
+
+{0}, then type an app, a file or a setting.
+{0} แล้วพิมพ์ชื่อแอป ไฟล์ หรือการตั้งค่า
+
+{0} needs a key before it can answer here. 
+{0} ต้องมีคีย์ก่อนจึงจะตอบที่นี่ได้ 
+
+Tap the Windows key or press {0}
+แตะปุ่ม Windows หรือกด {0}
+
+What should the {0} corner do?
+มุม{0}จะทำอะไร
+
+Search “{0}” on the web
+ค้นหา “{0}” บนเว็บ
+
+Windows Settings · {0}
+การตั้งค่า Windows · {0}
+
+Clipboard · Copied {0}
+คลิปบอร์ด · คัดลอก {0}
+
+Updated to version {0}
+อัปเดตเป็นเวอร์ชัน {0} แล้ว
+
+You have {0} monitors.
+คุณมี {0} จอ
+
+Start a timer for {0}
+เริ่มจับเวลา {0}
+
+You've tried {0} of {1}
+คุณลองแล้ว {0} จาก {1}
+
+Downloading {0}… {1}%
+กำลังดาวน์โหลด {0}… {1}%
+
+Folder · {0} items
+โฟลเดอร์ · {0} รายการ
+
+Ready, {0} models
+พร้อม {0} โมเดล
+
+Close {0} Windows
+ปิด {0} หน้าต่าง
+
+Downloading {0}
+กำลังดาวน์โหลด {0}
+
+Processor {0}%
+โปรเซสเซอร์ {0}%
+
+{0} is out now
+{0} ออกแล้ว
+
+You're on {0}
+คุณใช้ {0}
+
+Storage {0}%
+พื้นที่จัดเก็บ {0}%
+
+Battery {0}%
+แบตเตอรี่ {0}%
+
+Action · {0}
+การทำงาน · {0}
+
+Starting {0}
+กำลังเริ่ม {0}
+
+Version {0}
+เวอร์ชัน {0}
+
+Memory {0}%
+หน่วยความจำ {0}%
+
+{0} minutes
+{0} นาที
+
+{0} widget
+วิดเจ็ต {0}
+
+{0} lines
+{0} บรรทัด
+
+Press {0}
+กด {0}
+
+Hide {0}
+ซ่อน {0}
+
+Quit {0}
+ออกจาก {0}
+
+Line {0}
+บรรทัดที่ {0}
+
+{0} key
+คีย์ {0}
+
+{0} of {1}
+{0} จาก {1}
+
+Ask {0}
+ถาม {0}
+
+—  {0}
+—  {0}

@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Üveg
+
+Frosted
+Matt
+
+Pills
+Pirulák
+
+Shade
+Árnyék
+
+None
+Nincs
+
+Solid
+Tömör
+
+Desktop
+Asztal
+
+File
+Fájl
+
+Edit
+Szerkesztés
+
+View
+Nézet
+
+Go
+Ugrás
+
+Window
+Ablak
+
+Add AI
+AI hozzáadása
+
+Update Flipside…
+Flipside frissítése…
+
+About Flipside
+A Flipside névjegye
+
+About
+Névjegy
+
+Wallpapers…
+Háttérképek…
+
+Setups…
+Összeállítások…
+
+Settings…
+Beállítások…
+
+Appearance
+Megjelenés
+
+Report a problem…
+Hiba jelentése…
+
+Windows Settings…
+Windows-beállítások…
+
+Task Manager
+Feladatkezelő
+
+Sleep
+Alvó állapot
+
+Restart…
+Újraindítás…
+
+Shut Down…
+Leállítás…
+
+Lock Screen
+Képernyő zárolása
+
+Quit Flipside
+Kilépés a Flipside-ból
+
+New Window
+Új ablak
+
+Show Desktop
+Asztal megjelenítése
+
+New
+Új
+
+New Tab
+Új lap
+
+Open…
+Megnyitás…
+
+Save
+Mentés
+
+Print…
+Nyomtatás…
+
+Close Window
+Ablak bezárása
+
+Undo
+Visszavonás
+
+Redo
+Újra
+
+Cut
+Kivágás
+
+Copy
+Másolás
+
+Paste
+Beillesztés
+
+Select All
+Összes kijelölése
+
+Find…
+Keresés…
+
+Emoji & Symbols
+Emojik és szimbólumok
+
+Zoom In
+Nagyítás
+
+Zoom Out
+Kicsinyítés
+
+Actual Size
+Tényleges méret
+
+Reload
+Újratöltés
+
+Full Screen
+Teljes képernyő
+
+All Windows
+Minden ablak
+
+Back
+Vissza
+
+Forward
+Előre
+
+Home
+Kezdőlap
+
+Documents
+Dokumentumok
+
+Downloads
+Letöltések
+
+Pictures
+Képek
+
+This PC
+Ez a gép
+
+Recycle Bin
+Lomtár
+
+Minimise
+Kis méret
+
+Restore Size
+Méret visszaállítása
+
+Fill Screen
+Képernyő kitöltése
+
+Left Half
+Bal fél
+
+Right Half
+Jobb fél
+
+Try it
+Próbáld ki
+
+Wallpapers that move
+Mozgó háttérképek
+
+Twenty of them, and some dance to your music.
+Húsz van belőlük, és néhány a zenédre táncol.
+
+Pick one
+Válassz egyet
+
+Search everything
+Keress bármit
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Nyomd meg a Windows billentyűt, és kezdj el írni. Alkalmazások, fájlok és beállítások is előkerülnek.
+
+Peek at open windows
+Less be a nyitott ablakokba
+
+Rest your mouse on an app in the dock to see its windows live.
+Tartsd az egeret egy alkalmazáson a dokkban, és élőben látod az ablakait.
+
+Wi-Fi, sound and brightness
+Wi-Fi, hang és fényerő
+
+They're all behind this button, with dark mode and screenshots.
+Mind e gomb mögött van, a sötét móddal és a képernyőképekkel együtt.
+
+Open it
+Nyisd meg
+
+A whole new look in one click
+Teljesen új külső egy kattintással
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Egy összeállítás egyszerre cseréli a háttérképet, az ikonokat, a dokkot és a widgeteket.
+
+See them
+Megnézem
+
+Setups
+Összeállítások
+
+Set a timer by typing
+Állíts be időzítőt írással
+
+Open search and type “timer 10” for ten minutes.
+Nyisd meg a keresést, és írd be: „timer 10”, ez tíz perc.
+
+Put a clock on your desktop
+Tegyél órát az asztalra
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Vagy naptárt, fényképet, a gép adatait, vagy egy sajátot.
+
+Choose widgets
+Widgetek kiválasztása
+
+Widgets
+Widgetek
+
+Make a folder in the dock
+Készíts mappát a dokkban
+
+Drag one app onto another and hold it there for a moment.
+Húzz egy alkalmazást egy másikra, és tartsd ott egy pillanatig.
+
+Change every part
+Alakíts át mindent
+
+Icons, dock, top bar, clock and font each have their own styles.
+Az ikonoknak, a dokknak, a felső sávnak, az órának és a betűtípusnak is saját stílusai vannak.
+
+Open Styles
+Stílusok megnyitása
+
+Styles
+Stílusok
+
+Transparent
+Átlátszó
+
+Normal
+Normál
+
+Classic
+Klasszikus
+
+Scroll to change the volume
+Görgess a hangerőhöz
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Vidd az egeret a hangszóróra, és tekerd a görgőt. A jobb kattintás elnémítja.
+
+Hot corners
+Aktív sarkok
+
+Push your mouse into a corner of the screen to make something happen.
+Told az egeret a képernyő sarkába, és történik valami.
+
+Set one up
+Beállítok egyet
+
+Nothing
+Semmi
+
+Find what you copied earlier
+Találd meg, amit korábban másoltál
+
+Search looks through the things you've copied too.
+A keresés a kimásolt dolgaid között is néz.
+
+Clipboard
+Vágólap
+
+Keep your PC awake
+Tartsd ébren a gépet
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Hosszú letöltéshez kapcsold be az Ébren tartást, és nem alszik el.
+
+Show me
+Mutasd
+
+The dock can go on the side
+A dokk oldalra is kerülhet
+
+Left or right leaves more room for tall windows.
+Bal vagy jobb oldalon több hely marad a magas ablakoknak.
+
+Move it
+Áthelyezem
+
+Desktop & Dock
+Asztal és dokk
+
+Bottom
+Alul
+
+Do sums in search
+Számolj a keresőben
+
+Type something like 18*24 and press Enter to copy the answer.
+Írj be valamit, például 18*24, és az Enter kimásolja az eredményt.
+
+Sing along
+Énekelj vele
+
+The Island at the top can show the words in time with your music.
+A felső Sziget a zenével együtt mutathatja a dalszöveget.
+
+Turn on lyrics
+Dalszöveg bekapcsolása
+
+Island
+Sziget
+
+Right-click for more
+Jobb kattintás a továbbiakért
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Kattints jobb gombbal bármire a dokkban: rögzítheted, bezárhatod vagy új ablakot nyithatsz.
+
+Ask an AI from the top bar
+Kérdezz egy AI-t a felső sávból
+
+Connect the one you already use. Nothing is sent until you ask something.
+Csatlakoztasd azt, amit már használsz. Semmi nem megy el, amíg nem kérdezel.
+
+Choose one
+Válassz egyet
+
+Another tip
+Másik tipp
+
+Got it
+Értem
+
+Light
+Világos
+
+Auto
+Automatikus
+
+General
+Általános
+
+Wallpaper
+Háttérkép
+
+Menu Bar
+Menüsor
+
+Control Centre
+Vezérlőközpont
+
+Spotlight
+Spotlight
+
+Tips
+Tippek
+
+Search
+Keresés
+
+Same as Windows
+Mint a Windows
+
+Language
+Nyelv
+
+Flipside's own words. Apps and Windows keep theirs.
+Csak a Flipside saját szavai. Az alkalmazások és a Windows maradnak.
+
+Open Flipside when you sign in
+Flipside megnyitása bejelentkezéskor
+
+Starts with Windows.
+A Windowszal együtt indul.
+
+Hide the Windows taskbar
+A Windows tálcájának elrejtése
+
+It comes straight back when you quit Flipside.
+Azonnal visszajön, amint kilépsz a Flipside-ból.
+
+Show Flipside on every screen
+Flipside minden képernyőn
+
+The dock and the bar at the top appear on all your monitors.
+A dokk és a felső sáv az összes monitorodon megjelenik.
+
+Hide the Windows taskbar on my other screens too
+A Windows tálcájának elrejtése a többi képernyőn is
+
+Screenshots
+Képernyőképek
+
+Show Flipside in screenshots and recordings
+A Flipside látszódjon a képernyőképeken és felvételeken
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Amíg ez be van kapcsolva, az üveg állóképet mutat a mögötte lévőről, és ablakváltáskor frissül.
+
+Puts your normal taskbar back.
+Visszateszi a megszokott tálcát.
+
+Quit
+Kilépés
+
+Dark
+Sötét
+
+Clear to frosted.
+Az átlátszótól a mattig.
+
+Glass opacity
+Az üveg fedettsége
+
+Everything else
+Minden más
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ikonok, dokk, felső sáv, Sziget, widgetek, óra és betűtípus
+
+Each one has its own styles, shapes and colours.
+Mindegyiknek saját stílusai, formái és színei vannak.
+
+Dock
+Dokk
+
+Show the dock
+A dokk megjelenítése
+
+Size
+Méret
+
+Where it sits
+Hol legyen
+
+Left
+Bal
+
+Right
+Jobb
+
+Magnification
+Nagyítás
+
+Hide the dock
+A dokk elrejtése
+
+Never
+Soha
+
+When a window covers it
+Ha egy ablak eltakarja
+
+Always
+Mindig
+
+Covered
+Eltakarva
+
+Coloured window buttons
+Színes ablakgombok
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+A piros bezár, a sárga kis méretre tesz, a zöld teljes méretre. Azok az alkalmazások, amelyek elrejtik a gombjaikat más programok elől, megtartják a sajátjukat.
+
+Open and close animations
+Megnyitási és bezárási animációk
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Az ablakok a dokkból nőnek ki, és oda folynak vissza. A fő képernyőn.
+
+Never used them?
+Még sosem használtad?
+
+Try one out, it takes ten seconds.
+Próbálj ki egyet, tíz másodperc.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Told az egeret a képernyő sarkába, és tartsd ott egy pillanatig. Pihennek, amíg egy játék vagy videó kitölti a képernyőt.
+
+Apps
+Alkalmazások
+
+Show window previews
+Ablakok előnézete
+
+Rest the mouse on an app that's open.
+Tartsd az egeret egy nyitott alkalmazáson.
+
+Mark the apps that are open
+A nyitott alkalmazások jelölése
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Pontok, vonalak, ragyogás vagy keret. A Stílusoknál választhatsz.
+
+Show open apps that aren't kept in the dock
+Nem rögzített, nyitott alkalmazások mutatása
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Az ikonokat húzással rendezheted. Tarts egyet egy másik fölött, és mappa lesz belőlük. Húzd messze a dokktól az eltávolításhoz, vagy kattints rá jobb gombbal a megtartáshoz.
+
+Show the menu bar
+A menüsor megjelenítése
+
+24-hour clock
+24 órás óra
+
+Show seconds
+Másodpercek mutatása
+
+Other apps' tray icons
+Más alkalmazások tálcaikonjai
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+A sávban a « jelre kattintva mutathatod vagy rejtheted el őket. A kikapcsolás a Flipside következő indításakor lép életbe.
+
+The Island
+A Sziget
+
+Show the Island
+A Sziget megjelenítése
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Kis pirula a fő képernyő tetején. Zenénél és hangerőnél jön elő. Tartsd rajta az egeret a megnyitáshoz.
+
+Lyrics
+Dalszöveg
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+A dallal együtt mutatja a szavakat. Ehhez elküldi a dal címét, előadóját és hosszát az lrclib.net ingyenes dalszövegtárnak. Alapból ki van kapcsolva.
+
+When a device connects
+Amikor egy eszköz csatlakozik
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad vagy bármi, ami ezzel a géppel párosítva van. Mutatja a nevét, és ha tudható, a töltöttségét.
+
+Any device
+Bármilyen eszköz
+
+Apple only
+Csak Apple
+
+Off
+Ki
+
+Timer
+Időzítő
+
+Or open search and type “timer 10”.
+Vagy nyisd meg a keresést, és írd be: „timer 10”.
+
+Start a timer
+Időzítő indítása
+
+1 minute
+1 perc
+
+5 minutes
+5 perc
+
+10 minutes
+10 perc
+
+25 minutes
+25 perc
+
+1 hour
+1 óra
+
+Music
+Zene
+
+Music wallpapers
+Zenés háttérképek
+
+Eight that move to whatever your PC is playing.
+Nyolc, amely arra mozog, amit a géped játszik.
+
+Browse
+Böngészés
+
+Bars and wallpapers in
+Sávok és háttérképek színe
+
+The colour of everything that moves to music.
+Minden zenére mozgó dolog színe.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+A gép által lejátszott hangot hallgatják, soha nem a mikrofonodat. Semmi nem kerül felvételre, mentésre vagy elküldésre.
+
+Tiles
+Csempék
+
+Shortcut
+Gyorsbillentyű
+
+Opens search from anywhere.
+Bárhonnan megnyitja a keresést.
+
+Another program is using this shortcut. Try a different one.
+Ezt a gyorsbillentyűt más program használja. Próbálj másikat.
+
+Windows key opens search
+A Windows billentyű nyissa meg a keresést
+
+Tap it on its own. Shortcuts like Win+E still work.
+Nyomd meg önmagában. A Win+E és társai továbbra is működnek.
+
+Search files
+Fájlok keresése
+
+Uses Windows' own index of your user folder.
+A Windows saját indexét használja a felhasználói mappádhoz.
+
+Search clipboard history
+Keresés a vágólap előzményeiben
+
+Only if clipboard history is on in Windows (Win+V).
+Csak ha a vágólap előzményei be vannak kapcsolva a Windowsban (Win+V).
+
+Web
+Web
+
+Search with
+Kereső
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Üveg dokk, menüsor, vezérlőközpont és keresés Windows 10-hez és 11-hez.
+
+Welcome screen
+Üdvözlőképernyő
+
+Set everything up again, and see how it all works.
+Állíts be mindent újra, és nézd meg, hogyan működik.
+
+Open
+Megnyitás
+
+What's new
+Újdonságok
+
+The newest things in Flipside, in moving pictures.
+A Flipside legújabb dolgai mozgó képekben.
+
+Show
+Megjelenítés
+
+Get help, hear about new versions and show off your desktop.
+Kérj segítséget, értesülj az új verziókról, és mutasd meg az asztalodat.
+
+Join
+Csatlakozás
+
+Its files
+A fájljai
+
+Your settings and a log. They stay on this PC.
+A beállításaid és egy napló. Ezen a gépen maradnak.
+
+Updates
+Frissítések
+
+Newer versions
+Újabb verziók
+
+Look for new versions
+Új verziók keresése
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Naponta egyszer megkérdezi a GitHubtól, melyik a legújabb. Semmi nem települ, amíg meg nem nyomod a Frissítést.
+
+Everything Flipside can do that's easy to miss.
+Minden, amit a Flipside tud, és könnyű elsiklani felette.
+
+Point things out
+Mutass dolgokat
+
+A small note about something you haven't used yet. One a day at most.
+Kis cetli valamiről, amit még nem használtál. Naponta legfeljebb egy.
+
+Not tried yet
+Még nem próbáltad
+
+You've used these
+Ezeket már használtad
+
+Not chosen yet
+Még nincs kiválasztva
+
+Show the AI button
+AI gomb megjelenítése
+
+In the bar at the top of the screen.
+A képernyő tetején lévő sávban.
+
+Your AI
+A te AI-od
+
+Pick who answers your questions.
+Válaszd ki, ki feleljen a kérdéseidre.
+
+Model
+Modell
+
+Bigger models answer better and use up more.
+A nagyobb modellek jobban felelnek, és többet fogyasztanak.
+
+Checking…
+Ellenőrzés…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Külön ingyenes alkalmazás. A modellt a csevegésben a névre kattintva választhatod ki.
+
+Don't have it?
+Nincs meg?
+
+Get Ollama
+Ollama letöltése
+
+Not running
+Nem fut
+
+Running, no models yet
+Fut, még nincs modell
+
+Ready, 1 model
+Kész, 1 modell
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+A kulcsokat a Windows saját titkosítása zárja, így csak a te Windows-fiókod nyithatja ki őket ezen a gépen. A kulcsot csak ahhoz a céghez küldjük, amelyé.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+A Flipside semmit nem küld, amíg nem kérdezel, és akkor is csak a választott AI-nak. Nem menti a csevegéseidet, de az a cég megtarthatja, amit küldesz. A Claude- vagy ChatGPT-előfizetés nem tartalmaz kulcsot, ezért azokhoz a Claude alkalmazást vagy a ChatGPT webhelyét válaszd.
+
+Saved
+Mentve
+
+Flipside never shows it again.
+A Flipside többé nem mutatja meg.
+
+Remove
+Eltávolítás
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Ez nem tűnik kulcsnak. Másold ki újra, és illeszd be az egészet.
+
+Windows couldn't save that key.
+A Windows nem tudta menteni a kulcsot.
+
+Paste your key
+Illeszd be a kulcsod
+
+Google gives you a key for free
+A Google ingyen ad kulcsot
+
+Make a key
+Kulcs készítése
+
+Free use has a daily limit.
+Az ingyenes használatnak napi korlátja van.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Elkészíteni ingyenes. Minden kérdésért fizetsz, általában nagyon keveset.
+
+See them big
+Nézd meg nagyban
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Böngéssz mindent teljes képernyőn, a Wallpaper Engine-es képeidet is.
+
+Browse everything on the whole screen.
+Böngéssz mindent teljes képernyőn.
+
+How a new one arrives
+Hogyan jelenik meg az új
+
+Between Flipside's own wallpapers.
+A Flipside saját háttérképei között.
+
+Circle
+Kör
+
+Wipe
+Törlés
+
+Slide
+Csúszás
+
+Fade
+Áttűnés
+
+Motion
+Mozgás
+
+Turn it off to keep the picture still. That also saves power.
+Kapcsold ki, és a kép mozdulatlan marad. Energiát is spórol.
+
+Rest when you're away
+Pihenjen, amíg nem vagy itt
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Öt perc egér és billentyűzet nélkül, és a mozgás megáll, amíg vissza nem jössz. Zene vagy videó közben nem.
+
+Flowing colours
+Áramló színek
+
+Handmade
+Kézzel készült
+
+Space
+Világűr
+
+Moves to your music
+A zenédre mozognak
+
+Colour of the music ones
+A zenések színe
+
+It can follow the cover of the song that's playing.
+Követheti az éppen szóló dal borítóját.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Ezek a gép által lejátszott hangot hallgatják, soha nem a mikrofonodat. Semmi nem kerül felvételre, mentésre vagy elküldésre.
+
+Add a video
+Videó hozzáadása
+
+Choose a video
+Videó kiválasztása
+
+Your videos
+A videóid
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+A háttérképek hang nélkül mennek, és szünetelnek, ha ablak vagy játék takarja a képernyőt.
+
+From your Wallpaper Engine
+A Wallpaper Engine-edből
+
+Your Steam wallpapers
+A Steames háttérképeid
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Nagyban, névvel együtt. A Wallpaper Engine játssza le őket, ezért a Mozgás kapcsoló nem hat rájuk. A felnőtt jelölésűek kimaradnak.
+
+From the cover
+A borítóról
+
+White
+Fehér
+
+Blue
+Kék
+
+Green
+Zöld
+
+Amber
+Borostyán
+
+Coral
+Korall
+
+Pink
+Rózsaszín
+
+Violet
+Ibolya
+
+Remove from this list
+Eltávolítás a listáról
+
+Move them around
+Mozgatás
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+A helyükre vannak zárva, amíg ezt be nem kapcsolod. Húzd őket, ahová szeretnéd, majd kattints a kék pipára.
+
+1 line
+1 sor
+
+Change
+Módosítás
+
+Make your own
+Készíts sajátot
+
+Pick what it shows, how big and in which colours.
+Válaszd ki, mit mutasson, mekkorában és milyen színekkel.
+
+New widget
+Új widget
+
+My widget
+Saját widget
+
+Day
+Nap
+
+Medium
+Közepes
+
+Time
+Idő
+
+Huge
+Hatalmas
+
+Date
+Dátum
+
+Small
+Kicsi
+
+Yours
+Tieid
+
+Ready-made
+Készek
+
+Colours
+Színek
+
+Photo
+Fénykép
+
+No photo yet
+Még nincs fénykép
+
+Choose
+Kiválasztás
+
+Focus timer
+Fókuszidőzítő
+
+Minutes
+Perc
+
+World clocks
+Világórák
+
+Middle
+Közép
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+A widgetek a háttérképen, az ablakaid mögött vannak a fő képernyőn. Kattints rájuk jobb gombbal a továbbiakért.
+
+Text
+Szöveg
+
+Six letters and digits, like FF8800
+Hat betű és szám, például FF8800
+
+Tall
+Magas
+
+Big
+Nagy
+
+Name
+Név
+
+Shape
+Forma
+
+In the middle
+Középen
+
+Or against the left side.
+Vagy bal oldalra igazítva.
+
+Your own words
+A saját szavaid
+
+Hello
+Szia
+
+Turn lyrics on under Island to see the words.
+A szavakhoz kapcsold be a dalszöveget a Szigetnél.
+
+Line
+Sor
+
+Up
+Fel
+
+Down
+Le
+
+Add a line
+Sor hozzáadása
+
+Add
+Hozzáadás
+
+What it shows
+Mit mutat
+
+Pick a pair
+Válassz egy párt
+
+Or type your own.
+Vagy írd be a sajátodat.
+
+Finished?
+Kész vagy?
+
+It's already on your desktop.
+Már az asztalodon van.
+
+Delete
+Törlés
+
+Done
+Kész
+
+Changed your mind?
+Meggondoltad magad?
+
+Puts everything back to how it was before the last setup.
+Mindent visszaállít az utolsó összeállítás előttire.
+
+Go back
+Visszalépés
+
+Right-click one of yours to remove it.
+A sajátodat jobb kattintással távolíthatod el.
+
+Keep the way it looks now
+A mostani külső megtartása
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Menti a háttérképet, a színeket, az ikonokat, a dokkot és a widgeteket.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Az összeállítás a háttérképet, a világos vagy sötét módot, az ikonokat, a dokkot és a widgeteket cseréli. Az alkalmazásaid és minden más marad.
+
+Clear
+Átlátszó
+
+Outline
+Körvonal
+
+Default
+Alapértelmezett
+
+Tinted
+Színezett
+
+Bold
+Félkövér
+
+Pixel
+Pixel
+
+Pastel
+Pasztell
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Körök
+
+Dotted
+Pontozott
+
+Squares
+Négyzetek
+
+Hexagons
+Hatszögek
+
+Flowers
+Virágok
+
+After hours
+Zárás után
+
+Ink
+Tinta
+
+Sunday paper
+Vasárnapi újság
+
+Glass tiles
+Üvegcsempék
+
+Paper
+Papír
+
+Red
+Piros
+
+Sherbet
+Szörbet
+
+Butter
+Vaj
+
+Mint
+Menta
+
+Rose
+Rózsa
+
+Lilac
+Orgona
+
+Deep end
+Mély víz
+
+Navy
+Sötétkék
+
+Record shop
+Lemezbolt
+
+Greenhouse
+Üvegház
+
+Forest
+Erdő
+
+Arcade
+Játékterem
+
+Far out
+Messze kint
+
+Bare
+Csupasz
+
+No tile
+Nincs csempe
+
+Late shift
+Éjszakai műszak
+
+Glow
+Ragyogás
+
+Rings
+Gyűrűk
+
+Black
+Fekete
+
+Cartridge
+Kazetta
+
+Lines
+Vonalak
+
+Typewriter
+Írógép
+
+Soft play
+Puha játék
+
+Minimal
+Minimális
+
+Friendly
+Barátságos
+
+Cover
+Borító
+
+Dots
+Pontok
+
+Before
+Előtte
+
+Go back to how it was
+Vissza a régire
+
+Save this one…
+Mentsd el ezt…
+
+Drops
+Cseppek
+
+Leaves
+Levelek
+
+Frame
+Keret
+
+Roman
+Római
+
+Digital
+Digitális
+
+Clean
+Letisztult
+
+Bookish
+Könyves
+
+Handwritten
+Kézírásos
+
+Comic
+Képregényes
+
+Style
+Stílus
+
+Colour
+Szín
+
+No colour
+Nincs szín
+
+Corners
+Sarkok
+
+Square to round.
+A szögletestől a kerekig.
+
+Surprise me
+Lepj meg
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Új külsőt kever össze. A háttérkép és a widgetek a helyükön maradnak.
+
+Back to normal
+Vissza a normálisra
+
+Every style on this page, the way Flipside comes.
+Az oldal minden stílusa úgy, ahogy a Flipside érkezik.
+
+Reset
+Visszaállítás
+
+Icons
+Ikonok
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+A Pontozott, a Körvonal és a Mono megmutatja a színét, ha rajta van az egér.
+
+Rounded
+Lekerekített
+
+For the Tinted style.
+A Színezett stílushoz.
+
+Stretch across the screen
+A képernyő teljes szélességében
+
+From one side to the other, like a taskbar.
+Egyik oldaltól a másikig, mint egy tálca.
+
+Open apps
+Nyitott alkalmazások
+
+Mark
+Jelölés
+
+Turned off right now. Picking one turns them back on.
+Most ki van kapcsolva. Ha választasz egyet, visszakapcsol.
+
+Black or white, whichever shows best
+Fekete vagy fehér, amelyik jobban látszik
+
+Top bar
+Felső sáv
+
+Not for Shade or None.
+Árnyékhoz és Nincshez nem.
+
+Cover takes its colour from the song that's playing.
+A Borító az éppen szóló dalból veszi a színét.
+
+Always dark enough to read.
+Mindig elég sötét az olvasáshoz.
+
+Widgets you've given their own colours keep them.
+Amelyik widgetnek saját színt adtál, az megtartja.
+
+Clock
+Óra
+
+Menus, search and control centre
+Menük, keresés és vezérlőközpont
+
+Letters
+Betűk
+
+Font
+Betűtípus
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+A világos és sötét mód és az üveg átlátszósága a Megjelenésnél van. Az egész külsőt az Összeállításoknál mentheted.
+
+The time on a glass dial.
+Az idő egy üveg számlapon.
+
+PC stats
+Gépadatok
+
+Processor, memory and storage.
+Processzor, memória és tárhely.
+
+Calendar
+Naptár
+
+Today and the month around it.
+A mai nap és a körülötte lévő hónap.
+
+Now playing
+Most szól
+
+The song, its cover and buttons, with bars that follow the sound.
+A dal, a borítója és a gombok, a hangot követő sávokkal.
+
+The words, in time with the song.
+A szavak a dallal együtt.
+
+Visualizer
+Vizualizáló
+
+Just the bars, moving to your music.
+Csak a sávok, ahogy a zenédre mozognak.
+
+Click to start. Scroll on it to change the minutes.
+Kattints az indításhoz. Görgess rajta a percek módosításához.
+
+The time in three places.
+Az idő három helyen.
+
+One of your pictures, on your desktop.
+Az egyik képed az asztalodon.
+
+Processor
+Processzor
+
+Memory
+Memória
+
+Storage
+Tárhely
+
+Done editing
+Szerkesztés kész
+
+Edit widgets
+Widgetek szerkesztése
+
+Hide this widget
+Widget elrejtése
+
+Put widgets back in the corner
+Widgetek vissza a sarokba
+
+Widget Settings…
+Widgetbeállítások…
+
+Sky
+Ég
+
+Your own
+Saját
+
+Square
+Négyzet
+
+Wide
+Széles
+
+Music bars
+Zenesávok
+
+Nothing playing
+Nem szól semmi
+
+Play something in any app
+Indíts el valamit bármelyik alkalmazásban
+
+Lyrics are off
+A dalszöveg ki van kapcsolva
+
+This player doesn't say where it is
+Ez a lejátszó nem mondja meg, hol tart
+
+Asks lrclib.net for the words of each song
+Minden dal szövegét az lrclib.net oldaltól kéri
+
+Turn on
+Bekapcsolás
+
+Click to stop
+Kattints a leállításhoz
+
+min focus
+perc fókusz
+
+Tomorrow
+Holnap
+
+Yesterday
+Tegnap
+
+Today
+Ma
+
+Click to choose a photo
+Kattints egy fénykép kiválasztásához
+
+That photo isn't there any more
+Az a fénykép már nincs ott
+
+Choose a photo
+Fénykép kiválasztása
+
+Time with seconds
+Idő másodpercekkel
+
+Greeting
+Köszöntés
+
+Battery
+Akkumulátor
+
+Song
+Dal
+
+Artist
+Előadó
+
+Large
+Nagyobb
+
+Good night
+Jó éjszakát
+
+Good morning
+Jó reggelt
+
+Good afternoon
+Jó napot
+
+Good evening
+Jó estét
+
+Plugged in
+Töltőn
+
+No timer
+Nincs időzítő
+
+Empty
+Üres
+
+Choose a photo…
+Fénykép kiválasztása…
+
+Change this widget…
+Widget módosítása…
+
+Colour…
+Szín…
+
+Your own…
+Saját…
+
+Bluetooth
+Bluetooth
+
+Network
+Hálózat
+
+Now Playing
+Most szól
+
+Dark Mode
+Sötét mód
+
+Night Light
+Éjszakai fény
+
+Second Screen
+Második képernyő
+
+Screenshot
+Képernyőkép
+
+Screen Recording
+Képernyőfelvétel
+
+Keep Awake
+Ébren tartás
+
+Focus
+Fókusz
+
+Display
+Kijelző
+
+Sound
+Hang
+
+Not available
+Nem érhető el
+
+On
+Be
+
+This screen can't be dimmed from Windows
+Ezt a képernyőt a Windowsból nem lehet elhalványítani
+
+Edit Controls
+Vezérlők szerkesztése
+
+Not Playing
+Nem szól
+
+No paired devices
+Nincs párosított eszköz
+
+Bluetooth is off
+A Bluetooth ki van kapcsolva
+
+Bluetooth Settings…
+Bluetooth-beállítások…
+
+Output
+Kimenet
+
+Looking for speakers…
+Hangszórók keresése…
+
+Play something and it shows up here
+Indíts el valamit, és itt megjelenik
+
+Time's up
+Lejárt az idő
+
+Again
+Újra
+
+Stop
+Leállítás
+
++1 min
++1 perc
+
+This player doesn't say where it is in the song
+Ez a lejátszó nem mondja meg, hol tart a dalban
+
+Stop the timer
+Időzítő leállítása
+
+Music wallpapers…
+Zenés háttérképek…
+
+Hide the Island
+Sziget elrejtése
+
+Island Settings…
+Szigetbeállítások…
+
+Connected
+Csatlakoztatva
+
+Case
+Tok
+
+Empty Recycle Bin…
+Lomtár ürítése…
+
+Rename…
+Átnevezés…
+
+Take it apart
+Mappa szétszedése
+
+Remove from Dock
+Eltávolítás a dokkból
+
+Keep in Dock
+Megtartás a dokkban
+
+Put in a folder…
+Mappába tétel…
+
+New folder
+Új mappa
+
+Show in File Explorer
+Megjelenítés a Fájlkezelőben
+
+Dock Settings…
+Dokkbeállítások…
+
+Take out of the folder
+Kivétel a mappából
+
+Name this folder
+Mappa elnevezése
+
+Cancel
+Mégse
+
+Settings
+Beállítások
+
+Files
+Fájlok
+
+Actions
+Műveletek
+
+Default apps
+Alapértelmezett alkalmazások
+
+Browser, music, player
+Böngésző, zene, lejátszó
+
+Resolution, scale, HDR
+Felbontás, méretezés, HDR
+
+Sound settings
+Hangbeállítások
+
+Speakers, microphone
+Hangszórók, mikrofon
+
+Wi-Fi settings
+Wi-Fi-beállítások
+
+Networks
+Hálózatok
+
+Bluetooth & devices
+Bluetooth és eszközök
+
+Headphones, mice, phones
+Fejhallgatók, egerek, telefonok
+
+Background
+Háttér
+
+Dark mode, accent
+Sötét mód, kiemelőszín
+
+Themes
+Témák
+
+Windows themes
+Windows-témák
+
+Lock screen
+Zárolási képernyő
+
+Picture, status
+Kép, állapot
+
+Taskbar
+Tálca
+
+Icons, behaviour
+Ikonok, viselkedés
+
+Start menu
+Start menü
+
+Layout, folders
+Elrendezés, mappák
+
+Installed apps
+Telepített alkalmazások
+
+Uninstall, change
+Eltávolítás, módosítás
+
+Startup apps
+Indítási alkalmazások
+
+What opens at sign-in
+Mi nyílik meg bejelentkezéskor
+
+Windows Update
+Windows Update
+
+Get updates
+Frissítések letöltése
+
+Free up space
+Hely felszabadítása
+
+Notifications
+Értesítések
+
+Alerts, do not disturb
+Riasztások, ne zavarjanak
+
+Power
+Energia
+
+Screen and sleep times
+Képernyő- és alvási idők
+
+Mouse
+Egér
+
+Speed, buttons
+Sebesség, gombok
+
+Keyboard
+Billentyűzet
+
+Typing, shortcuts
+Gépelés, gyorsbillentyűk
+
+Date & time
+Dátum és idő
+
+Time zone, clock
+Időzóna, óra
+
+Region, keyboards
+Régió, billentyűzetek
+
+Accounts
+Fiókok
+
+Your info
+Az adataid
+
+Privacy
+Adatvédelem
+
+Permissions
+Engedélyek
+
+Gaming
+Játék
+
+Game mode, captures
+Játék mód, felvételek
+
+Night light settings
+Éjszakai fény beállításai
+
+Warmer colours
+Melegebb színek
+
+Multitasking
+Többfeladatos munka
+
+Snap, desktops
+Illesztés, asztalok
+
+About this PC
+A gép névjegye
+
+Specs, name
+Adatok, név
+
+Troubleshoot
+Hibaelhárítás
+
+Fix problems
+Hibák javítása
+
+Fonts
+Betűtípusok
+
+Add and view fonts
+Betűtípusok hozzáadása és megtekintése
+
+Accessibility
+Kisegítő lehetőségek
+
+Text size, contrast
+Szövegméret, kontraszt
+
+Printers & scanners
+Nyomtatók és szkennerek
+
+Add a printer
+Nyomtató hozzáadása
+
+Private networks
+Privát hálózatok
+
+Switch light and dark
+Váltás világos és sötét között
+
+Warmer screen colours
+Melegebb képernyőszínek
+
+Lock this PC
+A gép zárolása
+
+Put this PC to sleep
+A gép altatása
+
+Stop this PC sleeping, or let it sleep again
+Ne aludjon el a gép, vagy újra elaludhasson
+
+Restart
+Újraindítás
+
+Asks first
+Előbb megkérdez
+
+Shut Down
+Leállítás
+
+Empty Recycle Bin
+Lomtár ürítése
+
+Capture part of the screen
+A képernyő egy részének rögzítése
+
+Record Screen
+Képernyő felvétele
+
+Record a video
+Videó felvétele
+
+Hide every window
+Minden ablak elrejtése
+
+See everything that's open
+Minden, ami nyitva van
+
+Mute
+Némítás
+
+Turn sound on or off
+Hang be- vagy kikapcsolása
+
+Play or Pause
+Lejátszás vagy szünet
+
+Control your music
+A zenéd vezérlése
+
+Next Track
+Következő szám
+
+Skip this song
+Dal kihagyása
+
+5 Minute Timer
+5 perces időzítő
+
+Counts down at the top
+Fent számol vissza
+
+10 Minute Timer
+10 perces időzítő
+
+25 Minute Timer
+25 perces időzítő
+
+Stop Timer
+Időzítő leállítása
+
+Ends the countdown
+Befejezi a visszaszámlálást
+
+Wallpapers
+Háttérképek
+
+Browse them on the whole screen
+Böngészés teljes képernyőn
+
+Change the whole look with one click
+Az egész külső cseréje egy kattintással
+
+Undo Setup
+Összeállítás visszavonása
+
+Go back to how your desktop was
+Vissza az előző asztalhoz
+
+Put things on your desktop, or make your own
+Tegyél dolgokat az asztalra, vagy készíts sajátot
+
+Show or hide the words of songs
+Dalszövegek mutatása vagy elrejtése
+
+Focus Timer
+Fókuszidőzítő
+
+Starts the minutes you picked for the focus widget
+A fókusz widgetnél választott perceket indítja
+
+Look, dock and bar
+Külső, dokk és sáv
+
+Bring back the normal taskbar
+A megszokott tálca visszahozása
+
+Setup, changes the whole look
+Összeállítás, az egész külsőt cseréli
+
+Calculator · Press Enter to copy
+Számológép · Enter a másoláshoz
+
+Timer · Press Enter to start
+Időzítő · Enter az indításhoz
+
+Web · Your browser
+Web · A böngésződ
+
+App
+Alkalmazás
+
+Search apps
+Alkalmazások keresése
+
+Run
+Futtatás
+
+Moving
+Mozgó
+
+Your Windows wallpaper
+A Windows-háttérképed
+
+Picture
+Kép
+
+Video
+Videó
+
+Asking Wallpaper Engine…
+Kérdezzük a Wallpaper Engine-t…
+
+Fades in, as Wallpaper Engine shows this one itself
+Fokozatosan jelenik meg, mert a Wallpaper Engine maga mutatja
+
+Next kind
+Következő fajta
+
+Use it
+Használom
+
+Close
+Bezárás
+
+Silk
+Selyem
+
+Tide
+Árapály
+
+Dunes
+Dűnék
+
+Fern
+Páfrány
+
+Petals
+Szirmok
+
+Graphite
+Grafit
+
+Cut paper
+Vágott papír
+
+Marbled ink
+Márványozott tinta
+
+Retro print
+Retró nyomat
+
+Black hole
+Fekete lyuk
+
+Galaxy
+Galaxis
+
+Eclipse
+Napfogyatkozás
+
+Bars
+Sávok
+
+Dot matrix
+Pontmátrix
+
+Ring
+Gyűrű
+
+Wave
+Hullám
+
+Ridges
+Gerincek
+
+Record
+Lemez
+
+Ripples
+Fodrok
+
+Skyline
+Városkép
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+A Wallpaper Engine nem akarta megmutatni. Nyisd meg a Wallpaper Engine-t, és ott válaszd ki.
+
+This wallpaper couldn't be shown.
+Ezt a háttérképet nem lehetett megjeleníteni.
+
+That video isn't there any more.
+Az a videó már nincs ott.
+
+Windows can't play this video. Try an MP4 (H.264).
+A Windows nem tudja lejátszani ezt a videót. Próbálj MP4-et (H.264).
+
+There's no picture in this video.
+Ebben a videóban nincs kép.
+
+Top left
+Bal felül
+
+Top right
+Jobb felül
+
+Bottom left
+Bal alul
+
+Bottom right
+Jobb alul
+
+All apps
+Minden alkalmazás
+
+Show the desktop
+Asztal megjelenítése
+
+All open windows
+Minden nyitott ablak
+
+Lock the PC
+Gép zárolása
+
+Push your mouse into the glowing corner
+Told az egeret a világító sarokba
+
+Skip
+Kihagyás
+
+That's a hot corner!
+Ez egy aktív sarok!
+
+You're all set
+Minden kész
+
+Set more corners
+További sarkok beállítása
+
+Looking for the lyrics…
+Dalszöveg keresése…
+
+No timed lyrics for this one
+Ehhez nincs időzített dalszöveg
+
+Looking…
+Keresés…
+
+You have the newest version.
+A legújabb verziód van.
+
+Restarting…
+Újraindítás…
+
+See if there's a newer Flipside.
+Nézd meg, van-e újabb Flipside.
+
+Update
+Frissítés
+
+Check
+Ellenőrzés
+
+A new version
+Egy új verzió
+
+Couldn't reach GitHub. Try again later.
+Nem sikerült elérni a GitHubot. Próbáld újra később.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+A Flipside nem tudja módosítani a mappája fájljait. Az új verziót a GitHubról töltsd le.
+
+The download came through damaged, so nothing was changed. Try again.
+A letöltés sérülten érkezett, ezért semmi nem változott. Próbáld újra.
+
+The download stopped, so nothing was changed. Try again.
+A letöltés megszakadt, ezért semmi nem változott. Próbáld újra.
+
+Flipside will be back in a moment.
+A Flipside mindjárt visszatér.
+
+The update didn't work
+A frissítés nem sikerült
+
+Would you like to update?
+Szeretnél frissíteni?
+
+All your settings are just how you left them.
+Minden beállításod pontosan úgy van, ahogy hagytad.
+
+Not now
+Most nem
+
+Yes, update
+Igen, frissítés
+
+Open GitHub
+GitHub megnyitása
+
+Nice
+Szuper
+
+What's new in Flipside
+Újdonságok a Flipside-ban
+
+Welcome to Flipside
+Üdvözöl a Flipside
+
+Continue
+Folytatás
+
+Start using Flipside
+Flipside használatba vétele
+
+How do you want it laid out?
+Hogyan legyen elrendezve?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Válassz egyet, és nézd, ahogy változik a képernyő. Később a Beállításokban módosíthatod.
+
+Dock and top bar
+Dokk és felső sáv
+
+The full Flipside look
+A teljes Flipside külső
+
+Just the dock
+Csak a dokk
+
+Nothing at the top
+Fent semmi
+
+Just the top bar
+Csak a felső sáv
+
+Keeps the Windows taskbar
+A Windows tálcája marad
+
+Show it on
+Hol jelenjen meg
+
+Every monitor
+Minden monitoron
+
+My main monitor only
+Csak a fő monitoron
+
+It comes straight back if you quit Flipside.
+Azonnal visszajön, ha kilépsz a Flipside-ból.
+
+Your dock
+A dokkod
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Dokk nélküli elrendezést választottál, így itt nincs mit beállítani.
+
+Show the dock after all
+Mégis legyen dokk
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Most a képernyő alján van. Mozgasd ezeket, és figyeld, aztán vidd végig rajta az egeret.
+
+How much icons grow
+Mennyit nőjenek az ikonok
+
+When your mouse is over them.
+Amikor rajtuk van az egér.
+
+Show open windows
+Nyitott ablakok mutatása
+
+Small live pictures when you hover over an app.
+Kis élő képek, ha egy alkalmazás fölé viszed az egeret.
+
+The Island and widgets
+A Sziget és a widgetek
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+A widgetek a háttérképen, az ablakaid mögött vannak, így akkor látod őket, ha itt végeztél.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Felső pirula, amely zenénél, hangerőnél és időzítőnél jön elő. Tartsd rajta az egeret a megnyitáshoz. Időzítőhöz nyisd meg a keresést, és írd be: „timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+A helyükre vannak zárva. Kapcsold be ezt, hogy itt végezve húzhasd őket, majd a kék pipára kattintva zárd le újra.
+
+Pick your look
+Válaszd ki a külsőt
+
+This changes the dock, the menus and every panel.
+Ez a dokkot, a menüket és minden panelt megváltoztat.
+
+Changes Windows and your apps too.
+A Windowst és az alkalmazásaidat is megváltoztatja.
+
+Icon colour
+Ikonszín
+
+Sound and everyday things
+Hang és hétköznapi dolgok
+
+The volume changes as you move it.
+A hangerő húzás közben változik.
+
+Volume
+Hangerő
+
+Shortcuts like Win+E still work.
+A Win+E és társai továbbra is működnek.
+
+Red closes, yellow minimises, green fills the screen.
+A piros bezár, a sárga kis méretre tesz, a zöld kitölti a képernyőt.
+
+Windows pour into the dock
+Az ablakok a dokkba folynak
+
+When you open, close or minimise them.
+Amikor megnyitod, bezárod vagy kis méretre teszed őket.
+
+How to use it
+Hogyan használd
+
+Try them now if you like. Click anywhere else to close what opens.
+Ha szeretnéd, próbáld ki most. Kattints máshová, hogy bezárd, ami megnyílt.
+
+Tap the Windows key
+Nyomd meg a Windows billentyűt
+
+Click the magnifying glass at the top
+Kattints fent a nagyítóra
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Kattints egy alkalmazásra a megnyitáshoz, újra a kis mérethez. Húzással rendezheted, jobb kattintással többet látsz.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+A bal oldali menük az éppen használt alkalmazáshoz tartoznak. A zene, a hangerő és az óra jobb oldalon van.
+
+Control centre
+Vezérlőközpont
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+A két kis kapcsoló az óra mellett. Hang, fényerő, sötét mód és képernyőképek.
+
+Window buttons
+Ablakgombok
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Minden ablak jobb oldalán. A piros bezárja, a sárga kis méretre teszi, a zöld kitölti a képernyőt.
+
+Ask an AI
+Kérdezz egy AI-t
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Válassz: Claude, ChatGPT, Gemini, Muse vagy egy, amely a gépeden fut. Semmi nem megy el, amíg nem kérdezel.
+
+Settings and quitting
+Beállítások és kilépés
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Keress rá: "Flipside" a Beállításokhoz, vagy "Kilépés a Flipside-ból", hogy visszakapd a megszokott Windowst.
+
+This is what it looks like once you've picked one.
+Így néz ki, ha már választottál.
+
+Easiest
+A legegyszerűbb
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+A Claude alkalmazás vagy a ChatGPT webhelye. A kérdésed ott nyílik meg, küldésre készen.
+
+Free, right in the bar
+Ingyenes, rögtön a sávban
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini a Google ingyenes kulcsával, vagy az Ollama, amely a saját gépeden fut.
+
+With your own API key
+Saját API-kulccsal
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT vagy Muse a sávban. Nekik fizetsz a használat után.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Kattints az AI hozzáadása gombra a felső sávban. Nyugodtan ki is hagyhatod.
+
+Ask your AI
+Kérdezd az AI-odat
+
+Allow user tracking?
+Engedélyezed a felhasználók követését?
+
+It shows the person who makes Flipside how many people are using it.
+Megmutatja a Flipside készítőjének, hányan használják.
+
+What it sends
+Mit küld el
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Azt, hogy a Flipside be van kapcsolva, tízpercenként egyszer, a verzióval és egy indításonként változó véletlen kóddal.
+
+What it never sends
+Mit nem küld el soha
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+A nevedet, a fájljaidat vagy bármit, amit a gépeden csinálsz. Az internetcímedet nem menti.
+
+Yes, allow
+Igen, engedélyezem
+
+No thanks
+Nem, köszönöm
+
+You can change this any time in Settings, under About.
+Ezt bármikor módosíthatod a Beállításokban, a Névjegynél.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Kattints a Flipside ikonra a bal felső sarokban a Beállításokhoz, vagy a kilépéshez és a megszokott Windowshoz.\nEzt újra megnézheted a Beállításokban, a Névjegynél.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Keress rá: "Flipside" a Beállítások megnyitásához, vagy "Kilépés a Flipside-ból" a megszokott Windowshoz.\nEzt újra megnézheted a Beállításokban, a Névjegynél.
+
+It didn't send. Check your internet and try again.
+Nem ment el. Ellenőrizd az internetet, és próbáld újra.
+
+Your complaint
+A panaszod
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Elküldi, amit írsz, a Flipside verzióját és a Windows verzióját. Kérjük, ne írj nevet, jelszót vagy bármi személyeset.
+
+Send
+Küldés
+
+Write a few words first.
+Előbb írj néhány szót.
+
+Sending…
+Küldés…
+
+Something wrong?
+Valami baj van?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Mondd el a Flipside készítőjének. Mindet elolvassa, de innen nem lehet válaszolni.
+
+Complaints
+Panaszok
+
+Test
+Teszt
+
+Server and Clients
+Szerver és kliensek
+
+Find in All Scripts
+Keresés minden szkriptben
+
+Recent places
+Legutóbbi helyek
+
+Play
+Lejátszás
+
+Play or Stop
+Lejátszás vagy leállítás
+
+Pause
+Szünet
+
+Next Frame
+Következő képkocka
+
+Build Settings…
+Build beállításai…
+
+Build and Run
+Build és futtatás
+
+Recent projects
+Legutóbbi projektek
+
+Start Debugging
+Hibakeresés indítása
+
+Run Without Debugging
+Futtatás hibakeresés nélkül
+
+Command Palette…
+Parancspaletta…
+
+Go to File…
+Ugrás fájlhoz…
+
+Find in All Files
+Keresés minden fájlban
+
+Render
+Renderelés
+
+Render Image
+Kép renderelése
+
+Render Animation
+Animáció renderelése
+
+Play Animation
+Animáció lejátszása
+
+Recent files
+Legutóbbi fájlok
+
+Speakers
+Hangszórók
+
+Not connected
+Nincs csatlakoztatva
+
+Data
+Adatok
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Véglegesen törölsz mindent a Lomtárból? Ezt nem lehet visszavonni.
+
+Restart your PC now? Save your work first.
+Újraindítod most a gépet? Előbb mentsd a munkádat.
+
+Shut down your PC now? Save your work first.
+Leállítod most a gépet? Előbb mentsd a munkádat.
+
+Stopped.
+Leállítva.
+
+Choose your AI
+Válaszd ki az AI-odat
+
+Switch AI
+AI váltása
+
+Try again
+Próbáld újra
+
+Settings, AI
+Beállítások, AI
+
+AI settings
+AI-beállítások
+
+Google gives you one free.
+A Google ad egyet ingyen.
+
+Making one is free, then you pay for what you use.
+Elkészíteni ingyenes, utána a használatért fizetsz.
+
+Add key
+Kulcs hozzáadása
+
+Ask, and it opens in Claude
+Kérdezz, és a Claude-ban nyílik meg
+
+Ask, and it opens in ChatGPT
+Kérdezz, és a ChatGPT-ben nyílik meg
+
+Claude app
+Claude alkalmazás
+
+Free, no key. Opens your question in the Claude app or website.
+Ingyenes, kulcs nélkül. A kérdésedet a Claude alkalmazásában vagy webhelyén nyitja meg.
+
+ChatGPT website
+ChatGPT webhelye
+
+Free, no key. Opens your question in your browser.
+Ingyenes, kulcs nélkül. A kérdésedet a böngésződben nyitja meg.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Ingyenes, kulcs nélkül. A saját gépeden fut, így semmi nem hagyja el.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Kulcs kell hozzá. A Google-nek van ingyenes szintje, és az ott beírtakat felhasználhatja a termékei javítására.
+
+Get a key
+Kulcs beszerzése
+
+Needs an API key. You pay Anthropic for what you use.
+API-kulcs kell hozzá. Az Anthropicnak fizetsz a használatért.
+
+Needs an API key. You pay OpenAI for what you use.
+API-kulcs kell hozzá. Az OpenAI-nak fizetsz a használatért.
+
+Needs an API key. You pay Meta for what you use.
+API-kulcs kell hozzá. A Metának fizetsz a használatért.
+
+Counting
+Számlálás
+
+Count me
+Számolj be engem
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Megmutatja a Flipside készítőjének, hogy eggyel több példány van bekapcsolva, és melyik verzió. Soha nem mondja meg, ki vagy.
+
+left
+bal
+
+right
+jobb
+
+bottom
+alsó
+
+top left
+bal felső
+
+top right
+jobb felső
+
+bottom left
+bal alsó
+
+bottom right
+jobb alsó
+
+Folder
+Mappa
+
+Speaks your language
+Beszéli a nyelvedet
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Válaszd ki a Beállításokban, az Általánosnál. Naponta egyszer pedig egy kis cetli mutat valamit, amit még nem próbáltál.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Az összeállítások egyszerre cserélik a háttérképet, a színeket, az ikonokat, a dokkot és a widgeteket. A Beállításokban, az Összeállításoknál vannak, és bármikor visszaléphetsz.
+
+Make every part your own
+Tégy mindent a sajátoddá
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Tizenegy ikonstílus, nyolc forma, és külön stílusok a dokkhoz, a felső sávhoz, a Szigethez, a widgetekhez, az órához és a betűtípushoz. Beállítások, majd Stílusok.
+
+See your wallpapers big
+Nézd meg nagyban a háttérképeidet
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Kattints a Flipside logóra, majd a Háttérképekre. A Wallpaper Engine képei is ott vannak, ha megvan neked.
+
+Says hello to your AirPods
+Köszön az AirPodsodnak
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Amikor AirPods, iPhone vagy más párosított eszköz csatlakozik, a Sziget megmutatja, a töltöttségével együtt, ha tudható. Beállítások, majd Sziget.
+
+Lyrics, and wallpapers that hear music
+Dalszövegek, és háttérképek, amelyek hallják a zenét
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Tartsd az egeret a Szigeten a teljes lejátszóhoz. A dalszöveg ki van kapcsolva, amíg be nem kapcsolod. Nyolc új háttérkép mozog a zenédre.
+
+Make your own widgets
+Készíts saját widgeteket
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Válaszd ki, mit mutassanak, és adj mindegyiknek saját színt. Van Most szól, fókuszidőzítő, világórák és fénykép is.
+
+Dotted icons and folders
+Pontozott ikonok és mappák
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+A pontozott ikonok teljes színben világítanak az egér alatt. Húzz egy alkalmazást egy másikra a dokkban, és mappa lesz.
+
+For people who make things
+Azoknak, akik alkotnak
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+A Roblox Studio, a Unity, a Blender és a VS Code saját menüt kap a felső sávban. Kattints rájuk jobb gombbal a dokkban a legutóbbi projektekért.
+
+AI
+AI
+
+Search languages
+Nyelvek keresése
+
+No language with that name.
+Nincs ilyen nevű nyelv.
+
+Choose your language
+Válaszd ki a nyelvedet
+
+You can change it later in Settings, under General.
+Később a Beállításokban, az Általánosnál módosíthatod.
+
+Write a script that says hello
+Írj egy szkriptet, amely köszön
+
+Here's one in Python:
+Itt van egy Pythonban:
+
+Save it as *hello.py*, then run it.
+Mentsd el *hello.py* néven, majd futtasd.
+
+Save it as hello.py, then run it.
+Mentsd el hello.py néven, majd futtasd.
+
+Example, not a real answer
+Példa, nem valódi válasz
+
+Got an idea for dinner tonight?
+Van ötleted ma estére vacsorára?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Mit szólnál a *fokhagymás-vajas tésztához*? Nagyjából 15 perc, és valószínűleg a legtöbb hozzávaló megvan otthon.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Mit szólnál a fokhagymás-vajas tésztához? Nagyjából 15 perc, és valószínűleg a legtöbb hozzávaló megvan otthon.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Told az egeret bármikor a(z) {0} sarokba, és ez történik: „{1}”. A Beállításokban, az Asztal és dokk résznél módosíthatod.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Most a képernyő {0} szélén van. Mozgasd ezeket, és figyeld, aztán vidd végig rajta az egeret.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Menj egészen a képernyő {0} széléig, és tartsd ott egy pillanatig.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+A(z) {0} készen áll. Ez béta, ezért lehet benne néhány hiba.
+
+Push your mouse to the {0} edge to bring it back.
+Told az egeret a(z) {0} szélhez, és visszajön.
+
+{0} needs a key first. Add one in Settings, AI.
+A(z) {0} használatához előbb kulcs kell. Add hozzá a Beállítások, AI résznél.
+
+{0} is ready. Your settings stay as they are.
+A(z) {0} készen áll. A beállításaid maradnak.
+
+{0}, then type an app, a file or a setting.
+{0}, majd írj be egy alkalmazást, fájlt vagy beállítást.
+
+{0} needs a key before it can answer here. 
+A(z) {0} csak kulccsal tud itt válaszolni. 
+
+Tap the Windows key or press {0}
+Nyomd meg a Windows billentyűt vagy ezt: {0}
+
+What should the {0} corner do?
+Mit csináljon a(z) {0} sarok?
+
+Search “{0}” on the web
+„{0}” keresése a weben
+
+Windows Settings · {0}
+Windows-beállítások · {0}
+
+Clipboard · Copied {0}
+Vágólap · Másolva {0}
+
+Updated to version {0}
+Frissítve erre: {0}
+
+You have {0} monitors.
+{0} monitorod van.
+
+Start a timer for {0}
+Időzítő indítása: {0}
+
+You've tried {0} of {1}
+Kipróbáltál {0}-t ennyiből: {1}
+
+Downloading {0}… {1}%
+{0} letöltése… {1}%
+
+Folder · {0} items
+Mappa · {0} elem
+
+Ready, {0} models
+Kész, {0} modell
+
+Close {0} Windows
+{0} ablak bezárása
+
+Downloading {0}
+{0} letöltése
+
+Processor {0}%
+Processzor {0}%
+
+{0} is out now
+Megjelent a(z) {0}
+
+You're on {0}
+Nálad ez van: {0}
+
+Storage {0}%
+Tárhely {0}%
+
+Battery {0}%
+Akkumulátor {0}%
+
+Action · {0}
+Művelet · {0}
+
+Starting {0}
+{0} indítása
+
+Version {0}
+{0} verzió
+
+Memory {0}%
+Memória {0}%
+
+{0} minutes
+{0} perc
+
+{0} widget
+{0} widget
+
+{0} lines
+{0} sor
+
+Press {0}
+Nyomd meg: {0}
+
+Hide {0}
+{0} elrejtése
+
+Quit {0}
+{0} bezárása
+
+Line {0}
+{0}. sor
+
+{0} key
+{0} kulcs
+
+{0} of {1}
+{0} / {1}
+
+Ask {0}
+Kérdezd: {0}
+
+—  {0}
+—  {0}

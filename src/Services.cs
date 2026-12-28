@@ -41,7 +41,7 @@ public static class Sound
     public static void Start() => new Thread(() =>
     {
         try { en = (IMMDeviceEnumerator)new MMDeviceEnumerator(); } catch (Exception e) { Log.Write("sound: " + e.Message); return; }
-        while (true) { if (q.TryTake(out var a, 700)) try { a(); } catch (Exception e) { Log.Write("sound: " + e.Message); } else try { Poll(); } catch { vol = null; DeviceId = null; } }
+        while (true) { if (q.TryTake(out var a, Lean.Away ? 3000 : 700)) try { a(); } catch (Exception e) { Log.Write("sound: " + e.Message); } else try { Poll(); } catch { vol = null; DeviceId = null; } }
     }) { IsBackground = true, Name = "sound" }.Start();
     static void Poll()
     {
@@ -101,7 +101,7 @@ public static class Brightness
 
 public static class Media
 {
-    public static string Title, Artist, AppId; public static bool Playing, Any; public static ID2D1Bitmap1 Art; static GlobalSystemMediaTransportControlsSessionManager mgr; static GlobalSystemMediaTransportControlsSession cur; static string artFor;
+    public static string Title, Artist, AppId; public static bool Playing, Any; public static ID2D1Bitmap1 Art; public static string Album; /* the liveliest colour of the cover, for the visualizers */ public static volatile int Tone = Plain; const int Plain = 0x8FB4D9; static GlobalSystemMediaTransportControlsSessionManager mgr; static GlobalSystemMediaTransportControlsSession cur; static string artFor;
     public static async void Start()
     {
         try { mgr = await GlobalSystemMediaTransportControlsSessionManager.RequestAsync(); mgr.CurrentSessionChanged += (_, _) => Hook(); mgr.SessionsChanged += (_, _) => Hook(); Hook(); }
@@ -122,16 +122,40 @@ public static class Media
     {
         try
         {
-            var p = await s.TryGetMediaPropertiesAsync(); if (p == null) return; Title = p.Title; Artist = string.IsNullOrEmpty(p.Artist) ? p.AlbumArtist : p.Artist; AppId = s.SourceAppUserModelId; Any = !string.IsNullOrEmpty(Title); Ui.Post(App.RedrawAll);
-            var key = Title + "|" + Artist; if (p.Thumbnail == null) { if (key != artFor) { artFor = key; SetArt(null); } return; }
+            var p = await s.TryGetMediaPropertiesAsync(); if (p == null) return; Title = p.Title; Album = p.AlbumTitle; Artist = string.IsNullOrEmpty(p.Artist) ? p.AlbumArtist : p.Artist; AppId = s.SourceAppUserModelId; Any = !string.IsNullOrEmpty(Title); Ui.Post(App.RedrawAll);
+            var key = Title + "|" + Artist; if (p.Thumbnail == null) { if (key != artFor) { artFor = key; Tone = Plain; SetArt(null); } return; }
             using var st = await p.Thumbnail.OpenReadAsync(); using var ms = new MemoryStream(); await st.AsStreamForRead().CopyToAsync(ms); if (ms.Length == 0) return; ms.Position = 0;
-            var f = BitmapDecoder.Create(ms, BitmapCreateOptions.PreservePixelFormat, BitmapCacheOption.OnLoad).Frames[0]; int side = Math.Min(f.PixelWidth, f.PixelHeight);
-            BitmapSource c = new CroppedBitmap(f, new System.Windows.Int32Rect((f.PixelWidth - side) / 2, (f.PixelHeight - side) / 2, side, side)); if (side > 400) c = new TransformedBitmap(c, new ScaleTransform(400.0 / side, 400.0 / side));
-            c = new FormatConvertedBitmap(c, PixelFormats.Pbgra32, null, 0); var px = new byte[c.PixelWidth * c.PixelHeight * 4]; c.CopyPixels(px, c.PixelWidth * 4, 0); artFor = key;
-            lock (Gpu.Lock) SetArt(Icons.Upload(px, c.PixelWidth, c.PixelHeight));
+            artFor = key; Cover(Pictures.Read(ms, true, 640));
         }
         catch (Exception e) { Log.Write("media art: " + e.Message); }
     }
+    /// <summary>Makes a picture the cover of the song, cut square.</summary>
+    public static void Cover(BitmapSource f)
+    {
+            int side = Math.Min(f.PixelWidth, f.PixelHeight);
+            BitmapSource c = new CroppedBitmap(f, new System.Windows.Int32Rect((f.PixelWidth - side) / 2, (f.PixelHeight - side) / 2, side, side)); if (side > 640) c = new TransformedBitmap(c, new ScaleTransform(640.0 / side, 640.0 / side));
+            c = new FormatConvertedBitmap(c, PixelFormats.Pbgra32, null, 0); var px = new byte[c.PixelWidth * c.PixelHeight * 4]; c.CopyPixels(px, c.PixelWidth * 4, 0); Cover((px, c.PixelWidth, c.PixelHeight));
+    }
+    public static void Cover((byte[] px, int w, int h) c) { Tone = Lively(c.px); lock (Gpu.Lock) SetArt(Icons.Upload(c.px, c.w, c.h)); }
+    /// <summary>The colour that stands out most in a picture, made light enough to glow on a dark background. Black and white covers give a soft white.</summary>
+    static int Lively(byte[] px)
+    {
+        var sum = new double[12, 4]; for (int i = 0; i + 3 < px.Length; i += 4 * 37)
+        {
+            double b = px[i] / 255.0, g = px[i + 1] / 255.0, r = px[i + 2] / 255.0, hi = Math.Max(r, Math.Max(g, b)), lo = Math.Min(r, Math.Min(g, b)), d = hi - lo; if (hi < .15 || d < .12) continue;
+            double h = hi == r ? ((g - b) / d + 6) % 6 : hi == g ? (b - r) / d + 2 : (r - g) / d + 4; int k = (int)(h * 2) % 12; double w = d * d / hi * hi; sum[k, 0] += w; sum[k, 1] += r * w; sum[k, 2] += g * w; sum[k, 3] += b * w;
+        }
+        int best = 0; for (int k = 1; k < 12; k++) if (sum[k, 0] > sum[best, 0]) best = k; if (sum[best, 0] < px.Length / 148 * .004) return 0xE8E6E1;
+        double R = sum[best, 1] / sum[best, 0], G = sum[best, 2] / sum[best, 0], B = sum[best, 3] / sum[best, 0], up = .92 / Math.Max(R, Math.Max(G, B)); return (int)(R * up * 255) << 16 | (int)(G * up * 255) << 8 | (int)(B * up * 255);
+    }
+    /// <summary>How far into the song it is, and how long it is, in seconds. Players only say so now and then, so the time since is added on.</summary>
+    public static (double at, double len) Where()
+    {
+        if (Pretend is { } q) return q; var s = cur; if (s == null) return (0, 0);
+        try { var t = s.GetTimelineProperties(); if (t == null) return (0, 0); double len = (t.EndTime - t.StartTime).TotalSeconds, at = (t.Position - t.StartTime).TotalSeconds; if (len <= 0) return (0, 0); if (Playing && t.LastUpdatedTime.Year > 2000) at += Math.Clamp((DateTimeOffset.UtcNow - t.LastUpdatedTime).TotalSeconds, 0, len); return (Math.Clamp(at, 0, len), len); } catch { return (0, 0); }
+    }
+    public static (double at, double len)? Pretend; // only for the film and the test script
+    public static void Seek(double at) { try { var s = cur; if (s != null) _ = s.TryChangePlaybackPositionAsync((long)(at * TimeSpan.TicksPerSecond)); } catch (Exception e) { Log.Write("media: " + e.Message); } }
     static void SetArt(ID2D1Bitmap1 b) { lock (Gpu.Lock) { var o = Art; Art = b; o?.Dispose(); } Ui.Post(App.RedrawAll); }
     static async void Do(Func<GlobalSystemMediaTransportControlsSession, Windows.Foundation.IAsyncOperation<bool>> f) { try { if (cur != null) await f(cur); } catch (Exception e) { Log.Write("media: " + e.Message); } }
     public static void Toggle() { if (cur == null) { N.Keys(0xB3); return; } Playing = !Playing; Do(s => s.TryTogglePlayPauseAsync()); }

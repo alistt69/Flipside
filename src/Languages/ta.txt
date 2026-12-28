@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+கண்ணாடி
+
+Frosted
+மங்கல்
+
+Pills
+கேப்சூல்
+
+Shade
+நிழல்
+
+None
+எதுவுமில்லை
+
+Solid
+திடம்
+
+Desktop
+டெஸ்க்டாப்
+
+File
+கோப்பு
+
+Edit
+திருத்து
+
+View
+காட்சி
+
+Go
+செல்
+
+Window
+சாளரம்
+
+Add AI
+AI சேர்
+
+Update Flipside…
+Flipside புதுப்பி…
+
+About Flipside
+Flipside பற்றி
+
+About
+பற்றி
+
+Wallpapers…
+வால்பேப்பர்கள்…
+
+Setups…
+தொகுப்புகள்…
+
+Settings…
+அமைப்புகள்…
+
+Appearance
+தோற்றம்
+
+Report a problem…
+சிக்கலைத் தெரிவி…
+
+Windows Settings…
+Windows அமைப்புகள்…
+
+Task Manager
+பணி மேலாளர்
+
+Sleep
+உறக்கம்
+
+Restart…
+மறுதொடக்கம்…
+
+Shut Down…
+நிறுத்து…
+
+Lock Screen
+திரையைப் பூட்டு
+
+Quit Flipside
+Flipside-ஐ விட்டு வெளியேறு
+
+New Window
+புதிய சாளரம்
+
+Show Desktop
+டெஸ்க்டாப்பைக் காட்டு
+
+New
+புதியது
+
+New Tab
+புதிய தாவல்
+
+Open…
+திற…
+
+Save
+சேமி
+
+Print…
+அச்சிடு…
+
+Close Window
+சாளரத்தை மூடு
+
+Undo
+செயல்தவிர்
+
+Redo
+மீண்டும் செய்
+
+Cut
+வெட்டு
+
+Copy
+நகலெடு
+
+Paste
+ஒட்டு
+
+Select All
+அனைத்தையும் தேர்ந்தெடு
+
+Find…
+கண்டுபிடி…
+
+Emoji & Symbols
+ஈமோஜி & குறியீடுகள்
+
+Zoom In
+பெரிதாக்கு
+
+Zoom Out
+சிறிதாக்கு
+
+Actual Size
+உண்மையான அளவு
+
+Reload
+மீண்டும் ஏற்று
+
+Full Screen
+முழுத்திரை
+
+All Windows
+எல்லா சாளரங்களும்
+
+Back
+பின்
+
+Forward
+முன்
+
+Home
+முகப்பு
+
+Documents
+ஆவணங்கள்
+
+Downloads
+பதிவிறக்கங்கள்
+
+Pictures
+படங்கள்
+
+This PC
+இந்த PC
+
+Recycle Bin
+மறுசுழற்சி தொட்டி
+
+Minimise
+சுருக்கு
+
+Restore Size
+அளவை மீட்டமை
+
+Fill Screen
+திரையை நிரப்பு
+
+Left Half
+இடது பாதி
+
+Right Half
+வலது பாதி
+
+Try it
+முயன்று பார்
+
+Wallpapers that move
+நகரும் வால்பேப்பர்கள்
+
+Twenty of them, and some dance to your music.
+மொத்தம் இருபது, சில உங்கள் இசைக்கு ஆடும்.
+
+Pick one
+ஒன்றைத் தேர்ந்தெடு
+
+Search everything
+எதையும் தேடு
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Windows விசையை அழுத்தி தட்டச்சு செய்யுங்கள். ஆப்ஸ், கோப்புகள், அமைப்புகள் எல்லாம் வரும்.
+
+Peek at open windows
+திறந்த சாளரங்களை எட்டிப் பார்
+
+Rest your mouse on an app in the dock to see its windows live.
+டாக்கில் ஒரு ஆப் மீது மவுஸை வைத்தால் அதன் சாளரங்கள் நேரலையாகத் தெரியும்.
+
+Wi-Fi, sound and brightness
+Wi-Fi, ஒலி, பிரகாசம்
+
+They're all behind this button, with dark mode and screenshots.
+எல்லாம் இந்தப் பொத்தானுக்குப் பின்னால், இருண்ட பயன்முறை, திரைப்பிடிப்புகளுடன்.
+
+Open it
+திற
+
+A whole new look in one click
+ஒரே கிளிக்கில் முற்றிலும் புதிய தோற்றம்
+
+A setup changes the wallpaper, icons, dock and widgets together.
+ஒரு தொகுப்பு வால்பேப்பர், ஐகான்கள், டாக், விட்ஜெட்களை ஒன்றாக மாற்றும்.
+
+See them
+பார்
+
+Setups
+தொகுப்புகள்
+
+Set a timer by typing
+தட்டச்சு செய்து டைமர் வை
+
+Open search and type “timer 10” for ten minutes.
+தேடலைத் திறந்து பத்து நிமிடங்களுக்கு “timer 10” என தட்டச்சு செய்யுங்கள்.
+
+Put a clock on your desktop
+டெஸ்க்டாப்பில் கடிகாரம் வை
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+அல்லது நாட்காட்டி, படம், PC நிலை, அல்லது நீங்களே உருவாக்கியது.
+
+Choose widgets
+விட்ஜெட்களைத் தேர்ந்தெடு
+
+Widgets
+விட்ஜெட்கள்
+
+Make a folder in the dock
+டாக்கில் கோப்புறை உருவாக்கு
+
+Drag one app onto another and hold it there for a moment.
+ஒரு ஆப்பை மற்றொன்றின் மேல் இழுத்து சற்று நேரம் பிடியுங்கள்.
+
+Change every part
+ஒவ்வொரு பகுதியையும் மாற்று
+
+Icons, dock, top bar, clock and font each have their own styles.
+ஐகான்கள், டாக், மேல் பட்டை, கடிகாரம், எழுத்துரு ஒவ்வொன்றுக்கும் தனி பாணிகள் உண்டு.
+
+Open Styles
+பாணிகளைத் திற
+
+Styles
+பாணிகள்
+
+Transparent
+ஒளிபுகும்
+
+Normal
+சாதாரணம்
+
+Classic
+கிளாசிக்
+
+Scroll to change the volume
+ஒலியளவை மாற்ற உருட்டு
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+ஸ்பீக்கர் மீது மவுஸை வைத்து சக்கரத்தை உருட்டுங்கள். வலது கிளிக் ஒலியை நிறுத்தும்.
+
+Hot corners
+செயல் மூலைகள்
+
+Push your mouse into a corner of the screen to make something happen.
+மவுஸை திரையின் மூலைக்குத் தள்ளினால் ஏதாவது நடக்கும்.
+
+Set one up
+ஒன்றை அமை
+
+Nothing
+எதுவுமில்லை
+
+Find what you copied earlier
+முன்பு நகலெடுத்ததைக் கண்டுபிடி
+
+Search looks through the things you've copied too.
+நீங்கள் நகலெடுத்தவற்றிலும் தேடல் பார்க்கும்.
+
+Clipboard
+கிளிப்போர்டு
+
+Keep your PC awake
+PC-ஐ விழித்திருக்க வை
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+நீண்ட பதிவிறக்கத்திற்கு “விழித்திரு” ஐ இயக்குங்கள், PC உறங்காது.
+
+Show me
+எனக்குக் காட்டு
+
+The dock can go on the side
+டாக் பக்கவாட்டிலும் இருக்கலாம்
+
+Left or right leaves more room for tall windows.
+இடது அல்லது வலதில் வைத்தால் உயரமான சாளரங்களுக்கு அதிக இடம் கிடைக்கும்.
+
+Move it
+நகர்த்து
+
+Desktop & Dock
+டெஸ்க்டாப் & டாக்
+
+Bottom
+கீழே
+
+Do sums in search
+தேடலிலேயே கணக்கிடு
+
+Type something like 18*24 and press Enter to copy the answer.
+18*24 போன்றதை தட்டச்சு செய்து, விடையை நகலெடுக்க Enter அழுத்துங்கள்.
+
+Sing along
+கூடவே பாடு
+
+The Island at the top can show the words in time with your music.
+மேலுள்ள தீவு இசையுடன் வரிகளைக் காட்டும்.
+
+Turn on lyrics
+பாடல் வரிகளை இயக்கு
+
+Island
+தீவு
+
+Right-click for more
+மேலும் பார்க்க வலது கிளிக்
+
+Right-click anything in the dock to pin it, close it or open a new window.
+டாக்கில் எதையும் வலது கிளிக் செய்து பின் செய்யலாம், மூடலாம் அல்லது புதிய சாளரம் திறக்கலாம்.
+
+Ask an AI from the top bar
+மேல் பட்டையிலிருந்து AI-யிடம் கேள்
+
+Connect the one you already use. Nothing is sent until you ask something.
+நீங்கள் ஏற்கனவே பயன்படுத்துவதை இணையுங்கள். கேட்கும் வரை எதுவும் அனுப்பப்படாது.
+
+Choose one
+ஒன்றைத் தேர்ந்தெடு
+
+Another tip
+இன்னொரு குறிப்பு
+
+Got it
+புரிந்தது
+
+Light
+ஒளி
+
+Auto
+தானியங்கு
+
+General
+பொது
+
+Wallpaper
+வால்பேப்பர்
+
+Menu Bar
+மெனு பட்டை
+
+Control Centre
+கட்டுப்பாட்டு மையம்
+
+Spotlight
+Spotlight
+
+Tips
+குறிப்புகள்
+
+Search
+தேடல்
+
+Same as Windows
+Windows போலவே
+
+Language
+மொழி
+
+Flipside's own words. Apps and Windows keep theirs.
+Flipside-இன் சொந்தச் சொற்கள் மட்டும். ஆப்ஸ், Windows தங்கள் மொழியிலேயே இருக்கும்.
+
+Open Flipside when you sign in
+உள்நுழையும்போது Flipside-ஐத் திற
+
+Starts with Windows.
+Windows உடன் தொடங்கும்.
+
+Hide the Windows taskbar
+Windows பணிப்பட்டையை மறை
+
+It comes straight back when you quit Flipside.
+Flipside-ஐ விட்டு வெளியேறிய உடனே அது திரும்பும்.
+
+Show Flipside on every screen
+ஒவ்வொரு திரையிலும் Flipside-ஐக் காட்டு
+
+The dock and the bar at the top appear on all your monitors.
+டாக்கும் மேல் பட்டையும் உங்கள் எல்லா மானிட்டர்களிலும் தெரியும்.
+
+Hide the Windows taskbar on my other screens too
+மற்ற திரைகளிலும் Windows பணிப்பட்டையை மறை
+
+Screenshots
+திரைப்பிடிப்புகள்
+
+Show Flipside in screenshots and recordings
+திரைப்பிடிப்பு, பதிவுகளில் Flipside-ஐக் காட்டு
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+இது இயங்கும்போது கண்ணாடி பின்னால் உள்ளதன் அசையாப் படத்தை வைத்திருக்கும், சாளரம் மாறும்போது புதுப்பிக்கும்.
+
+Puts your normal taskbar back.
+உங்கள் வழக்கமான பணிப்பட்டையைத் திரும்பக் கொண்டுவரும்.
+
+Quit
+வெளியேறு
+
+Dark
+இருள்
+
+Clear to frosted.
+தெளிவு முதல் மங்கல் வரை.
+
+Glass opacity
+கண்ணாடியின் அடர்த்தி
+
+Everything else
+மற்ற எல்லாம்
+
+Icons, dock, top bar, Island, widgets, clock and font
+ஐகான்கள், டாக், மேல் பட்டை, தீவு, விட்ஜெட்கள், கடிகாரம், எழுத்துரு
+
+Each one has its own styles, shapes and colours.
+ஒவ்வொன்றுக்கும் தனி பாணிகள், வடிவங்கள், நிறங்கள் உண்டு.
+
+Dock
+டாக்
+
+Show the dock
+டாக்கைக் காட்டு
+
+Size
+அளவு
+
+Where it sits
+அது இருக்கும் இடம்
+
+Left
+இடது
+
+Right
+வலது
+
+Magnification
+பெரிதாதல்
+
+Hide the dock
+டாக்கை மறை
+
+Never
+ஒருபோதும் வேண்டாம்
+
+When a window covers it
+சாளரம் மறைக்கும்போது
+
+Always
+எப்போதும்
+
+Covered
+மறைந்தது
+
+Coloured window buttons
+வண்ண சாளரப் பொத்தான்கள்
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+சிவப்பு மூடும், மஞ்சள் சுருக்கும், பச்சை பெரிதாக்கும். பிற நிரல்களிடமிருந்து பொத்தான்களை மறைக்கும் ஆப்ஸ் தங்களுடையதையே வைத்திருக்கும்.
+
+Open and close animations
+திறக்கும், மூடும் அசைவுகள்
+
+Windows grow out of the dock and pour back into it. On your main screen.
+சாளரங்கள் டாக்கிலிருந்து வளர்ந்து மீண்டும் அதற்குள் பாயும். உங்கள் முதன்மைத் திரையில்.
+
+Never used them?
+இதுவரை பயன்படுத்தவில்லையா?
+
+Try one out, it takes ten seconds.
+ஒன்றை முயலுங்கள், பத்து வினாடிகள்தான்.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+மவுஸை திரையின் மூலைக்குத் தள்ளி சற்று நேரம் வையுங்கள். விளையாட்டு அல்லது வீடியோ திரையை நிரப்பும்போது இவை ஓய்வெடுக்கும்.
+
+Apps
+ஆப்ஸ்
+
+Show window previews
+சாளர முன்னோட்டங்களைக் காட்டு
+
+Rest the mouse on an app that's open.
+திறந்த ஆப் மீது மவுஸை வையுங்கள்.
+
+Mark the apps that are open
+திறந்த ஆப்ஸைக் குறி
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+புள்ளிகள், கோடுகள், ஒளிர்வு அல்லது சட்டகம். பாணிகளில் தேர்ந்தெடுங்கள்.
+
+Show open apps that aren't kept in the dock
+டாக்கில் வைக்காத திறந்த ஆப்ஸைக் காட்டு
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+வரிசை மாற்ற ஐகான்களை இழுங்கள். கோப்புறைக்கு ஒன்றை மற்றொன்றின் மேல் பிடியுங்கள். நீக்க டாக்கிலிருந்து விலக்கி இழுங்கள், வைக்க வலது கிளிக் செய்யுங்கள்.
+
+Show the menu bar
+மெனு பட்டையைக் காட்டு
+
+24-hour clock
+24 மணிநேர கடிகாரம்
+
+Show seconds
+வினாடிகளைக் காட்டு
+
+Other apps' tray icons
+பிற ஆப்ஸின் ட்ரே ஐகான்கள்
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+காட்ட அல்லது மறைக்க பட்டையில் « கிளிக் செய்யுங்கள். இதை நிறுத்தினால் Flipside அடுத்து தொடங்கும்போது செயல்படும்.
+
+The Island
+தீவு
+
+Show the Island
+தீவைக் காட்டு
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+முதன்மைத் திரையின் மேலே ஒரு சிறிய கேப்சூல். இசை, ஒலியளவுக்கு வெளிவரும். திறக்க அதன் மீது மவுஸை வையுங்கள்.
+
+Lyrics
+பாடல் வரிகள்
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+பாடலுடன் வரிகளைக் காட்டும். அதற்காகப் பாடலின் பெயர், கலைஞர், நீளத்தை இலவச வரிகள் நூலகமான lrclib.net-க்கு அனுப்பும். ஆரம்பத்தில் அணைந்திருக்கும்.
+
+When a device connects
+சாதனம் இணையும்போது
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad அல்லது இந்த PC உடன் இணைத்த எதுவும். பெயரையும், தெரிந்தால் பேட்டரியையும் காட்டும்.
+
+Any device
+எந்தச் சாதனமும்
+
+Apple only
+Apple மட்டும்
+
+Off
+அணைந்தது
+
+Timer
+டைமர்
+
+Or open search and type “timer 10”.
+அல்லது தேடலைத் திறந்து “timer 10” என தட்டச்சு செய்யுங்கள்.
+
+Start a timer
+டைமரைத் தொடங்கு
+
+1 minute
+1 நிமிடம்
+
+5 minutes
+5 நிமிடங்கள்
+
+10 minutes
+10 நிமிடங்கள்
+
+25 minutes
+25 நிமிடங்கள்
+
+1 hour
+1 மணிநேரம்
+
+Music
+இசை
+
+Music wallpapers
+இசை வால்பேப்பர்கள்
+
+Eight that move to whatever your PC is playing.
+உங்கள் PC-யில் ஒலிப்பதற்கேற்ப நகரும் எட்டு.
+
+Browse
+உலாவு
+
+Bars and wallpapers in
+பட்டைகள், வால்பேப்பர்களின் நிறம்
+
+The colour of everything that moves to music.
+இசைக்கு நகரும் எல்லாவற்றின் நிறம்.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+இவை உங்கள் PC ஒலிக்கும் ஒலியைக் கேட்கும், மைக்ரோஃபோனை ஒருபோதும் அல்ல. எதுவும் பதிவாகாது, சேமிக்கப்படாது, அனுப்பப்படாது.
+
+Tiles
+ஓடுகள்
+
+Shortcut
+குறுக்குவழி
+
+Opens search from anywhere.
+எங்கிருந்தும் தேடலைத் திறக்கும்.
+
+Another program is using this shortcut. Try a different one.
+வேறொரு நிரல் இந்தக் குறுக்குவழியைப் பயன்படுத்துகிறது. வேறொன்றை முயலுங்கள்.
+
+Windows key opens search
+Windows விசை தேடலைத் திறக்கும்
+
+Tap it on its own. Shortcuts like Win+E still work.
+அதை மட்டும் அழுத்துங்கள். Win+E போன்ற குறுக்குவழிகள் வழக்கம்போல் இயங்கும்.
+
+Search files
+கோப்புகளைத் தேடு
+
+Uses Windows' own index of your user folder.
+உங்கள் பயனர் கோப்புறைக்கு Windows-இன் சொந்தக் குறியீட்டைப் பயன்படுத்தும்.
+
+Search clipboard history
+கிளிப்போர்டு வரலாற்றில் தேடு
+
+Only if clipboard history is on in Windows (Win+V).
+Windows-இல் கிளிப்போர்டு வரலாறு இயங்கினால் மட்டும் (Win+V).
+
+Web
+இணையம்
+
+Search with
+இதில் தேடு
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Windows 10, 11-க்கான கண்ணாடி டாக், மெனு பட்டை, கட்டுப்பாட்டு மையம், தேடல்.
+
+Welcome screen
+வரவேற்புத் திரை
+
+Set everything up again, and see how it all works.
+எல்லாவற்றையும் மீண்டும் அமைத்து, எப்படி இயங்குகிறது எனப் பாருங்கள்.
+
+Open
+திற
+
+What's new
+புதியவை
+
+The newest things in Flipside, in moving pictures.
+Flipside-இன் புதிய அம்சங்கள், நகரும் படங்களில்.
+
+Show
+காட்டு
+
+Get help, hear about new versions and show off your desktop.
+உதவி பெறுங்கள், புதிய பதிப்புகளை அறியுங்கள், உங்கள் டெஸ்க்டாப்பைக் காட்டுங்கள்.
+
+Join
+சேர்
+
+Its files
+அதன் கோப்புகள்
+
+Your settings and a log. They stay on this PC.
+உங்கள் அமைப்புகளும் ஒரு பதிவேடும். அவை இந்த PC-யிலேயே இருக்கும்.
+
+Updates
+புதுப்பிப்புகள்
+
+Newer versions
+புதிய பதிப்புகள்
+
+Look for new versions
+புதிய பதிப்புகளைத் தேடு
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+எது புதிய பதிப்பு என நாளுக்கு ஒருமுறை GitHub-ஐக் கேட்கும். நீங்கள் புதுப்பி அழுத்தும் வரை எதுவும் நிறுவப்படாது.
+
+Everything Flipside can do that's easy to miss.
+Flipside செய்யக்கூடிய, எளிதில் கவனிக்காமல் விடும் எல்லாம்.
+
+Point things out
+எனக்குச் சிலவற்றைக் காட்டு
+
+A small note about something you haven't used yet. One a day at most.
+நீங்கள் இன்னும் பயன்படுத்தாத ஒன்றைப் பற்றிய சிறு குறிப்பு. நாளுக்கு அதிகபட்சம் ஒன்று.
+
+Not tried yet
+இன்னும் முயலவில்லை
+
+You've used these
+இவற்றைப் பயன்படுத்திவிட்டீர்கள்
+
+Not chosen yet
+இன்னும் தேர்ந்தெடுக்கவில்லை
+
+Show the AI button
+AI பொத்தானைக் காட்டு
+
+In the bar at the top of the screen.
+திரையின் மேலுள்ள பட்டையில்.
+
+Your AI
+உங்கள் AI
+
+Pick who answers your questions.
+உங்கள் கேள்விகளுக்கு யார் பதிலளிப்பது எனத் தேர்ந்தெடுங்கள்.
+
+Model
+மாதிரி
+
+Bigger models answer better and use up more.
+பெரிய மாதிரிகள் சிறப்பாகப் பதிலளிக்கும், அதிகம் பயன்படுத்தும்.
+
+Checking…
+சரிபார்க்கிறது…
+
+A separate free app. Pick its model by clicking the name in the chat.
+தனியான இலவச ஆப். அரட்டையில் பெயரைக் கிளிக் செய்து மாதிரியைத் தேர்ந்தெடுங்கள்.
+
+Don't have it?
+உங்களிடம் இல்லையா?
+
+Get Ollama
+Ollama பெறு
+
+Not running
+இயங்கவில்லை
+
+Running, no models yet
+இயங்குகிறது, இன்னும் மாதிரிகள் இல்லை
+
+Ready, 1 model
+தயார், 1 மாதிரி
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+விசைகள் Windows-இன் சொந்தக் குறியாக்கத்தால் பூட்டப்படும், எனவே இந்த PC-யில் உங்கள் Windows கணக்கால் மட்டுமே திறக்க முடியும். விசை அதற்குரிய நிறுவனத்துக்கு மட்டுமே அனுப்பப்படும்.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+நீங்கள் கேட்கும் வரை Flipside எதையும் அனுப்பாது, அப்போதும் நீங்கள் தேர்ந்தெடுத்த AI-க்கு மட்டும். உங்கள் அரட்டைகளை இது சேமிக்காது, ஆனால் அந்த நிறுவனம் நீங்கள் அனுப்புவதை வைத்திருக்கலாம். Claude அல்லது ChatGPT சந்தாவில் விசை இல்லை, எனவே அவற்றுக்கு Claude ஆப் அல்லது ChatGPT இணையதளத்தைத் தேர்ந்தெடுங்கள்.
+
+Saved
+சேமிக்கப்பட்டது
+
+Flipside never shows it again.
+Flipside அதை மீண்டும் ஒருபோதும் காட்டாது.
+
+Remove
+நீக்கு
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+அது விசை போலத் தெரியவில்லை. மீண்டும் நகலெடுத்து முழுவதையும் ஒட்டுங்கள்.
+
+Windows couldn't save that key.
+Windows அந்த விசையைச் சேமிக்க முடியவில்லை.
+
+Paste your key
+உங்கள் விசையை ஒட்டுங்கள்
+
+Google gives you a key for free
+Google உங்களுக்கு இலவச விசை தருகிறது
+
+Make a key
+விசையை உருவாக்கு
+
+Free use has a daily limit.
+இலவசப் பயன்பாட்டுக்கு தினசரி வரம்பு உண்டு.
+
+Making one is free. You pay for each question, usually a tiny amount.
+உருவாக்குவது இலவசம். ஒவ்வொரு கேள்விக்கும் பணம் செலுத்துவீர்கள், பொதுவாக மிகக் குறைவு.
+
+See them big
+பெரிதாகப் பார்
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+உங்கள் Wallpaper Engine-இல் உள்ளவை உட்பட எல்லாவற்றையும் முழுத்திரையில் பாருங்கள்.
+
+Browse everything on the whole screen.
+எல்லாவற்றையும் முழுத்திரையில் பாருங்கள்.
+
+How a new one arrives
+புதியது எப்படி வரும்
+
+Between Flipside's own wallpapers.
+Flipside-இன் சொந்த வால்பேப்பர்களுக்கு இடையே.
+
+Circle
+வட்டம்
+
+Wipe
+துடை
+
+Slide
+சறுக்கு
+
+Fade
+மங்கி மாறு
+
+Motion
+அசைவு
+
+Turn it off to keep the picture still. That also saves power.
+படம் அசையாமல் இருக்க இதை அணையுங்கள். மின்சாரமும் மிச்சமாகும்.
+
+Rest when you're away
+நீங்கள் இல்லாதபோது ஓய்வு
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+ஐந்து நிமிடங்கள் மவுஸ், விசைப்பலகை இல்லையெனில் நகர்பவை நீங்கள் திரும்பும் வரை நிற்கும். இசை அல்லது வீடியோ ஓடும்போது அல்ல.
+
+Flowing colours
+பாயும் நிறங்கள்
+
+Handmade
+கையால் செய்தவை
+
+Space
+விண்வெளி
+
+Moves to your music
+உங்கள் இசைக்கு நகரும்
+
+Colour of the music ones
+இசை வால்பேப்பர்களின் நிறம்
+
+It can follow the cover of the song that's playing.
+ஒலிக்கும் பாடலின் அட்டையைப் பின்பற்றலாம்.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+இவை உங்கள் PC ஒலிக்கும் ஒலியைக் கேட்கும், மைக்ரோஃபோனை ஒருபோதும் அல்ல. எதுவும் பதிவாகாது, சேமிக்கப்படாது, அனுப்பப்படாது.
+
+Add a video
+வீடியோ சேர்
+
+Choose a video
+வீடியோவைத் தேர்ந்தெடு
+
+Your videos
+உங்கள் வீடியோக்கள்
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+வால்பேப்பர்கள் ஒலியின்றி ஓடும், சாளரம் அல்லது விளையாட்டு திரையை மறைத்தால் நிற்கும்.
+
+From your Wallpaper Engine
+உங்கள் Wallpaper Engine-இலிருந்து
+
+Your Steam wallpapers
+உங்கள் Steam வால்பேப்பர்கள்
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+பெயர்களுடன் பெரிதாகக் காட்டப்படும். Wallpaper Engine இவற்றை இயக்குவதால் அசைவு சுவிட்ச் இவற்றை மாற்றாது. பெரியவர்களுக்கானது எனக் குறித்தவை விடப்பட்டன.
+
+From the cover
+அட்டையிலிருந்து
+
+White
+வெள்ளை
+
+Blue
+நீலம்
+
+Green
+பச்சை
+
+Amber
+அம்பர்
+
+Coral
+பவளம்
+
+Pink
+இளஞ்சிவப்பு
+
+Violet
+ஊதா
+
+Remove from this list
+பட்டியலிலிருந்து நீக்கு
+
+Move them around
+அவற்றை நகர்த்து
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+இதை இயக்கும் வரை அவை இடத்தில் பூட்டியிருக்கும். விரும்பிய இடத்துக்கு இழுத்து, நீல டிக்கைக் கிளிக் செய்யுங்கள்.
+
+1 line
+1 வரி
+
+Change
+மாற்று
+
+Make your own
+நீங்களே உருவாக்குங்கள்
+
+Pick what it shows, how big and in which colours.
+எதைக் காட்டும், எவ்வளவு பெரியது, எந்த நிறங்கள் எனத் தேர்ந்தெடுங்கள்.
+
+New widget
+புதிய விட்ஜெட்
+
+My widget
+என் விட்ஜெட்
+
+Day
+நாள்
+
+Medium
+நடுத்தரம்
+
+Time
+நேரம்
+
+Huge
+மிகப் பெரியது
+
+Date
+தேதி
+
+Small
+சிறியது
+
+Yours
+உங்களுடையவை
+
+Ready-made
+ஆயத்தமானவை
+
+Colours
+நிறங்கள்
+
+Photo
+படம்
+
+No photo yet
+இன்னும் படம் இல்லை
+
+Choose
+தேர்ந்தெடு
+
+Focus timer
+கவன டைமர்
+
+Minutes
+நிமிடங்கள்
+
+World clocks
+உலகக் கடிகாரங்கள்
+
+Middle
+நடு
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+விட்ஜெட்கள் முதன்மைத் திரையில் வால்பேப்பர் மீது, சாளரங்களுக்குப் பின்னால் இருக்கும். மேலும் பார்க்க வலது கிளிக் செய்யுங்கள்.
+
+Text
+உரை
+
+Six letters and digits, like FF8800
+FF8800 போன்ற ஆறு எழுத்து, எண்கள்
+
+Tall
+உயரம்
+
+Big
+பெரியது
+
+Name
+பெயர்
+
+Shape
+வடிவம்
+
+In the middle
+நடுவில்
+
+Or against the left side.
+அல்லது இடது பக்கமாக.
+
+Your own words
+உங்கள் சொந்தச் சொற்கள்
+
+Hello
+வணக்கம்
+
+Turn lyrics on under Island to see the words.
+வரிகளைக் காண தீவு பகுதியில் பாடல் வரிகளை இயக்குங்கள்.
+
+Line
+வரி
+
+Up
+மேலே
+
+Down
+கீழே
+
+Add a line
+வரி சேர்
+
+Add
+சேர்
+
+What it shows
+இது காட்டுவது
+
+Pick a pair
+ஒரு ஜோடியைத் தேர்ந்தெடு
+
+Or type your own.
+அல்லது உங்களுடையதை தட்டச்சு செய்யுங்கள்.
+
+Finished?
+முடிந்ததா?
+
+It's already on your desktop.
+இது ஏற்கனவே உங்கள் டெஸ்க்டாப்பில் உள்ளது.
+
+Delete
+அழி
+
+Done
+முடிந்தது
+
+Changed your mind?
+மனம் மாறியதா?
+
+Puts everything back to how it was before the last setup.
+கடைசித் தொகுப்புக்கு முன் இருந்தபடி எல்லாவற்றையும் வைக்கும்.
+
+Go back
+திரும்பிச் செல்
+
+Right-click one of yours to remove it.
+உங்களுடையதை நீக்க அதை வலது கிளிக் செய்யுங்கள்.
+
+Keep the way it looks now
+இப்போதைய தோற்றத்தை வைத்திரு
+
+Saves the wallpaper, colours, icons, dock and widgets.
+வால்பேப்பர், நிறங்கள், ஐகான்கள், டாக், விட்ஜெட்களைச் சேமிக்கும்.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+தொகுப்பு வால்பேப்பர், ஒளி அல்லது இருண்ட பயன்முறை, ஐகான்கள், டாக், விட்ஜெட்களை மாற்றும். உங்கள் ஆப்ஸும் மற்றவையும் அப்படியே இருக்கும்.
+
+Clear
+தெளிவு
+
+Outline
+வெளிக்கோடு
+
+Default
+இயல்புநிலை
+
+Tinted
+சாயல்
+
+Bold
+தடிமன்
+
+Pixel
+பிக்சல்
+
+Pastel
+மென்னிறம்
+
+Neon
+நியான்
+
+Mono
+மோனோ
+
+Circles
+வட்டங்கள்
+
+Dotted
+புள்ளியிட்டது
+
+Squares
+சதுரங்கள்
+
+Hexagons
+அறுகோணங்கள்
+
+Flowers
+பூக்கள்
+
+After hours
+கடை மூடிய பின்
+
+Ink
+மை
+
+Sunday paper
+ஞாயிறு நாளிதழ்
+
+Glass tiles
+கண்ணாடி ஓடுகள்
+
+Paper
+காகிதம்
+
+Red
+சிவப்பு
+
+Sherbet
+சர்பத்
+
+Butter
+வெண்ணெய்
+
+Mint
+புதினா
+
+Rose
+ரோஜா
+
+Lilac
+லைலாக்
+
+Deep end
+ஆழ்நீர்
+
+Navy
+கருநீலம்
+
+Record shop
+இசைத்தட்டுக் கடை
+
+Greenhouse
+பசுமை இல்லம்
+
+Forest
+காடு
+
+Arcade
+ஆர்கேட்
+
+Far out
+மிகத் தொலைவு
+
+Bare
+எளியது
+
+No tile
+ஓடு இல்லை
+
+Late shift
+இரவுப் பணி
+
+Glow
+ஒளிர்வு
+
+Rings
+வளையங்கள்
+
+Black
+கருப்பு
+
+Cartridge
+கார்ட்ரிட்ஜ்
+
+Lines
+கோடுகள்
+
+Typewriter
+தட்டச்சு இயந்திரம்
+
+Soft play
+மென் விளையாட்டு
+
+Minimal
+குறைந்தபட்சம்
+
+Friendly
+நட்பானது
+
+Cover
+அட்டை
+
+Dots
+புள்ளிகள்
+
+Before
+முன்பு
+
+Go back to how it was
+முன்பு இருந்தபடி வை
+
+Save this one…
+இதைச் சேமி…
+
+Drops
+துளிகள்
+
+Leaves
+இலைகள்
+
+Frame
+சட்டகம்
+
+Roman
+ரோமன்
+
+Digital
+டிஜிட்டல்
+
+Clean
+நேர்த்தி
+
+Bookish
+புத்தக நடை
+
+Handwritten
+கையெழுத்து
+
+Comic
+காமிக்
+
+Style
+பாணி
+
+Colour
+நிறம்
+
+No colour
+நிறம் இல்லை
+
+Corners
+மூலைகள்
+
+Square to round.
+சதுரம் முதல் வட்டம் வரை.
+
+Surprise me
+ஆச்சரியப்படுத்து
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+புதிய தோற்றத்தைக் கலக்கும். வால்பேப்பரும் விட்ஜெட்களும் அப்படியே இருக்கும்.
+
+Back to normal
+வழக்கத்துக்குத் திரும்பு
+
+Every style on this page, the way Flipside comes.
+இந்தப் பக்கத்தின் எல்லா பாணிகளும், Flipside வரும்போது இருந்தபடி.
+
+Reset
+மீட்டமை
+
+Icons
+ஐகான்கள்
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+மவுஸ் மீது இருக்கும்போது புள்ளியிட்டது, வெளிக்கோடு, மோனோ நிறங்களைக் காட்டும்.
+
+Rounded
+வளைந்தது
+
+For the Tinted style.
+சாயல் பாணிக்கு.
+
+Stretch across the screen
+திரை முழுவதும் நீட்டு
+
+From one side to the other, like a taskbar.
+பணிப்பட்டை போல, ஒரு பக்கம் முதல் மறுபக்கம் வரை.
+
+Open apps
+திறந்த ஆப்ஸ்
+
+Mark
+குறி
+
+Turned off right now. Picking one turns them back on.
+இப்போது அணைந்துள்ளது. ஒன்றைத் தேர்ந்தெடுத்தால் மீண்டும் இயங்கும்.
+
+Black or white, whichever shows best
+கருப்பு அல்லது வெள்ளை, எது நன்கு தெரியுமோ அது
+
+Top bar
+மேல் பட்டை
+
+Not for Shade or None.
+நிழல் அல்லது எதுவுமில்லை-க்கு அல்ல.
+
+Cover takes its colour from the song that's playing.
+அட்டை ஒலிக்கும் பாடலிலிருந்து நிறம் எடுக்கும்.
+
+Always dark enough to read.
+எப்போதும் படிக்கும் அளவுக்கு அடர்த்தி.
+
+Widgets you've given their own colours keep them.
+தனி நிறம் கொடுத்த விட்ஜெட்கள் அதையே வைத்திருக்கும்.
+
+Clock
+கடிகாரம்
+
+Menus, search and control centre
+மெனுக்கள், தேடல், கட்டுப்பாட்டு மையம்
+
+Letters
+எழுத்துகள்
+
+Font
+எழுத்துரு
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+ஒளி, இருண்ட பயன்முறையும் கண்ணாடியின் தெளிவும் தோற்றம் பகுதியில் உள்ளன. முழுத் தோற்றத்தைத் தொகுப்புகளில் சேமியுங்கள்.
+
+The time on a glass dial.
+கண்ணாடி முகப்பில் நேரம்.
+
+PC stats
+PC நிலை
+
+Processor, memory and storage.
+செயலி, நினைவகம், சேமிப்பகம்.
+
+Calendar
+நாட்காட்டி
+
+Today and the month around it.
+இன்றும் இந்த மாதமும்.
+
+Now playing
+இப்போது ஒலிப்பது
+
+The song, its cover and buttons, with bars that follow the sound.
+பாடல், அட்டை, பொத்தான்கள், ஒலியைப் பின்பற்றும் பட்டைகளுடன்.
+
+The words, in time with the song.
+பாடலுடன் வரிகள்.
+
+Visualizer
+காட்சிப்படுத்தி
+
+Just the bars, moving to your music.
+பட்டைகள் மட்டும், உங்கள் இசைக்கு நகரும்.
+
+Click to start. Scroll on it to change the minutes.
+தொடங்க கிளிக் செய்யுங்கள். நிமிடங்களை மாற்ற அதன் மீது உருட்டுங்கள்.
+
+The time in three places.
+மூன்று இடங்களின் நேரம்.
+
+One of your pictures, on your desktop.
+டெஸ்க்டாப்பில் உங்கள் படங்களில் ஒன்று.
+
+Processor
+செயலி
+
+Memory
+நினைவகம்
+
+Storage
+சேமிப்பகம்
+
+Done editing
+திருத்தம் முடிந்தது
+
+Edit widgets
+விட்ஜெட்களைத் திருத்து
+
+Hide this widget
+இந்த விட்ஜெட்டை மறை
+
+Put widgets back in the corner
+விட்ஜெட்களை மூலைக்குத் திருப்பு
+
+Widget Settings…
+விட்ஜெட் அமைப்புகள்…
+
+Sky
+வானம்
+
+Your own
+சொந்தத் தேர்வு
+
+Square
+சதுரம்
+
+Wide
+அகலம்
+
+Music bars
+இசைப் பட்டைகள்
+
+Nothing playing
+எதுவும் ஒலிக்கவில்லை
+
+Play something in any app
+எந்த ஆப்பிலும் ஏதாவது ஒலிக்கச் செய்யுங்கள்
+
+Lyrics are off
+பாடல் வரிகள் அணைந்துள்ளன
+
+This player doesn't say where it is
+எங்கு உள்ளது என இந்த பிளேயர் சொல்லாது
+
+Asks lrclib.net for the words of each song
+ஒவ்வொரு பாடலின் வரிகளையும் lrclib.net-இடம் கேட்கும்
+
+Turn on
+இயக்கு
+
+Click to stop
+நிறுத்த கிளிக் செய்யுங்கள்
+
+min focus
+நிமிட கவனம்
+
+Tomorrow
+நாளை
+
+Yesterday
+நேற்று
+
+Today
+இன்று
+
+Click to choose a photo
+படத்தைத் தேர்ந்தெடுக்க கிளிக் செய்யுங்கள்
+
+That photo isn't there any more
+அந்தப் படம் இப்போது அங்கே இல்லை
+
+Choose a photo
+படத்தைத் தேர்ந்தெடு
+
+Time with seconds
+வினாடிகளுடன் நேரம்
+
+Greeting
+வாழ்த்து
+
+Battery
+பேட்டரி
+
+Song
+பாடல்
+
+Artist
+கலைஞர்
+
+Large
+பெரியது
+
+Good night
+இனிய இரவு
+
+Good morning
+காலை வணக்கம்
+
+Good afternoon
+மதிய வணக்கம்
+
+Good evening
+மாலை வணக்கம்
+
+Plugged in
+சார்ஜ் ஆகிறது
+
+No timer
+டைமர் இல்லை
+
+Empty
+காலி
+
+Choose a photo…
+படத்தைத் தேர்ந்தெடு…
+
+Change this widget…
+இந்த விட்ஜெட்டை மாற்று…
+
+Colour…
+நிறம்…
+
+Your own…
+சொந்தத் தேர்வு…
+
+Bluetooth
+Bluetooth
+
+Network
+பிணையம்
+
+Now Playing
+இப்போது ஒலிப்பது
+
+Dark Mode
+இருண்ட பயன்முறை
+
+Night Light
+இரவு ஒளி
+
+Second Screen
+இரண்டாவது திரை
+
+Screenshot
+திரைப்பிடிப்பு
+
+Screen Recording
+திரைப் பதிவு
+
+Keep Awake
+விழித்திரு
+
+Focus
+கவனம்
+
+Display
+காட்சித்திரை
+
+Sound
+ஒலி
+
+Not available
+கிடைக்கவில்லை
+
+On
+இயங்குகிறது
+
+This screen can't be dimmed from Windows
+இந்தத் திரையை Windows-இலிருந்து மங்கலாக்க முடியாது
+
+Edit Controls
+கட்டுப்பாடுகளைத் திருத்து
+
+Not Playing
+ஒலிக்கவில்லை
+
+No paired devices
+இணைத்த சாதனங்கள் இல்லை
+
+Bluetooth is off
+Bluetooth அணைந்துள்ளது
+
+Bluetooth Settings…
+Bluetooth அமைப்புகள்…
+
+Output
+வெளியீடு
+
+Looking for speakers…
+ஸ்பீக்கர்களைத் தேடுகிறது…
+
+Play something and it shows up here
+ஏதாவது ஒலிக்கச் செய்யுங்கள், இங்கே தெரியும்
+
+Time's up
+நேரம் முடிந்தது
+
+Again
+மீண்டும்
+
+Stop
+நிறுத்து
+
++1 min
++1 நிமி
+
+This player doesn't say where it is in the song
+பாடலில் எங்கு உள்ளது என இந்த பிளேயர் சொல்லாது
+
+Stop the timer
+டைமரை நிறுத்து
+
+Music wallpapers…
+இசை வால்பேப்பர்கள்…
+
+Hide the Island
+தீவை மறை
+
+Island Settings…
+தீவு அமைப்புகள்…
+
+Connected
+இணைந்தது
+
+Case
+கேஸ்
+
+Empty Recycle Bin…
+மறுசுழற்சி தொட்டியைக் காலி செய்…
+
+Rename…
+பெயர் மாற்று…
+
+Take it apart
+கோப்புறையைப் பிரி
+
+Remove from Dock
+டாக்கிலிருந்து நீக்கு
+
+Keep in Dock
+டாக்கில் வை
+
+Put in a folder…
+கோப்புறையில் இடு…
+
+New folder
+புதிய கோப்புறை
+
+Show in File Explorer
+File Explorer-இல் காட்டு
+
+Dock Settings…
+டாக் அமைப்புகள்…
+
+Take out of the folder
+கோப்புறையிலிருந்து எடு
+
+Name this folder
+இந்தக் கோப்புறைக்குப் பெயரிடு
+
+Cancel
+ரத்து செய்
+
+Settings
+அமைப்புகள்
+
+Files
+கோப்புகள்
+
+Actions
+செயல்கள்
+
+Default apps
+இயல்புநிலை ஆப்ஸ்
+
+Browser, music, player
+உலாவி, இசை, பிளேயர்
+
+Resolution, scale, HDR
+தெளிவுத்திறன், அளவு, HDR
+
+Sound settings
+ஒலி அமைப்புகள்
+
+Speakers, microphone
+ஸ்பீக்கர்கள், மைக்ரோஃபோன்
+
+Wi-Fi settings
+Wi-Fi அமைப்புகள்
+
+Networks
+பிணையங்கள்
+
+Bluetooth & devices
+Bluetooth & சாதனங்கள்
+
+Headphones, mice, phones
+ஹெட்ஃபோன், மவுஸ், ஃபோன்
+
+Background
+பின்னணி
+
+Dark mode, accent
+இருண்ட பயன்முறை, முக்கிய நிறம்
+
+Themes
+தீம்கள்
+
+Windows themes
+Windows தீம்கள்
+
+Lock screen
+பூட்டுத் திரை
+
+Picture, status
+படம், நிலை
+
+Taskbar
+பணிப்பட்டை
+
+Icons, behaviour
+ஐகான்கள், நடத்தை
+
+Start menu
+தொடக்க மெனு
+
+Layout, folders
+தளவமைப்பு, கோப்புறைகள்
+
+Installed apps
+நிறுவிய ஆப்ஸ்
+
+Uninstall, change
+நிறுவல் நீக்கு, மாற்று
+
+Startup apps
+தொடக்க ஆப்ஸ்
+
+What opens at sign-in
+உள்நுழையும்போது திறப்பவை
+
+Windows Update
+Windows Update
+
+Get updates
+புதுப்பிப்புகளைப் பெறு
+
+Free up space
+இடத்தைக் காலி செய்
+
+Notifications
+அறிவிப்புகள்
+
+Alerts, do not disturb
+எச்சரிக்கைகள், தொந்தரவு வேண்டாம்
+
+Power
+மின்சக்தி
+
+Screen and sleep times
+திரை, உறக்க நேரங்கள்
+
+Mouse
+மவுஸ்
+
+Speed, buttons
+வேகம், பொத்தான்கள்
+
+Keyboard
+விசைப்பலகை
+
+Typing, shortcuts
+தட்டச்சு, குறுக்குவழிகள்
+
+Date & time
+தேதி & நேரம்
+
+Time zone, clock
+நேர மண்டலம், கடிகாரம்
+
+Region, keyboards
+பகுதி, விசைப்பலகைகள்
+
+Accounts
+கணக்குகள்
+
+Your info
+உங்கள் தகவல்
+
+Privacy
+தனியுரிமை
+
+Permissions
+அனுமதிகள்
+
+Gaming
+கேமிங்
+
+Game mode, captures
+கேம் பயன்முறை, பதிவுகள்
+
+Night light settings
+இரவு ஒளி அமைப்புகள்
+
+Warmer colours
+இதமான நிறங்கள்
+
+Multitasking
+பல்பணி
+
+Snap, desktops
+சாளர ஒட்டல், டெஸ்க்டாப்கள்
+
+About this PC
+இந்த PC பற்றி
+
+Specs, name
+விவரக்குறிப்பு, பெயர்
+
+Troubleshoot
+சிக்கல் தீர்
+
+Fix problems
+சிக்கல்களைச் சரிசெய்
+
+Fonts
+எழுத்துருக்கள்
+
+Add and view fonts
+எழுத்துருக்களைச் சேர், பார்
+
+Accessibility
+அணுகல்தன்மை
+
+Text size, contrast
+உரை அளவு, மாறுபாடு
+
+Printers & scanners
+அச்சுப்பொறிகள் & ஸ்கேனர்கள்
+
+Add a printer
+அச்சுப்பொறி சேர்
+
+Private networks
+தனிப்பட்ட பிணையங்கள்
+
+Switch light and dark
+ஒளி, இருள் மாற்று
+
+Warmer screen colours
+இதமான திரை நிறங்கள்
+
+Lock this PC
+இந்த PC-ஐப் பூட்டு
+
+Put this PC to sleep
+இந்த PC-ஐ உறங்க வை
+
+Stop this PC sleeping, or let it sleep again
+PC உறங்குவதைத் தடு, அல்லது மீண்டும் அனுமதி
+
+Restart
+மறுதொடக்கம்
+
+Asks first
+முதலில் கேட்கும்
+
+Shut Down
+நிறுத்து
+
+Empty Recycle Bin
+மறுசுழற்சி தொட்டியைக் காலி செய்
+
+Capture part of the screen
+திரையின் ஒரு பகுதியைப் பிடி
+
+Record Screen
+திரையைப் பதிவு செய்
+
+Record a video
+வீடியோ பதிவு செய்
+
+Hide every window
+எல்லா சாளரங்களையும் மறை
+
+See everything that's open
+திறந்துள்ள எல்லாவற்றையும் பார்
+
+Mute
+ஒலியை நிறுத்து
+
+Turn sound on or off
+ஒலியை இயக்கு அல்லது அணை
+
+Play or Pause
+இயக்கு அல்லது இடைநிறுத்து
+
+Control your music
+உங்கள் இசையைக் கட்டுப்படுத்து
+
+Next Track
+அடுத்த பாடல்
+
+Skip this song
+இந்தப் பாடலைத் தவிர்
+
+5 Minute Timer
+5 நிமிட டைமர்
+
+Counts down at the top
+மேலே கீழ்நோக்கி எண்ணும்
+
+10 Minute Timer
+10 நிமிட டைமர்
+
+25 Minute Timer
+25 நிமிட டைமர்
+
+Stop Timer
+டைமரை நிறுத்து
+
+Ends the countdown
+எண்ணிக்கையை முடிக்கும்
+
+Wallpapers
+வால்பேப்பர்கள்
+
+Browse them on the whole screen
+முழுத்திரையில் உலாவு
+
+Change the whole look with one click
+ஒரே கிளிக்கில் முழுத் தோற்றத்தை மாற்று
+
+Undo Setup
+தொகுப்பைச் செயல்தவிர்
+
+Go back to how your desktop was
+டெஸ்க்டாப்பை முன்பு இருந்தபடி வை
+
+Put things on your desktop, or make your own
+டெஸ்க்டாப்பில் பொருட்களை வை, அல்லது நீங்களே உருவாக்கு
+
+Show or hide the words of songs
+பாடல் வரிகளைக் காட்டு அல்லது மறை
+
+Focus Timer
+கவன டைமர்
+
+Starts the minutes you picked for the focus widget
+கவன விட்ஜெட்டுக்குத் தேர்ந்தெடுத்த நிமிடங்களைத் தொடங்கும்
+
+Look, dock and bar
+தோற்றம், டாக், பட்டை
+
+Bring back the normal taskbar
+வழக்கமான பணிப்பட்டையைக் கொண்டுவா
+
+Setup, changes the whole look
+தொகுப்பு, முழுத் தோற்றத்தை மாற்றும்
+
+Calculator · Press Enter to copy
+கணிப்பான் · நகலெடுக்க Enter அழுத்து
+
+Timer · Press Enter to start
+டைமர் · தொடங்க Enter அழுத்து
+
+Web · Your browser
+இணையம் · உங்கள் உலாவி
+
+App
+ஆப்
+
+Search apps
+ஆப்ஸைத் தேடு
+
+Run
+இயக்கு
+
+Moving
+நகரும்
+
+Your Windows wallpaper
+உங்கள் Windows வால்பேப்பர்
+
+Picture
+படம்
+
+Video
+வீடியோ
+
+Asking Wallpaper Engine…
+Wallpaper Engine-இடம் கேட்கிறது…
+
+Fades in, as Wallpaper Engine shows this one itself
+மெதுவாகத் தோன்றும், ஏனெனில் Wallpaper Engine தானே இதைக் காட்டுகிறது
+
+Next kind
+அடுத்த வகை
+
+Use it
+பயன்படுத்து
+
+Close
+மூடு
+
+Silk
+பட்டு
+
+Tide
+அலையேற்றம்
+
+Dunes
+மணல் மேடுகள்
+
+Fern
+பெரணி
+
+Petals
+இதழ்கள்
+
+Graphite
+கிராஃபைட்
+
+Cut paper
+வெட்டிய காகிதம்
+
+Marbled ink
+பளிங்கு மை
+
+Retro print
+பழைய அச்சு
+
+Black hole
+கருந்துளை
+
+Galaxy
+விண்மீன் மண்டலம்
+
+Eclipse
+கிரகணம்
+
+Bars
+பட்டைகள்
+
+Dot matrix
+புள்ளி அணி
+
+Ring
+வளையம்
+
+Wave
+அலை
+
+Ridges
+மலை முகடுகள்
+
+Record
+இசைத்தட்டு
+
+Ripples
+சிற்றலைகள்
+
+Skyline
+நகர வானவரை
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine அதைக் காட்ட மறுத்தது. Wallpaper Engine-ஐத் திறந்து அங்கே தேர்ந்தெடுங்கள்.
+
+This wallpaper couldn't be shown.
+இந்த வால்பேப்பரைக் காட்ட முடியவில்லை.
+
+That video isn't there any more.
+அந்த வீடியோ இப்போது அங்கே இல்லை.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows இந்த வீடியோவை இயக்க முடியாது. MP4 (H.264) முயலுங்கள்.
+
+There's no picture in this video.
+இந்த வீடியோவில் படம் இல்லை.
+
+Top left
+மேல் இடது
+
+Top right
+மேல் வலது
+
+Bottom left
+கீழ் இடது
+
+Bottom right
+கீழ் வலது
+
+All apps
+எல்லா ஆப்ஸும்
+
+Show the desktop
+டெஸ்க்டாப்பைக் காட்டு
+
+All open windows
+திறந்த எல்லா சாளரங்களும்
+
+Lock the PC
+PC-ஐப் பூட்டு
+
+Push your mouse into the glowing corner
+ஒளிரும் மூலைக்கு மவுஸைத் தள்ளுங்கள்
+
+Skip
+தவிர்
+
+That's a hot corner!
+இதுதான் செயல் மூலை!
+
+You're all set
+எல்லாம் தயார்
+
+Set more corners
+மேலும் மூலைகளை அமை
+
+Looking for the lyrics…
+பாடல் வரிகளைத் தேடுகிறது…
+
+No timed lyrics for this one
+இதற்கு நேரம் குறித்த வரிகள் இல்லை
+
+Looking…
+தேடுகிறது…
+
+You have the newest version.
+உங்களிடம் புதிய பதிப்பு உள்ளது.
+
+Restarting…
+மறுதொடங்குகிறது…
+
+See if there's a newer Flipside.
+புதிய Flipside உள்ளதா எனப் பாருங்கள்.
+
+Update
+புதுப்பி
+
+Check
+சரிபார்
+
+A new version
+புதிய பதிப்பு
+
+Couldn't reach GitHub. Try again later.
+GitHub-ஐ அடைய முடியவில்லை. பின்னர் முயலுங்கள்.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside தன் கோப்புறையிலுள்ள கோப்புகளை மாற்ற முடியாது. புதிய பதிப்பை GitHub-இலிருந்து பெறுங்கள்.
+
+The download came through damaged, so nothing was changed. Try again.
+பதிவிறக்கம் சேதமடைந்து வந்தது, எனவே எதுவும் மாற்றப்படவில்லை. மீண்டும் முயலுங்கள்.
+
+The download stopped, so nothing was changed. Try again.
+பதிவிறக்கம் நின்றது, எனவே எதுவும் மாற்றப்படவில்லை. மீண்டும் முயலுங்கள்.
+
+Flipside will be back in a moment.
+Flipside சற்று நேரத்தில் திரும்பும்.
+
+The update didn't work
+புதுப்பிப்பு வேலை செய்யவில்லை
+
+Would you like to update?
+புதுப்பிக்க விரும்புகிறீர்களா?
+
+All your settings are just how you left them.
+உங்கள் எல்லா அமைப்புகளும் நீங்கள் விட்டபடியே உள்ளன.
+
+Not now
+இப்போது வேண்டாம்
+
+Yes, update
+ஆம், புதுப்பி
+
+Open GitHub
+GitHub-ஐத் திற
+
+Nice
+அருமை
+
+What's new in Flipside
+Flipside-இல் புதியவை
+
+Welcome to Flipside
+Flipside-க்கு நல்வரவு
+
+Continue
+தொடர்
+
+Start using Flipside
+Flipside-ஐப் பயன்படுத்தத் தொடங்கு
+
+How do you want it laid out?
+எப்படி அமைக்க விரும்புகிறீர்கள்?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+ஒன்றைத் தேர்ந்தெடுத்து திரை மாறுவதைப் பாருங்கள். பின்னர் அமைப்புகளில் மாற்றலாம்.
+
+Dock and top bar
+டாக்கும் மேல் பட்டையும்
+
+The full Flipside look
+முழு Flipside தோற்றம்
+
+Just the dock
+டாக் மட்டும்
+
+Nothing at the top
+மேலே எதுவும் இல்லை
+
+Just the top bar
+மேல் பட்டை மட்டும்
+
+Keeps the Windows taskbar
+Windows பணிப்பட்டை இருக்கும்
+
+Show it on
+இதில் காட்டு
+
+Every monitor
+ஒவ்வொரு மானிட்டரும்
+
+My main monitor only
+என் முதன்மை மானிட்டர் மட்டும்
+
+It comes straight back if you quit Flipside.
+Flipside-ஐ விட்டு வெளியேறினால் உடனே திரும்பும்.
+
+Your dock
+உங்கள் டாக்
+
+You've chosen the layout without a dock, so there's nothing to set here.
+டாக் இல்லாத அமைப்பைத் தேர்ந்தெடுத்தீர்கள், எனவே இங்கே அமைக்க எதுவும் இல்லை.
+
+Show the dock after all
+இருந்தாலும் டாக்கைக் காட்டு
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+இப்போது திரையின் கீழே உள்ளது. இவற்றை நகர்த்தி அதைப் பாருங்கள், பிறகு அதன் மீது மவுஸை ஓட்டுங்கள்.
+
+How much icons grow
+ஐகான்கள் எவ்வளவு வளரும்
+
+When your mouse is over them.
+மவுஸ் அவற்றின் மீது இருக்கும்போது.
+
+Show open windows
+திறந்த சாளரங்களைக் காட்டு
+
+Small live pictures when you hover over an app.
+ஆப்பைச் சுட்டும்போது சிறிய நேரலைப் படங்கள்.
+
+The Island and widgets
+தீவும் விட்ஜெட்களும்
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+விட்ஜெட்கள் வால்பேப்பர் மீது, சாளரங்களுக்குப் பின்னால் உள்ளன, எனவே இங்கே முடித்ததும் காண்பீர்கள்.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+இசை, ஒலியளவு, டைமர்களுக்கு வெளிவரும் மேலுள்ள கேப்சூல். திறக்க அதன் மீது மவுஸை வையுங்கள். டைமருக்கு தேடலைத் திறந்து “timer 10” என தட்டச்சு செய்யுங்கள்.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+அவை இடத்தில் பூட்டியுள்ளன. இங்கே முடித்த பின் இழுக்க இதை இயக்குங்கள், மீண்டும் பூட்ட நீல டிக்கைக் கிளிக் செய்யுங்கள்.
+
+Pick your look
+உங்கள் தோற்றத்தைத் தேர்ந்தெடுங்கள்
+
+This changes the dock, the menus and every panel.
+இது டாக், மெனுக்கள், எல்லா பலகங்களையும் மாற்றும்.
+
+Changes Windows and your apps too.
+Windows, உங்கள் ஆப்ஸையும் மாற்றும்.
+
+Icon colour
+ஐகான் நிறம்
+
+Sound and everyday things
+ஒலியும் அன்றாட விஷயங்களும்
+
+The volume changes as you move it.
+நகர்த்தும்போதே ஒலியளவு மாறும்.
+
+Volume
+ஒலியளவு
+
+Shortcuts like Win+E still work.
+Win+E போன்ற குறுக்குவழிகள் வழக்கம்போல் இயங்கும்.
+
+Red closes, yellow minimises, green fills the screen.
+சிவப்பு மூடும், மஞ்சள் சுருக்கும், பச்சை திரையை நிரப்பும்.
+
+Windows pour into the dock
+சாளரங்கள் டாக்கிற்குள் பாயும்
+
+When you open, close or minimise them.
+நீங்கள் திறக்கும், மூடும், சுருக்கும்போது.
+
+How to use it
+எப்படிப் பயன்படுத்துவது
+
+Try them now if you like. Click anywhere else to close what opens.
+விரும்பினால் இப்போதே முயலுங்கள். திறந்ததை மூட வேறெங்காவது கிளிக் செய்யுங்கள்.
+
+Tap the Windows key
+Windows விசையை அழுத்து
+
+Click the magnifying glass at the top
+மேலுள்ள உருப்பெருக்கியைக் கிளிக் செய்
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+ஆப்பைத் திறக்க கிளிக் செய்யுங்கள், சுருக்க மீண்டும் கிளிக் செய்யுங்கள். வரிசை மாற்ற இழுங்கள், மேலும் பார்க்க வலது கிளிக்.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+இடதுபுற மெனுக்கள் நீங்கள் பயன்படுத்தும் ஆப்புக்குரியவை. இசை, ஒலியளவு, கடிகாரம் வலதுபுறம்.
+
+Control centre
+கட்டுப்பாட்டு மையம்
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+கடிகாரம் அருகிலுள்ள இரண்டு சிறிய சுவிட்சுகள். ஒலி, பிரகாசம், இருண்ட பயன்முறை, திரைப்பிடிப்புகள்.
+
+Window buttons
+சாளரப் பொத்தான்கள்
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+ஒவ்வொரு சாளரத்தின் வலதுபுறம். சிவப்பு மூடும், மஞ்சள் சுருக்கும், பச்சை திரையை நிரப்பும்.
+
+Ask an AI
+AI-யிடம் கேள்
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude, ChatGPT, Gemini, Muse அல்லது உங்கள் PC-யில் இயங்கும் ஒன்றைத் தேர்ந்தெடுங்கள். கேட்கும் வரை எதுவும் அனுப்பப்படாது.
+
+Settings and quitting
+அமைப்புகளும் வெளியேறுதலும்
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+அமைப்புகளுக்கு "Flipside", வழக்கமான Windows-க்குத் திரும்ப "Flipside-ஐ விட்டு வெளியேறு" எனத் தேடுங்கள்.
+
+This is what it looks like once you've picked one.
+ஒன்றைத் தேர்ந்தெடுத்த பின் இப்படி இருக்கும்.
+
+Easiest
+மிக எளிது
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude ஆப் அல்லது ChatGPT இணையதளம். உங்கள் கேள்வி அங்கே திறக்கும், அனுப்பத் தயாராக.
+
+Free, right in the bar
+இலவசம், பட்டையிலேயே
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Google-இன் இலவச விசையுடன் Gemini, அல்லது உங்கள் சொந்த PC-யில் இயங்கும் Ollama.
+
+With your own API key
+உங்கள் சொந்த API விசையுடன்
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+பட்டையில் Claude, ChatGPT அல்லது Muse. பயன்படுத்துவதற்கு ஏற்ப பணம் செலுத்துவீர்கள்.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+தேர்ந்தெடுக்க மேல் பட்டையில் “AI சேர்” கிளிக் செய்யுங்கள். இதைத் தவிர்த்தாலும் பரவாயில்லை.
+
+Ask your AI
+உங்கள் AI-யிடம் கேள்
+
+Allow user tracking?
+பயனர் கண்காணிப்பை அனுமதிக்கவா?
+
+It shows the person who makes Flipside how many people are using it.
+எத்தனை பேர் பயன்படுத்துகிறார்கள் என Flipside-ஐ உருவாக்குபவருக்குக் காட்டும்.
+
+What it sends
+இது அனுப்புவது
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Flipside இயங்குகிறது என்பதை, பத்து நிமிடத்துக்கு ஒருமுறை, பதிப்புடனும் ஒவ்வொரு தொடக்கத்திலும் மாறும் தற்செயல் குறியீட்டுடனும்.
+
+What it never sends
+இது ஒருபோதும் அனுப்பாதது
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+உங்கள் பெயர், கோப்புகள் அல்லது PC-யில் நீங்கள் செய்வது எதுவும். உங்கள் இணைய முகவரி சேமிக்கப்படாது.
+
+Yes, allow
+ஆம், அனுமதி
+
+No thanks
+வேண்டாம், நன்றி
+
+You can change this any time in Settings, under About.
+இதை எப்போது வேண்டுமானாலும் அமைப்புகளில், பற்றி என்பதன் கீழ் மாற்றலாம்.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+அமைப்புகளுக்கு, அல்லது வெளியேறி வழக்கமான Windows-க்குத் திரும்ப, மேல் இடது மூலையிலுள்ள Flipside ஐகானைக் கிளிக் செய்யுங்கள்.\nஇதை மீண்டும் அமைப்புகளில், பற்றி என்பதன் கீழ் காணலாம்.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+அமைப்புகளைத் திறக்க "Flipside", வழக்கமான Windows-க்குத் திரும்ப "Flipside-ஐ விட்டு வெளியேறு" எனத் தேடுங்கள்.\nஇதை மீண்டும் அமைப்புகளில், பற்றி என்பதன் கீழ் காணலாம்.
+
+It didn't send. Check your internet and try again.
+அனுப்பப்படவில்லை. இணையத்தைச் சரிபார்த்து மீண்டும் முயலுங்கள்.
+
+Your complaint
+உங்கள் புகார்
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+நீங்கள் எழுதியதையும், Flipside பதிப்பையும், Windows பதிப்பையும் அனுப்பும். பெயர்கள், கடவுச்சொற்கள், தனிப்பட்டவற்றை எழுத வேண்டாம்.
+
+Send
+அனுப்பு
+
+Write a few words first.
+முதலில் சில சொற்கள் எழுதுங்கள்.
+
+Sending…
+அனுப்புகிறது…
+
+Something wrong?
+ஏதாவது தவறா?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Flipside-ஐ உருவாக்குபவரிடம் சொல்லுங்கள். ஒவ்வொன்றும் படிக்கப்படும், ஆனால் இங்கிருந்து பதிலளிக்க முடியாது.
+
+Complaints
+புகார்கள்
+
+Test
+சோதனை
+
+Server and Clients
+சர்வரும் கிளையன்ட்களும்
+
+Find in All Scripts
+எல்லா ஸ்கிரிப்ட்களிலும் தேடு
+
+Recent places
+சமீபத்திய இடங்கள்
+
+Play
+இயக்கு
+
+Play or Stop
+இயக்கு அல்லது நிறுத்து
+
+Pause
+இடைநிறுத்து
+
+Next Frame
+அடுத்த சட்டகம்
+
+Build Settings…
+பில்ட் அமைப்புகள்…
+
+Build and Run
+பில்ட் செய்து இயக்கு
+
+Recent projects
+சமீபத்திய திட்டங்கள்
+
+Start Debugging
+பிழைநீக்கத்தைத் தொடங்கு
+
+Run Without Debugging
+பிழைநீக்கமின்றி இயக்கு
+
+Command Palette…
+கட்டளைத் தட்டு…
+
+Go to File…
+கோப்புக்குச் செல்…
+
+Find in All Files
+எல்லா கோப்புகளிலும் தேடு
+
+Render
+ரெண்டர்
+
+Render Image
+படத்தை ரெண்டர் செய்
+
+Render Animation
+அசைவூட்டத்தை ரெண்டர் செய்
+
+Play Animation
+அசைவூட்டத்தை இயக்கு
+
+Recent files
+சமீபத்திய கோப்புகள்
+
+Speakers
+ஸ்பீக்கர்கள்
+
+Not connected
+இணைக்கப்படவில்லை
+
+Data
+தரவு
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+மறுசுழற்சி தொட்டியிலுள்ள எல்லாவற்றையும் நிரந்தரமாக அழிக்கவா? இதைச் செயல்தவிர்க்க முடியாது.
+
+Restart your PC now? Save your work first.
+PC-ஐ இப்போது மறுதொடக்கவா? முதலில் உங்கள் வேலையைச் சேமியுங்கள்.
+
+Shut down your PC now? Save your work first.
+PC-ஐ இப்போது நிறுத்தவா? முதலில் உங்கள் வேலையைச் சேமியுங்கள்.
+
+Stopped.
+நிறுத்தப்பட்டது.
+
+Choose your AI
+உங்கள் AI-ஐத் தேர்ந்தெடு
+
+Switch AI
+AI மாற்று
+
+Try again
+மீண்டும் முயல்
+
+Settings, AI
+அமைப்புகள், AI
+
+AI settings
+AI அமைப்புகள்
+
+Google gives you one free.
+Google ஒன்றை இலவசமாகத் தருகிறது.
+
+Making one is free, then you pay for what you use.
+உருவாக்குவது இலவசம், பிறகு பயன்பாட்டுக்குப் பணம்.
+
+Add key
+விசை சேர்
+
+Ask, and it opens in Claude
+கேளுங்கள், Claude-இல் திறக்கும்
+
+Ask, and it opens in ChatGPT
+கேளுங்கள், ChatGPT-இல் திறக்கும்
+
+Claude app
+Claude ஆப்
+
+Free, no key. Opens your question in the Claude app or website.
+இலவசம், விசை தேவையில்லை. உங்கள் கேள்வியை Claude ஆப் அல்லது இணையதளத்தில் திறக்கும்.
+
+ChatGPT website
+ChatGPT இணையதளம்
+
+Free, no key. Opens your question in your browser.
+இலவசம், விசை தேவையில்லை. உங்கள் கேள்வியை உலாவியில் திறக்கும்.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+இலவசம், விசை தேவையில்லை. உங்கள் சொந்த PC-யில் இயங்குவதால் எதுவும் வெளியே போகாது.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+விசை தேவை. Google-இல் இலவச நிலை உண்டு, அங்கே நீங்கள் எழுதுவதைத் தன் தயாரிப்புகளை மேம்படுத்தப் பயன்படுத்தலாம்.
+
+Get a key
+விசை பெறு
+
+Needs an API key. You pay Anthropic for what you use.
+API விசை தேவை. பயன்பாட்டுக்கு ஏற்ப Anthropic-க்குப் பணம் செலுத்துவீர்கள்.
+
+Needs an API key. You pay OpenAI for what you use.
+API விசை தேவை. பயன்பாட்டுக்கு ஏற்ப OpenAI-க்குப் பணம் செலுத்துவீர்கள்.
+
+Needs an API key. You pay Meta for what you use.
+API விசை தேவை. பயன்பாட்டுக்கு ஏற்ப Meta-க்குப் பணம் செலுத்துவீர்கள்.
+
+Counting
+எண்ணுதல்
+
+Count me
+என்னை எண்ணு
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+இன்னொரு பிரதி இயங்குவதையும் அதன் பதிப்பையும் Flipside-ஐ உருவாக்குபவருக்குக் காட்டும். நீங்கள் யார் என ஒருபோதும் சொல்லாது.
+
+left
+இடது
+
+right
+வலது
+
+bottom
+கீழ்
+
+top left
+மேல் இடது
+
+top right
+மேல் வலது
+
+bottom left
+கீழ் இடது
+
+bottom right
+கீழ் வலது
+
+Folder
+கோப்புறை
+
+Speaks your language
+உங்கள் மொழி பேசும்
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+அமைப்புகளில், பொது என்பதன் கீழ் தேர்ந்தெடுங்கள். நாளுக்கு ஒருமுறை ஒரு சிறு குறிப்பு நீங்கள் இன்னும் முயலாததைக் காட்டும்.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+தொகுப்புகள் வால்பேப்பர், நிறங்கள், ஐகான்கள், டாக், விட்ஜெட்களை ஒன்றாக மாற்றும். அமைப்புகளில், தொகுப்புகள் என்பதன் கீழ் உள்ளன, எப்போது வேண்டுமானாலும் திரும்பலாம்.
+
+Make every part your own
+ஒவ்வொரு பகுதியையும் உங்களுடையதாக்குங்கள்
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+பதினொரு ஐகான் பாணிகள், எட்டு வடிவங்கள், டாக், மேல் பட்டை, தீவு, விட்ஜெட்கள், கடிகாரம், எழுத்துருவுக்குத் தனி பாணிகள். அமைப்புகள், பிறகு பாணிகள்.
+
+See your wallpapers big
+உங்கள் வால்பேப்பர்களைப் பெரிதாகப் பாருங்கள்
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Flipside லோகோவைக் கிளிக் செய்து, வால்பேப்பர்கள். Wallpaper Engine இருந்தால் அதிலுள்ளவையும் அங்கே உள்ளன.
+
+Says hello to your AirPods
+உங்கள் AirPods-க்கு வணக்கம் சொல்லும்
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods, iPhone அல்லது இணைத்த எதுவும் சேரும்போது தீவு அதைக் காட்டும், தெரிந்தால் பேட்டரியுடன். அமைப்புகள், பிறகு தீவு.
+
+Lyrics, and wallpapers that hear music
+பாடல் வரிகளும், இசையைக் கேட்கும் வால்பேப்பர்களும்
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+முழு பிளேயருக்கு தீவின் மீது மவுஸை வையுங்கள். இயக்கும் வரை வரிகள் அணைந்திருக்கும். எட்டு புதிய வால்பேப்பர்கள் உங்கள் இசைக்கு நகரும்.
+
+Make your own widgets
+உங்கள் சொந்த விட்ஜெட்களை உருவாக்குங்கள்
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+எதைக் காட்டும் எனத் தேர்ந்தெடுத்து ஒவ்வொன்றுக்கும் தனி நிறம் கொடுங்கள். இப்போது ஒலிப்பது, கவன டைமர், உலகக் கடிகாரங்கள், படமும் உண்டு.
+
+Dotted icons and folders
+புள்ளியிட்ட ஐகான்களும் கோப்புறைகளும்
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+புள்ளியிட்ட ஐகான்கள் மவுஸின் கீழ் முழு நிறத்தில் ஒளிரும். கோப்புறை உருவாக்க டாக்கில் ஒரு ஆப்பை மற்றொன்றின் மேல் இழுங்கள்.
+
+For people who make things
+உருவாக்குபவர்களுக்கு
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender, VS Code மேல் பட்டையில் சொந்த மெனு பெறும். சமீபத்திய திட்டங்களுக்கு டாக்கில் அவற்றை வலது கிளிக் செய்யுங்கள்.
+
+AI
+AI
+
+Search languages
+மொழிகளைத் தேடு
+
+No language with that name.
+அந்தப் பெயரில் மொழி இல்லை.
+
+Choose your language
+உங்கள் மொழியைத் தேர்ந்தெடுங்கள்
+
+You can change it later in Settings, under General.
+பின்னர் அமைப்புகளில், பொது என்பதன் கீழ் மாற்றலாம்.
+
+Write a script that says hello
+வணக்கம் சொல்லும் ஸ்கிரிப்ட் எழுது
+
+Here's one in Python:
+Python-இல் ஒன்று இதோ:
+
+Save it as *hello.py*, then run it.
+இதை *hello.py* எனச் சேமித்து, இயக்குங்கள்.
+
+Save it as hello.py, then run it.
+இதை hello.py எனச் சேமித்து, இயக்குங்கள்.
+
+Example, not a real answer
+எடுத்துக்காட்டு, உண்மையான பதில் அல்ல
+
+Got an idea for dinner tonight?
+இன்றிரவு உணவுக்கு ஏதாவது யோசனை?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*பூண்டு வெண்ணெய் பாஸ்தா* எப்படி? சுமார் 15 நிமிடங்கள் ஆகும், பெரும்பாலானவை உங்களிடமே இருக்கும்.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+பூண்டு வெண்ணெய் பாஸ்தா எப்படி? சுமார் 15 நிமிடங்கள் ஆகும், பெரும்பாலானவை உங்களிடமே இருக்கும்.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+“{1}”-க்கு எப்போது வேண்டுமானாலும் {0} மூலைக்கு மவுஸைத் தள்ளுங்கள். மாற்ற அமைப்புகள், பிறகு டெஸ்க்டாப் & டாக் செல்லுங்கள்.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+இப்போது திரையின் {0} பக்கம் உள்ளது. இவற்றை நகர்த்தி அதைப் பாருங்கள், பிறகு அதன் மீது மவுஸை ஓட்டுங்கள்.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+திரையின் {0} விளிம்பு வரை சென்று மவுஸை சற்று நேரம் வையுங்கள்.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} தயார். இது பீட்டா, எனவே சில பிழைகள் இருக்கலாம்.
+
+Push your mouse to the {0} edge to bring it back.
+திரும்பக் கொண்டுவர மவுஸை {0} விளிம்புக்குத் தள்ளுங்கள்.
+
+{0} needs a key first. Add one in Settings, AI.
+{0}-க்கு முதலில் விசை தேவை. அமைப்புகள், AI-இல் சேருங்கள்.
+
+{0} is ready. Your settings stay as they are.
+{0} தயார். உங்கள் அமைப்புகள் அப்படியே இருக்கும்.
+
+{0}, then type an app, a file or a setting.
+{0}, பிறகு ஆப், கோப்பு அல்லது அமைப்பைத் தட்டச்சு செய்யுங்கள்.
+
+{0} needs a key before it can answer here. 
+இங்கே பதிலளிக்க {0}-க்கு விசை தேவை. 
+
+Tap the Windows key or press {0}
+Windows விசை அல்லது {0} அழுத்து
+
+What should the {0} corner do?
+{0} மூலை என்ன செய்ய வேண்டும்?
+
+Search “{0}” on the web
+இணையத்தில் “{0}” தேடு
+
+Windows Settings · {0}
+Windows அமைப்புகள் · {0}
+
+Clipboard · Copied {0}
+கிளிப்போர்டு · நகலெடுத்தது {0}
+
+Updated to version {0}
+பதிப்பு {0}-க்குப் புதுப்பிக்கப்பட்டது
+
+You have {0} monitors.
+உங்களிடம் {0} மானிட்டர்கள் உள்ளன.
+
+Start a timer for {0}
+{0} டைமரைத் தொடங்கு
+
+You've tried {0} of {1}
+{1}-இல் {0} முயன்றுள்ளீர்கள்
+
+Downloading {0}… {1}%
+{0} பதிவிறங்குகிறது… {1}%
+
+Folder · {0} items
+கோப்புறை · {0} உருப்படிகள்
+
+Ready, {0} models
+தயார், {0} மாதிரிகள்
+
+Close {0} Windows
+{0} சாளரங்களை மூடு
+
+Downloading {0}
+{0} பதிவிறங்குகிறது
+
+Processor {0}%
+செயலி {0}%
+
+{0} is out now
+{0} வெளியானது
+
+You're on {0}
+உங்களிடம் இருப்பது {0}
+
+Storage {0}%
+சேமிப்பகம் {0}%
+
+Battery {0}%
+பேட்டரி {0}%
+
+Action · {0}
+செயல் · {0}
+
+Starting {0}
+{0} தொடங்குகிறது
+
+Version {0}
+பதிப்பு {0}
+
+Memory {0}%
+நினைவகம் {0}%
+
+{0} minutes
+{0} நிமிடங்கள்
+
+{0} widget
+{0} விட்ஜெட்
+
+{0} lines
+{0} வரிகள்
+
+Press {0}
+{0} அழுத்து
+
+Hide {0}
+{0} மறை
+
+Quit {0}
+{0} விட்டு வெளியேறு
+
+Line {0}
+வரி {0}
+
+{0} key
+{0} விசை
+
+{0} of {1}
+{1}-இல் {0}
+
+Ask {0}
+{0}-இடம் கேள்
+
+—  {0}
+—  {0}

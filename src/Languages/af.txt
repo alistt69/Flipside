@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Glas
+
+Frosted
+Ryp
+
+Pills
+Kapsule
+
+Shade
+Skadu
+
+None
+Geen
+
+Solid
+Solied
+
+Desktop
+Lessenaar
+
+File
+Lêer
+
+Edit
+Wysig
+
+View
+Aansig
+
+Go
+Gaan
+
+Window
+Venster
+
+Add AI
+Voeg KI by
+
+Update Flipside…
+Dateer Flipside op…
+
+About Flipside
+Oor Flipside
+
+About
+Oor
+
+Wallpapers…
+Muurpapiere…
+
+Setups…
+Opstellings…
+
+Settings…
+Instellings…
+
+Appearance
+Voorkoms
+
+Report a problem…
+Rapporteer ’n probleem…
+
+Windows Settings…
+Windows-instellings…
+
+Task Manager
+Taakbestuurder
+
+Sleep
+Slaap
+
+Restart…
+Herbegin…
+
+Shut Down…
+Skakel af…
+
+Lock Screen
+Sluit skerm
+
+Quit Flipside
+Maak Flipside toe
+
+New Window
+Nuwe venster
+
+Show Desktop
+Wys lessenaar
+
+New
+Nuut
+
+New Tab
+Nuwe oortjie
+
+Open…
+Maak oop…
+
+Save
+Stoor
+
+Print…
+Druk…
+
+Close Window
+Maak venster toe
+
+Undo
+Ontdoen
+
+Redo
+Herdoen
+
+Cut
+Knip
+
+Copy
+Kopieer
+
+Paste
+Plak
+
+Select All
+Kies alles
+
+Find…
+Soek…
+
+Emoji & Symbols
+Emoji en simbole
+
+Zoom In
+Zoem in
+
+Zoom Out
+Zoem uit
+
+Actual Size
+Werklike grootte
+
+Reload
+Herlaai
+
+Full Screen
+Volskerm
+
+All Windows
+Alle vensters
+
+Back
+Terug
+
+Forward
+Vorentoe
+
+Home
+Tuis
+
+Documents
+Dokumente
+
+Downloads
+Aflaaie
+
+Pictures
+Prente
+
+This PC
+Hierdie rekenaar
+
+Recycle Bin
+Herwinningsmandjie
+
+Minimise
+Minimeer
+
+Restore Size
+Herstel grootte
+
+Fill Screen
+Vul die skerm
+
+Left Half
+Linkerhelfte
+
+Right Half
+Regterhelfte
+
+Try it
+Probeer dit
+
+Wallpapers that move
+Muurpapiere wat beweeg
+
+Twenty of them, and some dance to your music.
+Daar is twintig, en party dans op jou musiek.
+
+Pick one
+Kies een
+
+Search everything
+Soek enigiets
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Druk die Windows-sleutel en begin tik. Apps, lêers en instellings kom almal op.
+
+Peek at open windows
+Loer na jou oop vensters
+
+Rest your mouse on an app in the dock to see its windows live.
+Hou die muis op ’n app in die dok om sy vensters lewendig te sien.
+
+Wi-Fi, sound and brightness
+Wi-Fi, klank en helderheid
+
+They're all behind this button, with dark mode and screenshots.
+Alles sit agter hierdie knoppie, saam met donker modus en skermskote.
+
+Open it
+Maak oop
+
+A whole new look in one click
+’n Splinternuwe voorkoms met een klik
+
+A setup changes the wallpaper, icons, dock and widgets together.
+’n Opstelling verander die muurpapier, ikone, dok en widgets tegelyk.
+
+See them
+Kyk
+
+Setups
+Opstellings
+
+Set a timer by typing
+Stel ’n tydhouer deur te tik
+
+Open search and type “timer 10” for ten minutes.
+Maak soek oop en tik “timer 10” vir tien minute.
+
+Put a clock on your desktop
+Sit ’n horlosie op die lessenaar
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Of ’n kalender, ’n foto, hoe jou rekenaar vaar, of een wat jy self maak.
+
+Choose widgets
+Kies widgets
+
+Widgets
+Widgets
+
+Make a folder in the dock
+Maak ’n vouer in die dok
+
+Drag one app onto another and hold it there for a moment.
+Sleep een app bo-op ’n ander en hou dit ’n oomblik daar.
+
+Change every part
+Verander elke deel
+
+Icons, dock, top bar, clock and font each have their own styles.
+Die ikone, dok, boonste balk, horlosie en lettertipe het elk hul eie style.
+
+Open Styles
+Maak Style oop
+
+Styles
+Style
+
+Transparent
+Deursigtig
+
+Normal
+Normaal
+
+Classic
+Klassiek
+
+Scroll to change the volume
+Rol om die volume te verander
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Sit die muis op die luidspreker en draai die wiel. Regsklik demp dit.
+
+Hot corners
+Warm hoeke
+
+Push your mouse into a corner of the screen to make something happen.
+Druk die muis in ’n hoek van die skerm en iets gebeur.
+
+Set one up
+Stel een op
+
+Nothing
+Niks
+
+Find what you copied earlier
+Kry wat jy vroeër gekopieer het
+
+Search looks through the things you've copied too.
+Soek kyk ook deur die goed wat jy gekopieer het.
+
+Clipboard
+Knipbord
+
+Keep your PC awake
+Hou die rekenaar wakker
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Skakel Bly wakker aan vir ’n lang aflaai, en hy sal nie gaan slaap nie.
+
+Show me
+Wys my
+
+The dock can go on the side
+Die dok kan aan die kant sit
+
+Left or right leaves more room for tall windows.
+Links of regs laat meer plek vir hoë vensters.
+
+Move it
+Skuif dit
+
+Desktop & Dock
+Lessenaar en dok
+
+Bottom
+Onder
+
+Do sums in search
+Doen somme in soek
+
+Type something like 18*24 and press Enter to copy the answer.
+Tik iets soos 18*24 en druk Enter om die antwoord te kopieer.
+
+Sing along
+Sing saam
+
+The Island at the top can show the words in time with your music.
+Die Eiland bo kan die woorde saam met jou musiek wys.
+
+Turn on lyrics
+Skakel lirieke aan
+
+Island
+Eiland
+
+Right-click for more
+Regsklik vir meer
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Regsklik enigiets in die dok om dit vas te speld, toe te maak of ’n nuwe venster oop te maak.
+
+Ask an AI from the top bar
+Vra ’n KI vanaf die boonste balk
+
+Connect the one you already use. Nothing is sent until you ask something.
+Koppel die een wat jy reeds gebruik. Niks word gestuur voordat jy vra nie.
+
+Choose one
+Kies een
+
+Another tip
+Nog ’n wenk
+
+Got it
+Reg so
+
+Light
+Lig
+
+Auto
+Outomaties
+
+General
+Algemeen
+
+Wallpaper
+Muurpapier
+
+Menu Bar
+Kieslysbalk
+
+Control Centre
+Beheersentrum
+
+Spotlight
+Spotlight
+
+Tips
+Wenke
+
+Search
+Soek
+
+Same as Windows
+Dieselfde as Windows
+
+Language
+Taal
+
+Flipside's own words. Apps and Windows keep theirs.
+Net Flipside se eie woorde. Apps en Windows hou hulle s’n.
+
+Open Flipside when you sign in
+Maak Flipside oop wanneer jy aanmeld
+
+Starts with Windows.
+Begin saam met Windows.
+
+Hide the Windows taskbar
+Versteek die Windows-taakbalk
+
+It comes straight back when you quit Flipside.
+Dit kom terug sodra jy Flipside toemaak.
+
+Show Flipside on every screen
+Wys Flipside op elke skerm
+
+The dock and the bar at the top appear on all your monitors.
+Die dok en die balk bo verskyn op al jou monitors.
+
+Hide the Windows taskbar on my other screens too
+Versteek die Windows-taakbalk ook op my ander skerms
+
+Screenshots
+Skermskote
+
+Show Flipside in screenshots and recordings
+Wys Flipside in skermskote en opnames
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Terwyl dit aan is, hou die glas ’n stil prent van wat agter dit is, en ververs wanneer jy van venster wissel.
+
+Puts your normal taskbar back.
+Bring jou gewone taakbalk terug.
+
+Quit
+Maak toe
+
+Dark
+Donker
+
+Clear to frosted.
+Helder tot ryp.
+
+Glass opacity
+Hoe dik die glas is
+
+Everything else
+Alles anders
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ikone, dok, boonste balk, Eiland, widgets, horlosie en lettertipe
+
+Each one has its own styles, shapes and colours.
+Elkeen het sy eie style, vorms en kleure.
+
+Dock
+Dok
+
+Show the dock
+Wys die dok
+
+Size
+Grootte
+
+Where it sits
+Waar dit sit
+
+Left
+Links
+
+Right
+Regs
+
+Magnification
+Vergroting
+
+Hide the dock
+Versteek die dok
+
+Never
+Nooit
+
+When a window covers it
+Wanneer ’n venster dit bedek
+
+Always
+Altyd
+
+Covered
+Bedek
+
+Coloured window buttons
+Gekleurde vensterknoppies
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Rooi maak toe, geel minimeer, groen maksimeer. Apps wat hul knoppies vir ander programme wegsteek, hou hul eie.
+
+Open and close animations
+Animasies by oop- en toemaak
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Vensters groei uit die dok en vloei weer daarin terug. Op jou hoofskerm.
+
+Never used them?
+Nog nooit een gebruik nie?
+
+Try one out, it takes ten seconds.
+Probeer een, dit vat tien sekondes.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Druk die muis in ’n hoek van die skerm en hou dit ’n oomblik daar. Hulle rus terwyl ’n speletjie of video die skerm vul.
+
+Apps
+Apps
+
+Show window previews
+Wys venstervoorskoue
+
+Rest the mouse on an app that's open.
+Hou die muis op ’n oop app.
+
+Mark the apps that are open
+Merk oop apps
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Kolletjies, strepe, ’n gloed of ’n raam. Kies onder Style.
+
+Show open apps that aren't kept in the dock
+Wys oop apps wat nie in die dok gehou word nie
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Sleep ikone om hulle te herrangskik. Hou een bo-op ’n ander om ’n vouer te maak. Sleep een weg van die dok om dit te verwyder, of regsklik om dit te hou.
+
+Show the menu bar
+Wys die kieslysbalk
+
+24-hour clock
+24-uur-horlosie
+
+Show seconds
+Wys sekondes
+
+Other apps' tray icons
+Laaikone van ander apps
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Klik « in die balk om hulle te wys of te versteek. As jy dit afskakel, werk dit wanneer Flipside weer begin.
+
+The Island
+Die Eiland
+
+Show the Island
+Wys die Eiland
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+’n Klein kapsule bo-aan die hoofskerm. Dit kom uit vir musiek en volume. Hou die muis daarop om dit oop te maak.
+
+Lyrics
+Lirieke
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Wys die woorde saam met die liedjie. Daarvoor stuur dit die liedjie se naam, kunstenaar en lengte na lrclib.net, ’n gratis liriekbiblioteek. Aanvanklik af.
+
+When a device connects
+Wanneer ’n toestel koppel
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, ’n iPhone of iPad, of enigiets wat met hierdie rekenaar saamgepaar is. Wys die naam, en die battery as dit bekend is.
+
+Any device
+Enige toestel
+
+Apple only
+Net Apple
+
+Off
+Af
+
+Timer
+Tydhouer
+
+Or open search and type “timer 10”.
+Of maak soek oop en tik “timer 10”.
+
+Start a timer
+Begin ’n tydhouer
+
+1 minute
+1 minuut
+
+5 minutes
+5 minute
+
+10 minutes
+10 minute
+
+25 minutes
+25 minute
+
+1 hour
+1 uur
+
+Music
+Musiek
+
+Music wallpapers
+Musiekmuurpapiere
+
+Eight that move to whatever your PC is playing.
+Agt wat beweeg op wat jou rekenaar ook al speel.
+
+Browse
+Blaai
+
+Bars and wallpapers in
+Kleur van die balkies en die muurpapiere
+
+The colour of everything that moves to music.
+Die kleur van alles wat op musiek beweeg.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Hulle luister na die klank wat jou rekenaar speel, nooit na ’n mikrofoon nie. Niks word opgeneem, gestoor of gestuur nie.
+
+Tiles
+Teëls
+
+Shortcut
+Kortpad
+
+Opens search from anywhere.
+Maak soek van enige plek af oop.
+
+Another program is using this shortcut. Try a different one.
+’n Ander program gebruik hierdie kortpad. Probeer ’n ander een.
+
+Windows key opens search
+Windows-sleutel maak soek oop
+
+Tap it on its own. Shortcuts like Win+E still work.
+Druk dit alleen. Kortpaaie soos Win+E werk nog steeds.
+
+Search files
+Soek lêers
+
+Uses Windows' own index of your user folder.
+Gebruik Windows se eie indeks van jou gebruikersvouer.
+
+Search clipboard history
+Soek in die knipbordgeskiedenis
+
+Only if clipboard history is on in Windows (Win+V).
+Net as knipbordgeskiedenis in Windows aan is (Win+V).
+
+Web
+Web
+
+Search with
+Soek met
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+’n Glasdok, kieslysbalk, beheersentrum en soek vir Windows 10 en 11.
+
+Welcome screen
+Welkomskerm
+
+Set everything up again, and see how it all works.
+Stel alles weer op, en sien hoe dit werk.
+
+Open
+Maak oop
+
+What's new
+Wat is nuut
+
+The newest things in Flipside, in moving pictures.
+Die nuutste goed in Flipside, in bewegende prente.
+
+Show
+Wys
+
+Get help, hear about new versions and show off your desktop.
+Kry hulp, hoor van nuwe weergawes en wys jou lessenaar.
+
+Join
+Sluit aan
+
+Its files
+Sy lêers
+
+Your settings and a log. They stay on this PC.
+Jou instellings en ’n logboek. Hulle bly op hierdie rekenaar.
+
+Updates
+Opdaterings
+
+Newer versions
+Nuwer weergawes
+
+Look for new versions
+Soek nuwe weergawes
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Vra GitHub een keer per dag watter weergawe die nuutste is. Niks word geïnstalleer voordat jy Dateer op druk nie.
+
+Everything Flipside can do that's easy to miss.
+Alles wat Flipside kan doen en wat jy maklik miskyk.
+
+Point things out
+Wys vir my goed uit
+
+A small note about something you haven't used yet. One a day at most.
+’n Klein nota oor iets wat jy nog nie gebruik het nie. Hoogstens een per dag.
+
+Not tried yet
+Nog nie probeer nie
+
+You've used these
+Jy het hierdie gebruik
+
+Not chosen yet
+Nog nie gekies nie
+
+Show the AI button
+Wys die KI-knoppie
+
+In the bar at the top of the screen.
+In die balk bo-aan die skerm.
+
+Your AI
+Jou KI
+
+Pick who answers your questions.
+Kies wie jou vrae beantwoord.
+
+Model
+Model
+
+Bigger models answer better and use up more.
+Groter modelle antwoord beter en gebruik meer.
+
+Checking…
+Kyk…
+
+A separate free app. Pick its model by clicking the name in the chat.
+’n Aparte gratis app. Kies die model deur op die naam in die klets te klik.
+
+Don't have it?
+Het jy dit nie?
+
+Get Ollama
+Kry Ollama
+
+Not running
+Loop nie
+
+Running, no models yet
+Loop, nog geen modelle nie
+
+Ready, 1 model
+Gereed, 1 model
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Sleutels word met Windows se eie enkripsie gesluit, so net jou Windows-rekening op hierdie rekenaar kan hulle oopsluit. ’n Sleutel word net gestuur na die maatskappy aan wie dit behoort.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside stuur niks voordat jy iets vra nie, en dan net na die KI wat jy gekies het. Dit stoor nie jou kletse nie, maar daardie maatskappy mag hou wat jy stuur. ’n Claude- of ChatGPT-intekening sluit nie ’n sleutel in nie, so kies daarvoor die Claude-app of die ChatGPT-webwerf.
+
+Saved
+Gestoor
+
+Flipside never shows it again.
+Flipside wys dit nooit weer nie.
+
+Remove
+Verwyder
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Dit lyk nie soos ’n sleutel nie. Kopieer dit weer en plak die hele ding.
+
+Windows couldn't save that key.
+Windows kon nie daardie sleutel stoor nie.
+
+Paste your key
+Plak jou sleutel
+
+Google gives you a key for free
+Google gee jou ’n gratis sleutel
+
+Make a key
+Skep ’n sleutel
+
+Free use has a daily limit.
+Gratis gebruik het ’n daaglikse limiet.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Dit is gratis om te maak. Jy betaal per vraag, gewoonlik baie min.
+
+See them big
+Sien hulle groot
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Blaai volskerm deur almal, ook die uit jou Wallpaper Engine.
+
+Browse everything on the whole screen.
+Blaai volskerm deur almal.
+
+How a new one arrives
+Hoe ’n nuwe een inkom
+
+Between Flipside's own wallpapers.
+Tussen Flipside se eie muurpapiere.
+
+Circle
+Sirkel
+
+Wipe
+Vee
+
+Slide
+Gly
+
+Fade
+Verdof
+
+Motion
+Beweging
+
+Turn it off to keep the picture still. That also saves power.
+Skakel dit af om die prent stil te hou. Dit spaar ook krag.
+
+Rest when you're away
+Rus terwyl jy weg is
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Ná vyf minute sonder muis of sleutelbord staan bewegende goed stil tot jy terug is. Nie terwyl musiek of ’n video speel nie.
+
+Flowing colours
+Vloeiende kleure
+
+Handmade
+Handgemaak
+
+Space
+Ruimte
+
+Moves to your music
+Beweeg op jou musiek
+
+Colour of the music ones
+Kleur van die musiekmuurpapiere
+
+It can follow the cover of the song that's playing.
+Dit kan die omslag volg van die liedjie wat speel.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Hierdie luister na die klank wat jou rekenaar speel, nooit na ’n mikrofoon nie. Niks word opgeneem, gestoor of gestuur nie.
+
+Add a video
+Voeg ’n video by
+
+Choose a video
+Kies ’n video
+
+Your videos
+Jou video’s
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Muurpapiere speel sonder klank en rus wanneer ’n venster of speletjie die skerm bedek.
+
+From your Wallpaper Engine
+Uit jou Wallpaper Engine
+
+Your Steam wallpapers
+Jou Steam-muurpapiere
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Groot gewys, met hul name. Wallpaper Engine speel hulle, so die Beweging-skakelaar verander hulle nie. Enigiets wat as volwasse gemerk is, is weggelaat.
+
+From the cover
+Van die omslag
+
+White
+Wit
+
+Blue
+Blou
+
+Green
+Groen
+
+Amber
+Amber
+
+Coral
+Koraal
+
+Pink
+Pienk
+
+Violet
+Violet
+
+Remove from this list
+Verwyder uit hierdie lys
+
+Move them around
+Skuif hulle rond
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Hulle is op hul plek gesluit totdat jy dit aanskakel. Sleep hulle waar jy wil, en klik dan die blou regmerkie.
+
+1 line
+1 reël
+
+Change
+Verander
+
+Make your own
+Maak jou eie
+
+Pick what it shows, how big and in which colours.
+Kies wat dit wys, hoe groot dit is en in watter kleure.
+
+New widget
+Nuwe widget
+
+My widget
+My widget
+
+Day
+Dag
+
+Medium
+Medium
+
+Time
+Tyd
+
+Huge
+Reusagtig
+
+Date
+Datum
+
+Small
+Klein
+
+Yours
+Joune
+
+Ready-made
+Klaargemaak
+
+Colours
+Kleure
+
+Photo
+Foto
+
+No photo yet
+Nog geen foto nie
+
+Choose
+Kies
+
+Focus timer
+Fokustydhouer
+
+Minutes
+Minute
+
+World clocks
+Wêreldhorlosies
+
+Middle
+Middel
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widgets sit op jou muurpapier, agter jou vensters, op die hoofskerm. Regsklik een vir meer.
+
+Text
+Teks
+
+Six letters and digits, like FF8800
+Ses letters en syfers, soos FF8800
+
+Tall
+Hoog
+
+Big
+Groot
+
+Name
+Naam
+
+Shape
+Vorm
+
+In the middle
+In die middel
+
+Or against the left side.
+Of teen die linkerkant.
+
+Your own words
+Jou eie woorde
+
+Hello
+Hallo
+
+Turn lyrics on under Island to see the words.
+Skakel lirieke onder Eiland aan om die woorde te sien.
+
+Line
+Reël
+
+Up
+Op
+
+Down
+Af
+
+Add a line
+Voeg ’n reël by
+
+Add
+Voeg by
+
+What it shows
+Wat dit wys
+
+Pick a pair
+Kies ’n paar
+
+Or type your own.
+Of tik jou eie.
+
+Finished?
+Klaar?
+
+It's already on your desktop.
+Dit is reeds op jou lessenaar.
+
+Delete
+Vee uit
+
+Done
+Klaar
+
+Changed your mind?
+Van plan verander?
+
+Puts everything back to how it was before the last setup.
+Sit alles terug soos dit voor die laaste opstelling was.
+
+Go back
+Gaan terug
+
+Right-click one of yours to remove it.
+Regsklik een van joune om dit te verwyder.
+
+Keep the way it looks now
+Hou die voorkoms van nou
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Stoor die muurpapier, kleure, ikone, dok en widgets.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+’n Opstelling verander die muurpapier, ligte of donker modus, ikone, dok en widgets. Jou apps en al die ander bly soos hulle is.
+
+Clear
+Helder
+
+Outline
+Buitelyn
+
+Default
+Verstek
+
+Tinted
+Getint
+
+Bold
+Vet
+
+Pixel
+Piksel
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Sirkels
+
+Dotted
+Gestippel
+
+Squares
+Vierkante
+
+Hexagons
+Seshoeke
+
+Flowers
+Blomme
+
+After hours
+Ná sluitingstyd
+
+Ink
+Ink
+
+Sunday paper
+Sondagkoerant
+
+Glass tiles
+Glasteëls
+
+Paper
+Papier
+
+Red
+Rooi
+
+Sherbet
+Sorbet
+
+Butter
+Botter
+
+Mint
+Kruisement
+
+Rose
+Roos
+
+Lilac
+Lila
+
+Deep end
+Diep kant
+
+Navy
+Donkerblou
+
+Record shop
+Platewinkel
+
+Greenhouse
+Kweekhuis
+
+Forest
+Woud
+
+Arcade
+Arkade
+
+Far out
+Ver weg
+
+Bare
+Eenvoudig
+
+No tile
+Geen teël nie
+
+Late shift
+Nagskof
+
+Glow
+Gloed
+
+Rings
+Ringe
+
+Black
+Swart
+
+Cartridge
+Kasset
+
+Lines
+Strepe
+
+Typewriter
+Tikmasjien
+
+Soft play
+Sagte spel
+
+Minimal
+Minimaal
+
+Friendly
+Vriendelik
+
+Cover
+Omslag
+
+Dots
+Kolletjies
+
+Before
+Voorheen
+
+Go back to how it was
+Sit terug soos dit was
+
+Save this one…
+Stoor hierdie een…
+
+Drops
+Druppels
+
+Leaves
+Blare
+
+Frame
+Raam
+
+Roman
+Romeins
+
+Digital
+Digitaal
+
+Clean
+Skoon
+
+Bookish
+Boekagtig
+
+Handwritten
+Handgeskrewe
+
+Comic
+Strokiesprent
+
+Style
+Styl
+
+Colour
+Kleur
+
+No colour
+Geen kleur nie
+
+Corners
+Hoeke
+
+Square to round.
+Vierkantig tot rond.
+
+Surprise me
+Verras my
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Meng ’n nuwe voorkoms. Die muurpapier en widgets bly waar hulle is.
+
+Back to normal
+Terug na normaal
+
+Every style on this page, the way Flipside comes.
+Elke styl op hierdie bladsy, soos Flipside kom.
+
+Reset
+Stel terug
+
+Icons
+Ikone
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Gestippel, Buitelyn en Mono wys hul kleure terwyl die muis op hulle is.
+
+Rounded
+Gerond
+
+For the Tinted style.
+Vir die Getint-styl.
+
+Stretch across the screen
+Rek oor die skerm
+
+From one side to the other, like a taskbar.
+Van een kant tot die ander, soos ’n taakbalk.
+
+Open apps
+Oop apps
+
+Mark
+Merk
+
+Turned off right now. Picking one turns them back on.
+Nou af. As jy een kies, gaan dit weer aan.
+
+Black or white, whichever shows best
+Swart of wit, watter een ook al beter wys
+
+Top bar
+Boonste balk
+
+Not for Shade or None.
+Nie vir Skadu of Geen nie.
+
+Cover takes its colour from the song that's playing.
+Omslag neem sy kleur van die liedjie wat speel.
+
+Always dark enough to read.
+Altyd donker genoeg om te lees.
+
+Widgets you've given their own colours keep them.
+Widgets wat jy hul eie kleure gegee het, hou hulle.
+
+Clock
+Horlosie
+
+Menus, search and control centre
+Kieslyste, soek en beheersentrum
+
+Letters
+Letters
+
+Font
+Lettertipe
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Ligte en donker modus en hoe helder die glas is, is onder Voorkoms. Stoor ’n hele voorkoms onder Opstellings.
+
+The time on a glass dial.
+Die tyd op ’n glaswyserplaat.
+
+PC stats
+Rekenaarstatus
+
+Processor, memory and storage.
+Verwerker, geheue en berging.
+
+Calendar
+Kalender
+
+Today and the month around it.
+Vandag, en die maand waarin dit val.
+
+Now playing
+Speel nou
+
+The song, its cover and buttons, with bars that follow the sound.
+Die liedjie, sy omslag en sy knoppies, met balkies wat die klank volg.
+
+The words, in time with the song.
+Die woorde, saam met die liedjie.
+
+Visualizer
+Visualiseerder
+
+Just the bars, moving to your music.
+Net die balkies, wat op jou musiek beweeg.
+
+Click to start. Scroll on it to change the minutes.
+Klik om te begin. Rol daaroor om die minute te verander.
+
+The time in three places.
+Die tyd op drie plekke.
+
+One of your pictures, on your desktop.
+Een van jou prente, op die lessenaar.
+
+Processor
+Verwerker
+
+Memory
+Geheue
+
+Storage
+Berging
+
+Done editing
+Klaar gewysig
+
+Edit widgets
+Wysig widgets
+
+Hide this widget
+Versteek hierdie widget
+
+Put widgets back in the corner
+Sit widgets terug in die hoek
+
+Widget Settings…
+Widget-instellings…
+
+Sky
+Lug
+
+Your own
+Eie keuse
+
+Square
+Vierkantig
+
+Wide
+Wyd
+
+Music bars
+Musiekbalkies
+
+Nothing playing
+Niks speel nie
+
+Play something in any app
+Speel iets in enige app
+
+Lyrics are off
+Lirieke is af
+
+This player doesn't say where it is
+Hierdie speler sê nie waar hy is nie
+
+Asks lrclib.net for the words of each song
+Vra lrclib.net vir elke liedjie se woorde
+
+Turn on
+Skakel aan
+
+Click to stop
+Klik om te stop
+
+min focus
+min fokus
+
+Tomorrow
+Môre
+
+Yesterday
+Gister
+
+Today
+Vandag
+
+Click to choose a photo
+Klik om ’n foto te kies
+
+That photo isn't there any more
+Daardie foto is nie meer daar nie
+
+Choose a photo
+Kies ’n foto
+
+Time with seconds
+Tyd met sekondes
+
+Greeting
+Groet
+
+Battery
+Battery
+
+Song
+Liedjie
+
+Artist
+Kunstenaar
+
+Large
+Groot
+
+Good night
+Goeienag
+
+Good morning
+Goeiemôre
+
+Good afternoon
+Goeiemiddag
+
+Good evening
+Goeienaand
+
+Plugged in
+Laai tans
+
+No timer
+Geen tydhouer nie
+
+Empty
+Leeg
+
+Choose a photo…
+Kies ’n foto…
+
+Change this widget…
+Verander hierdie widget…
+
+Colour…
+Kleur…
+
+Your own…
+Eie keuse…
+
+Bluetooth
+Bluetooth
+
+Network
+Netwerk
+
+Now Playing
+Speel nou
+
+Dark Mode
+Donker modus
+
+Night Light
+Naglig
+
+Second Screen
+Tweede skerm
+
+Screenshot
+Skermskoot
+
+Screen Recording
+Skermopname
+
+Keep Awake
+Bly wakker
+
+Focus
+Fokus
+
+Display
+Skerm
+
+Sound
+Klank
+
+Not available
+Nie beskikbaar nie
+
+On
+Aan
+
+This screen can't be dimmed from Windows
+Hierdie skerm kan nie vanaf Windows verdof word nie
+
+Edit Controls
+Wysig kontroles
+
+Not Playing
+Speel nie
+
+No paired devices
+Geen saamgepaarde toestelle nie
+
+Bluetooth is off
+Bluetooth is af
+
+Bluetooth Settings…
+Bluetooth-instellings…
+
+Output
+Uitvoer
+
+Looking for speakers…
+Soek luidsprekers…
+
+Play something and it shows up here
+Speel iets en dit verskyn hier
+
+Time's up
+Tyd is verby
+
+Again
+Weer
+
+Stop
+Stop
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Hierdie speler sê nie waar hy in die liedjie is nie
+
+Stop the timer
+Stop die tydhouer
+
+Music wallpapers…
+Musiekmuurpapiere…
+
+Hide the Island
+Versteek die Eiland
+
+Island Settings…
+Eiland-instellings…
+
+Connected
+Gekoppel
+
+Case
+Houer
+
+Empty Recycle Bin…
+Maak herwinningsmandjie leeg…
+
+Rename…
+Hernoem…
+
+Take it apart
+Haal vouer uitmekaar
+
+Remove from Dock
+Verwyder uit dok
+
+Keep in Dock
+Hou in dok
+
+Put in a folder…
+Sit in ’n vouer…
+
+New folder
+Nuwe vouer
+
+Show in File Explorer
+Wys in File Explorer
+
+Dock Settings…
+Dok-instellings…
+
+Take out of the folder
+Haal uit vouer
+
+Name this folder
+Gee die vouer ’n naam
+
+Cancel
+Kanselleer
+
+Settings
+Instellings
+
+Files
+Lêers
+
+Actions
+Aksies
+
+Default apps
+Verstekapps
+
+Browser, music, player
+Blaaier, musiek, speler
+
+Resolution, scale, HDR
+Resolusie, skaal, HDR
+
+Sound settings
+Klankinstellings
+
+Speakers, microphone
+Luidsprekers, mikrofoon
+
+Wi-Fi settings
+Wi-Fi-instellings
+
+Networks
+Netwerke
+
+Bluetooth & devices
+Bluetooth en toestelle
+
+Headphones, mice, phones
+Koptelefoon, muis, foon
+
+Background
+Agtergrond
+
+Dark mode, accent
+Donker modus, aksentkleur
+
+Themes
+Temas
+
+Windows themes
+Windows-temas
+
+Lock screen
+Sluitskerm
+
+Picture, status
+Prent, status
+
+Taskbar
+Taakbalk
+
+Icons, behaviour
+Ikone, gedrag
+
+Start menu
+Beginkieslys
+
+Layout, folders
+Uitleg, vouers
+
+Installed apps
+Geïnstalleerde apps
+
+Uninstall, change
+Deïnstalleer, verander
+
+Startup apps
+Beginapps
+
+What opens at sign-in
+Wat oopmaak wanneer jy aanmeld
+
+Windows Update
+Windows Update
+
+Get updates
+Kry opdaterings
+
+Free up space
+Maak plek skoon
+
+Notifications
+Kennisgewings
+
+Alerts, do not disturb
+Waarskuwings, moenie steur nie
+
+Power
+Krag
+
+Screen and sleep times
+Skerm- en slaaptye
+
+Mouse
+Muis
+
+Speed, buttons
+Spoed, knoppies
+
+Keyboard
+Sleutelbord
+
+Typing, shortcuts
+Tik, kortpaaie
+
+Date & time
+Datum en tyd
+
+Time zone, clock
+Tydsone, horlosie
+
+Region, keyboards
+Streek, sleutelborde
+
+Accounts
+Rekeninge
+
+Your info
+Jou inligting
+
+Privacy
+Privaatheid
+
+Permissions
+Toestemmings
+
+Gaming
+Speletjies
+
+Game mode, captures
+Speletjiemodus, opnames
+
+Night light settings
+Nagliginstellings
+
+Warmer colours
+Warmer kleure
+
+Multitasking
+Multitaak
+
+Snap, desktops
+Vensters pas, lessenaars
+
+About this PC
+Oor hierdie rekenaar
+
+Specs, name
+Spesifikasies, naam
+
+Troubleshoot
+Foutsporing
+
+Fix problems
+Maak probleme reg
+
+Fonts
+Lettertipes
+
+Add and view fonts
+Voeg lettertipes by en bekyk hulle
+
+Accessibility
+Toeganklikheid
+
+Text size, contrast
+Teksgrootte, kontras
+
+Printers & scanners
+Drukkers en skandeerders
+
+Add a printer
+Voeg ’n drukker by
+
+Private networks
+Private netwerke
+
+Switch light and dark
+Wissel lig en donker
+
+Warmer screen colours
+Warmer skermkleure
+
+Lock this PC
+Sluit hierdie rekenaar
+
+Put this PC to sleep
+Sit hierdie rekenaar aan die slaap
+
+Stop this PC sleeping, or let it sleep again
+Keer dat die rekenaar slaap, of laat dit weer toe
+
+Restart
+Herbegin
+
+Asks first
+Vra eers
+
+Shut Down
+Skakel af
+
+Empty Recycle Bin
+Maak herwinningsmandjie leeg
+
+Capture part of the screen
+Neem deel van die skerm af
+
+Record Screen
+Neem die skerm op
+
+Record a video
+Neem ’n video op
+
+Hide every window
+Versteek elke venster
+
+See everything that's open
+Sien alles wat jy oop het
+
+Mute
+Demp
+
+Turn sound on or off
+Skakel die klank aan of af
+
+Play or Pause
+Speel of pouseer
+
+Control your music
+Beheer jou musiek
+
+Next Track
+Volgende liedjie
+
+Skip this song
+Slaan hierdie liedjie oor
+
+5 Minute Timer
+Tydhouer van 5 minute
+
+Counts down at the top
+Tel bo af
+
+10 Minute Timer
+Tydhouer van 10 minute
+
+25 Minute Timer
+Tydhouer van 25 minute
+
+Stop Timer
+Stop die tydhouer
+
+Ends the countdown
+Beëindig die aftelling
+
+Wallpapers
+Muurpapiere
+
+Browse them on the whole screen
+Blaai volskerm deur hulle
+
+Change the whole look with one click
+Verander die hele voorkoms met een klik
+
+Undo Setup
+Ontdoen opstelling
+
+Go back to how your desktop was
+Sit die lessenaar terug soos dit was
+
+Put things on your desktop, or make your own
+Sit goed op die lessenaar, of maak jou eie
+
+Show or hide the words of songs
+Wys of versteek liedjies se woorde
+
+Focus Timer
+Fokustydhouer
+
+Starts the minutes you picked for the focus widget
+Begin die minute wat jy vir die fokuswidget gekies het
+
+Look, dock and bar
+Voorkoms, dok en balk
+
+Bring back the normal taskbar
+Bring die gewone taakbalk terug
+
+Setup, changes the whole look
+Opstelling, verander die hele voorkoms
+
+Calculator · Press Enter to copy
+Sakrekenaar · Druk Enter om te kopieer
+
+Timer · Press Enter to start
+Tydhouer · Druk Enter om te begin
+
+Web · Your browser
+Web · Jou blaaier
+
+App
+App
+
+Search apps
+Soek apps
+
+Run
+Begin
+
+Moving
+Bewegend
+
+Your Windows wallpaper
+Jou Windows-muurpapier
+
+Picture
+Prent
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Vra Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Verdof stadig in, want Wallpaper Engine wys dit self
+
+Next kind
+Volgende soort
+
+Use it
+Gebruik
+
+Close
+Maak toe
+
+Silk
+Sy
+
+Tide
+Gety
+
+Dunes
+Duine
+
+Fern
+Varing
+
+Petals
+Blomblare
+
+Graphite
+Grafiet
+
+Cut paper
+Uitgeknipte papier
+
+Marbled ink
+Marmerink
+
+Retro print
+Retrodruk
+
+Black hole
+Swartkolk
+
+Galaxy
+Sterrestelsel
+
+Eclipse
+Verduistering
+
+Bars
+Balkies
+
+Dot matrix
+Puntmatriks
+
+Ring
+Ring
+
+Wave
+Golf
+
+Ridges
+Rante
+
+Record
+Plaat
+
+Ripples
+Rimpels
+
+Skyline
+Stadsprofiel
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine wou daardie een nie wys nie. Maak Wallpaper Engine oop en kies dit daar.
+
+This wallpaper couldn't be shown.
+Hierdie muurpapier kon nie gewys word nie.
+
+That video isn't there any more.
+Daardie video is nie meer daar nie.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows kan nie hierdie video speel nie. Probeer ’n MP4 (H.264).
+
+There's no picture in this video.
+Daar is geen prent in hierdie video nie.
+
+Top left
+Links bo
+
+Top right
+Regs bo
+
+Bottom left
+Links onder
+
+Bottom right
+Regs onder
+
+All apps
+Alle apps
+
+Show the desktop
+Wys lessenaar
+
+All open windows
+Alle oop vensters
+
+Lock the PC
+Sluit die rekenaar
+
+Push your mouse into the glowing corner
+Druk jou muis in die gloeiende hoek
+
+Skip
+Slaan oor
+
+That's a hot corner!
+Dis ’n warm hoek!
+
+You're all set
+Alles is gereed
+
+Set more corners
+Stel nog hoeke
+
+Looking for the lyrics…
+Soek lirieke…
+
+No timed lyrics for this one
+Geen lirieke met tye vir hierdie een nie
+
+Looking…
+Soek…
+
+You have the newest version.
+Jy het die nuutste weergawe.
+
+Restarting…
+Herbegin…
+
+See if there's a newer Flipside.
+Kyk of daar ’n nuwer Flipside is.
+
+Update
+Dateer op
+
+Check
+Kyk
+
+A new version
+’n Nuwe weergawe
+
+Couldn't reach GitHub. Try again later.
+Kon GitHub nie bereik nie. Probeer later weer.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside kan nie die lêers in sy vouer verander nie. Kry eerder die nuwe weergawe van GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Die aflaai het beskadig aangekom, so niks is verander nie. Probeer weer.
+
+The download stopped, so nothing was changed. Try again.
+Die aflaai het gestop, so niks is verander nie. Probeer weer.
+
+Flipside will be back in a moment.
+Flipside is nou-nou terug.
+
+The update didn't work
+Die opdatering het nie gewerk nie
+
+Would you like to update?
+Wil jy opdateer?
+
+All your settings are just how you left them.
+Al jou instellings is presies soos jy hulle gelos het.
+
+Not now
+Nie nou nie
+
+Yes, update
+Ja, dateer op
+
+Open GitHub
+Maak GitHub oop
+
+Nice
+Mooi
+
+What's new in Flipside
+Wat is nuut in Flipside
+
+Welcome to Flipside
+Welkom by Flipside
+
+Continue
+Gaan voort
+
+Start using Flipside
+Begin Flipside gebruik
+
+How do you want it laid out?
+Hoe wil jy dit uitlê?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Kies een en kyk hoe die skerm verander. Jy kan dit later in Instellings verander.
+
+Dock and top bar
+Dok en boonste balk
+
+The full Flipside look
+Die volle Flipside-voorkoms
+
+Just the dock
+Net die dok
+
+Nothing at the top
+Niks bo-aan nie
+
+Just the top bar
+Net die boonste balk
+
+Keeps the Windows taskbar
+Hou die Windows-taakbalk
+
+Show it on
+Wys op
+
+Every monitor
+Elke monitor
+
+My main monitor only
+Net my hoofmonitor
+
+It comes straight back if you quit Flipside.
+Dit kom dadelik terug as jy Flipside toemaak.
+
+Your dock
+Jou dok
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Jy het ’n uitleg sonder dok gekies, so hier is niks om te stel nie.
+
+Show the dock after all
+Wys tog die dok
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Dit is nou onder op die skerm. Skuif hierdie en hou dit dop, en beweeg dan die muis daaroor.
+
+How much icons grow
+Hoeveel die ikone groei
+
+When your mouse is over them.
+Wanneer jou muis oor hulle is.
+
+Show open windows
+Wys oop vensters
+
+Small live pictures when you hover over an app.
+Klein lewendige prentjies wanneer jy na ’n app wys.
+
+The Island and widgets
+Die Eiland en widgets
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widgets sit op jou muurpapier, agter jou vensters, so jy sal hulle sien wanneer jy hier klaar is.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+’n Kapsule bo wat uitkom vir musiek, volume en tydhouers. Hou die muis daarop om dit oop te maak. Vir ’n tydhouer, maak soek oop en tik “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Hulle is op hul plek gesluit. Skakel dit aan om hulle te sleep nadat jy hier klaar is, en klik dan die blou regmerkie om hulle weer te sluit.
+
+Pick your look
+Kies jou voorkoms
+
+This changes the dock, the menus and every panel.
+Dit verander die dok, die kieslyste en elke paneel.
+
+Changes Windows and your apps too.
+Verander ook Windows en jou apps.
+
+Icon colour
+Ikoonkleur
+
+Sound and everyday things
+Klank en alledaagse goed
+
+The volume changes as you move it.
+Die volume verander terwyl jy dit skuif.
+
+Volume
+Volume
+
+Shortcuts like Win+E still work.
+Kortpaaie soos Win+E werk nog steeds.
+
+Red closes, yellow minimises, green fills the screen.
+Rooi maak toe, geel minimeer, groen vul die skerm.
+
+Windows pour into the dock
+Vensters vloei in die dok in
+
+When you open, close or minimise them.
+Wanneer jy hulle oopmaak, toemaak of minimeer.
+
+How to use it
+Hoe om dit te gebruik
+
+Try them now if you like. Click anywhere else to close what opens.
+Probeer dit nou as jy wil. Klik iewers anders om toe te maak wat oopgaan.
+
+Tap the Windows key
+Druk die Windows-sleutel
+
+Click the magnifying glass at the top
+Klik die vergrootglas bo
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Klik ’n app om dit oop te maak, klik weer om dit te minimeer. Sleep om te herrangskik, regsklik vir meer.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Die kieslyste links behoort aan die app wat jy gebruik. Musiek, volume en die horlosie is regs.
+
+Control centre
+Beheersentrum
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Die twee klein skakelaars naby die horlosie. Klank, helderheid, donker modus en skermskote.
+
+Window buttons
+Vensterknoppies
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Regs op elke venster. Rooi maak toe, geel minimeer, groen vul die skerm.
+
+Ask an AI
+Vra ’n KI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Kies Claude, ChatGPT, Gemini, Muse of een wat op jou rekenaar loop. Niks word gestuur voordat jy vra nie.
+
+Settings and quitting
+Instellings en toemaak
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Soek "Flipside" om Instellings te kry, of "Maak Flipside toe" om gewone Windows terug te kry.
+
+This is what it looks like once you've picked one.
+Dit is hoe dit lyk sodra jy een gekies het.
+
+Easiest
+Maklikste
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Die Claude-app of ChatGPT se webwerf. Jou vraag maak daar oop, gereed om te stuur.
+
+Free, right in the bar
+Gratis, reg in die balk
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini met ’n gratis sleutel van Google, of Ollama, wat op jou eie rekenaar loop.
+
+With your own API key
+Met jou eie API-sleutel
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT of Muse in die balk. Jy betaal hulle vir wat jy gebruik.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Klik Voeg KI by in die boonste balk om te kies. Dis ook reg om dit oor te slaan.
+
+Ask your AI
+Vra jou KI
+
+Allow user tracking?
+Laat gebruikersnasporing toe?
+
+It shows the person who makes Flipside how many people are using it.
+Dit wys die maker van Flipside hoeveel mense dit gebruik.
+
+What it sends
+Wat dit stuur
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Dat Flipside aan is, een keer elke tien minute, met sy weergawe en ’n lukrake kode wat verander elke keer wat dit begin.
+
+What it never sends
+Wat dit nooit stuur nie
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Jou naam, jou lêers of enigiets wat jy op die rekenaar doen. Jou internetadres word nie gestoor nie.
+
+Yes, allow
+Ja, laat toe
+
+No thanks
+Nee, dankie
+
+You can change this any time in Settings, under About.
+Jy kan dit enige tyd in Instellings verander, onder Oor.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Klik die Flipside-ikoon in die linkerboonste hoek vir Instellings, of om toe te maak en gewone Windows terug te kry.\nJy kan dit weer sien vanaf Instellings, onder Oor.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Soek "Flipside" om Instellings oop te maak, of "Maak Flipside toe" om gewone Windows terug te kry.\nJy kan dit weer sien vanaf Instellings, onder Oor.
+
+It didn't send. Check your internet and try again.
+Nie gestuur nie. Kyk na jou internet en probeer weer.
+
+Your complaint
+Jou klagte
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Stuur wat jy skryf, jou Flipside-weergawe en jou Windows-weergawe. Los asseblief name, wagwoorde en enigiets privaats uit.
+
+Send
+Stuur
+
+Write a few words first.
+Skryf eers ’n paar woorde.
+
+Sending…
+Stuur…
+
+Something wrong?
+Iets fout?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Sê vir die maker van Flipside. Elkeen word gelees, maar kan nie van hier af beantwoord word nie.
+
+Complaints
+Klagtes
+
+Test
+Toets
+
+Server and Clients
+Bediener en kliënte
+
+Find in All Scripts
+Soek in alle skrifte
+
+Recent places
+Onlangse plekke
+
+Play
+Speel
+
+Play or Stop
+Speel of stop
+
+Pause
+Pouseer
+
+Next Frame
+Volgende raam
+
+Build Settings…
+Bou-instellings…
+
+Build and Run
+Bou en begin
+
+Recent projects
+Onlangse projekte
+
+Start Debugging
+Begin ontfouting
+
+Run Without Debugging
+Begin sonder ontfouting
+
+Command Palette…
+Opdragpalet…
+
+Go to File…
+Gaan na lêer…
+
+Find in All Files
+Soek in alle lêers
+
+Render
+Render
+
+Render Image
+Render prent
+
+Render Animation
+Render animasie
+
+Play Animation
+Speel animasie
+
+Recent files
+Onlangse lêers
+
+Speakers
+Luidsprekers
+
+Not connected
+Nie gekoppel nie
+
+Data
+Data
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Vee alles in die herwinningsmandjie vir altyd uit? Dit kan nie ongedaan gemaak word nie.
+
+Restart your PC now? Save your work first.
+Herbegin jou rekenaar nou? Stoor eers jou werk.
+
+Shut down your PC now? Save your work first.
+Skakel jou rekenaar nou af? Stoor eers jou werk.
+
+Stopped.
+Gestop.
+
+Choose your AI
+Kies jou KI
+
+Switch AI
+Wissel KI
+
+Try again
+Probeer weer
+
+Settings, AI
+Instellings, KI
+
+AI settings
+KI-instellings
+
+Google gives you one free.
+Google gee jou een verniet.
+
+Making one is free, then you pay for what you use.
+Gratis om te maak, daarna betaal jy vir wat jy gebruik.
+
+Add key
+Voeg sleutel by
+
+Ask, and it opens in Claude
+Vra, en dit maak in Claude oop
+
+Ask, and it opens in ChatGPT
+Vra, en dit maak in ChatGPT oop
+
+Claude app
+Claude-app
+
+Free, no key. Opens your question in the Claude app or website.
+Gratis, geen sleutel nie. Maak jou vraag in die Claude-app of -webwerf oop.
+
+ChatGPT website
+ChatGPT-webwerf
+
+Free, no key. Opens your question in your browser.
+Gratis, geen sleutel nie. Maak jou vraag in jou blaaier oop.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Gratis, geen sleutel nie. Loop op jou eie rekenaar, so niks verlaat dit nie.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Benodig ’n sleutel. Google het ’n gratis vlak, en mag gebruik wat jy daar tik om sy produkte te verbeter.
+
+Get a key
+Kry ’n sleutel
+
+Needs an API key. You pay Anthropic for what you use.
+Benodig ’n API-sleutel. Jy betaal Anthropic vir wat jy gebruik.
+
+Needs an API key. You pay OpenAI for what you use.
+Benodig ’n API-sleutel. Jy betaal OpenAI vir wat jy gebruik.
+
+Needs an API key. You pay Meta for what you use.
+Benodig ’n API-sleutel. Jy betaal Meta vir wat jy gebruik.
+
+Counting
+Telling
+
+Count me
+Tel my
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Wys die maker van Flipside dat nog een kopie aan is, en watter weergawe. Dit sê nooit wie jy is nie.
+
+left
+linker
+
+right
+regter
+
+bottom
+onderste
+
+top left
+linkerboonste
+
+top right
+regterboonste
+
+bottom left
+linkeronderste
+
+bottom right
+regteronderste
+
+Folder
+Vouer
+
+Speaks your language
+Praat jou taal
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Kies dit in Instellings, onder Algemeen. En een keer per dag wys ’n klein nota iets uit wat jy nog nie probeer het nie.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Opstellings verander die muurpapier, kleure, ikone, dok en widgets tegelyk. Hulle is in Instellings, onder Opstellings, en jy kan enige tyd teruggaan.
+
+Make every part your own
+Maak elke deel joune
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Elf ikoonstyle, agt vorms, en aparte style vir die dok, boonste balk, Eiland, widgets, horlosie en lettertipe. Instellings, dan Style.
+
+See your wallpapers big
+Sien jou muurpapiere groot
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Klik die Flipside-logo, dan Muurpapiere. Jou Wallpaper Engine s’n is ook daar, as jy dit het.
+
+Says hello to your AirPods
+Sê hallo vir jou AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Wanneer AirPods, ’n iPhone of enigiets saamgepaars koppel, wys die Eiland dit, met die battery as dit bekend is. Instellings, dan Eiland.
+
+Lyrics, and wallpapers that hear music
+Lirieke, en muurpapiere wat musiek hoor
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Hou die muis op die Eiland vir ’n volledige speler. Lirieke is af totdat jy hulle aanskakel. Agt nuwe muurpapiere beweeg op jou musiek.
+
+Make your own widgets
+Maak jou eie widgets
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Kies wat hulle wys en gee elkeen sy eie kleure. Daar is ook Speel nou, ’n fokustydhouer, wêreldhorlosies en ’n foto.
+
+Dotted icons and folders
+Gestippelde ikone en vouers
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Gestippelde ikone gloei in volle kleur onder die muis. Sleep een app bo-op ’n ander in die dok om ’n vouer te maak.
+
+For people who make things
+Vir mense wat goed maak
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender en VS Code kry hul eie kieslys in die boonste balk. Regsklik hulle in die dok vir jou jongste projekte.
+
+AI
+KI
+
+Search languages
+Soek tale
+
+No language with that name.
+Geen taal met daardie naam nie.
+
+Choose your language
+Kies jou taal
+
+You can change it later in Settings, under General.
+Jy kan dit later in Instellings verander, onder Algemeen.
+
+Write a script that says hello
+Skryf ’n skrif wat hallo sê
+
+Here's one in Python:
+Hier is een in Python:
+
+Save it as *hello.py*, then run it.
+Stoor dit as *hello.py*, en begin dit dan.
+
+Save it as hello.py, then run it.
+Stoor dit as hello.py, en begin dit dan.
+
+Example, not a real answer
+Voorbeeld, nie ’n regte antwoord nie
+
+Got an idea for dinner tonight?
+Enige idees vir aandete vanaand?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Wat van *knoffelbotterpasta*? Dit vat omtrent 15 minute, en jy het dalk reeds die meeste daarvan.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Wat van knoffelbotterpasta? Dit vat omtrent 15 minute, en jy het dalk reeds die meeste daarvan.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Druk die muis enige tyd in die {0} hoek vir “{1}”. Om dit te verander, gaan na Instellings, dan Lessenaar en dok.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Dit is nou aan die {0} kant van die skerm. Skuif hierdie en hou dit dop, en beweeg dan die muis daaroor.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Gaan heeltemal tot by die {0} rand van die skerm en hou die muis ’n oomblik daar.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} is gereed. Dit is ’n beta, so dit kan ’n paar foute hê.
+
+Push your mouse to the {0} edge to bring it back.
+Druk die muis teen die {0} rand om dit terug te bring.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} benodig eers ’n sleutel. Voeg een by in Instellings, KI.
+
+{0} is ready. Your settings stay as they are.
+{0} is gereed. Jou instellings bly soos hulle is.
+
+{0}, then type an app, a file or a setting.
+{0}, en tik dan ’n app, lêer of instelling.
+
+{0} needs a key before it can answer here. 
+{0} benodig ’n sleutel voordat dit hier kan antwoord. 
+
+Tap the Windows key or press {0}
+Druk die Windows-sleutel of {0}
+
+What should the {0} corner do?
+Wat moet die {0} hoek doen?
+
+Search “{0}” on the web
+Soek op die web na “{0}”
+
+Windows Settings · {0}
+Windows-instellings · {0}
+
+Clipboard · Copied {0}
+Knipbord · Gekopieer {0}
+
+Updated to version {0}
+Opgedateer na weergawe {0}
+
+You have {0} monitors.
+Jy het {0} monitors.
+
+Start a timer for {0}
+Begin ’n tydhouer van {0}
+
+You've tried {0} of {1}
+Jy het {0} van {1} probeer
+
+Downloading {0}… {1}%
+Laai {0} af… {1}%
+
+Folder · {0} items
+Vouer · {0} items
+
+Ready, {0} models
+Gereed, {0} modelle
+
+Close {0} Windows
+Maak {0} vensters toe
+
+Downloading {0}
+Laai {0} af
+
+Processor {0}%
+Verwerker {0}%
+
+{0} is out now
+{0} is uit
+
+You're on {0}
+Jy is op {0}
+
+Storage {0}%
+Berging {0}%
+
+Battery {0}%
+Battery {0}%
+
+Action · {0}
+Aksie · {0}
+
+Starting {0}
+Begin {0}
+
+Version {0}
+Weergawe {0}
+
+Memory {0}%
+Geheue {0}%
+
+{0} minutes
+{0} minute
+
+{0} widget
+{0}-widget
+
+{0} lines
+{0} reëls
+
+Press {0}
+Druk {0}
+
+Hide {0}
+Versteek {0}
+
+Quit {0}
+Maak {0} toe
+
+Line {0}
+Reël {0}
+
+{0} key
+{0}-sleutel
+
+{0} of {1}
+{0} van {1}
+
+Ask {0}
+Vra {0}
+
+—  {0}
+—  {0}

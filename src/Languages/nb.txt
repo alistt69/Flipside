@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Glass
+
+Frosted
+Frostet
+
+Pills
+Piller
+
+Shade
+Skygge
+
+None
+Ingen
+
+Solid
+Heldekkende
+
+Desktop
+Skrivebord
+
+File
+Fil
+
+Edit
+Rediger
+
+View
+Vis
+
+Go
+Gå
+
+Window
+Vindu
+
+Add AI
+Legg til AI
+
+Update Flipside…
+Oppdater Flipside…
+
+About Flipside
+Om Flipside
+
+About
+Om
+
+Wallpapers…
+Bakgrunner…
+
+Setups…
+Oppsett…
+
+Settings…
+Innstillinger…
+
+Appearance
+Utseende
+
+Report a problem…
+Meld fra om et problem…
+
+Windows Settings…
+Windows-innstillinger…
+
+Task Manager
+Oppgavebehandling
+
+Sleep
+Hvilemodus
+
+Restart…
+Start på nytt…
+
+Shut Down…
+Slå av…
+
+Lock Screen
+Lås skjermen
+
+Quit Flipside
+Avslutt Flipside
+
+New Window
+Nytt vindu
+
+Show Desktop
+Vis skrivebordet
+
+New
+Ny
+
+New Tab
+Ny fane
+
+Open…
+Åpne…
+
+Save
+Lagre
+
+Print…
+Skriv ut…
+
+Close Window
+Lukk vindu
+
+Undo
+Angre
+
+Redo
+Gjør om
+
+Cut
+Klipp ut
+
+Copy
+Kopier
+
+Paste
+Lim inn
+
+Select All
+Merk alt
+
+Find…
+Finn…
+
+Emoji & Symbols
+Emojier og symboler
+
+Zoom In
+Zoom inn
+
+Zoom Out
+Zoom ut
+
+Actual Size
+Faktisk størrelse
+
+Reload
+Last inn på nytt
+
+Full Screen
+Fullskjerm
+
+All Windows
+Alle vinduer
+
+Back
+Tilbake
+
+Forward
+Fremover
+
+Home
+Hjem
+
+Documents
+Dokumenter
+
+Downloads
+Nedlastinger
+
+Pictures
+Bilder
+
+This PC
+Denne PC-en
+
+Recycle Bin
+Papirkurv
+
+Minimise
+Minimer
+
+Restore Size
+Gjenopprett størrelse
+
+Fill Screen
+Fyll skjermen
+
+Left Half
+Venstre halvdel
+
+Right Half
+Høyre halvdel
+
+Try it
+Prøv det
+
+Wallpapers that move
+Bakgrunner som beveger seg
+
+Twenty of them, and some dance to your music.
+Tjue i alt, og noen danser til musikken din.
+
+Pick one
+Velg en
+
+Search everything
+Søk etter alt
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Trykk på Windows-tasten og begynn å skrive. Apper, filer og innstillinger dukker opp.
+
+Peek at open windows
+Kikk på åpne vinduer
+
+Rest your mouse on an app in the dock to see its windows live.
+La musen hvile på en app i docken for å se vinduene live.
+
+Wi-Fi, sound and brightness
+Wi-Fi, lyd og lysstyrke
+
+They're all behind this button, with dark mode and screenshots.
+Alt er bak denne knappen, sammen med mørk modus og skjermbilder.
+
+Open it
+Åpne den
+
+A whole new look in one click
+Et helt nytt utseende med ett klikk
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Et oppsett endrer bakgrunn, ikoner, dock og widgeter samtidig.
+
+See them
+Se dem
+
+Setups
+Oppsett
+
+Set a timer by typing
+Still en tidtaker ved å skrive
+
+Open search and type “timer 10” for ten minutes.
+Åpne søket og skriv «timer 10» for ti minutter.
+
+Put a clock on your desktop
+Sett en klokke på skrivebordet
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Eller en kalender, et bilde, PC-status eller en du lager selv.
+
+Choose widgets
+Velg widgeter
+
+Widgets
+Widgeter
+
+Make a folder in the dock
+Lag en mappe i docken
+
+Drag one app onto another and hold it there for a moment.
+Dra en app over en annen og hold den der et øyeblikk.
+
+Change every part
+Endre hver eneste del
+
+Icons, dock, top bar, clock and font each have their own styles.
+Ikoner, dock, topplinje, klokke og skrift har hver sine stiler.
+
+Open Styles
+Åpne Stiler
+
+Styles
+Stiler
+
+Transparent
+Gjennomsiktig
+
+Normal
+Normal
+
+Classic
+Klassisk
+
+Scroll to change the volume
+Rull for å endre lydstyrken
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Hold musen over høyttaleren og vri på hjulet. Høyreklikk slår av lyden.
+
+Hot corners
+Aktive hjørner
+
+Push your mouse into a corner of the screen to make something happen.
+Skyv musen inn i et hjørne av skjermen, så skjer det noe.
+
+Set one up
+Still inn ett
+
+Nothing
+Ingenting
+
+Find what you copied earlier
+Finn det du kopierte tidligere
+
+Search looks through the things you've copied too.
+Søket ser også gjennom ting du har kopiert.
+
+Clipboard
+Utklippstavle
+
+Keep your PC awake
+Hold PC-en våken
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Slå på Hold våken under en lang nedlasting, så sovner den ikke.
+
+Show me
+Vis meg
+
+The dock can go on the side
+Docken kan stå på siden
+
+Left or right leaves more room for tall windows.
+Venstre eller høyre gir mer plass til høye vinduer.
+
+Move it
+Flytt den
+
+Desktop & Dock
+Skrivebord og dock
+
+Bottom
+Nederst
+
+Do sums in search
+Regn i søket
+
+Type something like 18*24 and press Enter to copy the answer.
+Skriv noe som 18*24 og trykk Enter for å kopiere svaret.
+
+Sing along
+Syng med
+
+The Island at the top can show the words in time with your music.
+Øya øverst kan vise ordene i takt med musikken.
+
+Turn on lyrics
+Slå på sangtekster
+
+Island
+Øya
+
+Right-click for more
+Høyreklikk for mer
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Høyreklikk på noe i docken for å feste det, lukke det eller åpne et nytt vindu.
+
+Ask an AI from the top bar
+Spør en AI fra topplinjen
+
+Connect the one you already use. Nothing is sent until you ask something.
+Koble til den du allerede bruker. Ingenting sendes før du spør om noe.
+
+Choose one
+Velg en
+
+Another tip
+Et tips til
+
+Got it
+Skjønner
+
+Light
+Lys
+
+Auto
+Automatisk
+
+General
+Generelt
+
+Wallpaper
+Bakgrunn
+
+Menu Bar
+Menylinje
+
+Control Centre
+Kontrollsenter
+
+Spotlight
+Spotlight
+
+Tips
+Tips
+
+Search
+Søk
+
+Same as Windows
+Samme som Windows
+
+Language
+Språk
+
+Flipside's own words. Apps and Windows keep theirs.
+Bare Flipsides egne ord. Apper og Windows beholder sine.
+
+Open Flipside when you sign in
+Åpne Flipside når du logger på
+
+Starts with Windows.
+Starter med Windows.
+
+Hide the Windows taskbar
+Skjul oppgavelinjen i Windows
+
+It comes straight back when you quit Flipside.
+Den kommer rett tilbake når du avslutter Flipside.
+
+Show Flipside on every screen
+Vis Flipside på alle skjermer
+
+The dock and the bar at the top appear on all your monitors.
+Docken og linjen øverst vises på alle skjermene dine.
+
+Hide the Windows taskbar on my other screens too
+Skjul oppgavelinjen på de andre skjermene også
+
+Screenshots
+Skjermbilder
+
+Show Flipside in screenshots and recordings
+Vis Flipside i skjermbilder og opptak
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Glasset holder et stillbilde av det som er bak mens dette er på, og oppdateres når du bytter vindu.
+
+Puts your normal taskbar back.
+Setter tilbake den vanlige oppgavelinjen.
+
+Quit
+Avslutt
+
+Dark
+Mørk
+
+Clear to frosted.
+Fra klart til frostet.
+
+Glass opacity
+Hvor tett glasset er
+
+Everything else
+Alt annet
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ikoner, dock, topplinje, Øya, widgeter, klokke og skrift
+
+Each one has its own styles, shapes and colours.
+Hver har egne stiler, former og farger.
+
+Dock
+Dock
+
+Show the dock
+Vis docken
+
+Size
+Størrelse
+
+Where it sits
+Hvor den står
+
+Left
+Venstre
+
+Right
+Høyre
+
+Magnification
+Forstørrelse
+
+Hide the dock
+Skjul docken
+
+Never
+Aldri
+
+When a window covers it
+Når et vindu dekker den
+
+Always
+Alltid
+
+Covered
+Dekket
+
+Coloured window buttons
+Fargede vindusknapper
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Rød lukker, gul minimerer, grønn maksimerer. Apper som skjuler knappene for andre programmer, beholder sine egne.
+
+Open and close animations
+Animasjoner ved åpning og lukking
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Vinduer vokser ut av docken og renner tilbake i den. På hovedskjermen.
+
+Never used them?
+Aldri brukt dem?
+
+Try one out, it takes ten seconds.
+Prøv ett, det tar ti sekunder.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Skyv musen inn i et hjørne av skjermen og hold den der et øyeblikk. De hviler mens et spill eller en video fyller skjermen.
+
+Apps
+Apper
+
+Show window previews
+Vis forhåndsvisning av vinduer
+
+Rest the mouse on an app that's open.
+La musen hvile på en app som er åpen.
+
+Mark the apps that are open
+Merk apper som er åpne
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Prikker, streker, et skjær eller en ramme. Velg under Stiler.
+
+Show open apps that aren't kept in the dock
+Vis åpne apper som ikke er lagret i docken
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Dra ikoner for å endre rekkefølgen. Hold ett over et annet for å lage en mappe. Dra ett langt bort fra docken for å fjerne det, eller høyreklikk for å beholde det.
+
+Show the menu bar
+Vis menylinjen
+
+24-hour clock
+24-timers klokke
+
+Show seconds
+Vis sekunder
+
+Other apps' tray icons
+Andre appers ikoner i systemstatusfeltet
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Klikk på « i linjen for å vise eller skjule dem. Slår du det av, gjelder det neste gang Flipside starter.
+
+The Island
+Øya
+
+Show the Island
+Vis Øya
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+En liten pille øverst på hovedskjermen. Den kommer frem ved musikk og lydstyrke. La musen hvile på den for å åpne den.
+
+Lyrics
+Sangtekster
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Viser ordene i takt med sangen. Da sendes sangens navn, artist og lengde til lrclib.net, et gratis tekstbibliotek. Av som standard.
+
+When a device connects
+Når en enhet kobles til
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, en iPhone eller iPad, eller noe annet som er paret med denne PC-en. Viser navnet, og batteriet hvis det oppgis.
+
+Any device
+Alle enheter
+
+Apple only
+Bare Apple
+
+Off
+Av
+
+Timer
+Tidtaker
+
+Or open search and type “timer 10”.
+Eller åpne søket og skriv «timer 10».
+
+Start a timer
+Start en tidtaker
+
+1 minute
+1 minutt
+
+5 minutes
+5 minutter
+
+10 minutes
+10 minutter
+
+25 minutes
+25 minutter
+
+1 hour
+1 time
+
+Music
+Musikk
+
+Music wallpapers
+Musikkbakgrunner
+
+Eight that move to whatever your PC is playing.
+Åtte som beveger seg til det PC-en spiller.
+
+Browse
+Bla gjennom
+
+Bars and wallpapers in
+Farge på søyler og bakgrunner
+
+The colour of everything that moves to music.
+Fargen på alt som beveger seg til musikk.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+De lytter til lyden PC-en spiller, aldri til mikrofonen. Ingenting tas opp, lagres eller sendes.
+
+Tiles
+Fliser
+
+Shortcut
+Snarvei
+
+Opens search from anywhere.
+Åpner søket fra hvor som helst.
+
+Another program is using this shortcut. Try a different one.
+Et annet program bruker denne snarveien. Prøv en annen.
+
+Windows key opens search
+Windows-tasten åpner søket
+
+Tap it on its own. Shortcuts like Win+E still work.
+Trykk bare på den. Snarveier som Win+E virker fortsatt.
+
+Search files
+Søk i filer
+
+Uses Windows' own index of your user folder.
+Bruker Windows' egen indeks over brukermappen din.
+
+Search clipboard history
+Søk i utklippstavlens historikk
+
+Only if clipboard history is on in Windows (Win+V).
+Bare hvis utklippstavlehistorikk er på i Windows (Win+V).
+
+Web
+Nett
+
+Search with
+Søk med
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+En dock i glass, menylinje, kontrollsenter og søk for Windows 10 og 11.
+
+Welcome screen
+Velkomstskjerm
+
+Set everything up again, and see how it all works.
+Still inn alt på nytt, og se hvordan det virker.
+
+Open
+Åpne
+
+What's new
+Nyheter
+
+The newest things in Flipside, in moving pictures.
+Det nyeste i Flipside, i levende bilder.
+
+Show
+Vis
+
+Get help, hear about new versions and show off your desktop.
+Få hjelp, hør om nye versjoner og vis frem skrivebordet ditt.
+
+Join
+Bli med
+
+Its files
+Filene
+
+Your settings and a log. They stay on this PC.
+Innstillingene dine og en logg. De blir på denne PC-en.
+
+Updates
+Oppdateringer
+
+Newer versions
+Nyere versjoner
+
+Look for new versions
+Se etter nye versjoner
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Spør GitHub én gang om dagen hvilken versjon som er nyest. Ingenting installeres før du trykker Oppdater.
+
+Everything Flipside can do that's easy to miss.
+Alt Flipside kan gjøre som er lett å gå glipp av.
+
+Point things out
+Tips meg om ting
+
+A small note about something you haven't used yet. One a day at most.
+En liten lapp om noe du ikke har brukt ennå. Høyst én om dagen.
+
+Not tried yet
+Ikke prøvd ennå
+
+You've used these
+Disse har du brukt
+
+Not chosen yet
+Ikke valgt ennå
+
+Show the AI button
+Vis AI-knappen
+
+In the bar at the top of the screen.
+I linjen øverst på skjermen.
+
+Your AI
+Din AI
+
+Pick who answers your questions.
+Velg hvem som svarer på spørsmålene dine.
+
+Model
+Modell
+
+Bigger models answer better and use up more.
+Større modeller svarer bedre og bruker mer.
+
+Checking…
+Sjekker…
+
+A separate free app. Pick its model by clicking the name in the chat.
+En egen gratisapp. Velg modell ved å klikke på navnet i chatten.
+
+Don't have it?
+Har du den ikke?
+
+Get Ollama
+Skaff Ollama
+
+Not running
+Kjører ikke
+
+Running, no models yet
+Kjører, ingen modeller ennå
+
+Ready, 1 model
+Klar, 1 modell
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Nøkler låses med Windows' egen kryptering, så bare Windows-kontoen din på denne PC-en kan åpne dem. En nøkkel sendes bare til selskapet den tilhører.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside sender ingenting før du spør om noe, og da bare til AI-en du valgte. Chattene lagres ikke, men selskapet kan beholde det du sender. Et abonnement på Claude eller ChatGPT inneholder ingen nøkkel, så velg Claude-appen eller ChatGPT-nettsiden for dem.
+
+Saved
+Lagret
+
+Flipside never shows it again.
+Flipside viser den aldri igjen.
+
+Remove
+Fjern
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Det ser ikke ut som en nøkkel. Kopier den på nytt og lim inn hele.
+
+Windows couldn't save that key.
+Windows kunne ikke lagre nøkkelen.
+
+Paste your key
+Lim inn nøkkelen din
+
+Google gives you a key for free
+Google gir deg en nøkkel gratis
+
+Make a key
+Lag en nøkkel
+
+Free use has a daily limit.
+Gratis bruk har en daglig grense.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Det er gratis å lage en. Du betaler for hvert spørsmål, som regel svært lite.
+
+See them big
+Se dem stort
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Bla gjennom alt på hele skjermen, også dine fra Wallpaper Engine.
+
+Browse everything on the whole screen.
+Bla gjennom alt på hele skjermen.
+
+How a new one arrives
+Slik kommer en ny frem
+
+Between Flipside's own wallpapers.
+Mellom Flipsides egne bakgrunner.
+
+Circle
+Sirkel
+
+Wipe
+Sveip
+
+Slide
+Gli
+
+Fade
+Ton
+
+Motion
+Bevegelse
+
+Turn it off to keep the picture still. That also saves power.
+Slå av for å holde bildet stille. Det sparer også strøm.
+
+Rest when you're away
+Hvil når du er borte
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Etter fem minutter uten mus eller tastatur stopper ting som beveger seg til du er tilbake. Ikke mens musikk eller video spilles.
+
+Flowing colours
+Flytende farger
+
+Handmade
+Håndlaget
+
+Space
+Verdensrommet
+
+Moves to your music
+Beveger seg til musikken din
+
+Colour of the music ones
+Farge på musikkbakgrunnene
+
+It can follow the cover of the song that's playing.
+Den kan følge omslaget til sangen som spilles.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Disse lytter til lyden PC-en spiller, aldri til mikrofonen. Ingenting tas opp, lagres eller sendes.
+
+Add a video
+Legg til en video
+
+Choose a video
+Velg en video
+
+Your videos
+Videoene dine
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Bakgrunner spilles uten lyd og tar pause når et vindu eller spill dekker skjermen.
+
+From your Wallpaper Engine
+Fra din Wallpaper Engine
+
+Your Steam wallpapers
+Steam-bakgrunnene dine
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Vises stort, med navn. Wallpaper Engine spiller dem, så bryteren Bevegelse endrer dem ikke. Alt merket som voksent er utelatt.
+
+From the cover
+Fra omslaget
+
+White
+Hvit
+
+Blue
+Blå
+
+Green
+Grønn
+
+Amber
+Rav
+
+Coral
+Korall
+
+Pink
+Rosa
+
+Violet
+Fiolett
+
+Remove from this list
+Fjern fra listen
+
+Move them around
+Flytt på dem
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+De er låst på plass til du slår på dette. Dra dem dit du vil, og klikk på den blå haken.
+
+1 line
+1 linje
+
+Change
+Endre
+
+Make your own
+Lag din egen
+
+Pick what it shows, how big and in which colours.
+Velg hva den viser, hvor stor og i hvilke farger.
+
+New widget
+Ny widget
+
+My widget
+Min widget
+
+Day
+Dag
+
+Medium
+Middels
+
+Time
+Tid
+
+Huge
+Enorm
+
+Date
+Dato
+
+Small
+Liten
+
+Yours
+Dine
+
+Ready-made
+Ferdiglagde
+
+Colours
+Farger
+
+Photo
+Bilde
+
+No photo yet
+Ikke noe bilde ennå
+
+Choose
+Velg
+
+Focus timer
+Fokustidtaker
+
+Minutes
+Minutter
+
+World clocks
+Verdensklokker
+
+Middle
+Midten
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widgeter ligger på bakgrunnen, bak vinduene, på hovedskjermen. Høyreklikk på en for mer.
+
+Text
+Tekst
+
+Six letters and digits, like FF8800
+Seks bokstaver og sifre, som FF8800
+
+Tall
+Høy
+
+Big
+Stor
+
+Name
+Navn
+
+Shape
+Form
+
+In the middle
+I midten
+
+Or against the left side.
+Eller mot venstre side.
+
+Your own words
+Dine egne ord
+
+Hello
+Hei
+
+Turn lyrics on under Island to see the words.
+Slå på sangtekster under Øya for å se ordene.
+
+Line
+Linje
+
+Up
+Opp
+
+Down
+Ned
+
+Add a line
+Legg til en linje
+
+Add
+Legg til
+
+What it shows
+Hva den viser
+
+Pick a pair
+Velg et par
+
+Or type your own.
+Eller skriv dine egne.
+
+Finished?
+Ferdig?
+
+It's already on your desktop.
+Den er allerede på skrivebordet ditt.
+
+Delete
+Slett
+
+Done
+Ferdig
+
+Changed your mind?
+Ombestemt deg?
+
+Puts everything back to how it was before the last setup.
+Setter alt tilbake slik det var før det siste oppsettet.
+
+Go back
+Gå tilbake
+
+Right-click one of yours to remove it.
+Høyreklikk på et av dine for å fjerne det.
+
+Keep the way it looks now
+Behold slik det ser ut nå
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Lagrer bakgrunn, farger, ikoner, dock og widgeter.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Et oppsett endrer bakgrunn, lys eller mørk modus, ikoner, dock og widgeter. Appene dine og alt annet forblir som de er.
+
+Clear
+Klart
+
+Outline
+Omriss
+
+Default
+Standard
+
+Tinted
+Tonet
+
+Bold
+Fet
+
+Pixel
+Piksel
+
+Pastel
+Pastell
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Sirkler
+
+Dotted
+Prikkete
+
+Squares
+Firkanter
+
+Hexagons
+Sekskanter
+
+Flowers
+Blomster
+
+After hours
+Etter stengetid
+
+Ink
+Blekk
+
+Sunday paper
+Søndagsavis
+
+Glass tiles
+Glassfliser
+
+Paper
+Papir
+
+Red
+Rød
+
+Sherbet
+Sorbet
+
+Butter
+Smør
+
+Mint
+Mynte
+
+Rose
+Rose
+
+Lilac
+Syrin
+
+Deep end
+Dypt vann
+
+Navy
+Marineblå
+
+Record shop
+Platebutikk
+
+Greenhouse
+Drivhus
+
+Forest
+Skog
+
+Arcade
+Spillehall
+
+Far out
+Langt der ute
+
+Bare
+Bar
+
+No tile
+Ingen flis
+
+Late shift
+Kveldsvakt
+
+Glow
+Skjær
+
+Rings
+Ringer
+
+Black
+Svart
+
+Cartridge
+Kassett
+
+Lines
+Linjer
+
+Typewriter
+Skrivemaskin
+
+Soft play
+Myk lek
+
+Minimal
+Minimal
+
+Friendly
+Vennlig
+
+Cover
+Omslag
+
+Dots
+Prikker
+
+Before
+Før
+
+Go back to how it was
+Gå tilbake til slik det var
+
+Save this one…
+Lagre denne…
+
+Drops
+Dråper
+
+Leaves
+Blader
+
+Frame
+Ramme
+
+Roman
+Romersk
+
+Digital
+Digital
+
+Clean
+Ren
+
+Bookish
+Boklig
+
+Handwritten
+Håndskrevet
+
+Comic
+Tegneserie
+
+Style
+Stil
+
+Colour
+Farge
+
+No colour
+Ingen farge
+
+Corners
+Hjørner
+
+Square to round.
+Fra firkantet til rund.
+
+Surprise me
+Overrask meg
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Mikser et nytt utseende. Bakgrunnen og widgetene blir der de er.
+
+Back to normal
+Tilbake til normalt
+
+Every style on this page, the way Flipside comes.
+Alle stiler på denne siden, slik Flipside kommer.
+
+Reset
+Tilbakestill
+
+Icons
+Ikoner
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Prikkete, Omriss og Mono viser fargene sine når musen er på dem.
+
+Rounded
+Avrundet
+
+For the Tinted style.
+For stilen Tonet.
+
+Stretch across the screen
+Strekk ut over skjermen
+
+From one side to the other, like a taskbar.
+Fra den ene siden til den andre, som en oppgavelinje.
+
+Open apps
+Åpne apper
+
+Mark
+Merke
+
+Turned off right now. Picking one turns them back on.
+Slått av nå. Velger du ett, slås det på igjen.
+
+Black or white, whichever shows best
+Svart eller hvit, det som synes best
+
+Top bar
+Topplinje
+
+Not for Shade or None.
+Ikke for Skygge eller Ingen.
+
+Cover takes its colour from the song that's playing.
+Omslag tar fargen fra sangen som spilles.
+
+Always dark enough to read.
+Alltid mørkt nok til å lese.
+
+Widgets you've given their own colours keep them.
+Widgeter du har gitt egne farger, beholder dem.
+
+Clock
+Klokke
+
+Menus, search and control centre
+Menyer, søk og kontrollsenter
+
+Letters
+Bokstaver
+
+Font
+Skrift
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Lys og mørk modus og hvor klart glasset er, finner du under Utseende. Lagre hele utseendet under Oppsett.
+
+The time on a glass dial.
+Tiden på en urskive av glass.
+
+PC stats
+PC-status
+
+Processor, memory and storage.
+Prosessor, minne og lagring.
+
+Calendar
+Kalender
+
+Today and the month around it.
+I dag og måneden rundt.
+
+Now playing
+Spilles nå
+
+The song, its cover and buttons, with bars that follow the sound.
+Sangen, omslaget og knappene, med søyler som følger lyden.
+
+The words, in time with the song.
+Ordene, i takt med sangen.
+
+Visualizer
+Visualisering
+
+Just the bars, moving to your music.
+Bare søylene, som beveger seg til musikken.
+
+Click to start. Scroll on it to change the minutes.
+Klikk for å starte. Rull på den for å endre minuttene.
+
+The time in three places.
+Tiden tre steder.
+
+One of your pictures, on your desktop.
+Et av bildene dine på skrivebordet.
+
+Processor
+Prosessor
+
+Memory
+Minne
+
+Storage
+Lagring
+
+Done editing
+Ferdig med å redigere
+
+Edit widgets
+Rediger widgeter
+
+Hide this widget
+Skjul denne widgeten
+
+Put widgets back in the corner
+Sett widgetene tilbake i hjørnet
+
+Widget Settings…
+Widgetinnstillinger…
+
+Sky
+Himmel
+
+Your own
+Din egen
+
+Square
+Kvadrat
+
+Wide
+Bred
+
+Music bars
+Musikksøyler
+
+Nothing playing
+Ingenting spilles
+
+Play something in any app
+Spill noe i en hvilken som helst app
+
+Lyrics are off
+Sangtekster er av
+
+This player doesn't say where it is
+Denne spilleren sier ikke hvor den er
+
+Asks lrclib.net for the words of each song
+Spør lrclib.net om ordene til hver sang
+
+Turn on
+Slå på
+
+Click to stop
+Klikk for å stoppe
+
+min focus
+min fokus
+
+Tomorrow
+I morgen
+
+Yesterday
+I går
+
+Today
+I dag
+
+Click to choose a photo
+Klikk for å velge et bilde
+
+That photo isn't there any more
+Det bildet er ikke der lenger
+
+Choose a photo
+Velg et bilde
+
+Time with seconds
+Tid med sekunder
+
+Greeting
+Hilsen
+
+Battery
+Batteri
+
+Song
+Sang
+
+Artist
+Artist
+
+Large
+Stor
+
+Good night
+God natt
+
+Good morning
+God morgen
+
+Good afternoon
+God ettermiddag
+
+Good evening
+God kveld
+
+Plugged in
+Lader
+
+No timer
+Ingen tidtaker
+
+Empty
+Tom
+
+Choose a photo…
+Velg et bilde…
+
+Change this widget…
+Endre denne widgeten…
+
+Colour…
+Farge…
+
+Your own…
+Din egen…
+
+Bluetooth
+Bluetooth
+
+Network
+Nettverk
+
+Now Playing
+Spilles nå
+
+Dark Mode
+Mørk modus
+
+Night Light
+Nattlys
+
+Second Screen
+Andre skjerm
+
+Screenshot
+Skjermbilde
+
+Screen Recording
+Skjermopptak
+
+Keep Awake
+Hold våken
+
+Focus
+Fokus
+
+Display
+Skjerm
+
+Sound
+Lyd
+
+Not available
+Ikke tilgjengelig
+
+On
+På
+
+This screen can't be dimmed from Windows
+Denne skjermen kan ikke dempes fra Windows
+
+Edit Controls
+Rediger kontroller
+
+Not Playing
+Spiller ikke
+
+No paired devices
+Ingen parede enheter
+
+Bluetooth is off
+Bluetooth er av
+
+Bluetooth Settings…
+Bluetooth-innstillinger…
+
+Output
+Utgang
+
+Looking for speakers…
+Ser etter høyttalere…
+
+Play something and it shows up here
+Spill noe, så dukker det opp her
+
+Time's up
+Tiden er ute
+
+Again
+Igjen
+
+Stop
+Stopp
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Denne spilleren sier ikke hvor i sangen den er
+
+Stop the timer
+Stopp tidtakeren
+
+Music wallpapers…
+Musikkbakgrunner…
+
+Hide the Island
+Skjul Øya
+
+Island Settings…
+Innstillinger for Øya…
+
+Connected
+Tilkoblet
+
+Case
+Etui
+
+Empty Recycle Bin…
+Tøm papirkurven…
+
+Rename…
+Gi nytt navn…
+
+Take it apart
+Løs opp mappen
+
+Remove from Dock
+Fjern fra docken
+
+Keep in Dock
+Behold i docken
+
+Put in a folder…
+Legg i en mappe…
+
+New folder
+Ny mappe
+
+Show in File Explorer
+Vis i Filutforsker
+
+Dock Settings…
+Dockinnstillinger…
+
+Take out of the folder
+Ta ut av mappen
+
+Name this folder
+Gi mappen et navn
+
+Cancel
+Avbryt
+
+Settings
+Innstillinger
+
+Files
+Filer
+
+Actions
+Handlinger
+
+Default apps
+Standardapper
+
+Browser, music, player
+Nettleser, musikk, spiller
+
+Resolution, scale, HDR
+Oppløsning, skala, HDR
+
+Sound settings
+Lydinnstillinger
+
+Speakers, microphone
+Høyttalere, mikrofon
+
+Wi-Fi settings
+Wi-Fi-innstillinger
+
+Networks
+Nettverk
+
+Bluetooth & devices
+Bluetooth og enheter
+
+Headphones, mice, phones
+Hodetelefoner, mus, telefoner
+
+Background
+Bakgrunnsbilde
+
+Dark mode, accent
+Mørk modus, aksentfarge
+
+Themes
+Temaer
+
+Windows themes
+Windows-temaer
+
+Lock screen
+Låseskjerm
+
+Picture, status
+Bilde, status
+
+Taskbar
+Oppgavelinje
+
+Icons, behaviour
+Ikoner, virkemåte
+
+Start menu
+Startmeny
+
+Layout, folders
+Oppsett, mapper
+
+Installed apps
+Installerte apper
+
+Uninstall, change
+Avinstaller, endre
+
+Startup apps
+Oppstartsapper
+
+What opens at sign-in
+Hva som åpnes ved pålogging
+
+Windows Update
+Windows Update
+
+Get updates
+Hent oppdateringer
+
+Free up space
+Frigjør plass
+
+Notifications
+Varsler
+
+Alerts, do not disturb
+Varsler, ikke forstyrr
+
+Power
+Strøm
+
+Screen and sleep times
+Tider for skjerm og hvilemodus
+
+Mouse
+Mus
+
+Speed, buttons
+Hastighet, knapper
+
+Keyboard
+Tastatur
+
+Typing, shortcuts
+Skriving, snarveier
+
+Date & time
+Dato og klokkeslett
+
+Time zone, clock
+Tidssone, klokke
+
+Region, keyboards
+Område, tastaturer
+
+Accounts
+Kontoer
+
+Your info
+Informasjonen din
+
+Privacy
+Personvern
+
+Permissions
+Tillatelser
+
+Gaming
+Spill
+
+Game mode, captures
+Spillmodus, opptak
+
+Night light settings
+Innstillinger for nattlys
+
+Warmer colours
+Varmere farger
+
+Multitasking
+Fleroppgavekjøring
+
+Snap, desktops
+Festing, skrivebord
+
+About this PC
+Om denne PC-en
+
+Specs, name
+Spesifikasjoner, navn
+
+Troubleshoot
+Feilsøk
+
+Fix problems
+Løs problemer
+
+Fonts
+Skrifter
+
+Add and view fonts
+Legg til og vis skrifter
+
+Accessibility
+Tilgjengelighet
+
+Text size, contrast
+Tekststørrelse, kontrast
+
+Printers & scanners
+Skrivere og skannere
+
+Add a printer
+Legg til en skriver
+
+Private networks
+Private nettverk
+
+Switch light and dark
+Bytt mellom lys og mørk
+
+Warmer screen colours
+Varmere skjermfarger
+
+Lock this PC
+Lås denne PC-en
+
+Put this PC to sleep
+Sett PC-en i hvilemodus
+
+Stop this PC sleeping, or let it sleep again
+Hindre PC-en i å sovne, eller la den sovne igjen
+
+Restart
+Start på nytt
+
+Asks first
+Spør først
+
+Shut Down
+Slå av
+
+Empty Recycle Bin
+Tøm papirkurven
+
+Capture part of the screen
+Ta bilde av en del av skjermen
+
+Record Screen
+Ta opp skjermen
+
+Record a video
+Ta opp en video
+
+Hide every window
+Skjul alle vinduer
+
+See everything that's open
+Se alt som er åpent
+
+Mute
+Demp
+
+Turn sound on or off
+Slå lyden på eller av
+
+Play or Pause
+Spill av eller pause
+
+Control your music
+Styr musikken din
+
+Next Track
+Neste spor
+
+Skip this song
+Hopp over sangen
+
+5 Minute Timer
+Tidtaker på 5 minutter
+
+Counts down at the top
+Teller ned øverst
+
+10 Minute Timer
+Tidtaker på 10 minutter
+
+25 Minute Timer
+Tidtaker på 25 minutter
+
+Stop Timer
+Stopp tidtaker
+
+Ends the countdown
+Avslutter nedtellingen
+
+Wallpapers
+Bakgrunner
+
+Browse them on the whole screen
+Bla gjennom dem på hele skjermen
+
+Change the whole look with one click
+Endre hele utseendet med ett klikk
+
+Undo Setup
+Angre oppsett
+
+Go back to how your desktop was
+Gå tilbake til slik skrivebordet var
+
+Put things on your desktop, or make your own
+Legg ting på skrivebordet, eller lag dine egne
+
+Show or hide the words of songs
+Vis eller skjul sangtekster
+
+Focus Timer
+Fokustidtaker
+
+Starts the minutes you picked for the focus widget
+Starter minuttene du valgte for fokuswidgeten
+
+Look, dock and bar
+Utseende, dock og linje
+
+Bring back the normal taskbar
+Få tilbake den vanlige oppgavelinjen
+
+Setup, changes the whole look
+Oppsett, endrer hele utseendet
+
+Calculator · Press Enter to copy
+Kalkulator · Trykk Enter for å kopiere
+
+Timer · Press Enter to start
+Tidtaker · Trykk Enter for å starte
+
+Web · Your browser
+Nett · Nettleseren din
+
+App
+App
+
+Search apps
+Søk etter apper
+
+Run
+Kjør
+
+Moving
+Levende
+
+Your Windows wallpaper
+Windows-bakgrunnen din
+
+Picture
+Bilde
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Spør Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Tones inn, siden Wallpaper Engine viser den selv
+
+Next kind
+Neste type
+
+Use it
+Bruk den
+
+Close
+Lukk
+
+Silk
+Silke
+
+Tide
+Tidevann
+
+Dunes
+Sanddyner
+
+Fern
+Bregne
+
+Petals
+Kronblader
+
+Graphite
+Grafitt
+
+Cut paper
+Klippet papir
+
+Marbled ink
+Marmorert blekk
+
+Retro print
+Retrotrykk
+
+Black hole
+Svart hull
+
+Galaxy
+Galakse
+
+Eclipse
+Formørkelse
+
+Bars
+Søyler
+
+Dot matrix
+Punktmatrise
+
+Ring
+Ring
+
+Wave
+Bølge
+
+Ridges
+Åser
+
+Record
+Plate
+
+Ripples
+Krusninger
+
+Skyline
+Bysilhuett
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine ville ikke vise den. Åpne Wallpaper Engine og velg den der.
+
+This wallpaper couldn't be shown.
+Bakgrunnen kunne ikke vises.
+
+That video isn't there any more.
+Den videoen er ikke der lenger.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows kan ikke spille av videoen. Prøv en MP4 (H.264).
+
+There's no picture in this video.
+Det er ikke noe bilde i videoen.
+
+Top left
+Øverst til venstre
+
+Top right
+Øverst til høyre
+
+Bottom left
+Nederst til venstre
+
+Bottom right
+Nederst til høyre
+
+All apps
+Alle apper
+
+Show the desktop
+Vis skrivebordet
+
+All open windows
+Alle åpne vinduer
+
+Lock the PC
+Lås PC-en
+
+Push your mouse into the glowing corner
+Skyv musen inn i det lysende hjørnet
+
+Skip
+Hopp over
+
+That's a hot corner!
+Det er et aktivt hjørne!
+
+You're all set
+Alt er klart
+
+Set more corners
+Still inn flere hjørner
+
+Looking for the lyrics…
+Ser etter sangteksten…
+
+No timed lyrics for this one
+Ingen tidsstilt tekst til denne
+
+Looking…
+Leter…
+
+You have the newest version.
+Du har den nyeste versjonen.
+
+Restarting…
+Starter på nytt…
+
+See if there's a newer Flipside.
+Se om det finnes et nyere Flipside.
+
+Update
+Oppdater
+
+Check
+Sjekk
+
+A new version
+En ny versjon
+
+Couldn't reach GitHub. Try again later.
+Fikk ikke kontakt med GitHub. Prøv igjen senere.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside kan ikke endre filer i mappen sin. Hent den nye versjonen fra GitHub i stedet.
+
+The download came through damaged, so nothing was changed. Try again.
+Nedlastingen var skadet, så ingenting ble endret. Prøv igjen.
+
+The download stopped, so nothing was changed. Try again.
+Nedlastingen stoppet, så ingenting ble endret. Prøv igjen.
+
+Flipside will be back in a moment.
+Flipside er tilbake om et øyeblikk.
+
+The update didn't work
+Oppdateringen virket ikke
+
+Would you like to update?
+Vil du oppdatere?
+
+All your settings are just how you left them.
+Alle innstillingene er akkurat slik du forlot dem.
+
+Not now
+Ikke nå
+
+Yes, update
+Ja, oppdater
+
+Open GitHub
+Åpne GitHub
+
+Nice
+Fint
+
+What's new in Flipside
+Nytt i Flipside
+
+Welcome to Flipside
+Velkommen til Flipside
+
+Continue
+Fortsett
+
+Start using Flipside
+Begynn å bruke Flipside
+
+How do you want it laid out?
+Hvordan vil du ha det satt opp?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Velg en og se skjermen endre seg. Du kan ombestemme deg senere i Innstillinger.
+
+Dock and top bar
+Dock og topplinje
+
+The full Flipside look
+Hele Flipside-utseendet
+
+Just the dock
+Bare docken
+
+Nothing at the top
+Ingenting øverst
+
+Just the top bar
+Bare topplinjen
+
+Keeps the Windows taskbar
+Beholder oppgavelinjen i Windows
+
+Show it on
+Vis på
+
+Every monitor
+Alle skjermer
+
+My main monitor only
+Bare hovedskjermen
+
+It comes straight back if you quit Flipside.
+Den kommer rett tilbake hvis du avslutter Flipside.
+
+Your dock
+Docken din
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Du har valgt oppsettet uten dock, så det er ingenting å stille inn her.
+
+Show the dock after all
+Vis docken likevel
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Den er nederst på skjermen nå. Flytt på disse og følg med, og før så musen over den.
+
+How much icons grow
+Hvor mye ikonene vokser
+
+When your mouse is over them.
+Når musen er over dem.
+
+Show open windows
+Vis åpne vinduer
+
+Small live pictures when you hover over an app.
+Små livebilder når du holder musen over en app.
+
+The Island and widgets
+Øya og widgeter
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widgeter ligger på bakgrunnen, bak vinduene, så du ser dem når du er ferdig her.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+En pille øverst som kommer frem ved musikk, lydstyrke og tidtakere. La musen hvile på den for å åpne den. For en tidtaker, åpne søket og skriv «timer 10».
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+De er låst på plass. Slå på dette for å dra dem rundt når du er ferdig her, og klikk på den blå haken for å låse dem igjen.
+
+Pick your look
+Velg utseendet ditt
+
+This changes the dock, the menus and every panel.
+Dette endrer docken, menyene og alle paneler.
+
+Changes Windows and your apps too.
+Endrer også Windows og appene dine.
+
+Icon colour
+Ikonfarge
+
+Sound and everyday things
+Lyd og hverdagsting
+
+The volume changes as you move it.
+Lydstyrken endres mens du drar.
+
+Volume
+Lydstyrke
+
+Shortcuts like Win+E still work.
+Snarveier som Win+E virker fortsatt.
+
+Red closes, yellow minimises, green fills the screen.
+Rød lukker, gul minimerer, grønn fyller skjermen.
+
+Windows pour into the dock
+Vinduer renner ned i docken
+
+When you open, close or minimise them.
+Når du åpner, lukker eller minimerer dem.
+
+How to use it
+Slik bruker du det
+
+Try them now if you like. Click anywhere else to close what opens.
+Prøv dem nå hvis du vil. Klikk et annet sted for å lukke det som åpnes.
+
+Tap the Windows key
+Trykk på Windows-tasten
+
+Click the magnifying glass at the top
+Klikk på forstørrelsesglasset øverst
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Klikk på en app for å åpne den, klikk igjen for å minimere den. Dra for å flytte, høyreklikk for mer.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Menyene til venstre tilhører appen du bruker. Musikk, lydstyrke og klokke er til høyre.
+
+Control centre
+Kontrollsenter
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+De to små bryterne ved klokken. Lyd, lysstyrke, mørk modus og skjermbilder.
+
+Window buttons
+Vindusknapper
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Til høyre på hvert vindu. Rød lukker det, gul minimerer det, grønn fyller skjermen.
+
+Ask an AI
+Spør en AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Velg Claude, ChatGPT, Gemini, Muse eller en som kjører på PC-en din. Ingenting sendes før du spør.
+
+Settings and quitting
+Innstillinger og avslutning
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Søk etter "Flipside" for å finne Innstillinger, eller "Avslutt Flipside" for å få vanlig Windows tilbake.
+
+This is what it looks like once you've picked one.
+Slik ser det ut når du har valgt en.
+
+Easiest
+Enklest
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude-appen eller ChatGPTs nettside. Spørsmålet ditt åpnes der, klart til å sendes.
+
+Free, right in the bar
+Gratis, rett i linjen
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini med en gratis nøkkel fra Google, eller Ollama, som kjører på din egen PC.
+
+With your own API key
+Med din egen API-nøkkel
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT eller Muse i linjen. Du betaler dem for det du bruker.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Klikk på Legg til AI i topplinjen for å velge en. Det er greit å hoppe over.
+
+Ask your AI
+Spør AI-en din
+
+Allow user tracking?
+Tillate brukersporing?
+
+It shows the person who makes Flipside how many people are using it.
+Det viser den som lager Flipside hvor mange som bruker det.
+
+What it sends
+Hva det sender
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+At Flipside er på, en gang hvert tiende minutt, med versjon og en tilfeldig kode som endres ved hver oppstart.
+
+What it never sends
+Hva det aldri sender
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Navnet ditt, filene dine eller noe du gjør på PC-en. Internettadressen din lagres ikke.
+
+Yes, allow
+Ja, tillat
+
+No thanks
+Nei takk
+
+You can change this any time in Settings, under About.
+Du kan endre dette når som helst i Innstillinger, under Om.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Klikk på Flipside-ikonet øverst til venstre for Innstillinger, eller for å avslutte og få vanlig Windows tilbake.\nDu kan se dette igjen fra Innstillinger, under Om.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Søk etter "Flipside" for å åpne Innstillinger, eller "Avslutt Flipside" for å få vanlig Windows tilbake.\nDu kan se dette igjen fra Innstillinger, under Om.
+
+It didn't send. Check your internet and try again.
+Det ble ikke sendt. Sjekk internett og prøv igjen.
+
+Your complaint
+Klagen din
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Sender det du skriver, Flipside-versjonen og Windows-versjonen. Ikke skriv navn, passord eller noe privat.
+
+Send
+Send
+
+Write a few words first.
+Skriv noen ord først.
+
+Sending…
+Sender…
+
+Something wrong?
+Er noe galt?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Fortell det til den som lager Flipside. Alle blir lest, men det går ikke an å svare herfra.
+
+Complaints
+Klager
+
+Test
+Test
+
+Server and Clients
+Server og klienter
+
+Find in All Scripts
+Finn i alle skript
+
+Recent places
+Nylige steder
+
+Play
+Spill
+
+Play or Stop
+Spill eller stopp
+
+Pause
+Pause
+
+Next Frame
+Neste bilde
+
+Build Settings…
+Byggeinnstillinger…
+
+Build and Run
+Bygg og kjør
+
+Recent projects
+Nylige prosjekter
+
+Start Debugging
+Start feilsøking
+
+Run Without Debugging
+Kjør uten feilsøking
+
+Command Palette…
+Kommandopalett…
+
+Go to File…
+Gå til fil…
+
+Find in All Files
+Finn i alle filer
+
+Render
+Gjengi
+
+Render Image
+Gjengi bilde
+
+Render Animation
+Gjengi animasjon
+
+Play Animation
+Spill animasjon
+
+Recent files
+Nylige filer
+
+Speakers
+Høyttalere
+
+Not connected
+Ikke tilkoblet
+
+Data
+Data
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Slette alt i papirkurven permanent? Dette kan ikke angres.
+
+Restart your PC now? Save your work first.
+Starte PC-en på nytt nå? Lagre arbeidet først.
+
+Shut down your PC now? Save your work first.
+Slå av PC-en nå? Lagre arbeidet først.
+
+Stopped.
+Stoppet.
+
+Choose your AI
+Velg din AI
+
+Switch AI
+Bytt AI
+
+Try again
+Prøv igjen
+
+Settings, AI
+Innstillinger, AI
+
+AI settings
+AI-innstillinger
+
+Google gives you one free.
+Google gir deg en gratis.
+
+Making one is free, then you pay for what you use.
+Det er gratis å lage en, så betaler du for det du bruker.
+
+Add key
+Legg til nøkkel
+
+Ask, and it opens in Claude
+Spør, så åpnes det i Claude
+
+Ask, and it opens in ChatGPT
+Spør, så åpnes det i ChatGPT
+
+Claude app
+Claude-appen
+
+Free, no key. Opens your question in the Claude app or website.
+Gratis, ingen nøkkel. Åpner spørsmålet i Claudes app eller nettside.
+
+ChatGPT website
+ChatGPTs nettside
+
+Free, no key. Opens your question in your browser.
+Gratis, ingen nøkkel. Åpner spørsmålet i nettleseren.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Gratis, ingen nøkkel. Kjører på din egen PC, så ingenting forlater den.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Trenger en nøkkel. Google har et gratisnivå og kan bruke det du skriver der til å forbedre produktene sine.
+
+Get a key
+Skaff en nøkkel
+
+Needs an API key. You pay Anthropic for what you use.
+Trenger en API-nøkkel. Du betaler Anthropic for det du bruker.
+
+Needs an API key. You pay OpenAI for what you use.
+Trenger en API-nøkkel. Du betaler OpenAI for det du bruker.
+
+Needs an API key. You pay Meta for what you use.
+Trenger en API-nøkkel. Du betaler Meta for det du bruker.
+
+Counting
+Telling
+
+Count me
+Tell meg med
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Viser den som lager Flipside at ett eksemplar til er på, og hvilken versjon. Det sier aldri hvem du er.
+
+left
+venstre
+
+right
+høyre
+
+bottom
+nederste
+
+top left
+øverste venstre
+
+top right
+øverste høyre
+
+bottom left
+nederste venstre
+
+bottom right
+nederste høyre
+
+Folder
+Mappe
+
+Speaks your language
+Snakker språket ditt
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Velg det i Innstillinger, under Generelt. Og én gang om dagen peker en liten lapp på noe du ikke har prøvd ennå.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Oppsett endrer bakgrunn, farger, ikoner, dock og widgeter samtidig. Finn dem i Innstillinger, under Oppsett, og gå tilbake når som helst.
+
+Make every part your own
+Gjør hver del til din egen
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Elleve ikonstiler, åtte former og egne stiler for dock, topplinje, Øya, widgeter, klokke og skrift. Innstillinger, så Stiler.
+
+See your wallpapers big
+Se bakgrunnene dine stort
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Klikk på Flipside-logoen, så Bakgrunner. De fra Wallpaper Engine er også der, hvis du har det.
+
+Says hello to your AirPods
+Sier hei til AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Når AirPods, en iPhone eller noe annet du har paret kobles til, viser Øya det, med batteriet hvis det oppgis. Innstillinger, så Øya.
+
+Lyrics, and wallpapers that hear music
+Sangtekster, og bakgrunner som hører musikk
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+La musen hvile på Øya for en full spiller. Sangtekster er av til du slår dem på. Åtte nye bakgrunner beveger seg til musikken.
+
+Make your own widgets
+Lag dine egne widgeter
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Velg hva de viser, og gi hver sine egne farger. Det finnes også Spilles nå, en fokustidtaker, verdensklokker og et bilde.
+
+Dotted icons and folders
+Prikkete ikoner og mapper
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Prikkete ikoner lyser opp i alle farger under musen. Dra en app over en annen i docken for å lage en mappe.
+
+For people who make things
+For de som lager ting
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender og VS Code får sin egen meny i topplinjen. Høyreklikk på en i docken for de siste prosjektene dine.
+
+AI
+AI
+
+Search languages
+Søk etter språk
+
+No language with that name.
+Ingen språk med det navnet.
+
+Choose your language
+Velg språket ditt
+
+You can change it later in Settings, under General.
+Du kan endre det senere i Innstillinger, under Generelt.
+
+Write a script that says hello
+Skriv et skript som sier hei
+
+Here's one in Python:
+Her er et i Python:
+
+Save it as *hello.py*, then run it.
+Lagre det som *hello.py*, og kjør det.
+
+Save it as hello.py, then run it.
+Lagre det som hello.py, og kjør det.
+
+Example, not a real answer
+Eksempel, ikke et ekte svar
+
+Got an idea for dinner tonight?
+Har du en idé til middag i kveld?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Hva med *pasta med hvitløkssmør*? Det tar omtrent 15 minutter, og du har nok det meste fra før.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Hva med pasta med hvitløkssmør? Det tar omtrent 15 minutter, og du har nok det meste fra før.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Skyv musen inn i det {0} hjørnet når som helst for «{1}». Endre det i Innstillinger, så Skrivebord og dock.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Den er ved den {0} kanten av skjermen nå. Flytt på disse og følg med, og før så musen over den.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Gå helt ut til den {0} kanten av skjermen og hold musen der et øyeblikk.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} er klar. Det er en beta, så den kan ha noen feil.
+
+Push your mouse to the {0} edge to bring it back.
+Skyv musen ut til den {0} kanten for å få den tilbake.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} trenger en nøkkel først. Legg til en i Innstillinger, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} er klar. Innstillingene dine forblir som de er.
+
+{0}, then type an app, a file or a setting.
+{0}, og skriv så en app, en fil eller en innstilling.
+
+{0} needs a key before it can answer here. 
+{0} trenger en nøkkel før den kan svare her. 
+
+Tap the Windows key or press {0}
+Trykk på Windows-tasten eller {0}
+
+What should the {0} corner do?
+Hva skal det {0} hjørnet gjøre?
+
+Search “{0}” on the web
+Søk etter «{0}» på nettet
+
+Windows Settings · {0}
+Windows-innstillinger · {0}
+
+Clipboard · Copied {0}
+Utklippstavle · Kopierte {0}
+
+Updated to version {0}
+Oppdatert til versjon {0}
+
+You have {0} monitors.
+Du har {0} skjermer.
+
+Start a timer for {0}
+Start en tidtaker på {0}
+
+You've tried {0} of {1}
+Du har prøvd {0} av {1}
+
+Downloading {0}… {1}%
+Laster ned {0}… {1}%
+
+Folder · {0} items
+Mappe · {0} elementer
+
+Ready, {0} models
+Klar, {0} modeller
+
+Close {0} Windows
+Lukk {0} vinduer
+
+Downloading {0}
+Laster ned {0}
+
+Processor {0}%
+Prosessor {0}%
+
+{0} is out now
+{0} er ute nå
+
+You're on {0}
+Du har {0}
+
+Storage {0}%
+Lagring {0}%
+
+Battery {0}%
+Batteri {0}%
+
+Action · {0}
+Handling · {0}
+
+Starting {0}
+Starter {0}
+
+Version {0}
+Versjon {0}
+
+Memory {0}%
+Minne {0}%
+
+{0} minutes
+{0} minutter
+
+{0} widget
+Widgeten {0}
+
+{0} lines
+{0} linjer
+
+Press {0}
+Trykk {0}
+
+Hide {0}
+Skjul {0}
+
+Quit {0}
+Avslutt {0}
+
+Line {0}
+Linje {0}
+
+{0} key
+Nøkkel til {0}
+
+{0} of {1}
+{0} av {1}
+
+Ask {0}
+Spør {0}
+
+—  {0}
+—  {0}

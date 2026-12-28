@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Sklo
+
+Frosted
+Matné
+
+Pills
+Pilulky
+
+Shade
+Stín
+
+None
+Žádný
+
+Solid
+Plné
+
+Desktop
+Plocha
+
+File
+Soubor
+
+Edit
+Úpravy
+
+View
+Zobrazit
+
+Go
+Přejít
+
+Window
+Okno
+
+Add AI
+Přidat AI
+
+Update Flipside…
+Aktualizovat Flipside…
+
+About Flipside
+O aplikaci Flipside
+
+About
+O aplikaci
+
+Wallpapers…
+Tapety…
+
+Setups…
+Sestavy…
+
+Settings…
+Nastavení…
+
+Appearance
+Vzhled
+
+Report a problem…
+Nahlásit problém…
+
+Windows Settings…
+Nastavení Windows…
+
+Task Manager
+Správce úloh
+
+Sleep
+Režim spánku
+
+Restart…
+Restartovat…
+
+Shut Down…
+Vypnout…
+
+Lock Screen
+Zamknout obrazovku
+
+Quit Flipside
+Ukončit Flipside
+
+New Window
+Nové okno
+
+Show Desktop
+Zobrazit plochu
+
+New
+Nové
+
+New Tab
+Nová karta
+
+Open…
+Otevřít…
+
+Save
+Uložit
+
+Print…
+Tisk…
+
+Close Window
+Zavřít okno
+
+Undo
+Zpět
+
+Redo
+Znovu
+
+Cut
+Vyjmout
+
+Copy
+Kopírovat
+
+Paste
+Vložit
+
+Select All
+Vybrat vše
+
+Find…
+Najít…
+
+Emoji & Symbols
+Emoji a symboly
+
+Zoom In
+Přiblížit
+
+Zoom Out
+Oddálit
+
+Actual Size
+Skutečná velikost
+
+Reload
+Načíst znovu
+
+Full Screen
+Celá obrazovka
+
+All Windows
+Všechna okna
+
+Back
+Zpět
+
+Forward
+Vpřed
+
+Home
+Domů
+
+Documents
+Dokumenty
+
+Downloads
+Stažené soubory
+
+Pictures
+Obrázky
+
+This PC
+Tento počítač
+
+Recycle Bin
+Koš
+
+Minimise
+Minimalizovat
+
+Restore Size
+Obnovit velikost
+
+Fill Screen
+Vyplnit obrazovku
+
+Left Half
+Levá polovina
+
+Right Half
+Pravá polovina
+
+Try it
+Vyzkoušet
+
+Wallpapers that move
+Tapety, které se hýbou
+
+Twenty of them, and some dance to your music.
+Je jich dvacet a některé tančí na tvou hudbu.
+
+Pick one
+Vybrat
+
+Search everything
+Hledej cokoli
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Stiskni klávesu Windows a začni psát. Najdou se aplikace, soubory i nastavení.
+
+Peek at open windows
+Nakoukni do otevřených oken
+
+Rest your mouse on an app in the dock to see its windows live.
+Nech myš na aplikaci v docku a uvidíš její okna živě.
+
+Wi-Fi, sound and brightness
+Wi-Fi, zvuk a jas
+
+They're all behind this button, with dark mode and screenshots.
+Všechno je za tímhle tlačítkem, i s tmavým režimem a snímky obrazovky.
+
+Open it
+Otevřít
+
+A whole new look in one click
+Úplně nový vzhled jedním kliknutím
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Sestava změní najednou tapetu, ikony, dock i widgety.
+
+See them
+Prohlédnout
+
+Setups
+Sestavy
+
+Set a timer by typing
+Nastav časovač psaním
+
+Open search and type “timer 10” for ten minutes.
+Otevři hledání a napiš „timer 10“ na deset minut.
+
+Put a clock on your desktop
+Dej si na plochu hodiny
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Nebo kalendář, fotku, stav počítače či něco vlastního.
+
+Choose widgets
+Vybrat widgety
+
+Widgets
+Widgety
+
+Make a folder in the dock
+Vytvoř složku v docku
+
+Drag one app onto another and hold it there for a moment.
+Přetáhni jednu aplikaci na druhou a chvilku ji tam podrž.
+
+Change every part
+Změň každou část
+
+Icons, dock, top bar, clock and font each have their own styles.
+Ikony, dock, horní lišta, hodiny i písmo mají vlastní styly.
+
+Open Styles
+Otevřít styly
+
+Styles
+Styly
+
+Transparent
+Průhledné
+
+Normal
+Normální
+
+Classic
+Klasické
+
+Scroll to change the volume
+Měň hlasitost kolečkem
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Najeď myší na reproduktor a otáčej kolečkem. Pravé tlačítko ztlumí zvuk.
+
+Hot corners
+Aktivní rohy
+
+Push your mouse into a corner of the screen to make something happen.
+Zajeď myší do rohu obrazovky a něco se stane.
+
+Set one up
+Nastavit roh
+
+Nothing
+Nic
+
+Find what you copied earlier
+Najdi, co jsi dřív zkopíroval/a
+
+Search looks through the things you've copied too.
+Hledání prochází i věci, které máš zkopírované.
+
+Clipboard
+Schránka
+
+Keep your PC awake
+Udrž počítač vzhůru
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Při dlouhém stahování zapni Nespat a počítač neusne.
+
+Show me
+Ukázat
+
+The dock can go on the side
+Dock může být i na boku
+
+Left or right leaves more room for tall windows.
+Vlevo nebo vpravo nechá víc místa vysokým oknům.
+
+Move it
+Přesunout
+
+Desktop & Dock
+Plocha a dock
+
+Bottom
+Dole
+
+Do sums in search
+Počítej v hledání
+
+Type something like 18*24 and press Enter to copy the answer.
+Napiš třeba 18*24 a stiskni Enter, výsledek se zkopíruje.
+
+Sing along
+Zpívej s sebou
+
+The Island at the top can show the words in time with your music.
+Ostrov nahoře umí ukazovat text písně přesně do hudby.
+
+Turn on lyrics
+Zapnout texty písní
+
+Island
+Ostrov
+
+Right-click for more
+Pravé tlačítko nabídne víc
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Klikni pravým na cokoli v docku a můžeš to připnout, zavřít nebo otevřít nové okno.
+
+Ask an AI from the top bar
+Zeptej se AI z horní lišty
+
+Connect the one you already use. Nothing is sent until you ask something.
+Připoj tu, kterou už používáš. Nic se neodešle, dokud se nezeptáš.
+
+Choose one
+Vybrat jednu
+
+Another tip
+Další tip
+
+Got it
+Rozumím
+
+Light
+Světlý
+
+Auto
+Automaticky
+
+General
+Obecné
+
+Wallpaper
+Tapeta
+
+Menu Bar
+Lišta nabídek
+
+Control Centre
+Ovládací centrum
+
+Spotlight
+Spotlight
+
+Tips
+Tipy
+
+Search
+Hledání
+
+Same as Windows
+Stejný jako Windows
+
+Language
+Jazyk
+
+Flipside's own words. Apps and Windows keep theirs.
+Jen slova Flipside. Aplikace a Windows zůstanou, jak jsou.
+
+Open Flipside when you sign in
+Otevřít Flipside po přihlášení
+
+Starts with Windows.
+Spustí se s Windows.
+
+Hide the Windows taskbar
+Skrýt hlavní panel Windows
+
+It comes straight back when you quit Flipside.
+Vrátí se hned, jak Flipside ukončíš.
+
+Show Flipside on every screen
+Zobrazit Flipside na všech obrazovkách
+
+The dock and the bar at the top appear on all your monitors.
+Dock i horní lišta se objeví na všech monitorech.
+
+Hide the Windows taskbar on my other screens too
+Skrýt hlavní panel Windows i na ostatních obrazovkách
+
+Screenshots
+Snímky obrazovky
+
+Show Flipside in screenshots and recordings
+Zobrazovat Flipside na snímcích a záznamech
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Když je to zapnuté, sklo drží nehybný obrázek toho, co je za ním, a obnoví se při přepnutí okna.
+
+Puts your normal taskbar back.
+Vrátí obvyklý hlavní panel.
+
+Quit
+Ukončit
+
+Dark
+Tmavý
+
+Clear to frosted.
+Od čirého po matné.
+
+Glass opacity
+Krytí skla
+
+Everything else
+Všechno ostatní
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ikony, dock, horní lišta, Ostrov, widgety, hodiny a písmo
+
+Each one has its own styles, shapes and colours.
+Každá věc má své styly, tvary a barvy.
+
+Dock
+Dock
+
+Show the dock
+Zobrazit dock
+
+Size
+Velikost
+
+Where it sits
+Kde je umístěný
+
+Left
+Vlevo
+
+Right
+Vpravo
+
+Magnification
+Zvětšení
+
+Hide the dock
+Skrývat dock
+
+Never
+Nikdy
+
+When a window covers it
+Když ho zakryje okno
+
+Always
+Vždy
+
+Covered
+Zakrytý
+
+Coloured window buttons
+Barevná tlačítka oken
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Červené zavírá, žluté minimalizuje, zelené maximalizuje. Aplikace, které svá tlačítka před jinými programy skrývají, si nechají vlastní.
+
+Open and close animations
+Animace otevírání a zavírání
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Okna vyrůstají z docku a zase se do něj vlévají. Na hlavní obrazovce.
+
+Never used them?
+Ještě jsi je nezkusil/a?
+
+Try one out, it takes ten seconds.
+Vyzkoušej jeden, zabere to deset sekund.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Zajeď myší do rohu obrazovky a chvilku ji tam podrž. Když hra nebo video vyplní obrazovku, rohy odpočívají.
+
+Apps
+Aplikace
+
+Show window previews
+Zobrazovat náhledy oken
+
+Rest the mouse on an app that's open.
+Nech myš na otevřené aplikaci.
+
+Mark the apps that are open
+Označovat otevřené aplikace
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Tečky, čárky, záře nebo rámeček. Vybereš ve Stylech.
+
+Show open apps that aren't kept in the dock
+Zobrazovat otevřené aplikace, které nejsou v docku připnuté
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Tažením ikon změníš pořadí. Podrž jednu nad druhou a vznikne složka. Odtáhni ikonu daleko od docku a zmizí, nebo na ni klikni pravým a nech si ji.
+
+Show the menu bar
+Zobrazit lištu nabídek
+
+24-hour clock
+24hodinový čas
+
+Show seconds
+Zobrazit sekundy
+
+Other apps' tray icons
+Ikony ostatních aplikací na liště
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Kliknutím na « v liště je zobrazíš nebo skryješ. Vypnutí se projeví při dalším spuštění Flipside.
+
+The Island
+Ostrov
+
+Show the Island
+Zobrazit Ostrov
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Malá pilulka nahoře na hlavní obrazovce. Objeví se při hudbě a změně hlasitosti. Nech na ní myš a otevře se.
+
+Lyrics
+Texty písní
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Ukazuje slova přesně do písně. Kvůli tomu posílá název, interpreta a délku na lrclib.net, bezplatnou knihovnu textů. Ve výchozím stavu vypnuto.
+
+When a device connects
+Když se připojí zařízení
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad nebo cokoli spárovaného s tímto počítačem. Ukáže název, a baterii, pokud ji zná.
+
+Any device
+Jakékoli zařízení
+
+Apple only
+Jen Apple
+
+Off
+Vypnuto
+
+Timer
+Časovač
+
+Or open search and type “timer 10”.
+Nebo otevři hledání a napiš „timer 10“.
+
+Start a timer
+Spustit časovač
+
+1 minute
+1 minuta
+
+5 minutes
+5 minut
+
+10 minutes
+10 minut
+
+25 minutes
+25 minut
+
+1 hour
+1 hodina
+
+Music
+Hudba
+
+Music wallpapers
+Hudební tapety
+
+Eight that move to whatever your PC is playing.
+Osm, které se hýbou podle toho, co počítač hraje.
+
+Browse
+Procházet
+
+Bars and wallpapers in
+Barva sloupců a tapet
+
+The colour of everything that moves to music.
+Barva všeho, co se hýbe do hudby.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Poslouchají zvuk, který počítač hraje, nikdy ne tvůj mikrofon. Nic se nenahrává, neukládá ani neposílá.
+
+Tiles
+Dlaždice
+
+Shortcut
+Zkratka
+
+Opens search from anywhere.
+Otevře hledání odkudkoli.
+
+Another program is using this shortcut. Try a different one.
+Tuhle zkratku používá jiný program. Zkus jinou.
+
+Windows key opens search
+Klávesa Windows otevírá hledání
+
+Tap it on its own. Shortcuts like Win+E still work.
+Stiskni ji samotnou. Zkratky jako Win+E fungují dál.
+
+Search files
+Hledat soubory
+
+Uses Windows' own index of your user folder.
+Používá vlastní index Windows pro tvou uživatelskou složku.
+
+Search clipboard history
+Hledat v historii schránky
+
+Only if clipboard history is on in Windows (Win+V).
+Jen pokud je historie schránky ve Windows zapnutá (Win+V).
+
+Web
+Web
+
+Search with
+Hledat pomocí
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Skleněný dock, lišta nabídek, ovládací centrum a hledání pro Windows 10 a 11.
+
+Welcome screen
+Uvítací obrazovka
+
+Set everything up again, and see how it all works.
+Nastav vše znovu a podívej se, jak to funguje.
+
+Open
+Otevřít
+
+What's new
+Novinky
+
+The newest things in Flipside, in moving pictures.
+Nejnovější věci ve Flipside, v pohyblivých obrázcích.
+
+Show
+Zobrazit
+
+Get help, hear about new versions and show off your desktop.
+Získej pomoc, dozvěz se o nových verzích a pochlub se svou plochou.
+
+Join
+Připojit se
+
+Its files
+Jeho soubory
+
+Your settings and a log. They stay on this PC.
+Tvá nastavení a protokol. Zůstávají v tomto počítači.
+
+Updates
+Aktualizace
+
+Newer versions
+Novější verze
+
+Look for new versions
+Hledat nové verze
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Jednou denně se zeptá GitHubu, která verze je nejnovější. Nic se nenainstaluje, dokud nestiskneš Aktualizovat.
+
+Everything Flipside can do that's easy to miss.
+Všechno, co Flipside umí a co se snadno přehlédne.
+
+Point things out
+Upozorňovat mě na věci
+
+A small note about something you haven't used yet. One a day at most.
+Malá poznámka o něčem, co jsi ještě nepoužil/a. Nejvýš jedna denně.
+
+Not tried yet
+Zatím nevyzkoušeno
+
+You've used these
+Tyhle už znáš
+
+Not chosen yet
+Zatím nevybráno
+
+Show the AI button
+Zobrazit tlačítko AI
+
+In the bar at the top of the screen.
+V liště nahoře na obrazovce.
+
+Your AI
+Tvá AI
+
+Pick who answers your questions.
+Vyber, kdo bude odpovídat na tvé otázky.
+
+Model
+Model
+
+Bigger models answer better and use up more.
+Větší modely odpovídají lépe a spotřebují víc.
+
+Checking…
+Kontroluje se…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Samostatná bezplatná aplikace. Model vybereš kliknutím na název v chatu.
+
+Don't have it?
+Nemáš ji?
+
+Get Ollama
+Získat aplikaci Ollama
+
+Not running
+Neběží
+
+Running, no models yet
+Běží, zatím žádné modely
+
+Ready, 1 model
+Připraveno, 1 model
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Klíče jsou zamčené vlastním šifrováním Windows, takže je otevře jen tvůj účet Windows na tomto počítači. Klíč se posílá jen firmě, které patří.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside nic neposílá, dokud se nezeptáš, a pak jen vybrané AI. Chaty neukládá, ale daná firma si může nechat, co pošleš. Předplatné Claude nebo ChatGPT klíč neobsahuje, v tom případě zvol aplikaci Claude nebo web ChatGPT.
+
+Saved
+Uloženo
+
+Flipside never shows it again.
+Flipside ho už nikdy neukáže.
+
+Remove
+Odebrat
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Tohle nevypadá jako klíč. Zkopíruj ho znovu a vlož celý.
+
+Windows couldn't save that key.
+Windows klíč nedokázal uložit.
+
+Paste your key
+Vlož svůj klíč
+
+Google gives you a key for free
+Google ti dá klíč zdarma
+
+Make a key
+Vytvořit klíč
+
+Free use has a daily limit.
+Bezplatné používání má denní limit.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Vytvoření je zdarma. Platíš za každou otázku, obvykle nepatrnou částku.
+
+See them big
+Prohlédnout ve velkém
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Procházej vše na celé obrazovce, i tapety z Wallpaper Engine.
+
+Browse everything on the whole screen.
+Procházej vše na celé obrazovce.
+
+How a new one arrives
+Jak se objeví nová
+
+Between Flipside's own wallpapers.
+Mezi vlastními tapetami Flipside.
+
+Circle
+Kruh
+
+Wipe
+Setření
+
+Slide
+Posun
+
+Fade
+Prolnutí
+
+Motion
+Pohyb
+
+Turn it off to keep the picture still. That also saves power.
+Vypni ho a obrázek zůstane stát. Šetří to i energii.
+
+Rest when you're away
+Odpočívat, když tu nejsi
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Po pěti minutách bez myši a klávesnice se pohyb zastaví, než se vrátíš. Ne když hraje hudba nebo video.
+
+Flowing colours
+Plynoucí barvy
+
+Handmade
+Ručně dělané
+
+Space
+Vesmír
+
+Moves to your music
+Hýbou se do tvé hudby
+
+Colour of the music ones
+Barva hudebních tapet
+
+It can follow the cover of the song that's playing.
+Může se řídit obalem právě hrané písně.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Tyhle poslouchají zvuk, který počítač hraje, nikdy ne tvůj mikrofon. Nic se nenahrává, neukládá ani neposílá.
+
+Add a video
+Přidat video
+
+Choose a video
+Vybrat video
+
+Your videos
+Tvá videa
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Tapety hrají bez zvuku a pozastaví se, když obrazovku zakryje okno nebo hra.
+
+From your Wallpaper Engine
+Z tvého Wallpaper Engine
+
+Your Steam wallpapers
+Tvé tapety ze Steamu
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Zobrazené ve velkém, s názvy. Přehrává je Wallpaper Engine, takže přepínač Pohyb na ně nepůsobí. Vše označené pro dospělé je vynechané.
+
+From the cover
+Podle obalu
+
+White
+Bílá
+
+Blue
+Modrá
+
+Green
+Zelená
+
+Amber
+Jantarová
+
+Coral
+Korálová
+
+Pink
+Růžová
+
+Violet
+Fialová
+
+Remove from this list
+Odebrat ze seznamu
+
+Move them around
+Přesouvat je
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Zůstávají zamčené na místě, dokud tohle nezapneš. Přetáhni je, kam chceš, a klikni na modrou fajfku.
+
+1 line
+1 řádek
+
+Change
+Změnit
+
+Make your own
+Vytvoř si vlastní
+
+Pick what it shows, how big and in which colours.
+Vyber, co ukazuje, jak je velký a v jakých barvách.
+
+New widget
+Nový widget
+
+My widget
+Můj widget
+
+Day
+Den
+
+Medium
+Střední
+
+Time
+Čas
+
+Huge
+Obrovský
+
+Date
+Datum
+
+Small
+Malý
+
+Yours
+Tvoje
+
+Ready-made
+Hotové
+
+Colours
+Barvy
+
+Photo
+Fotka
+
+No photo yet
+Zatím žádná fotka
+
+Choose
+Vybrat
+
+Focus timer
+Časovač soustředění
+
+Minutes
+Minuty
+
+World clocks
+Světové hodiny
+
+Middle
+Uprostřed
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widgety leží na tapetě za okny na hlavní obrazovce. Kliknutím pravým na widget získáš víc možností.
+
+Text
+Text
+
+Six letters and digits, like FF8800
+Šest písmen a číslic, třeba FF8800
+
+Tall
+Vysoký
+
+Big
+Velký
+
+Name
+Název
+
+Shape
+Tvar
+
+In the middle
+Uprostřed
+
+Or against the left side.
+Nebo u levého okraje.
+
+Your own words
+Vlastní slova
+
+Hello
+Ahoj
+
+Turn lyrics on under Island to see the words.
+Slova uvidíš, když v části Ostrov zapneš texty písní.
+
+Line
+Řádek
+
+Up
+Nahoru
+
+Down
+Dolů
+
+Add a line
+Přidat řádek
+
+Add
+Přidat
+
+What it shows
+Co ukazuje
+
+Pick a pair
+Vyber dvojici
+
+Or type your own.
+Nebo napiš vlastní.
+
+Finished?
+Hotovo?
+
+It's already on your desktop.
+Už je na tvé ploše.
+
+Delete
+Smazat
+
+Done
+Hotovo
+
+Changed your mind?
+Rozmyslel/a sis to?
+
+Puts everything back to how it was before the last setup.
+Vrátí vše do stavu před poslední sestavou.
+
+Go back
+Vrátit zpět
+
+Right-click one of yours to remove it.
+Vlastní sestavu odebereš kliknutím pravým tlačítkem.
+
+Keep the way it looks now
+Nechat si současný vzhled
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Uloží tapetu, barvy, ikony, dock a widgety.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Sestava změní tapetu, světlý nebo tmavý režim, ikony, dock a widgety. Tvé aplikace a vše ostatní zůstanou beze změny.
+
+Clear
+Čirá
+
+Outline
+Obrys
+
+Default
+Výchozí
+
+Tinted
+Tónované
+
+Bold
+Tučné
+
+Pixel
+Pixel
+
+Pastel
+Pastelové
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Kruhy
+
+Dotted
+Tečkované
+
+Squares
+Čtverce
+
+Hexagons
+Šestiúhelníky
+
+Flowers
+Květiny
+
+After hours
+Po zavírací době
+
+Ink
+Inkoust
+
+Sunday paper
+Nedělní noviny
+
+Glass tiles
+Skleněné dlaždice
+
+Paper
+Papír
+
+Red
+Červená
+
+Sherbet
+Sorbet
+
+Butter
+Máslo
+
+Mint
+Máta
+
+Rose
+Růže
+
+Lilac
+Šeřík
+
+Deep end
+Hluboká voda
+
+Navy
+Námořnická
+
+Record shop
+Obchod s deskami
+
+Greenhouse
+Skleník
+
+Forest
+Les
+
+Arcade
+Herna
+
+Far out
+Daleko odsud
+
+Bare
+Holé
+
+No tile
+Bez dlaždice
+
+Late shift
+Noční směna
+
+Glow
+Záře
+
+Rings
+Prstence
+
+Black
+Černá
+
+Cartridge
+Kazeta
+
+Lines
+Čáry
+
+Typewriter
+Psací stroj
+
+Soft play
+Měkké hraní
+
+Minimal
+Minimální
+
+Friendly
+Přátelské
+
+Cover
+Obal
+
+Dots
+Tečky
+
+Before
+Předtím
+
+Go back to how it was
+Vrátit, jak to bylo
+
+Save this one…
+Uložit tento…
+
+Drops
+Kapky
+
+Leaves
+Listy
+
+Frame
+Rámeček
+
+Roman
+Římské
+
+Digital
+Digitální
+
+Clean
+Čisté
+
+Bookish
+Knižní
+
+Handwritten
+Ručně psané
+
+Comic
+Komiks
+
+Style
+Styl
+
+Colour
+Barva
+
+No colour
+Bez barvy
+
+Corners
+Rohy
+
+Square to round.
+Od hranatých po kulaté.
+
+Surprise me
+Překvap mě
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Namíchá nový vzhled. Tapeta a widgety zůstanou na místě.
+
+Back to normal
+Zpět na běžný vzhled
+
+Every style on this page, the way Flipside comes.
+Všechny styly na této stránce tak, jak s nimi Flipside přichází.
+
+Reset
+Resetovat
+
+Icons
+Ikony
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Tečkované, Obrys a Mono ukážou barvy, když je na nich myš.
+
+Rounded
+Zaoblené
+
+For the Tinted style.
+Pro styl Tónované.
+
+Stretch across the screen
+Roztáhnout přes obrazovku
+
+From one side to the other, like a taskbar.
+Od jednoho kraje k druhému, jako hlavní panel.
+
+Open apps
+Otevřené aplikace
+
+Mark
+Značka
+
+Turned off right now. Picking one turns them back on.
+Teď je vypnutá. Výběrem ji znovu zapneš.
+
+Black or white, whichever shows best
+Černá nebo bílá, podle toho, co je lépe vidět
+
+Top bar
+Horní lišta
+
+Not for Shade or None.
+Ne pro Stín nebo Žádný.
+
+Cover takes its colour from the song that's playing.
+Obal bere barvu z právě hrané písně.
+
+Always dark enough to read.
+Vždy dost tmavé na čtení.
+
+Widgets you've given their own colours keep them.
+Widgety s vlastními barvami si je nechají.
+
+Clock
+Hodiny
+
+Menus, search and control centre
+Nabídky, hledání a ovládací centrum
+
+Letters
+Písmena
+
+Font
+Písmo
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Světlý a tmavý režim a průhlednost skla jsou ve Vzhledu. Celý vzhled uložíš v Sestavách.
+
+The time on a glass dial.
+Čas na skleněném ciferníku.
+
+PC stats
+Stav počítače
+
+Processor, memory and storage.
+Procesor, paměť a úložiště.
+
+Calendar
+Kalendář
+
+Today and the month around it.
+Dnešek a měsíc kolem něj.
+
+Now playing
+Právě hraje
+
+The song, its cover and buttons, with bars that follow the sound.
+Píseň, její obal a tlačítka, se sloupci, které sledují zvuk.
+
+The words, in time with the song.
+Slova přesně do písně.
+
+Visualizer
+Vizualizér
+
+Just the bars, moving to your music.
+Jen sloupce, které se hýbou do hudby.
+
+Click to start. Scroll on it to change the minutes.
+Kliknutím spustíš. Kolečkem nad ním změníš minuty.
+
+The time in three places.
+Čas na třech místech.
+
+One of your pictures, on your desktop.
+Jedna z tvých fotek na ploše.
+
+Processor
+Procesor
+
+Memory
+Paměť
+
+Storage
+Úložiště
+
+Done editing
+Dokončit úpravy
+
+Edit widgets
+Upravit widgety
+
+Hide this widget
+Skrýt tento widget
+
+Put widgets back in the corner
+Vrátit widgety do rohu
+
+Widget Settings…
+Nastavení widgetů…
+
+Sky
+Nebe
+
+Your own
+Vlastní
+
+Square
+Čtvercový
+
+Wide
+Široký
+
+Music bars
+Hudební sloupce
+
+Nothing playing
+Nic nehraje
+
+Play something in any app
+Pusť něco v jakékoli aplikaci
+
+Lyrics are off
+Texty písní jsou vypnuté
+
+This player doesn't say where it is
+Tento přehrávač neříká, kde je
+
+Asks lrclib.net for the words of each song
+Ptá se lrclib.net na slova každé písně
+
+Turn on
+Zapnout
+
+Click to stop
+Kliknutím zastavíš
+
+min focus
+min soustředění
+
+Tomorrow
+Zítra
+
+Yesterday
+Včera
+
+Today
+Dnes
+
+Click to choose a photo
+Klikni a vyber fotku
+
+That photo isn't there any more
+Ta fotka už tam není
+
+Choose a photo
+Vybrat fotku
+
+Time with seconds
+Čas se sekundami
+
+Greeting
+Pozdrav
+
+Battery
+Baterie
+
+Song
+Píseň
+
+Artist
+Interpret
+
+Large
+Velké
+
+Good night
+Dobrou noc
+
+Good morning
+Dobré ráno
+
+Good afternoon
+Dobré odpoledne
+
+Good evening
+Dobrý večer
+
+Plugged in
+V zásuvce
+
+No timer
+Žádný časovač
+
+Empty
+Prázdné
+
+Choose a photo…
+Vybrat fotku…
+
+Change this widget…
+Změnit tento widget…
+
+Colour…
+Barva…
+
+Your own…
+Vlastní…
+
+Bluetooth
+Bluetooth
+
+Network
+Síť
+
+Now Playing
+Právě hraje
+
+Dark Mode
+Tmavý režim
+
+Night Light
+Noční osvětlení
+
+Second Screen
+Druhá obrazovka
+
+Screenshot
+Snímek obrazovky
+
+Screen Recording
+Záznam obrazovky
+
+Keep Awake
+Nespat
+
+Focus
+Soustředění
+
+Display
+Displej
+
+Sound
+Zvuk
+
+Not available
+Není k dispozici
+
+On
+Zapnuto
+
+This screen can't be dimmed from Windows
+Tuhle obrazovku nejde z Windows ztlumit
+
+Edit Controls
+Upravit ovládání
+
+Not Playing
+Nehraje
+
+No paired devices
+Žádná spárovaná zařízení
+
+Bluetooth is off
+Bluetooth je vypnuté
+
+Bluetooth Settings…
+Nastavení Bluetooth…
+
+Output
+Výstup
+
+Looking for speakers…
+Hledají se reproduktory…
+
+Play something and it shows up here
+Pusť něco a objeví se to tady
+
+Time's up
+Čas vypršel
+
+Again
+Znovu
+
+Stop
+Zastavit
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Tento přehrávač neříká, kde v písni je
+
+Stop the timer
+Zastavit časovač
+
+Music wallpapers…
+Hudební tapety…
+
+Hide the Island
+Skrýt Ostrov
+
+Island Settings…
+Nastavení Ostrova…
+
+Connected
+Připojeno
+
+Case
+Pouzdro
+
+Empty Recycle Bin…
+Vysypat koš…
+
+Rename…
+Přejmenovat…
+
+Take it apart
+Rozebrat složku
+
+Remove from Dock
+Odebrat z docku
+
+Keep in Dock
+Ponechat v docku
+
+Put in a folder…
+Dát do složky…
+
+New folder
+Nová složka
+
+Show in File Explorer
+Zobrazit v Průzkumníku souborů
+
+Dock Settings…
+Nastavení docku…
+
+Take out of the folder
+Vyjmout ze složky
+
+Name this folder
+Pojmenuj složku
+
+Cancel
+Zrušit
+
+Settings
+Nastavení
+
+Files
+Soubory
+
+Actions
+Akce
+
+Default apps
+Výchozí aplikace
+
+Browser, music, player
+Prohlížeč, hudba, přehrávač
+
+Resolution, scale, HDR
+Rozlišení, měřítko, HDR
+
+Sound settings
+Nastavení zvuku
+
+Speakers, microphone
+Reproduktory, mikrofon
+
+Wi-Fi settings
+Nastavení Wi-Fi
+
+Networks
+Sítě
+
+Bluetooth & devices
+Bluetooth a zařízení
+
+Headphones, mice, phones
+Sluchátka, myši, telefony
+
+Background
+Pozadí
+
+Dark mode, accent
+Tmavý režim, barva motivu
+
+Themes
+Motivy
+
+Windows themes
+Motivy Windows
+
+Lock screen
+Zamykací obrazovka
+
+Picture, status
+Obrázek, stav
+
+Taskbar
+Hlavní panel
+
+Icons, behaviour
+Ikony, chování
+
+Start menu
+Nabídka Start
+
+Layout, folders
+Rozložení, složky
+
+Installed apps
+Nainstalované aplikace
+
+Uninstall, change
+Odinstalovat, změnit
+
+Startup apps
+Aplikace po spuštění
+
+What opens at sign-in
+Co se otevře po přihlášení
+
+Windows Update
+Windows Update
+
+Get updates
+Získat aktualizace
+
+Free up space
+Uvolnit místo
+
+Notifications
+Oznámení
+
+Alerts, do not disturb
+Upozornění, nerušit
+
+Power
+Napájení
+
+Screen and sleep times
+Časy obrazovky a spánku
+
+Mouse
+Myš
+
+Speed, buttons
+Rychlost, tlačítka
+
+Keyboard
+Klávesnice
+
+Typing, shortcuts
+Psaní, zkratky
+
+Date & time
+Datum a čas
+
+Time zone, clock
+Časové pásmo, hodiny
+
+Region, keyboards
+Oblast, klávesnice
+
+Accounts
+Účty
+
+Your info
+Tvé údaje
+
+Privacy
+Soukromí
+
+Permissions
+Oprávnění
+
+Gaming
+Hraní
+
+Game mode, captures
+Herní režim, záznamy
+
+Night light settings
+Nastavení nočního osvětlení
+
+Warmer colours
+Teplejší barvy
+
+Multitasking
+Multitasking
+
+Snap, desktops
+Přichycení, plochy
+
+About this PC
+O tomto počítači
+
+Specs, name
+Parametry, název
+
+Troubleshoot
+Řešení potíží
+
+Fix problems
+Oprava problémů
+
+Fonts
+Písma
+
+Add and view fonts
+Přidat a zobrazit písma
+
+Accessibility
+Usnadnění
+
+Text size, contrast
+Velikost textu, kontrast
+
+Printers & scanners
+Tiskárny a skenery
+
+Add a printer
+Přidat tiskárnu
+
+Private networks
+Privátní sítě
+
+Switch light and dark
+Přepnout světlý a tmavý
+
+Warmer screen colours
+Teplejší barvy obrazovky
+
+Lock this PC
+Zamknout tento počítač
+
+Put this PC to sleep
+Uspat tento počítač
+
+Stop this PC sleeping, or let it sleep again
+Nenechat počítač usnout, nebo mu to zase dovolit
+
+Restart
+Restartovat
+
+Asks first
+Nejdřív se zeptá
+
+Shut Down
+Vypnout
+
+Empty Recycle Bin
+Vysypat koš
+
+Capture part of the screen
+Zachytit část obrazovky
+
+Record Screen
+Nahrát obrazovku
+
+Record a video
+Natočit video
+
+Hide every window
+Skrýt všechna okna
+
+See everything that's open
+Zobrazit vše, co je otevřené
+
+Mute
+Ztlumit
+
+Turn sound on or off
+Zapnout nebo vypnout zvuk
+
+Play or Pause
+Přehrát nebo pozastavit
+
+Control your music
+Ovládat hudbu
+
+Next Track
+Další skladba
+
+Skip this song
+Přeskočit tuto píseň
+
+5 Minute Timer
+Časovač na 5 minut
+
+Counts down at the top
+Odpočítává nahoře
+
+10 Minute Timer
+Časovač na 10 minut
+
+25 Minute Timer
+Časovač na 25 minut
+
+Stop Timer
+Zastavit časovač
+
+Ends the countdown
+Ukončí odpočet
+
+Wallpapers
+Tapety
+
+Browse them on the whole screen
+Procházet na celé obrazovce
+
+Change the whole look with one click
+Změnit celý vzhled jedním kliknutím
+
+Undo Setup
+Vrátit sestavu
+
+Go back to how your desktop was
+Vrátit plochu, jak byla
+
+Put things on your desktop, or make your own
+Dej věci na plochu, nebo si vytvoř vlastní
+
+Show or hide the words of songs
+Zobrazit nebo skrýt slova písní
+
+Focus Timer
+Časovač soustředění
+
+Starts the minutes you picked for the focus widget
+Spustí minuty vybrané ve widgetu soustředění
+
+Look, dock and bar
+Vzhled, dock a lišta
+
+Bring back the normal taskbar
+Vrátit obvyklý hlavní panel
+
+Setup, changes the whole look
+Sestava, změní celý vzhled
+
+Calculator · Press Enter to copy
+Kalkulačka · Enter zkopíruje
+
+Timer · Press Enter to start
+Časovač · Enter spustí
+
+Web · Your browser
+Web · Tvůj prohlížeč
+
+App
+Aplikace
+
+Search apps
+Hledat aplikace
+
+Run
+Spustit
+
+Moving
+Pohyblivé
+
+Your Windows wallpaper
+Tvá tapeta Windows
+
+Picture
+Obrázek
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Ptáme se Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Objeví se postupně, protože ji ukazuje sám Wallpaper Engine
+
+Next kind
+Další druh
+
+Use it
+Použít
+
+Close
+Zavřít
+
+Silk
+Hedvábí
+
+Tide
+Příliv
+
+Dunes
+Duny
+
+Fern
+Kapradina
+
+Petals
+Okvětní lístky
+
+Graphite
+Grafit
+
+Cut paper
+Vystřihovaný papír
+
+Marbled ink
+Mramorovaný inkoust
+
+Retro print
+Retro tisk
+
+Black hole
+Černá díra
+
+Galaxy
+Galaxie
+
+Eclipse
+Zatmění
+
+Bars
+Sloupce
+
+Dot matrix
+Bodová matice
+
+Ring
+Prstenec
+
+Wave
+Vlna
+
+Ridges
+Hřebeny
+
+Record
+Deska
+
+Ripples
+Vlnky
+
+Skyline
+Panorama města
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine ji nechtěl ukázat. Otevři Wallpaper Engine a vyber ji tam.
+
+This wallpaper couldn't be shown.
+Tuhle tapetu nešlo zobrazit.
+
+That video isn't there any more.
+To video už tam není.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows tohle video neumí přehrát. Zkus MP4 (H.264).
+
+There's no picture in this video.
+V tomto videu není žádný obraz.
+
+Top left
+Vlevo nahoře
+
+Top right
+Vpravo nahoře
+
+Bottom left
+Vlevo dole
+
+Bottom right
+Vpravo dole
+
+All apps
+Všechny aplikace
+
+Show the desktop
+Zobrazit plochu
+
+All open windows
+Všechna otevřená okna
+
+Lock the PC
+Zamknout počítač
+
+Push your mouse into the glowing corner
+Zajeď myší do svítícího rohu
+
+Skip
+Přeskočit
+
+That's a hot corner!
+Tohle je aktivní roh!
+
+You're all set
+Vše je připraveno
+
+Set more corners
+Nastavit další rohy
+
+Looking for the lyrics…
+Hledá se text písně…
+
+No timed lyrics for this one
+K téhle není časovaný text
+
+Looking…
+Hledá se…
+
+You have the newest version.
+Máš nejnovější verzi.
+
+Restarting…
+Restartuje se…
+
+See if there's a newer Flipside.
+Zjisti, jestli není novější Flipside.
+
+Update
+Aktualizovat
+
+Check
+Zkontrolovat
+
+A new version
+Nová verze
+
+Couldn't reach GitHub. Try again later.
+Nešlo se spojit s GitHubem. Zkus to později.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside nemůže měnit soubory ve své složce. Stáhni si novou verzi z GitHubu.
+
+The download came through damaged, so nothing was changed. Try again.
+Stažený soubor byl poškozený, takže se nic nezměnilo. Zkus to znovu.
+
+The download stopped, so nothing was changed. Try again.
+Stahování se zastavilo, takže se nic nezměnilo. Zkus to znovu.
+
+Flipside will be back in a moment.
+Flipside bude za chvilku zpátky.
+
+The update didn't work
+Aktualizace se nepovedla
+
+Would you like to update?
+Chceš aktualizovat?
+
+All your settings are just how you left them.
+Všechna nastavení jsou přesně tak, jak byla.
+
+Not now
+Teď ne
+
+Yes, update
+Ano, aktualizovat
+
+Open GitHub
+Otevřít GitHub
+
+Nice
+Paráda
+
+What's new in Flipside
+Co je nového ve Flipside
+
+Welcome to Flipside
+Vítej ve Flipside
+
+Continue
+Pokračovat
+
+Start using Flipside
+Začít používat Flipside
+
+How do you want it laid out?
+Jak to chceš rozvrhnout?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Vyber a sleduj, jak se obrazovka mění. Později to můžeš změnit v Nastavení.
+
+Dock and top bar
+Dock a horní lišta
+
+The full Flipside look
+Kompletní vzhled Flipside
+
+Just the dock
+Jen dock
+
+Nothing at the top
+Nahoře nic
+
+Just the top bar
+Jen horní lišta
+
+Keeps the Windows taskbar
+Nechá hlavní panel Windows
+
+Show it on
+Zobrazit na
+
+Every monitor
+Všech monitorech
+
+My main monitor only
+Jen na hlavním monitoru
+
+It comes straight back if you quit Flipside.
+Vrátí se hned, když Flipside ukončíš.
+
+Your dock
+Tvůj dock
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Vybral/a sis rozvržení bez docku, takže tu není co nastavovat.
+
+Show the dock after all
+Přece jen zobrazit dock
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Teď je dole na obrazovce. Hýbej tímhle a sleduj ho, pak přes něj přejeď myší.
+
+How much icons grow
+Jak moc ikony rostou
+
+When your mouse is over them.
+Když je nad nimi myš.
+
+Show open windows
+Zobrazovat otevřená okna
+
+Small live pictures when you hover over an app.
+Malé živé obrázky, když najedeš na aplikaci.
+
+The Island and widgets
+Ostrov a widgety
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widgety leží na tapetě za okny, takže je uvidíš, až tady skončíš.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Pilulka nahoře, která se objeví při hudbě, změně hlasitosti a časovačích. Nech na ní myš a otevře se. Časovač spustíš, když v hledání napíšeš „timer 10“.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Zůstávají zamčené na místě. Zapni tohle, abys je mohl/a po dokončení přetáhnout, a pak je kliknutím na modrou fajfku zase zamkni.
+
+Pick your look
+Vyber si vzhled
+
+This changes the dock, the menus and every panel.
+Změní dock, nabídky i všechny panely.
+
+Changes Windows and your apps too.
+Změní i Windows a tvé aplikace.
+
+Icon colour
+Barva ikon
+
+Sound and everyday things
+Zvuk a každodenní věci
+
+The volume changes as you move it.
+Hlasitost se mění, jak posouváš.
+
+Volume
+Hlasitost
+
+Shortcuts like Win+E still work.
+Zkratky jako Win+E fungují dál.
+
+Red closes, yellow minimises, green fills the screen.
+Červené zavírá, žluté minimalizuje, zelené vyplní obrazovku.
+
+Windows pour into the dock
+Okna se vlévají do docku
+
+When you open, close or minimise them.
+Když je otevřeš, zavřeš nebo minimalizuješ.
+
+How to use it
+Jak se to používá
+
+Try them now if you like. Click anywhere else to close what opens.
+Klidně to zkus hned. Co se otevře, zavřeš kliknutím kamkoli jinam.
+
+Tap the Windows key
+Stiskni klávesu Windows
+
+Click the magnifying glass at the top
+Klikni na lupu nahoře
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Kliknutím aplikaci otevřeš, dalším minimalizuješ. Tažením změníš pořadí, pravým tlačítkem získáš víc.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Nabídky vlevo patří aplikaci, kterou právě používáš. Hudba, hlasitost a hodiny jsou vpravo.
+
+Control centre
+Ovládací centrum
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Dva malé přepínače u hodin. Zvuk, jas, tmavý režim a snímky obrazovky.
+
+Window buttons
+Tlačítka oken
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Vpravo na každém okně. Červené ho zavře, žluté minimalizuje, zelené vyplní obrazovku.
+
+Ask an AI
+Zeptej se AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Vyber Claude, ChatGPT, Gemini, Muse nebo takovou, která běží na tvém počítači. Nic se neodešle, dokud se nezeptáš.
+
+Settings and quitting
+Nastavení a ukončení
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Hledáním "Flipside" najdeš Nastavení, hledáním "Ukončit Flipside" vrátíš běžné Windows.
+
+This is what it looks like once you've picked one.
+Takhle to vypadá, když si vybereš.
+
+Easiest
+Nejjednodušší
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Aplikace Claude nebo web ChatGPT. Tvá otázka se tam otevře, připravená k odeslání.
+
+Free, right in the bar
+Zdarma, přímo v liště
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini s bezplatným klíčem od Googlu, nebo Ollama, která běží na tvém počítači.
+
+With your own API key
+S vlastním klíčem API
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT nebo Muse v liště. Platíš jim za to, co využiješ.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Klikni na Přidat AI v horní liště a vyber si. Klidně to přeskoč.
+
+Ask your AI
+Zeptej se své AI
+
+Allow user tracking?
+Povolit sledování uživatelů?
+
+It shows the person who makes Flipside how many people are using it.
+Ukazuje tvůrci Flipside, kolik lidí ho používá.
+
+What it sends
+Co posílá
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Že je Flipside zapnutý, jednou za deset minut, s verzí a náhodným kódem, který se při každém spuštění mění.
+
+What it never sends
+Co nikdy neposílá
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Tvé jméno, soubory ani nic, co na počítači děláš. Tvá internetová adresa se neukládá.
+
+Yes, allow
+Ano, povolit
+
+No thanks
+Ne, díky
+
+You can change this any time in Settings, under About.
+Kdykoli to můžeš změnit v Nastavení, v části O aplikaci.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Klikni na ikonu Flipside vlevo nahoře pro Nastavení, nebo pro ukončení a návrat k běžným Windows.\nZnovu to uvidíš v Nastavení, v části O aplikaci.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Hledáním "Flipside" otevřeš Nastavení, hledáním "Ukončit Flipside" vrátíš běžné Windows.\nZnovu to uvidíš v Nastavení, v části O aplikaci.
+
+It didn't send. Check your internet and try again.
+Neodeslalo se to. Zkontroluj internet a zkus to znovu.
+
+Your complaint
+Tvá stížnost
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Odešle to, co napíšeš, verzi Flipside a verzi Windows. Nepiš prosím jména, hesla ani nic soukromého.
+
+Send
+Odeslat
+
+Write a few words first.
+Nejdřív napiš pár slov.
+
+Sending…
+Odesílá se…
+
+Something wrong?
+Něco je špatně?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Řekni to tvůrci Flipside. Přečte se všechno, ale odsud nejde odpovědět.
+
+Complaints
+Stížnosti
+
+Test
+Test
+
+Server and Clients
+Server a klienti
+
+Find in All Scripts
+Najít ve všech skriptech
+
+Recent places
+Nedávná místa
+
+Play
+Přehrát
+
+Play or Stop
+Přehrát nebo zastavit
+
+Pause
+Pozastavit
+
+Next Frame
+Další snímek
+
+Build Settings…
+Nastavení sestavení…
+
+Build and Run
+Sestavit a spustit
+
+Recent projects
+Nedávné projekty
+
+Start Debugging
+Spustit ladění
+
+Run Without Debugging
+Spustit bez ladění
+
+Command Palette…
+Paleta příkazů…
+
+Go to File…
+Přejít na soubor…
+
+Find in All Files
+Najít ve všech souborech
+
+Render
+Render
+
+Render Image
+Renderovat obrázek
+
+Render Animation
+Renderovat animaci
+
+Play Animation
+Přehrát animaci
+
+Recent files
+Nedávné soubory
+
+Speakers
+Reproduktory
+
+Not connected
+Nepřipojeno
+
+Data
+Data
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Trvale smazat vše v koši? Nejde to vrátit.
+
+Restart your PC now? Save your work first.
+Restartovat počítač? Nejdřív si ulož práci.
+
+Shut down your PC now? Save your work first.
+Vypnout počítač? Nejdřív si ulož práci.
+
+Stopped.
+Zastaveno.
+
+Choose your AI
+Vyber si AI
+
+Switch AI
+Přepnout AI
+
+Try again
+Zkusit znovu
+
+Settings, AI
+Nastavení, AI
+
+AI settings
+Nastavení AI
+
+Google gives you one free.
+Google ti dá jeden zdarma.
+
+Making one is free, then you pay for what you use.
+Vytvoření je zdarma, pak platíš za to, co využiješ.
+
+Add key
+Přidat klíč
+
+Ask, and it opens in Claude
+Zeptej se a otevře se to v Claude
+
+Ask, and it opens in ChatGPT
+Zeptej se a otevře se to v ChatGPT
+
+Claude app
+Aplikace Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Zdarma, bez klíče. Otevře tvou otázku v aplikaci nebo na webu Claude.
+
+ChatGPT website
+Web ChatGPT
+
+Free, no key. Opens your question in your browser.
+Zdarma, bez klíče. Otevře tvou otázku v prohlížeči.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Zdarma, bez klíče. Běží na tvém počítači, takže z něj nic neodchází.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Potřebuje klíč. Google má bezplatnou úroveň a to, co tam napíšeš, může použít k vylepšení svých produktů.
+
+Get a key
+Získat klíč
+
+Needs an API key. You pay Anthropic for what you use.
+Potřebuje klíč API. Platíš firmě Anthropic za to, co využiješ.
+
+Needs an API key. You pay OpenAI for what you use.
+Potřebuje klíč API. Platíš firmě OpenAI za to, co využiješ.
+
+Needs an API key. You pay Meta for what you use.
+Potřebuje klíč API. Platíš firmě Meta za to, co využiješ.
+
+Counting
+Počítání
+
+Count me
+Započítat mě
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Ukáže tvůrci Flipside, že je zapnutá další kopie a jaká verze. Nikdy neříká, kdo jsi.
+
+left
+levý
+
+right
+pravý
+
+bottom
+dolní
+
+top left
+levý horní
+
+top right
+pravý horní
+
+bottom left
+levý dolní
+
+bottom right
+pravý dolní
+
+Folder
+Složka
+
+Speaks your language
+Mluví tvým jazykem
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Vyber ho v Nastavení, v části Obecné. A jednou denně malá poznámka ukáže něco, co jsi ještě nezkusil/a.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Sestavy mění najednou tapetu, barvy, ikony, dock i widgety. Jsou v Nastavení, v části Sestavy, a kdykoli se můžeš vrátit.
+
+Make every part your own
+Udělej si každou část po svém
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Jedenáct stylů ikon, osm tvarů a zvláštní styly pro dock, horní lištu, Ostrov, widgety, hodiny a písmo. Nastavení, pak Styly.
+
+See your wallpapers big
+Prohlédni si tapety ve velkém
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Klikni na logo Flipside a pak na Tapety. Jsou tam i ty z Wallpaper Engine, pokud ho máš.
+
+Says hello to your AirPods
+Pozdraví tvé AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Když se připojí AirPods, iPhone nebo cokoli spárovaného, Ostrov to ukáže, i s baterií, pokud ji zná. Nastavení, pak Ostrov.
+
+Lyrics, and wallpapers that hear music
+Texty písní a tapety, které slyší hudbu
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Nech myš na Ostrově a objeví se celý přehrávač. Texty jsou vypnuté, dokud je nezapneš. Osm nových tapet se hýbe do hudby.
+
+Make your own widgets
+Vytvoř si vlastní widgety
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Vyber, co ukazují, a dej každému vlastní barvy. Je tu i Právě hraje, časovač soustředění, světové hodiny a fotka.
+
+Dotted icons and folders
+Tečkované ikony a složky
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Tečkované ikony se pod myší rozsvítí v plných barvách. Přetáhni v docku jednu aplikaci na druhou a vznikne složka.
+
+For people who make things
+Pro ty, kdo něco tvoří
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender a VS Code mají v horní liště vlastní nabídku. Klikni na ně v docku pravým a uvidíš poslední projekty.
+
+AI
+AI
+
+Search languages
+Hledat jazyky
+
+No language with that name.
+Žádný jazyk s tímto názvem.
+
+Choose your language
+Vyber si jazyk
+
+You can change it later in Settings, under General.
+Později ho změníš v Nastavení, v části Obecné.
+
+Write a script that says hello
+Napiš skript, který pozdraví
+
+Here's one in Python:
+Tady je jeden v Pythonu:
+
+Save it as *hello.py*, then run it.
+Ulož ho jako *hello.py* a pak ho spusť.
+
+Save it as hello.py, then run it.
+Ulož ho jako hello.py a pak ho spusť.
+
+Example, not a real answer
+Příklad, ne skutečná odpověď
+
+Got an idea for dinner tonight?
+Máš nápad na dnešní večeři?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Co třeba *těstoviny s česnekovým máslem*? Trvá to asi 15 minut a většinu surovin už nejspíš máš doma.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Co třeba těstoviny s česnekovým máslem? Trvá to asi 15 minut a většinu surovin už nejspíš máš doma.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Zajeď myší kdykoli do rohu ({0}) a spustí se „{1}“. Změníš to v Nastavení, v části Plocha a dock.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Teď má svůj {0} okraj obrazovky. Hýbej tímhle a sleduj ho, pak přes něj přejeď myší.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Dojeď až na {0} okraj obrazovky a chvilku tam myš podrž.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+Verze {0} je připravená. Je to beta, takže může mít pár chyb.
+
+Push your mouse to the {0} edge to bring it back.
+Vrátíš ho najetím myší na {0} okraj.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} nejdřív potřebuje klíč. Přidej ho v Nastavení, AI.
+
+{0} is ready. Your settings stay as they are.
+Verze {0} je připravená. Tvá nastavení zůstanou, jak jsou.
+
+{0}, then type an app, a file or a setting.
+{0}, pak napiš aplikaci, soubor nebo nastavení.
+
+{0} needs a key before it can answer here. 
+{0} potřebuje klíč, než tu může odpovídat. 
+
+Tap the Windows key or press {0}
+Stiskni klávesu Windows nebo {0}
+
+What should the {0} corner do?
+Co má dělat {0} roh?
+
+Search “{0}” on the web
+Hledat „{0}“ na webu
+
+Windows Settings · {0}
+Nastavení Windows · {0}
+
+Clipboard · Copied {0}
+Schránka · Zkopírováno {0}
+
+Updated to version {0}
+Aktualizováno na verzi {0}
+
+You have {0} monitors.
+Počet tvých monitorů: {0}.
+
+Start a timer for {0}
+Spustit časovač na {0}
+
+You've tried {0} of {1}
+Vyzkoušeno {0} z {1}
+
+Downloading {0}… {1}%
+Stahuje se {0}… {1} %
+
+Folder · {0} items
+Složka · položek: {0}
+
+Ready, {0} models
+Připraveno, modelů: {0}
+
+Close {0} Windows
+Zavřít okna ({0})
+
+Downloading {0}
+Stahuje se {0}
+
+Processor {0}%
+Procesor {0} %
+
+{0} is out now
+Vyšla verze {0}
+
+You're on {0}
+Máš verzi {0}
+
+Storage {0}%
+Úložiště {0} %
+
+Battery {0}%
+Baterie {0} %
+
+Action · {0}
+Akce · {0}
+
+Starting {0}
+Spouští se {0}
+
+Version {0}
+Verze {0}
+
+Memory {0}%
+Paměť {0} %
+
+{0} minutes
+{0} min
+
+{0} widget
+Widget {0}
+
+{0} lines
+Řádků: {0}
+
+Press {0}
+Stiskni {0}
+
+Hide {0}
+Skrýt {0}
+
+Quit {0}
+Ukončit {0}
+
+Line {0}
+Řádek {0}
+
+{0} key
+Klíč {0}
+
+{0} of {1}
+{0} z {1}
+
+Ask {0}
+Zeptat se {0}
+
+—  {0}
+—  {0}

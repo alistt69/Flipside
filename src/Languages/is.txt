@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Gler
+
+Frosted
+Matt
+
+Pills
+Hylki
+
+Shade
+Skuggi
+
+None
+Ekkert
+
+Solid
+Heilt
+
+Desktop
+Skjáborð
+
+File
+Skrá
+
+Edit
+Breyta
+
+View
+Skoða
+
+Go
+Fara
+
+Window
+Gluggi
+
+Add AI
+Bæta við gervigreind
+
+Update Flipside…
+Uppfæra Flipside…
+
+About Flipside
+Um Flipside
+
+About
+Um
+
+Wallpapers…
+Veggfóður…
+
+Setups…
+Uppsetningar…
+
+Settings…
+Stillingar…
+
+Appearance
+Útlit
+
+Report a problem…
+Tilkynna vandamál…
+
+Windows Settings…
+Windows-stillingar…
+
+Task Manager
+Verkstjóri
+
+Sleep
+Svefn
+
+Restart…
+Endurræsa…
+
+Shut Down…
+Slökkva…
+
+Lock Screen
+Læsa skjá
+
+Quit Flipside
+Loka Flipside
+
+New Window
+Nýr gluggi
+
+Show Desktop
+Sýna skjáborð
+
+New
+Nýtt
+
+New Tab
+Nýr flipi
+
+Open…
+Opna…
+
+Save
+Vista
+
+Print…
+Prenta…
+
+Close Window
+Loka glugga
+
+Undo
+Afturkalla
+
+Redo
+Endurtaka
+
+Cut
+Klippa
+
+Copy
+Afrita
+
+Paste
+Líma
+
+Select All
+Velja allt
+
+Find…
+Finna…
+
+Emoji & Symbols
+Tjákn og tákn
+
+Zoom In
+Stækka
+
+Zoom Out
+Minnka
+
+Actual Size
+Raunstærð
+
+Reload
+Endurhlaða
+
+Full Screen
+Allur skjárinn
+
+All Windows
+Allir gluggar
+
+Back
+Til baka
+
+Forward
+Áfram
+
+Home
+Heim
+
+Documents
+Skjöl
+
+Downloads
+Niðurhal
+
+Pictures
+Myndir
+
+This PC
+Þessi tölva
+
+Recycle Bin
+Ruslakarfa
+
+Minimise
+Fela í dokku
+
+Restore Size
+Endurheimta stærð
+
+Fill Screen
+Fylla skjáinn
+
+Left Half
+Vinstri helmingur
+
+Right Half
+Hægri helmingur
+
+Try it
+Prófa
+
+Wallpapers that move
+Veggfóður sem hreyfist
+
+Twenty of them, and some dance to your music.
+Tuttugu talsins, og sum dansa við tónlistina þína.
+
+Pick one
+Velja eitt
+
+Search everything
+Leitaðu að hverju sem er
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Ýttu á Windows-lykilinn og byrjaðu að skrifa. Forrit, skrár og stillingar birtast.
+
+Peek at open windows
+Kíktu á opna glugga
+
+Rest your mouse on an app in the dock to see its windows live.
+Láttu músina hvíla á forriti í dokkunni til að sjá glugga þess í beinni.
+
+Wi-Fi, sound and brightness
+Wi-Fi, hljóð og birta
+
+They're all behind this button, with dark mode and screenshots.
+Allt er á bak við þennan hnapp, ásamt dökkum ham og skjámyndum.
+
+Open it
+Opna
+
+A whole new look in one click
+Alveg nýtt útlit með einum smelli
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Uppsetning breytir veggfóðri, táknum, dokku og græjum í einu.
+
+See them
+Skoða
+
+Setups
+Uppsetningar
+
+Set a timer by typing
+Stilltu tímamæli með því að skrifa
+
+Open search and type “timer 10” for ten minutes.
+Opnaðu leitina og skrifaðu „timer 10“ fyrir tíu mínútur.
+
+Put a clock on your desktop
+Settu klukku á skjáborðið
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Eða dagatal, mynd, stöðu tölvunnar eða eitthvað sem þú býrð til.
+
+Choose widgets
+Velja græjur
+
+Widgets
+Græjur
+
+Make a folder in the dock
+Búðu til möppu í dokkunni
+
+Drag one app onto another and hold it there for a moment.
+Dragðu eitt forrit yfir á annað og haltu því þar augnablik.
+
+Change every part
+Breyttu hverjum hluta
+
+Icons, dock, top bar, clock and font each have their own styles.
+Tákn, dokka, efsta stikan, klukka og letur hafa hvert sinn stíl.
+
+Open Styles
+Opna Stíla
+
+Styles
+Stílar
+
+Transparent
+Gegnsætt
+
+Normal
+Venjulegt
+
+Classic
+Klassískt
+
+Scroll to change the volume
+Skrunaðu til að breyta hljóðstyrk
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Settu músina á hátalarann og snúðu hjólinu. Hægrismellur þaggar.
+
+Hot corners
+Virk horn
+
+Push your mouse into a corner of the screen to make something happen.
+Ýttu músinni út í horn á skjánum og eitthvað gerist.
+
+Set one up
+Stilla eitt
+
+Nothing
+Ekkert
+
+Find what you copied earlier
+Finndu það sem þú afritaðir áður
+
+Search looks through the things you've copied too.
+Leitin skoðar líka það sem þú hefur afritað.
+
+Clipboard
+Klippiborð
+
+Keep your PC awake
+Haltu tölvunni vakandi
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Kveiktu á Halda vakandi í löngu niðurhali og hún sofnar ekki.
+
+Show me
+Sýndu mér
+
+The dock can go on the side
+Dokkan getur verið á hliðinni
+
+Left or right leaves more room for tall windows.
+Vinstra eða hægra megin er meira pláss fyrir háa glugga.
+
+Move it
+Færa hana
+
+Desktop & Dock
+Skjáborð og dokka
+
+Bottom
+Neðst
+
+Do sums in search
+Reiknaðu í leitinni
+
+Type something like 18*24 and press Enter to copy the answer.
+Skrifaðu eitthvað eins og 18*24 og ýttu á Enter til að afrita svarið.
+
+Sing along
+Syngdu með
+
+The Island at the top can show the words in time with your music.
+Eyjan efst getur sýnt textann í takt við tónlistina.
+
+Turn on lyrics
+Kveikja á söngtextum
+
+Island
+Eyja
+
+Right-click for more
+Hægrismelltu fyrir meira
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Hægrismelltu á hvað sem er í dokkunni til að festa það, loka því eða opna nýjan glugga.
+
+Ask an AI from the top bar
+Spurðu gervigreind úr efstu stikunni
+
+Connect the one you already use. Nothing is sent until you ask something.
+Tengdu þá sem þú notar nú þegar. Ekkert er sent fyrr en þú spyrð.
+
+Choose one
+Velja eina
+
+Another tip
+Annað ráð
+
+Got it
+Skil
+
+Light
+Ljóst
+
+Auto
+Sjálfvirkt
+
+General
+Almennt
+
+Wallpaper
+Veggfóður
+
+Menu Bar
+Valmyndastika
+
+Control Centre
+Stjórnstöð
+
+Spotlight
+Spotlight
+
+Tips
+Ráð
+
+Search
+Leit
+
+Same as Windows
+Eins og Windows
+
+Language
+Tungumál
+
+Flipside's own words. Apps and Windows keep theirs.
+Orð Flipside sjálfs. Forrit og Windows halda sínum.
+
+Open Flipside when you sign in
+Opna Flipside við innskráningu
+
+Starts with Windows.
+Ræsist með Windows.
+
+Hide the Windows taskbar
+Fela verkstiku Windows
+
+It comes straight back when you quit Flipside.
+Hún kemur strax aftur þegar þú lokar Flipside.
+
+Show Flipside on every screen
+Sýna Flipside á öllum skjám
+
+The dock and the bar at the top appear on all your monitors.
+Dokkan og stikan efst birtast á öllum skjánum þínum.
+
+Hide the Windows taskbar on my other screens too
+Fela verkstiku Windows líka á hinum skjánum
+
+Screenshots
+Skjámyndir
+
+Show Flipside in screenshots and recordings
+Sýna Flipside í skjámyndum og upptökum
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Á meðan kveikt er á þessu sýnir glerið kyrrmynd af því sem er á bak við og uppfærist þegar þú skiptir um glugga.
+
+Puts your normal taskbar back.
+Setur venjulegu verkstikuna aftur.
+
+Quit
+Loka
+
+Dark
+Dökkt
+
+Clear to frosted.
+Frá tæru til matts.
+
+Glass opacity
+Ógegnsæi glersins
+
+Everything else
+Allt hitt
+
+Icons, dock, top bar, Island, widgets, clock and font
+Tákn, dokka, efsta stikan, Eyja, græjur, klukka og letur
+
+Each one has its own styles, shapes and colours.
+Hvert þeirra hefur sína stíla, form og liti.
+
+Dock
+Dokka
+
+Show the dock
+Sýna dokkuna
+
+Size
+Stærð
+
+Where it sits
+Hvar hún er
+
+Left
+Vinstri
+
+Right
+Hægri
+
+Magnification
+Stækkun
+
+Hide the dock
+Fela dokkuna
+
+Never
+Aldrei
+
+When a window covers it
+Þegar gluggi hylur hana
+
+Always
+Alltaf
+
+Covered
+Hulin
+
+Coloured window buttons
+Litaðir gluggahnappar
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Rauður lokar, gulur felur, grænn stækkar. Forrit sem fela hnappana fyrir öðrum forritum halda sínum.
+
+Open and close animations
+Hreyfingar við opnun og lokun
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Gluggar vaxa upp úr dokkunni og renna aftur ofan í hana. Á aðalskjánum.
+
+Never used them?
+Aldrei notað þau?
+
+Try one out, it takes ten seconds.
+Prófaðu eitt, það tekur tíu sekúndur.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Ýttu músinni út í horn á skjánum og haltu henni þar augnablik. Þau hvíla sig á meðan leikur eða myndband fyllir skjáinn.
+
+Apps
+Forrit
+
+Show window previews
+Sýna forskoðun glugga
+
+Rest the mouse on an app that's open.
+Láttu músina hvíla á opnu forriti.
+
+Mark the apps that are open
+Merkja opin forrit
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Punktar, línur, ljómi eða rammi. Veldu undir Stílar.
+
+Show open apps that aren't kept in the dock
+Sýna opin forrit sem eru ekki geymd í dokkunni
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Dragðu tákn til að breyta röðinni. Haltu einu yfir öðru til að búa til möppu. Dragðu það langt frá dokkunni til að fjarlægja það, eða hægrismelltu til að halda því.
+
+Show the menu bar
+Sýna valmyndastikuna
+
+24-hour clock
+24 tíma klukka
+
+Show seconds
+Sýna sekúndur
+
+Other apps' tray icons
+Bakkatákn annarra forrita
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Smelltu á « á stikunni til að sýna þau eða fela. Ef þú slekkur á þessu tekur það gildi næst þegar Flipside ræsist.
+
+The Island
+Eyjan
+
+Show the Island
+Sýna Eyjuna
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Lítið hylki efst á aðalskjánum. Það birtist fyrir tónlist og hljóðstyrk. Láttu músina hvíla á því til að opna það.
+
+Lyrics
+Söngtextar
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Sýnir orðin í takt við lagið. Til þess er nafn lagsins, flytjandi og lengd send til lrclib.net, ókeypis textasafns. Slökkt í upphafi.
+
+When a device connects
+Þegar tæki tengist
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad eða annað sem er parað við þessa tölvu. Sýnir nafnið, og rafhlöðuna ef hún er þekkt.
+
+Any device
+Hvaða tæki sem er
+
+Apple only
+Aðeins Apple
+
+Off
+Slökkt
+
+Timer
+Tímamælir
+
+Or open search and type “timer 10”.
+Eða opnaðu leitina og skrifaðu „timer 10“.
+
+Start a timer
+Ræsa tímamæli
+
+1 minute
+1 mínúta
+
+5 minutes
+5 mínútur
+
+10 minutes
+10 mínútur
+
+25 minutes
+25 mínútur
+
+1 hour
+1 klukkustund
+
+Music
+Tónlist
+
+Music wallpapers
+Tónlistarveggfóður
+
+Eight that move to whatever your PC is playing.
+Átta sem hreyfast eftir því sem tölvan spilar.
+
+Browse
+Skoða
+
+Bars and wallpapers in
+Litur súlna og veggfóðurs
+
+The colour of everything that moves to music.
+Liturinn á öllu sem hreyfist við tónlist.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Þau hlusta á hljóðið sem tölvan spilar, aldrei á hljóðnemann. Ekkert er tekið upp, vistað eða sent.
+
+Tiles
+Flísar
+
+Shortcut
+Flýtileið
+
+Opens search from anywhere.
+Opnar leitina hvaðan sem er.
+
+Another program is using this shortcut. Try a different one.
+Annað forrit notar þessa flýtileið. Prófaðu aðra.
+
+Windows key opens search
+Windows-lykillinn opnar leitina
+
+Tap it on its own. Shortcuts like Win+E still work.
+Ýttu á hann einan. Flýtileiðir eins og Win+E virka áfram.
+
+Search files
+Leita að skrám
+
+Uses Windows' own index of your user folder.
+Notar skráarskrá Windows fyrir notandamöppuna þína.
+
+Search clipboard history
+Leita í sögu klippiborðsins
+
+Only if clipboard history is on in Windows (Win+V).
+Aðeins ef kveikt er á sögu klippiborðsins í Windows (Win+V).
+
+Web
+Vefur
+
+Search with
+Leita með
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Dokka úr gleri, valmyndastika, stjórnstöð og leit fyrir Windows 10 og 11.
+
+Welcome screen
+Kynningarskjár
+
+Set everything up again, and see how it all works.
+Settu allt upp á ný og sjáðu hvernig það virkar.
+
+Open
+Opna
+
+What's new
+Nýjungar
+
+The newest things in Flipside, in moving pictures.
+Það nýjasta í Flipside, í hreyfimyndum.
+
+Show
+Sýna
+
+Get help, hear about new versions and show off your desktop.
+Fáðu hjálp, fréttu af nýjum útgáfum og sýndu skjáborðið þitt.
+
+Join
+Taka þátt
+
+Its files
+Skrárnar þess
+
+Your settings and a log. They stay on this PC.
+Stillingarnar þínar og atburðaskrá. Þær verða eftir á þessari tölvu.
+
+Updates
+Uppfærslur
+
+Newer versions
+Nýrri útgáfur
+
+Look for new versions
+Leita að nýjum útgáfum
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Spyr GitHub einu sinni á dag hvaða útgáfa er nýjust. Ekkert er sett upp fyrr en þú ýtir á Uppfæra.
+
+Everything Flipside can do that's easy to miss.
+Allt sem Flipside getur og auðvelt er að missa af.
+
+Point things out
+Benda mér á hluti
+
+A small note about something you haven't used yet. One a day at most.
+Lítil ábending um eitthvað sem þú hefur ekki notað enn. Mest ein á dag.
+
+Not tried yet
+Ekki prófað enn
+
+You've used these
+Þetta hefurðu notað
+
+Not chosen yet
+Ekki valið enn
+
+Show the AI button
+Sýna gervigreindarhnappinn
+
+In the bar at the top of the screen.
+Á stikunni efst á skjánum.
+
+Your AI
+Gervigreindin þín
+
+Pick who answers your questions.
+Veldu hver svarar spurningunum þínum.
+
+Model
+Líkan
+
+Bigger models answer better and use up more.
+Stærri líkön svara betur og nota meira.
+
+Checking…
+Athuga…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Sérstakt ókeypis forrit. Veldu líkan með því að smella á nafnið í spjallinu.
+
+Don't have it?
+Ertu ekki með það?
+
+Get Ollama
+Sækja Ollama
+
+Not running
+Ekki í gangi
+
+Running, no models yet
+Í gangi, engin líkön enn
+
+Ready, 1 model
+Tilbúið, 1 líkan
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Lyklar eru læstir með dulkóðun Windows, svo aðeins Windows-aðgangurinn þinn á þessari tölvu getur opnað þá. Lykill er aðeins sendur fyrirtækinu sem á hann.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside sendir ekkert fyrr en þú spyrð, og þá aðeins til gervigreindarinnar sem þú valdir. Það vistar ekki spjallið, en fyrirtækið gæti geymt það sem þú sendir. Áskrift að Claude eða ChatGPT inniheldur ekki lykil, svo veldu Claude-forritið eða vef ChatGPT fyrir þau.
+
+Saved
+Vistað
+
+Flipside never shows it again.
+Flipside sýnir hann aldrei aftur.
+
+Remove
+Fjarlægja
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Þetta lítur ekki út eins og lykill. Afritaðu hann aftur og límdu hann allan.
+
+Windows couldn't save that key.
+Windows gat ekki vistað lykilinn.
+
+Paste your key
+Límdu lykilinn þinn
+
+Google gives you a key for free
+Google gefur þér lykil ókeypis
+
+Make a key
+Búa til lykil
+
+Free use has a daily limit.
+Ókeypis notkun hefur daglegt hámark.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Það er ókeypis að búa hann til. Þú borgar fyrir hverja spurningu, yfirleitt mjög lítið.
+
+See them big
+Sjáðu þau stór
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Skoðaðu allt á öllum skjánum, líka þau úr Wallpaper Engine.
+
+Browse everything on the whole screen.
+Skoðaðu allt á öllum skjánum.
+
+How a new one arrives
+Hvernig nýtt birtist
+
+Between Flipside's own wallpapers.
+Milli veggfóðra Flipside sjálfs.
+
+Circle
+Hringur
+
+Wipe
+Strjúka
+
+Slide
+Renna
+
+Fade
+Dofna
+
+Motion
+Hreyfing
+
+Turn it off to keep the picture still. That also saves power.
+Slökktu á þessu til að hafa myndina kyrra. Það sparar líka orku.
+
+Rest when you're away
+Hvíla þegar ég er ekki við
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Eftir fimm mínútur án músar og lyklaborðs stöðvast það sem hreyfist þar til þú kemur aftur. Ekki á meðan tónlist eða myndband spilar.
+
+Flowing colours
+Flæðandi litir
+
+Handmade
+Handgert
+
+Space
+Geimurinn
+
+Moves to your music
+Hreyfist við tónlistina þína
+
+Colour of the music ones
+Litur tónlistarveggfóðurs
+
+It can follow the cover of the song that's playing.
+Hann getur fylgt umslagi lagsins sem er í gangi.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Þessi hlusta á hljóðið sem tölvan spilar, aldrei á hljóðnemann. Ekkert er tekið upp, vistað eða sent.
+
+Add a video
+Bæta við myndbandi
+
+Choose a video
+Velja myndband
+
+Your videos
+Myndböndin þín
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Veggfóður spilast án hljóðs og stöðvast þegar gluggi eða leikur hylur skjáinn.
+
+From your Wallpaper Engine
+Úr Wallpaper Engine
+
+Your Steam wallpapers
+Steam-veggfóðrin þín
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Sýnd stór, með nöfnum. Wallpaper Engine spilar þau, svo rofinn Hreyfing breytir þeim ekki. Allt sem merkt er fullorðnum er sleppt.
+
+From the cover
+Úr umslaginu
+
+White
+Hvítur
+
+Blue
+Blár
+
+Green
+Grænn
+
+Amber
+Raf
+
+Coral
+Kórall
+
+Pink
+Bleikur
+
+Violet
+Fjólublár
+
+Remove from this list
+Fjarlægja af listanum
+
+Move them around
+Færa þær til
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Þær eru læstar á sínum stað þar til þú kveikir á þessu. Dragðu þær þangað sem þú vilt og smelltu svo á bláa hakið.
+
+1 line
+1 lína
+
+Change
+Breyta
+
+Make your own
+Búðu til þína
+
+Pick what it shows, how big and in which colours.
+Veldu hvað hún sýnir, hve stór hún er og í hvaða litum.
+
+New widget
+Ný græja
+
+My widget
+Mín græja
+
+Day
+Dagur
+
+Medium
+Miðlungs
+
+Time
+Tími
+
+Huge
+Risastórt
+
+Date
+Dagsetning
+
+Small
+Lítið
+
+Yours
+Þínar
+
+Ready-made
+Tilbúnar
+
+Colours
+Litir
+
+Photo
+Mynd
+
+No photo yet
+Engin mynd enn
+
+Choose
+Velja
+
+Focus timer
+Einbeitingarmælir
+
+Minutes
+Mínútur
+
+World clocks
+Heimsklukkur
+
+Middle
+Miðja
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Græjur liggja á veggfóðrinu, á bak við gluggana, á aðalskjánum. Hægrismelltu á eina fyrir meira.
+
+Text
+Texti
+
+Six letters and digits, like FF8800
+Sex stafir og tölur, til dæmis FF8800
+
+Tall
+Hátt
+
+Big
+Stórt
+
+Name
+Heiti
+
+Shape
+Form
+
+In the middle
+Í miðjunni
+
+Or against the left side.
+Eða upp við vinstri hlið.
+
+Your own words
+Þín eigin orð
+
+Hello
+Halló
+
+Turn lyrics on under Island to see the words.
+Kveiktu á söngtextum undir Eyja til að sjá orðin.
+
+Line
+Lína
+
+Up
+Upp
+
+Down
+Niður
+
+Add a line
+Bæta við línu
+
+Add
+Bæta við
+
+What it shows
+Hvað hún sýnir
+
+Pick a pair
+Veldu par
+
+Or type your own.
+Eða skrifaðu þitt eigið.
+
+Finished?
+Búið?
+
+It's already on your desktop.
+Hún er nú þegar á skjáborðinu þínu.
+
+Delete
+Eyða
+
+Done
+Lokið
+
+Changed your mind?
+Skiptirðu um skoðun?
+
+Puts everything back to how it was before the last setup.
+Setur allt eins og það var fyrir síðustu uppsetningu.
+
+Go back
+Fara til baka
+
+Right-click one of yours to remove it.
+Hægrismelltu á þína eigin til að fjarlægja hana.
+
+Keep the way it looks now
+Halda útlitinu eins og það er núna
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Vistar veggfóður, liti, tákn, dokku og græjur.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Uppsetning breytir veggfóðri, ljósum eða dökkum ham, táknum, dokku og græjum. Forritin þín og allt annað helst eins.
+
+Clear
+Tært
+
+Outline
+Útlínur
+
+Default
+Sjálfgefið
+
+Tinted
+Litað
+
+Bold
+Feitt
+
+Pixel
+Pixlar
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Mónó
+
+Circles
+Hringir
+
+Dotted
+Punktað
+
+Squares
+Ferningar
+
+Hexagons
+Sexhyrningar
+
+Flowers
+Blóm
+
+After hours
+Eftir lokun
+
+Ink
+Blek
+
+Sunday paper
+Sunnudagsblað
+
+Glass tiles
+Glerflísar
+
+Paper
+Pappír
+
+Red
+Rauður
+
+Sherbet
+Krap
+
+Butter
+Smjör
+
+Mint
+Mynta
+
+Rose
+Rós
+
+Lilac
+Lilla
+
+Deep end
+Djúpa laugin
+
+Navy
+Dökkblár
+
+Record shop
+Plötubúð
+
+Greenhouse
+Gróðurhús
+
+Forest
+Skógur
+
+Arcade
+Spilasalur
+
+Far out
+Langt úti
+
+Bare
+Bert
+
+No tile
+Engin flís
+
+Late shift
+Næturvakt
+
+Glow
+Ljómi
+
+Rings
+Baugar
+
+Black
+Svartur
+
+Cartridge
+Leikjahylki
+
+Lines
+Línur
+
+Typewriter
+Ritvél
+
+Soft play
+Mjúkur leikur
+
+Minimal
+Lágmarks
+
+Friendly
+Vinalegt
+
+Cover
+Umslag
+
+Dots
+Punktar
+
+Before
+Áður
+
+Go back to how it was
+Fara aftur í það sem var
+
+Save this one…
+Vista þetta…
+
+Drops
+Dropar
+
+Leaves
+Lauf
+
+Frame
+Rammi
+
+Roman
+Rómverskt
+
+Digital
+Stafrænt
+
+Clean
+Hreint
+
+Bookish
+Bókarlegt
+
+Handwritten
+Handskrifað
+
+Comic
+Teiknimynda
+
+Style
+Stíll
+
+Colour
+Litur
+
+No colour
+Enginn litur
+
+Corners
+Horn
+
+Square to round.
+Frá köntuðu til ávals.
+
+Surprise me
+Komdu mér á óvart
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Blandar nýju útliti. Veggfóðrið og græjurnar verða á sínum stað.
+
+Back to normal
+Aftur í venjulegt
+
+Every style on this page, the way Flipside comes.
+Allir stílar á þessari síðu eins og Flipside kemur.
+
+Reset
+Endurstilla
+
+Icons
+Tákn
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Punktað, Útlínur og Mónó sýna litina þegar músin er yfir þeim.
+
+Rounded
+Ávalt
+
+For the Tinted style.
+Fyrir stílinn Litað.
+
+Stretch across the screen
+Teygja yfir allan skjáinn
+
+From one side to the other, like a taskbar.
+Frá einni hlið til annarrar, eins og verkstika.
+
+Open apps
+Opin forrit
+
+Mark
+Merki
+
+Turned off right now. Picking one turns them back on.
+Slökkt núna. Ef þú velur eitt kviknar aftur á því.
+
+Black or white, whichever shows best
+Svart eða hvítt, hvort sem sést betur
+
+Top bar
+Efsta stikan
+
+Not for Shade or None.
+Ekki fyrir Skugga eða Ekkert.
+
+Cover takes its colour from the song that's playing.
+Umslag tekur lit sinn frá laginu sem er í gangi.
+
+Always dark enough to read.
+Alltaf nógu dökkt til að lesa.
+
+Widgets you've given their own colours keep them.
+Græjur sem þú hefur gefið eigin liti halda þeim.
+
+Clock
+Klukka
+
+Menus, search and control centre
+Valmyndir, leit og stjórnstöð
+
+Letters
+Stafir
+
+Font
+Letur
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Ljós og dökkur hamur og hversu tært glerið er má finna undir Útlit. Vistaðu allt útlitið undir Uppsetningar.
+
+The time on a glass dial.
+Tíminn á glerskífu.
+
+PC stats
+Staða tölvunnar
+
+Processor, memory and storage.
+Örgjörvi, minni og geymsla.
+
+Calendar
+Dagatal
+
+Today and the month around it.
+Dagurinn í dag og mánuðurinn í kring.
+
+Now playing
+Í spilun
+
+The song, its cover and buttons, with bars that follow the sound.
+Lagið, umslagið og hnappar, með súlum sem fylgja hljóðinu.
+
+The words, in time with the song.
+Orðin, í takt við lagið.
+
+Visualizer
+Hljóðsjá
+
+Just the bars, moving to your music.
+Bara súlurnar, á hreyfingu við tónlistina þína.
+
+Click to start. Scroll on it to change the minutes.
+Smelltu til að byrja. Skrunaðu yfir til að breyta mínútunum.
+
+The time in three places.
+Tíminn á þremur stöðum.
+
+One of your pictures, on your desktop.
+Ein af myndunum þínum á skjáborðinu.
+
+Processor
+Örgjörvi
+
+Memory
+Minni
+
+Storage
+Geymsla
+
+Done editing
+Ljúka breytingum
+
+Edit widgets
+Breyta græjum
+
+Hide this widget
+Fela þessa græju
+
+Put widgets back in the corner
+Setja græjur aftur í hornið
+
+Widget Settings…
+Græjustillingar…
+
+Sky
+Himinn
+
+Your own
+Eigið
+
+Square
+Ferningur
+
+Wide
+Breitt
+
+Music bars
+Tónlistarsúlur
+
+Nothing playing
+Ekkert í spilun
+
+Play something in any app
+Spilaðu eitthvað í hvaða forriti sem er
+
+Lyrics are off
+Slökkt er á söngtextum
+
+This player doesn't say where it is
+Þessi spilari segir ekki hvar hann er
+
+Asks lrclib.net for the words of each song
+Biður lrclib.net um texta hvers lags
+
+Turn on
+Kveikja
+
+Click to stop
+Smelltu til að stöðva
+
+min focus
+mín. einbeiting
+
+Tomorrow
+Á morgun
+
+Yesterday
+Í gær
+
+Today
+Í dag
+
+Click to choose a photo
+Smelltu til að velja mynd
+
+That photo isn't there any more
+Sú mynd er ekki þarna lengur
+
+Choose a photo
+Velja mynd
+
+Time with seconds
+Tími með sekúndum
+
+Greeting
+Kveðja
+
+Battery
+Rafhlaða
+
+Song
+Lag
+
+Artist
+Flytjandi
+
+Large
+Stórt
+
+Good night
+Góða nótt
+
+Good morning
+Góðan daginn
+
+Good afternoon
+Góðan dag
+
+Good evening
+Gott kvöld
+
+Plugged in
+Í sambandi
+
+No timer
+Enginn tímamælir
+
+Empty
+Tómt
+
+Choose a photo…
+Velja mynd…
+
+Change this widget…
+Breyta þessari græju…
+
+Colour…
+Litur…
+
+Your own…
+Eigið…
+
+Bluetooth
+Bluetooth
+
+Network
+Net
+
+Now Playing
+Í spilun
+
+Dark Mode
+Dökkur hamur
+
+Night Light
+Næturljós
+
+Second Screen
+Annar skjár
+
+Screenshot
+Skjámynd
+
+Screen Recording
+Skjáupptaka
+
+Keep Awake
+Halda vakandi
+
+Focus
+Einbeiting
+
+Display
+Skjár
+
+Sound
+Hljóð
+
+Not available
+Ekki í boði
+
+On
+Kveikt
+
+This screen can't be dimmed from Windows
+Ekki er hægt að dimma þennan skjá úr Windows
+
+Edit Controls
+Breyta stýringum
+
+Not Playing
+Ekki í spilun
+
+No paired devices
+Engin pöruð tæki
+
+Bluetooth is off
+Slökkt er á Bluetooth
+
+Bluetooth Settings…
+Bluetooth-stillingar…
+
+Output
+Úttak
+
+Looking for speakers…
+Leita að hátölurum…
+
+Play something and it shows up here
+Spilaðu eitthvað og það birtist hér
+
+Time's up
+Tíminn er liðinn
+
+Again
+Aftur
+
+Stop
+Stöðva
+
++1 min
++1 mín.
+
+This player doesn't say where it is in the song
+Þessi spilari segir ekki hvar hann er í laginu
+
+Stop the timer
+Stöðva tímamælinn
+
+Music wallpapers…
+Tónlistarveggfóður…
+
+Hide the Island
+Fela Eyjuna
+
+Island Settings…
+Stillingar Eyjunnar…
+
+Connected
+Tengt
+
+Case
+Hulstur
+
+Empty Recycle Bin…
+Tæma ruslakörfu…
+
+Rename…
+Endurnefna…
+
+Take it apart
+Leysa upp möppu
+
+Remove from Dock
+Fjarlægja úr dokku
+
+Keep in Dock
+Geyma í dokku
+
+Put in a folder…
+Setja í möppu…
+
+New folder
+Ný mappa
+
+Show in File Explorer
+Sýna í skráavafra
+
+Dock Settings…
+Dokkustillingar…
+
+Take out of the folder
+Taka úr möppunni
+
+Name this folder
+Nefndu þessa möppu
+
+Cancel
+Hætta við
+
+Settings
+Stillingar
+
+Files
+Skrár
+
+Actions
+Aðgerðir
+
+Default apps
+Sjálfgefin forrit
+
+Browser, music, player
+Vafri, tónlist, spilari
+
+Resolution, scale, HDR
+Upplausn, kvarði, HDR
+
+Sound settings
+Hljóðstillingar
+
+Speakers, microphone
+Hátalarar, hljóðnemi
+
+Wi-Fi settings
+Wi-Fi-stillingar
+
+Networks
+Netkerfi
+
+Bluetooth & devices
+Bluetooth og tæki
+
+Headphones, mice, phones
+Heyrnartól, mýs, símar
+
+Background
+Bakgrunnur
+
+Dark mode, accent
+Dökkur hamur, áherslulitur
+
+Themes
+Þemu
+
+Windows themes
+Windows-þemu
+
+Lock screen
+Lásskjár
+
+Picture, status
+Mynd, staða
+
+Taskbar
+Verkstika
+
+Icons, behaviour
+Tákn, hegðun
+
+Start menu
+Upphafsvalmynd
+
+Layout, folders
+Útlit, möppur
+
+Installed apps
+Uppsett forrit
+
+Uninstall, change
+Fjarlægja, breyta
+
+Startup apps
+Ræsiforrit
+
+What opens at sign-in
+Hvað opnast við innskráningu
+
+Windows Update
+Windows Update
+
+Get updates
+Sækja uppfærslur
+
+Free up space
+Losa um pláss
+
+Notifications
+Tilkynningar
+
+Alerts, do not disturb
+Viðvaranir, ekki trufla
+
+Power
+Orka
+
+Screen and sleep times
+Skjá- og svefntímar
+
+Mouse
+Mús
+
+Speed, buttons
+Hraði, hnappar
+
+Keyboard
+Lyklaborð
+
+Typing, shortcuts
+Innsláttur, flýtileiðir
+
+Date & time
+Dagsetning og tími
+
+Time zone, clock
+Tímabelti, klukka
+
+Region, keyboards
+Svæði, lyklaborð
+
+Accounts
+Reikningar
+
+Your info
+Upplýsingarnar þínar
+
+Privacy
+Persónuvernd
+
+Permissions
+Heimildir
+
+Gaming
+Leikir
+
+Game mode, captures
+Leikjahamur, upptökur
+
+Night light settings
+Stillingar næturljóss
+
+Warmer colours
+Hlýrri litir
+
+Multitasking
+Fjölvinnsla
+
+Snap, desktops
+Gluggaröðun, skjáborð
+
+About this PC
+Um þessa tölvu
+
+Specs, name
+Tæknilýsing, heiti
+
+Troubleshoot
+Úrræðaleit
+
+Fix problems
+Laga vandamál
+
+Fonts
+Leturgerðir
+
+Add and view fonts
+Bæta við og skoða letur
+
+Accessibility
+Aðgengi
+
+Text size, contrast
+Textastærð, birtuskil
+
+Printers & scanners
+Prentarar og skannar
+
+Add a printer
+Bæta við prentara
+
+Private networks
+Einkanet
+
+Switch light and dark
+Skipta milli ljóss og dökks
+
+Warmer screen colours
+Hlýrri skjálitir
+
+Lock this PC
+Læsa þessari tölvu
+
+Put this PC to sleep
+Svæfa þessa tölvu
+
+Stop this PC sleeping, or let it sleep again
+Koma í veg fyrir að tölvan sofni, eða leyfa það aftur
+
+Restart
+Endurræsa
+
+Asks first
+Spyr fyrst
+
+Shut Down
+Slökkva
+
+Empty Recycle Bin
+Tæma ruslakörfu
+
+Capture part of the screen
+Taka mynd af hluta skjásins
+
+Record Screen
+Taka upp skjáinn
+
+Record a video
+Taka upp myndband
+
+Hide every window
+Fela alla glugga
+
+See everything that's open
+Sjá allt sem er opið
+
+Mute
+Þagga
+
+Turn sound on or off
+Kveikja eða slökkva á hljóði
+
+Play or Pause
+Spila eða gera hlé
+
+Control your music
+Stjórnaðu tónlistinni
+
+Next Track
+Næsta lag
+
+Skip this song
+Sleppa þessu lagi
+
+5 Minute Timer
+5 mínútna tímamælir
+
+Counts down at the top
+Telur niður efst
+
+10 Minute Timer
+10 mínútna tímamælir
+
+25 Minute Timer
+25 mínútna tímamælir
+
+Stop Timer
+Stöðva tímamæli
+
+Ends the countdown
+Lýkur niðurtalningu
+
+Wallpapers
+Veggfóður
+
+Browse them on the whole screen
+Skoða þau á öllum skjánum
+
+Change the whole look with one click
+Breyta öllu útlitinu með einum smelli
+
+Undo Setup
+Afturkalla uppsetningu
+
+Go back to how your desktop was
+Fara aftur í fyrra skjáborð
+
+Put things on your desktop, or make your own
+Settu hluti á skjáborðið eða búðu til þína eigin
+
+Show or hide the words of songs
+Sýna eða fela söngtexta
+
+Focus Timer
+Einbeitingarmælir
+
+Starts the minutes you picked for the focus widget
+Ræsir mínúturnar sem þú valdir fyrir einbeitingargræjuna
+
+Look, dock and bar
+Útlit, dokka og stika
+
+Bring back the normal taskbar
+Fá venjulegu verkstikuna aftur
+
+Setup, changes the whole look
+Uppsetning, breytir öllu útlitinu
+
+Calculator · Press Enter to copy
+Reiknivél · Ýttu á Enter til að afrita
+
+Timer · Press Enter to start
+Tímamælir · Ýttu á Enter til að byrja
+
+Web · Your browser
+Vefur · Vafrinn þinn
+
+App
+Forrit
+
+Search apps
+Leita að forritum
+
+Run
+Keyra
+
+Moving
+Á hreyfingu
+
+Your Windows wallpaper
+Windows-veggfóðrið þitt
+
+Picture
+Mynd
+
+Video
+Myndband
+
+Asking Wallpaper Engine…
+Spyr Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Birtist smám saman, því Wallpaper Engine sýnir það sjálft
+
+Next kind
+Næsta gerð
+
+Use it
+Nota
+
+Close
+Loka
+
+Silk
+Silki
+
+Tide
+Sjávarföll
+
+Dunes
+Sandöldur
+
+Fern
+Burkni
+
+Petals
+Krónublöð
+
+Graphite
+Grafít
+
+Cut paper
+Klipptur pappír
+
+Marbled ink
+Marmarablek
+
+Retro print
+Retróprent
+
+Black hole
+Svarthol
+
+Galaxy
+Vetrarbraut
+
+Eclipse
+Sólmyrkvi
+
+Bars
+Súlur
+
+Dot matrix
+Punktafylki
+
+Ring
+Baugur
+
+Wave
+Bylgja
+
+Ridges
+Hryggir
+
+Record
+Plata
+
+Ripples
+Gárur
+
+Skyline
+Borgarlína
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine vildi ekki sýna þetta. Opnaðu Wallpaper Engine og veldu það þar.
+
+This wallpaper couldn't be shown.
+Ekki tókst að sýna þetta veggfóður.
+
+That video isn't there any more.
+Það myndband er ekki þarna lengur.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows getur ekki spilað þetta myndband. Prófaðu MP4 (H.264).
+
+There's no picture in this video.
+Engin mynd er í þessu myndbandi.
+
+Top left
+Efst til vinstri
+
+Top right
+Efst til hægri
+
+Bottom left
+Neðst til vinstri
+
+Bottom right
+Neðst til hægri
+
+All apps
+Öll forrit
+
+Show the desktop
+Sýna skjáborðið
+
+All open windows
+Allir opnir gluggar
+
+Lock the PC
+Læsa tölvunni
+
+Push your mouse into the glowing corner
+Ýttu músinni út í hornið sem glóir
+
+Skip
+Sleppa
+
+That's a hot corner!
+Þetta er virkt horn!
+
+You're all set
+Allt tilbúið
+
+Set more corners
+Stilla fleiri horn
+
+Looking for the lyrics…
+Leita að textanum…
+
+No timed lyrics for this one
+Enginn tímasettur texti fyrir þetta
+
+Looking…
+Leita…
+
+You have the newest version.
+Þú ert með nýjustu útgáfuna.
+
+Restarting…
+Endurræsi…
+
+See if there's a newer Flipside.
+Athugaðu hvort til sé nýrra Flipside.
+
+Update
+Uppfæra
+
+Check
+Athuga
+
+A new version
+Ný útgáfa
+
+Couldn't reach GitHub. Try again later.
+Náði ekki sambandi við GitHub. Reyndu aftur síðar.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside getur ekki breytt skrám í möppunni sinni. Sæktu nýju útgáfuna á GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Niðurhalið skemmdist, svo engu var breytt. Reyndu aftur.
+
+The download stopped, so nothing was changed. Try again.
+Niðurhalið stöðvaðist, svo engu var breytt. Reyndu aftur.
+
+Flipside will be back in a moment.
+Flipside kemur aftur eftir augnablik.
+
+The update didn't work
+Uppfærslan tókst ekki
+
+Would you like to update?
+Viltu uppfæra?
+
+All your settings are just how you left them.
+Allar stillingarnar þínar eru nákvæmlega eins og þú skildir við þær.
+
+Not now
+Ekki núna
+
+Yes, update
+Já, uppfæra
+
+Open GitHub
+Opna GitHub
+
+Nice
+Flott
+
+What's new in Flipside
+Nýjungar í Flipside
+
+Welcome to Flipside
+Velkomin í Flipside
+
+Continue
+Halda áfram
+
+Start using Flipside
+Byrja að nota Flipside
+
+How do you want it laid out?
+Hvernig viltu hafa þetta?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Veldu eitt og sjáðu skjáinn breytast. Þú getur breytt þessu síðar í Stillingum.
+
+Dock and top bar
+Dokka og efsta stikan
+
+The full Flipside look
+Allt Flipside-útlitið
+
+Just the dock
+Bara dokkan
+
+Nothing at the top
+Ekkert efst
+
+Just the top bar
+Bara efsta stikan
+
+Keeps the Windows taskbar
+Heldur verkstiku Windows
+
+Show it on
+Sýna á
+
+Every monitor
+Öllum skjám
+
+My main monitor only
+Aðeins á aðalskjánum
+
+It comes straight back if you quit Flipside.
+Hún kemur strax aftur ef þú lokar Flipside.
+
+Your dock
+Dokkan þín
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Þú valdir útlit án dokku, svo hér er ekkert að stilla.
+
+Show the dock after all
+Sýna dokkuna samt
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Hún er neðst á skjánum núna. Færðu þetta til og fylgstu með henni, renndu svo músinni yfir hana.
+
+How much icons grow
+Hve mikið tákn stækka
+
+When your mouse is over them.
+Þegar músin er yfir þeim.
+
+Show open windows
+Sýna opna glugga
+
+Small live pictures when you hover over an app.
+Litlar myndir í beinni þegar þú bendir á forrit.
+
+The Island and widgets
+Eyjan og græjur
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Græjur liggja á veggfóðrinu, á bak við gluggana, svo þú sérð þær þegar þú lýkur hér.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Hylki efst sem birtist fyrir tónlist, hljóðstyrk og tímamæla. Láttu músina hvíla á því til að opna það. Fyrir tímamæli skaltu opna leitina og skrifa „timer 10“.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Þær eru læstar á sínum stað. Kveiktu á þessu til að draga þær til þegar þú lýkur hér og smelltu svo á bláa hakið til að læsa þeim aftur.
+
+Pick your look
+Veldu útlitið þitt
+
+This changes the dock, the menus and every panel.
+Þetta breytir dokkunni, valmyndunum og öllum spjöldum.
+
+Changes Windows and your apps too.
+Breytir líka Windows og forritunum þínum.
+
+Icon colour
+Litur tákna
+
+Sound and everyday things
+Hljóð og hversdagslegir hlutir
+
+The volume changes as you move it.
+Hljóðstyrkurinn breytist um leið og þú dregur.
+
+Volume
+Hljóðstyrkur
+
+Shortcuts like Win+E still work.
+Flýtileiðir eins og Win+E virka áfram.
+
+Red closes, yellow minimises, green fills the screen.
+Rauður lokar, gulur felur, grænn fyllir skjáinn.
+
+Windows pour into the dock
+Gluggar renna ofan í dokkuna
+
+When you open, close or minimise them.
+Þegar þú opnar, lokar eða felur þá.
+
+How to use it
+Hvernig á að nota það
+
+Try them now if you like. Click anywhere else to close what opens.
+Prófaðu núna ef þú vilt. Smelltu annars staðar til að loka því sem opnast.
+
+Tap the Windows key
+Ýttu á Windows-lykilinn
+
+Click the magnifying glass at the top
+Smelltu á stækkunarglerið efst
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Smelltu á forrit til að opna það, aftur til að fela það. Dragðu til að endurraða, hægrismelltu fyrir meira.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Valmyndirnar til vinstri tilheyra forritinu sem þú ert að nota. Tónlist, hljóðstyrkur og klukka eru til hægri.
+
+Control centre
+Stjórnstöð
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Litlu rofarnir tveir við klukkuna. Hljóð, birta, dökkur hamur og skjámyndir.
+
+Window buttons
+Gluggahnappar
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Hægra megin á hverjum glugga. Rauður lokar honum, gulur felur hann, grænn fyllir skjáinn.
+
+Ask an AI
+Spurðu gervigreind
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Veldu Claude, ChatGPT, Gemini, Muse eða eina sem keyrir á tölvunni þinni. Ekkert er sent fyrr en þú spyrð.
+
+Settings and quitting
+Stillingar og lokun
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Leitaðu að "Flipside" til að finna Stillingar, eða "Loka Flipside" til að fá venjulegt Windows aftur.
+
+This is what it looks like once you've picked one.
+Svona lítur þetta út þegar þú hefur valið.
+
+Easiest
+Auðveldast
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude-forritið eða vefur ChatGPT. Spurningin opnast þar, tilbúin til sendingar.
+
+Free, right in the bar
+Ókeypis, beint á stikunni
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini með ókeypis lykli frá Google, eða Ollama, sem keyrir á þinni eigin tölvu.
+
+With your own API key
+Með þínum eigin API-lykli
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT eða Muse á stikunni. Þú borgar þeim fyrir það sem þú notar.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Smelltu á Bæta við gervigreind á efstu stikunni til að velja. Það er í lagi að sleppa þessu.
+
+Ask your AI
+Spurðu gervigreindina þína
+
+Allow user tracking?
+Leyfa rakningu notenda?
+
+It shows the person who makes Flipside how many people are using it.
+Það sýnir þeim sem gerir Flipside hve margir nota það.
+
+What it sends
+Hvað er sent
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Að Flipside sé í gangi, einu sinni á tíu mínútna fresti, með útgáfunni og handahófskóða sem breytist við hverja ræsingu.
+
+What it never sends
+Hvað er aldrei sent
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Nafnið þitt, skrárnar eða nokkuð sem þú gerir í tölvunni. Netfangið á tengingunni þinni er ekki vistað.
+
+Yes, allow
+Já, leyfa
+
+No thanks
+Nei takk
+
+You can change this any time in Settings, under About.
+Þú getur alltaf breytt þessu í Stillingum, undir Um.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Smelltu á Flipside-táknið efst til vinstri fyrir Stillingar, eða til að loka og fá venjulegt Windows aftur.\nÞú getur séð þetta aftur í Stillingum, undir Um.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Leitaðu að "Flipside" til að opna Stillingar, eða "Loka Flipside" til að fá venjulegt Windows aftur.\nÞú getur séð þetta aftur í Stillingum, undir Um.
+
+It didn't send. Check your internet and try again.
+Þetta sendist ekki. Athugaðu nettenginguna og reyndu aftur.
+
+Your complaint
+Kvörtunin þín
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Sendir það sem þú skrifar, útgáfu Flipside og útgáfu Windows. Vinsamlegast slepptu nöfnum, lykilorðum og einkamálum.
+
+Send
+Senda
+
+Write a few words first.
+Skrifaðu fyrst nokkur orð.
+
+Sending…
+Sendi…
+
+Something wrong?
+Er eitthvað að?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Segðu þeim sem gerir Flipside frá því. Allt er lesið, en ekki er hægt að svara héðan.
+
+Complaints
+Kvartanir
+
+Test
+Prófun
+
+Server and Clients
+Þjónn og biðlarar
+
+Find in All Scripts
+Finna í öllum skriftum
+
+Recent places
+Nýlegir staðir
+
+Play
+Spila
+
+Play or Stop
+Spila eða stöðva
+
+Pause
+Hlé
+
+Next Frame
+Næsti rammi
+
+Build Settings…
+Smíðastillingar…
+
+Build and Run
+Smíða og keyra
+
+Recent projects
+Nýleg verkefni
+
+Start Debugging
+Hefja villuleit
+
+Run Without Debugging
+Keyra án villuleitar
+
+Command Palette…
+Skipanaval…
+
+Go to File…
+Fara í skrá…
+
+Find in All Files
+Finna í öllum skrám
+
+Render
+Myndgera
+
+Render Image
+Myndgera mynd
+
+Render Animation
+Myndgera hreyfimynd
+
+Play Animation
+Spila hreyfimynd
+
+Recent files
+Nýlegar skrár
+
+Speakers
+Hátalarar
+
+Not connected
+Ekki tengt
+
+Data
+Gögn
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Eyða öllu í ruslakörfunni fyrir fullt og allt? Þú getur ekki afturkallað þetta.
+
+Restart your PC now? Save your work first.
+Endurræsa tölvuna núna? Vistaðu vinnuna þína fyrst.
+
+Shut down your PC now? Save your work first.
+Slökkva á tölvunni núna? Vistaðu vinnuna þína fyrst.
+
+Stopped.
+Stöðvað.
+
+Choose your AI
+Veldu gervigreindina þína
+
+Switch AI
+Skipta um gervigreind
+
+Try again
+Reyna aftur
+
+Settings, AI
+Stillingar, gervigreind
+
+AI settings
+Gervigreindarstillingar
+
+Google gives you one free.
+Google gefur þér einn ókeypis.
+
+Making one is free, then you pay for what you use.
+Það er ókeypis að búa hann til, svo borgarðu fyrir það sem þú notar.
+
+Add key
+Bæta við lykli
+
+Ask, and it opens in Claude
+Spurðu og það opnast í Claude
+
+Ask, and it opens in ChatGPT
+Spurðu og það opnast í ChatGPT
+
+Claude app
+Claude-forritið
+
+Free, no key. Opens your question in the Claude app or website.
+Ókeypis, enginn lykill. Opnar spurninguna í Claude-forritinu eða á vefnum.
+
+ChatGPT website
+Vefur ChatGPT
+
+Free, no key. Opens your question in your browser.
+Ókeypis, enginn lykill. Opnar spurninguna í vafranum.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Ókeypis, enginn lykill. Keyrir á þinni eigin tölvu, svo ekkert fer þaðan.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Þarf lykil. Google er með ókeypis leið og gæti notað það sem þú skrifar þar til að bæta vörur sínar.
+
+Get a key
+Fá lykil
+
+Needs an API key. You pay Anthropic for what you use.
+Þarf API-lykil. Þú borgar Anthropic fyrir það sem þú notar.
+
+Needs an API key. You pay OpenAI for what you use.
+Þarf API-lykil. Þú borgar OpenAI fyrir það sem þú notar.
+
+Needs an API key. You pay Meta for what you use.
+Þarf API-lykil. Þú borgar Meta fyrir það sem þú notar.
+
+Counting
+Talning
+
+Count me
+Telja mig með
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Sýnir þeim sem gerir Flipside að eitt eintak í viðbót sé í gangi og hvaða útgáfa. Það segir aldrei hver þú ert.
+
+left
+til vinstri
+
+right
+til hægri
+
+bottom
+neðst
+
+top left
+efst til vinstri
+
+top right
+efst til hægri
+
+bottom left
+neðst til vinstri
+
+bottom right
+neðst til hægri
+
+Folder
+Mappa
+
+Speaks your language
+Talar þitt tungumál
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Veldu það í Stillingum, undir Almennt. Og einu sinni á dag bendir lítil ábending á eitthvað sem þú hefur ekki prófað enn.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Uppsetningar breyta veggfóðri, litum, táknum, dokku og græjum í einu. Þær eru í Stillingum, undir Uppsetningar, og þú getur alltaf farið til baka.
+
+Make every part your own
+Gerðu hvern hluta að þínum
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Ellefu táknstílar, átta form og sérstakir stílar fyrir dokkuna, efstu stikuna, Eyjuna, græjur, klukku og letur. Stillingar, svo Stílar.
+
+See your wallpapers big
+Sjáðu veggfóðrin þín stór
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Smelltu á Flipside-merkið og svo Veggfóður. Þau úr Wallpaper Engine eru þar líka, ef þú ert með það.
+
+Says hello to your AirPods
+Heilsar AirPods-tólunum þínum
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Þegar AirPods, iPhone eða annað parað tengist sýnir Eyjan það, með rafhlöðunni ef hún er þekkt. Stillingar, svo Eyja.
+
+Lyrics, and wallpapers that hear music
+Söngtextar og veggfóður sem heyra tónlist
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Láttu músina hvíla á Eyjunni fyrir fullan spilara. Slökkt er á textum þar til þú kveikir á þeim. Átta ný veggfóður hreyfast við tónlistina þína.
+
+Make your own widgets
+Búðu til þínar eigin græjur
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Veldu hvað þær sýna og gefðu hverri sína liti. Þar eru líka Í spilun, einbeitingarmælir, heimsklukkur og mynd.
+
+Dotted icons and folders
+Punktuð tákn og möppur
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Punktuð tákn lýsast upp í fullum litum undir músinni. Dragðu eitt forrit yfir á annað í dokkunni til að búa til möppu.
+
+For people who make things
+Fyrir fólk sem býr eitthvað til
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender og VS Code fá sína eigin valmynd á efstu stikunni. Hægrismelltu á þau í dokkunni til að sjá nýjustu verkefnin.
+
+AI
+Gervigreind
+
+Search languages
+Leita að tungumálum
+
+No language with that name.
+Ekkert tungumál heitir þetta.
+
+Choose your language
+Veldu tungumálið þitt
+
+You can change it later in Settings, under General.
+Þú getur breytt því síðar í Stillingum, undir Almennt.
+
+Write a script that says hello
+Skrifaðu skriftu sem segir halló
+
+Here's one in Python:
+Hér er ein í Python:
+
+Save it as *hello.py*, then run it.
+Vistaðu hana sem *hello.py* og keyrðu hana svo.
+
+Save it as hello.py, then run it.
+Vistaðu hana sem hello.py og keyrðu hana svo.
+
+Example, not a real answer
+Dæmi, ekki raunverulegt svar
+
+Got an idea for dinner tonight?
+Ertu með hugmynd að kvöldmat?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Hvað með *pasta með hvítlaukssmjöri*? Það tekur um 15 mínútur og þú átt líklega flest til nú þegar.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Hvað með pasta með hvítlaukssmjöri? Það tekur um 15 mínútur og þú átt líklega flest til nú þegar.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Ýttu músinni út í hornið {0} hvenær sem er fyrir „{1}“. Til að breyta því skaltu fara í Stillingar, svo Skjáborð og dokka.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Hún er {0} á skjánum núna. Færðu þetta til og fylgstu með henni, renndu svo músinni yfir hana.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Farðu alveg út að brún skjásins {0} og haltu músinni þar augnablik.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} er tilbúið. Þetta er beta, svo það gætu verið villur.
+
+Push your mouse to the {0} edge to bring it back.
+Ýttu músinni að brúninni {0} til að fá hana aftur.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} þarf fyrst lykil. Bættu honum við í Stillingar, gervigreind.
+
+{0} is ready. Your settings stay as they are.
+{0} er tilbúið. Stillingarnar þínar haldast eins.
+
+{0}, then type an app, a file or a setting.
+{0}, skrifaðu svo forrit, skrá eða stillingu.
+
+{0} needs a key before it can answer here. 
+{0} þarf lykil áður en hægt er að svara hér. 
+
+Tap the Windows key or press {0}
+Ýttu á Windows-lykilinn eða {0}
+
+What should the {0} corner do?
+Hvað á hornið {0} að gera?
+
+Search “{0}” on the web
+Leita að „{0}“ á vefnum
+
+Windows Settings · {0}
+Windows-stillingar · {0}
+
+Clipboard · Copied {0}
+Klippiborð · Afritað {0}
+
+Updated to version {0}
+Uppfært í útgáfu {0}
+
+You have {0} monitors.
+Þú ert með {0} skjái.
+
+Start a timer for {0}
+Ræsa tímamæli: {0}
+
+You've tried {0} of {1}
+Þú hefur prófað {0} af {1}
+
+Downloading {0}… {1}%
+Sæki {0}… {1}%
+
+Folder · {0} items
+Mappa · {0} atriði
+
+Ready, {0} models
+Tilbúið, {0} líkön
+
+Close {0} Windows
+Loka {0} gluggum
+
+Downloading {0}
+Sæki {0}
+
+Processor {0}%
+Örgjörvi {0}%
+
+{0} is out now
+{0} er komið út
+
+You're on {0}
+Þú ert með {0}
+
+Storage {0}%
+Geymsla {0}%
+
+Battery {0}%
+Rafhlaða {0}%
+
+Action · {0}
+Aðgerð · {0}
+
+Starting {0}
+Ræsi {0}
+
+Version {0}
+Útgáfa {0}
+
+Memory {0}%
+Minni {0}%
+
+{0} minutes
+{0} mínútur
+
+{0} widget
+{0} græja
+
+{0} lines
+{0} línur
+
+Press {0}
+Ýttu á {0}
+
+Hide {0}
+Fela {0}
+
+Quit {0}
+Loka {0}
+
+Line {0}
+Lína {0}
+
+{0} key
+Lykill: {0}
+
+{0} of {1}
+{0} af {1}
+
+Ask {0}
+Spyrja {0}
+
+—  {0}
+—  {0}

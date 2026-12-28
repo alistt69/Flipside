@@ -1,0 +1,81 @@
+# id|its own name|region for dates|hello
+en|English|en-US|Hello
+af|Afrikaans|af-ZA|Hallo
+az|Azərbaycanca|az-Latn-AZ|Salam
+id|Bahasa Indonesia|id-ID|Halo
+ms|Bahasa Melayu|ms-MY|Helo
+jv|Basa Jawa|jv-Latn-ID|Halo
+bs|Bosanski|bs-Latn-BA|Zdravo
+ca|Català|ca-ES|Hola
+cs|Čeština|cs-CZ|Ahoj
+cy|Cymraeg|cy-GB|Helo
+da|Dansk|da-DK|Hej
+de|Deutsch|de-DE|Hallo
+et|Eesti|et-EE|Tere
+es|Español|es-ES|Hola
+eu|Euskara|eu-ES|Kaixo
+fil|Filipino|fil-PH|Kumusta
+fr|Français|fr-FR|Bonjour
+ga|Gaeilge|ga-IE|Dia duit
+gl|Galego|gl-ES|Ola
+ha|Hausa|ha-Latn-NG|Sannu
+hr|Hrvatski|hr-HR|Bok
+xh|isiXhosa|xh-ZA|Molo
+zu|isiZulu|zu-ZA|Sawubona
+is|Íslenska|is-IS|Halló
+it|Italiano|it-IT|Ciao
+sw|Kiswahili|sw-KE|Habari
+lv|Latviešu|lv-LV|Sveiki
+lb|Lëtzebuergesch|lb-LU|Moien
+lt|Lietuvių|lt-LT|Labas
+hu|Magyar|hu-HU|Szia
+nl|Nederlands|nl-NL|Hallo
+nb|Norsk|nb-NO|Hei
+uz|Oʻzbekcha|uz-Latn-UZ|Salom
+pl|Polski|pl-PL|Cześć
+pt|Português (Brasil)|pt-BR|Olá
+pt-PT|Português (Portugal)|pt-PT|Olá
+ro|Română|ro-RO|Salut
+sq|Shqip|sq-AL|Përshëndetje
+sk|Slovenčina|sk-SK|Ahoj
+sl|Slovenščina|sl-SI|Živjo
+so|Soomaali|so-SO|Salaan
+sr-Latn|Srpski (latinica)|sr-Latn-RS|Zdravo
+fi|Suomi|fi-FI|Hei
+sv|Svenska|sv-SE|Hej
+vi|Tiếng Việt|vi-VN|Xin chào
+tr|Türkçe|tr-TR|Merhaba
+yo|Yorùbá|yo-NG|Ẹ n lẹ
+el|Ελληνικά|el-GR|Γεια
+be|Беларуская|be-BY|Вітаю
+bg|Български|bg-BG|Здравей
+ky|Кыргызча|ky-KG|Салам
+mk|Македонски|mk-MK|Здраво
+mn|Монгол|mn-MN|Сайн уу
+ru|Русский|ru-RU|Привет
+sr-Cyrl|Српски (ћирилица)|sr-Cyrl-RS|Здраво
+uk|Українська|uk-UA|Привіт
+kk|Қазақша|kk-KZ|Сәлем
+hy|Հայերեն|hy-AM|Բարև
+ka|ქართული|ka-GE|გამარჯობა
+ur|اردو|ur-PK|السلام علیکم
+ar|العربية|ar-SA|مرحبا
+fa|فارسی|fa-IR|سلام
+bn|বাংলা|bn-BD|হ্যালো
+ja|日本語|ja-JP|こんにちは
+zh-Hans|简体中文|zh-CN|你好
+zh-Hant|繁體中文|zh-TW|你好
+ne|नेपाली|ne-NP|नमस्ते
+mr|मराठी|mr-IN|नमस्कार
+hi|हिन्दी|hi-IN|नमस्ते
+am|አማርኛ|am-ET|ሰላም
+gu|ગુજરાતી|gu-IN|નમસ્તે
+pa|ਪੰਜਾਬੀ|pa-IN|ਸਤ ਸ੍ਰੀ ਅਕਾਲ
+ko|한국어|ko-KR|안녕하세요
+he|עברית|he-IL|שלום
+kn|ಕನ್ನಡ|kn-IN|ನಮಸ್ಕಾರ
+km|ខ្មែរ|km-KH|សួស្តី
+ml|മലയാളം|ml-IN|നമസ്കാരം
+ta|தமிழ்|ta-IN|வணக்கம்
+te|తెలుగు|te-IN|నమస్కారం
+th|ไทย|th-TH|สวัสดี

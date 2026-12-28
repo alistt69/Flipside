@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Sticlă
+
+Frosted
+Mat
+
+Pills
+Pastile
+
+Shade
+Umbră
+
+None
+Niciunul
+
+Solid
+Plin
+
+Desktop
+Desktop
+
+File
+Fișier
+
+Edit
+Editare
+
+View
+Vizualizare
+
+Go
+Mergi la
+
+Window
+Fereastră
+
+Add AI
+Adaugă AI
+
+Update Flipside…
+Actualizează Flipside…
+
+About Flipside
+Despre Flipside
+
+About
+Despre
+
+Wallpapers…
+Imagini de fundal…
+
+Setups…
+Seturi…
+
+Settings…
+Setări…
+
+Appearance
+Aspect
+
+Report a problem…
+Raportează o problemă…
+
+Windows Settings…
+Setări Windows…
+
+Task Manager
+Manager de activități
+
+Sleep
+Repaus
+
+Restart…
+Repornire…
+
+Shut Down…
+Închidere…
+
+Lock Screen
+Blochează ecranul
+
+Quit Flipside
+Închide Flipside
+
+New Window
+Fereastră nouă
+
+Show Desktop
+Afișează desktopul
+
+New
+Nou
+
+New Tab
+Filă nouă
+
+Open…
+Deschide…
+
+Save
+Salvează
+
+Print…
+Imprimă…
+
+Close Window
+Închide fereastra
+
+Undo
+Anulează
+
+Redo
+Refă
+
+Cut
+Decupează
+
+Copy
+Copiază
+
+Paste
+Lipește
+
+Select All
+Selectează tot
+
+Find…
+Caută…
+
+Emoji & Symbols
+Emoji și simboluri
+
+Zoom In
+Mărește
+
+Zoom Out
+Micșorează
+
+Actual Size
+Dimensiune reală
+
+Reload
+Reîncarcă
+
+Full Screen
+Ecran complet
+
+All Windows
+Toate ferestrele
+
+Back
+Înapoi
+
+Forward
+Înainte
+
+Home
+Acasă
+
+Documents
+Documente
+
+Downloads
+Descărcări
+
+Pictures
+Imagini
+
+This PC
+Acest PC
+
+Recycle Bin
+Coș de reciclare
+
+Minimise
+Minimizează
+
+Restore Size
+Restabilește dimensiunea
+
+Fill Screen
+Umple ecranul
+
+Left Half
+Jumătatea stângă
+
+Right Half
+Jumătatea dreaptă
+
+Try it
+Încearcă
+
+Wallpapers that move
+Imagini de fundal care se mișcă
+
+Twenty of them, and some dance to your music.
+Sunt douăzeci, iar unele dansează pe muzica ta.
+
+Pick one
+Alege una
+
+Search everything
+Caută orice
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Apasă tasta Windows și începe să scrii. Apar aplicații, fișiere și setări.
+
+Peek at open windows
+Aruncă un ochi la ferestrele deschise
+
+Rest your mouse on an app in the dock to see its windows live.
+Ține mouse-ul pe o aplicație din dock ca să-i vezi ferestrele în direct.
+
+Wi-Fi, sound and brightness
+Wi-Fi, sunet și luminozitate
+
+They're all behind this button, with dark mode and screenshots.
+Sunt toate în spatele acestui buton, cu modul întunecat și capturile de ecran.
+
+Open it
+Deschide-l
+
+A whole new look in one click
+Un aspect complet nou cu un clic
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Un set schimbă împreună fundalul, pictogramele, dock-ul și widgeturile.
+
+See them
+Vezi-le
+
+Setups
+Seturi
+
+Set a timer by typing
+Pune un cronometru scriind
+
+Open search and type “timer 10” for ten minutes.
+Deschide căutarea și scrie „timer 10” pentru zece minute.
+
+Put a clock on your desktop
+Pune un ceas pe desktop
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Sau un calendar, o fotografie, starea PC-ului sau ceva făcut de tine.
+
+Choose widgets
+Alege widgeturi
+
+Widgets
+Widgeturi
+
+Make a folder in the dock
+Fă un dosar în dock
+
+Drag one app onto another and hold it there for a moment.
+Trage o aplicație peste alta și ține-o acolo o clipă.
+
+Change every part
+Schimbă fiecare parte
+
+Icons, dock, top bar, clock and font each have their own styles.
+Pictogramele, dock-ul, bara de sus, ceasul și fontul au stiluri proprii.
+
+Open Styles
+Deschide Stiluri
+
+Styles
+Stiluri
+
+Transparent
+Transparent
+
+Normal
+Normal
+
+Classic
+Clasic
+
+Scroll to change the volume
+Derulează ca să schimbi volumul
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Pune mouse-ul pe difuzor și învârte rotița. Clic dreapta oprește sunetul.
+
+Hot corners
+Colțuri active
+
+Push your mouse into a corner of the screen to make something happen.
+Împinge mouse-ul într-un colț al ecranului ca să se întâmple ceva.
+
+Set one up
+Setează unul
+
+Nothing
+Nimic
+
+Find what you copied earlier
+Găsește ce ai copiat mai devreme
+
+Search looks through the things you've copied too.
+Căutarea se uită și prin lucrurile pe care le-ai copiat.
+
+Clipboard
+Clipboard
+
+Keep your PC awake
+Ține PC-ul treaz
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Pornește Rămâi treaz la o descărcare lungă și nu va intra în repaus.
+
+Show me
+Arată-mi
+
+The dock can go on the side
+Dock-ul poate sta pe lateral
+
+Left or right leaves more room for tall windows.
+Stânga sau dreapta lasă mai mult loc ferestrelor înalte.
+
+Move it
+Mută-l
+
+Desktop & Dock
+Desktop și dock
+
+Bottom
+Jos
+
+Do sums in search
+Fă calcule în căutare
+
+Type something like 18*24 and press Enter to copy the answer.
+Scrie ceva ca 18*24 și apasă Enter ca să copiezi răspunsul.
+
+Sing along
+Cântă și tu
+
+The Island at the top can show the words in time with your music.
+Insula de sus poate arăta versurile în ritmul muzicii.
+
+Turn on lyrics
+Pornește versurile
+
+Island
+Insulă
+
+Right-click for more
+Clic dreapta pentru mai multe
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Dă clic dreapta pe orice din dock ca să-l fixezi, să-l închizi sau să deschizi o fereastră nouă.
+
+Ask an AI from the top bar
+Întreabă un AI din bara de sus
+
+Connect the one you already use. Nothing is sent until you ask something.
+Conectează-l pe cel pe care îl folosești deja. Nu se trimite nimic până nu întrebi ceva.
+
+Choose one
+Alege unul
+
+Another tip
+Alt sfat
+
+Got it
+Am înțeles
+
+Light
+Luminos
+
+Auto
+Automat
+
+General
+General
+
+Wallpaper
+Imagine de fundal
+
+Menu Bar
+Bară de meniu
+
+Control Centre
+Centru de control
+
+Spotlight
+Spotlight
+
+Tips
+Sfaturi
+
+Search
+Căutare
+
+Same as Windows
+La fel ca Windows
+
+Language
+Limbă
+
+Flipside's own words. Apps and Windows keep theirs.
+Doar cuvintele Flipside. Aplicațiile și Windows le păstrează pe ale lor.
+
+Open Flipside when you sign in
+Deschide Flipside la conectare
+
+Starts with Windows.
+Pornește odată cu Windows.
+
+Hide the Windows taskbar
+Ascunde bara de activități Windows
+
+It comes straight back when you quit Flipside.
+Revine imediat ce închizi Flipside.
+
+Show Flipside on every screen
+Arată Flipside pe toate ecranele
+
+The dock and the bar at the top appear on all your monitors.
+Dock-ul și bara de sus apar pe toate monitoarele tale.
+
+Hide the Windows taskbar on my other screens too
+Ascunde bara de activități Windows și pe celelalte ecrane
+
+Screenshots
+Capturi de ecran
+
+Show Flipside in screenshots and recordings
+Arată Flipside în capturi și înregistrări
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Cât timp e pornit, sticla păstrează o imagine fixă a ce e în spate și se reîmprospătează când schimbi fereastra.
+
+Puts your normal taskbar back.
+Pune la loc bara de activități obișnuită.
+
+Quit
+Închide
+
+Dark
+Întunecat
+
+Clear to frosted.
+De la clar la mat.
+
+Glass opacity
+Opacitatea sticlei
+
+Everything else
+Tot restul
+
+Icons, dock, top bar, Island, widgets, clock and font
+Pictograme, dock, bara de sus, Insula, widgeturi, ceas și font
+
+Each one has its own styles, shapes and colours.
+Fiecare are stiluri, forme și culori proprii.
+
+Dock
+Dock
+
+Show the dock
+Arată dock-ul
+
+Size
+Dimensiune
+
+Where it sits
+Unde stă
+
+Left
+Stânga
+
+Right
+Dreapta
+
+Magnification
+Mărire
+
+Hide the dock
+Ascunde dock-ul
+
+Never
+Niciodată
+
+When a window covers it
+Când îl acoperă o fereastră
+
+Always
+Mereu
+
+Covered
+Acoperit
+
+Coloured window buttons
+Butoane colorate la ferestre
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Roșu închide, galben minimizează, verde maximizează. Aplicațiile care își ascund butoanele de alte programe le păstrează pe ale lor.
+
+Open and close animations
+Animații la deschidere și închidere
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Ferestrele cresc din dock și se scurg înapoi în el. Pe ecranul principal.
+
+Never used them?
+Nu le-ai folosit niciodată?
+
+Try one out, it takes ten seconds.
+Încearcă unul, durează zece secunde.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Împinge mouse-ul într-un colț al ecranului și ține-l acolo o clipă. Se odihnesc când un joc sau un videoclip umple ecranul.
+
+Apps
+Aplicații
+
+Show window previews
+Arată previzualizări ale ferestrelor
+
+Rest the mouse on an app that's open.
+Ține mouse-ul pe o aplicație deschisă.
+
+Mark the apps that are open
+Marchează aplicațiile deschise
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Puncte, linii, strălucire sau ramă. Alege în Stiluri.
+
+Show open apps that aren't kept in the dock
+Arată aplicațiile deschise care nu sunt păstrate în dock
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Trage pictogramele ca să le rearanjezi. Ține una peste alta ca să faci un dosar. Trage una departe de dock ca să o elimini sau dă clic dreapta ca să o păstrezi.
+
+Show the menu bar
+Arată bara de meniu
+
+24-hour clock
+Ceas de 24 de ore
+
+Show seconds
+Arată secundele
+
+Other apps' tray icons
+Pictogramele din zona de notificare ale altor aplicații
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Dă clic pe « din bară ca să le arăți sau să le ascunzi. Oprirea are efect la următoarea pornire a Flipside.
+
+The Island
+Insula
+
+Show the Island
+Arată Insula
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+O pastilă mică în partea de sus a ecranului principal. Apare la muzică și volum. Ține mouse-ul pe ea ca să se deschidă.
+
+Lyrics
+Versuri
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Arată cuvintele în ritmul melodiei. Pentru asta trimite numele melodiei, artistul și durata la lrclib.net, o bibliotecă gratuită de versuri. Oprit la început.
+
+When a device connects
+Când se conectează un dispozitiv
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, un iPhone sau iPad ori orice e asociat cu acest PC. Arată numele și bateria, dacă o spune.
+
+Any device
+Orice dispozitiv
+
+Apple only
+Doar Apple
+
+Off
+Oprit
+
+Timer
+Cronometru
+
+Or open search and type “timer 10”.
+Sau deschide căutarea și scrie „timer 10”.
+
+Start a timer
+Pornește un cronometru
+
+1 minute
+1 minut
+
+5 minutes
+5 minute
+
+10 minutes
+10 minute
+
+25 minutes
+25 de minute
+
+1 hour
+1 oră
+
+Music
+Muzică
+
+Music wallpapers
+Fundaluri muzicale
+
+Eight that move to whatever your PC is playing.
+Opt care se mișcă după ce redă PC-ul.
+
+Browse
+Răsfoiește
+
+Bars and wallpapers in
+Culoarea barelor și fundalurilor
+
+The colour of everything that moves to music.
+Culoarea a tot ce se mișcă pe muzică.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Ascultă sunetul redat de PC, niciodată microfonul. Nu se înregistrează, nu se salvează și nu se trimite nimic.
+
+Tiles
+Dale
+
+Shortcut
+Comandă rapidă
+
+Opens search from anywhere.
+Deschide căutarea de oriunde.
+
+Another program is using this shortcut. Try a different one.
+Alt program folosește această combinație. Încearcă alta.
+
+Windows key opens search
+Tasta Windows deschide căutarea
+
+Tap it on its own. Shortcuts like Win+E still work.
+Apas-o singură. Combinațiile ca Win+E funcționează în continuare.
+
+Search files
+Caută fișiere
+
+Uses Windows' own index of your user folder.
+Folosește indexul Windows al dosarului tău de utilizator.
+
+Search clipboard history
+Caută în istoricul clipboardului
+
+Only if clipboard history is on in Windows (Win+V).
+Doar dacă istoricul clipboardului e pornit în Windows (Win+V).
+
+Web
+Web
+
+Search with
+Caută cu
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Un dock de sticlă, bară de meniu, centru de control și căutare pentru Windows 10 și 11.
+
+Welcome screen
+Ecran de bun venit
+
+Set everything up again, and see how it all works.
+Setează totul din nou și vezi cum funcționează.
+
+Open
+Deschide
+
+What's new
+Noutăți
+
+The newest things in Flipside, in moving pictures.
+Cele mai noi lucruri din Flipside, în imagini animate.
+
+Show
+Arată
+
+Get help, hear about new versions and show off your desktop.
+Primește ajutor, află de versiuni noi și arată-ți desktopul.
+
+Join
+Alătură-te
+
+Its files
+Fișierele lui
+
+Your settings and a log. They stay on this PC.
+Setările tale și un jurnal. Rămân pe acest PC.
+
+Updates
+Actualizări
+
+Newer versions
+Versiuni mai noi
+
+Look for new versions
+Caută versiuni noi
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Întreabă GitHub o dată pe zi care e cea mai nouă versiune. Nu se instalează nimic până nu apeși Actualizează.
+
+Everything Flipside can do that's easy to miss.
+Tot ce poate face Flipside și e ușor de ratat.
+
+Point things out
+Arată-mi lucruri
+
+A small note about something you haven't used yet. One a day at most.
+O notă mică despre ceva ce nu ai folosit încă. Cel mult una pe zi.
+
+Not tried yet
+Neîncercate încă
+
+You've used these
+Pe acestea le-ai folosit
+
+Not chosen yet
+Neales încă
+
+Show the AI button
+Arată butonul AI
+
+In the bar at the top of the screen.
+În bara din partea de sus a ecranului.
+
+Your AI
+AI-ul tău
+
+Pick who answers your questions.
+Alege cine îți răspunde la întrebări.
+
+Model
+Model
+
+Bigger models answer better and use up more.
+Modelele mai mari răspund mai bine și consumă mai mult.
+
+Checking…
+Se verifică…
+
+A separate free app. Pick its model by clicking the name in the chat.
+O aplicație separată, gratuită. Alege modelul dând clic pe nume în chat.
+
+Don't have it?
+Nu o ai?
+
+Get Ollama
+Obține Ollama
+
+Not running
+Nu rulează
+
+Running, no models yet
+Rulează, niciun model încă
+
+Ready, 1 model
+Gata, 1 model
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Cheile sunt blocate cu criptarea Windows, așa că doar contul tău Windows de pe acest PC le poate deschide. O cheie e trimisă doar companiei căreia îi aparține.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside nu trimite nimic până nu întrebi ceva, și atunci doar AI-ului ales. Nu îți salvează conversațiile, dar compania poate păstra ce trimiți. Un abonament Claude sau ChatGPT nu include o cheie, așa că alege aplicația Claude sau site-ul ChatGPT.
+
+Saved
+Salvat
+
+Flipside never shows it again.
+Flipside nu o va mai arăta.
+
+Remove
+Elimină
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Asta nu arată ca o cheie. Copiaz-o din nou și lipește-o întreagă.
+
+Windows couldn't save that key.
+Windows nu a putut salva cheia.
+
+Paste your key
+Lipește cheia ta
+
+Google gives you a key for free
+Google îți dă o cheie gratuit
+
+Make a key
+Creează o cheie
+
+Free use has a daily limit.
+Folosirea gratuită are o limită zilnică.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Crearea e gratuită. Plătești pentru fiecare întrebare, de obicei foarte puțin.
+
+See them big
+Vezi-le mari
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Răsfoiește totul pe tot ecranul, și pe cele din Wallpaper Engine.
+
+Browse everything on the whole screen.
+Răsfoiește totul pe tot ecranul.
+
+How a new one arrives
+Cum apare una nouă
+
+Between Flipside's own wallpapers.
+Între fundalurile proprii ale Flipside.
+
+Circle
+Cerc
+
+Wipe
+Ștergere
+
+Slide
+Glisare
+
+Fade
+Estompare
+
+Motion
+Mișcare
+
+Turn it off to keep the picture still. That also saves power.
+Oprește-o ca imaginea să stea pe loc. Economisește și energie.
+
+Rest when you're away
+Pauză când ești plecat/ă
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+După cinci minute fără mouse sau tastatură, lucrurile care se mișcă se opresc până te întorci. Nu și când rulează muzică sau un videoclip.
+
+Flowing colours
+Culori curgătoare
+
+Handmade
+Făcute de mână
+
+Space
+Spațiu
+
+Moves to your music
+Se mișcă pe muzica ta
+
+Colour of the music ones
+Culoarea celor muzicale
+
+It can follow the cover of the song that's playing.
+Poate urma coperta melodiei care se aude.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Acestea ascultă sunetul redat de PC, niciodată microfonul. Nu se înregistrează, nu se salvează și nu se trimite nimic.
+
+Add a video
+Adaugă un videoclip
+
+Choose a video
+Alege un videoclip
+
+Your videos
+Videoclipurile tale
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Fundalurile rulează fără sunet și fac pauză când o fereastră sau un joc acoperă ecranul.
+
+From your Wallpaper Engine
+Din Wallpaper Engine
+
+Your Steam wallpapers
+Fundalurile tale din Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Afișate mari, cu numele lor. Le redă Wallpaper Engine, așa că butonul Mișcare nu le schimbă. Tot ce e marcat pentru adulți e lăsat deoparte.
+
+From the cover
+Din copertă
+
+White
+Alb
+
+Blue
+Albastru
+
+Green
+Verde
+
+Amber
+Chihlimbar
+
+Coral
+Coral
+
+Pink
+Roz
+
+Violet
+Violet
+
+Remove from this list
+Elimină din listă
+
+Move them around
+Mută-le
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Rămân blocate pe loc până pornești asta. Trage-le unde vrei, apoi dă clic pe bifa albastră.
+
+1 line
+1 rând
+
+Change
+Schimbă
+
+Make your own
+Fă-ți propriul widget
+
+Pick what it shows, how big and in which colours.
+Alege ce arată, cât de mare și în ce culori.
+
+New widget
+Widget nou
+
+My widget
+Widgetul meu
+
+Day
+Zi
+
+Medium
+Mediu
+
+Time
+Oră
+
+Huge
+Uriaș
+
+Date
+Dată
+
+Small
+Mic
+
+Yours
+Ale tale
+
+Ready-made
+Gata făcute
+
+Colours
+Culori
+
+Photo
+Fotografie
+
+No photo yet
+Nicio fotografie încă
+
+Choose
+Alege
+
+Focus timer
+Cronometru de concentrare
+
+Minutes
+Minute
+
+World clocks
+Ceasuri din lume
+
+Middle
+Mijloc
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widgeturile stau pe fundal, în spatele ferestrelor, pe ecranul principal. Dă clic dreapta pe unul pentru mai multe.
+
+Text
+Text
+
+Six letters and digits, like FF8800
+Șase litere și cifre, ca FF8800
+
+Tall
+Înalt
+
+Big
+Mare
+
+Name
+Nume
+
+Shape
+Formă
+
+In the middle
+În mijloc
+
+Or against the left side.
+Sau lipit de partea stângă.
+
+Your own words
+Cuvintele tale
+
+Hello
+Salut
+
+Turn lyrics on under Island to see the words.
+Pornește versurile în Insulă ca să vezi cuvintele.
+
+Line
+Rând
+
+Up
+Sus
+
+Down
+Jos
+
+Add a line
+Adaugă un rând
+
+Add
+Adaugă
+
+What it shows
+Ce arată
+
+Pick a pair
+Alege o pereche
+
+Or type your own.
+Sau scrie-le pe ale tale.
+
+Finished?
+Gata?
+
+It's already on your desktop.
+E deja pe desktopul tău.
+
+Delete
+Șterge
+
+Done
+Gata
+
+Changed your mind?
+Te-ai răzgândit?
+
+Puts everything back to how it was before the last setup.
+Pune totul cum era înainte de ultimul set.
+
+Go back
+Înapoi
+
+Right-click one of yours to remove it.
+Dă clic dreapta pe unul de-al tău ca să-l elimini.
+
+Keep the way it looks now
+Păstrează aspectul de acum
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Salvează fundalul, culorile, pictogramele, dock-ul și widgeturile.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Un set schimbă fundalul, modul luminos sau întunecat, pictogramele, dock-ul și widgeturile. Aplicațiile tale și restul rămân cum sunt.
+
+Clear
+Clar
+
+Outline
+Contur
+
+Default
+Implicit
+
+Tinted
+Nuanțat
+
+Bold
+Gros
+
+Pixel
+Pixel
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Cercuri
+
+Dotted
+Punctat
+
+Squares
+Pătrate
+
+Hexagons
+Hexagoane
+
+Flowers
+Flori
+
+After hours
+După program
+
+Ink
+Cerneală
+
+Sunday paper
+Ziarul de duminică
+
+Glass tiles
+Dale de sticlă
+
+Paper
+Hârtie
+
+Red
+Roșu
+
+Sherbet
+Șerbet
+
+Butter
+Unt
+
+Mint
+Mentă
+
+Rose
+Trandafir
+
+Lilac
+Liliac
+
+Deep end
+Apă adâncă
+
+Navy
+Bleumarin
+
+Record shop
+Magazin de discuri
+
+Greenhouse
+Seră
+
+Forest
+Pădure
+
+Arcade
+Sală de jocuri
+
+Far out
+Foarte departe
+
+Bare
+Simplu
+
+No tile
+Fără dală
+
+Late shift
+Tura de noapte
+
+Glow
+Strălucire
+
+Rings
+Inele
+
+Black
+Negru
+
+Cartridge
+Cartuș
+
+Lines
+Linii
+
+Typewriter
+Mașină de scris
+
+Soft play
+Joacă moale
+
+Minimal
+Minimal
+
+Friendly
+Prietenos
+
+Cover
+Copertă
+
+Dots
+Puncte
+
+Before
+Înainte
+
+Go back to how it was
+Revino la cum era
+
+Save this one…
+Salvează-l pe acesta…
+
+Drops
+Picături
+
+Leaves
+Frunze
+
+Frame
+Ramă
+
+Roman
+Roman
+
+Digital
+Digital
+
+Clean
+Curat
+
+Bookish
+De carte
+
+Handwritten
+Scris de mână
+
+Comic
+Benzi desenate
+
+Style
+Stil
+
+Colour
+Culoare
+
+No colour
+Fără culoare
+
+Corners
+Colțuri
+
+Square to round.
+De la drepte la rotunde.
+
+Surprise me
+Surprinde-mă
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Amestecă un aspect nou. Fundalul și widgeturile rămân la locul lor.
+
+Back to normal
+Înapoi la normal
+
+Every style on this page, the way Flipside comes.
+Toate stilurile din această pagină, așa cum vine Flipside.
+
+Reset
+Resetează
+
+Icons
+Pictograme
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Punctat, Contur și Mono își arată culorile când mouse-ul e pe ele.
+
+Rounded
+Rotunjit
+
+For the Tinted style.
+Pentru stilul Nuanțat.
+
+Stretch across the screen
+Întinde pe tot ecranul
+
+From one side to the other, like a taskbar.
+Dintr-o parte în alta, ca o bară de activități.
+
+Open apps
+Aplicații deschise
+
+Mark
+Semn
+
+Turned off right now. Picking one turns them back on.
+Oprit acum. Dacă alegi unul, pornește din nou.
+
+Black or white, whichever shows best
+Negru sau alb, ce se vede mai bine
+
+Top bar
+Bara de sus
+
+Not for Shade or None.
+Nu pentru Umbră sau Niciunul.
+
+Cover takes its colour from the song that's playing.
+Copertă își ia culoarea din melodia care se aude.
+
+Always dark enough to read.
+Mereu destul de întunecat ca să citești.
+
+Widgets you've given their own colours keep them.
+Widgeturile cu culori proprii și le păstrează.
+
+Clock
+Ceas
+
+Menus, search and control centre
+Meniuri, căutare și centru de control
+
+Letters
+Litere
+
+Font
+Font
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Modul luminos și întunecat și cât de clară e sticla sunt în Aspect. Salvează tot aspectul în Seturi.
+
+The time on a glass dial.
+Ora pe un cadran de sticlă.
+
+PC stats
+Starea PC-ului
+
+Processor, memory and storage.
+Procesor, memorie și stocare.
+
+Calendar
+Calendar
+
+Today and the month around it.
+Azi și luna din jur.
+
+Now playing
+Se redă acum
+
+The song, its cover and buttons, with bars that follow the sound.
+Melodia, coperta și butoanele, cu bare care urmează sunetul.
+
+The words, in time with the song.
+Cuvintele, în ritmul melodiei.
+
+Visualizer
+Vizualizator
+
+Just the bars, moving to your music.
+Doar barele, mișcându-se pe muzica ta.
+
+Click to start. Scroll on it to change the minutes.
+Clic ca să pornești. Derulează pe el ca să schimbi minutele.
+
+The time in three places.
+Ora în trei locuri.
+
+One of your pictures, on your desktop.
+Una dintre pozele tale, pe desktop.
+
+Processor
+Procesor
+
+Memory
+Memorie
+
+Storage
+Stocare
+
+Done editing
+Gata cu editarea
+
+Edit widgets
+Editează widgeturile
+
+Hide this widget
+Ascunde acest widget
+
+Put widgets back in the corner
+Pune widgeturile înapoi în colț
+
+Widget Settings…
+Setări widgeturi…
+
+Sky
+Cer
+
+Your own
+Al tău
+
+Square
+Pătrat
+
+Wide
+Lat
+
+Music bars
+Bare muzicale
+
+Nothing playing
+Nu se redă nimic
+
+Play something in any app
+Redă ceva în orice aplicație
+
+Lyrics are off
+Versurile sunt oprite
+
+This player doesn't say where it is
+Acest player nu spune unde e
+
+Asks lrclib.net for the words of each song
+Cere de la lrclib.net versurile fiecărei melodii
+
+Turn on
+Pornește
+
+Click to stop
+Clic ca să oprești
+
+min focus
+min concentrare
+
+Tomorrow
+Mâine
+
+Yesterday
+Ieri
+
+Today
+Azi
+
+Click to choose a photo
+Clic ca să alegi o fotografie
+
+That photo isn't there any more
+Fotografia nu mai e acolo
+
+Choose a photo
+Alege o fotografie
+
+Time with seconds
+Ora cu secunde
+
+Greeting
+Salut
+
+Battery
+Baterie
+
+Song
+Melodie
+
+Artist
+Artist
+
+Large
+Mare
+
+Good night
+Noapte bună
+
+Good morning
+Bună dimineața
+
+Good afternoon
+Bună ziua
+
+Good evening
+Bună seara
+
+Plugged in
+La priză
+
+No timer
+Niciun cronometru
+
+Empty
+Gol
+
+Choose a photo…
+Alege o fotografie…
+
+Change this widget…
+Schimbă acest widget…
+
+Colour…
+Culoare…
+
+Your own…
+Al tău…
+
+Bluetooth
+Bluetooth
+
+Network
+Rețea
+
+Now Playing
+Se redă acum
+
+Dark Mode
+Mod întunecat
+
+Night Light
+Lumină de noapte
+
+Second Screen
+Al doilea ecran
+
+Screenshot
+Captură de ecran
+
+Screen Recording
+Înregistrare ecran
+
+Keep Awake
+Rămâi treaz
+
+Focus
+Concentrare
+
+Display
+Ecran
+
+Sound
+Sunet
+
+Not available
+Indisponibil
+
+On
+Pornit
+
+This screen can't be dimmed from Windows
+Acest ecran nu poate fi întunecat din Windows
+
+Edit Controls
+Editează controalele
+
+Not Playing
+Nu se redă
+
+No paired devices
+Niciun dispozitiv asociat
+
+Bluetooth is off
+Bluetooth este oprit
+
+Bluetooth Settings…
+Setări Bluetooth…
+
+Output
+Ieșire
+
+Looking for speakers…
+Se caută difuzoare…
+
+Play something and it shows up here
+Redă ceva și apare aici
+
+Time's up
+Timpul a expirat
+
+Again
+Din nou
+
+Stop
+Oprește
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Acest player nu spune unde e în melodie
+
+Stop the timer
+Oprește cronometrul
+
+Music wallpapers…
+Fundaluri muzicale…
+
+Hide the Island
+Ascunde Insula
+
+Island Settings…
+Setări Insulă…
+
+Connected
+Conectat
+
+Case
+Carcasă
+
+Empty Recycle Bin…
+Golește Coșul de reciclare…
+
+Rename…
+Redenumește…
+
+Take it apart
+Desfă dosarul
+
+Remove from Dock
+Elimină din dock
+
+Keep in Dock
+Păstrează în dock
+
+Put in a folder…
+Pune într-un dosar…
+
+New folder
+Dosar nou
+
+Show in File Explorer
+Arată în Explorer
+
+Dock Settings…
+Setări dock…
+
+Take out of the folder
+Scoate din dosar
+
+Name this folder
+Dă un nume dosarului
+
+Cancel
+Renunță
+
+Settings
+Setări
+
+Files
+Fișiere
+
+Actions
+Acțiuni
+
+Default apps
+Aplicații implicite
+
+Browser, music, player
+Browser, muzică, player
+
+Resolution, scale, HDR
+Rezoluție, scară, HDR
+
+Sound settings
+Setări sunet
+
+Speakers, microphone
+Difuzoare, microfon
+
+Wi-Fi settings
+Setări Wi-Fi
+
+Networks
+Rețele
+
+Bluetooth & devices
+Bluetooth și dispozitive
+
+Headphones, mice, phones
+Căști, mouse-uri, telefoane
+
+Background
+Fundal
+
+Dark mode, accent
+Mod întunecat, culoare de accent
+
+Themes
+Teme
+
+Windows themes
+Teme Windows
+
+Lock screen
+Ecran de blocare
+
+Picture, status
+Imagine, stare
+
+Taskbar
+Bară de activități
+
+Icons, behaviour
+Pictograme, comportament
+
+Start menu
+Meniul Start
+
+Layout, folders
+Aspect, dosare
+
+Installed apps
+Aplicații instalate
+
+Uninstall, change
+Dezinstalează, modifică
+
+Startup apps
+Aplicații la pornire
+
+What opens at sign-in
+Ce se deschide la conectare
+
+Windows Update
+Windows Update
+
+Get updates
+Obține actualizări
+
+Free up space
+Eliberează spațiu
+
+Notifications
+Notificări
+
+Alerts, do not disturb
+Alerte, nu deranja
+
+Power
+Alimentare
+
+Screen and sleep times
+Timpi pentru ecran și repaus
+
+Mouse
+Mouse
+
+Speed, buttons
+Viteză, butoane
+
+Keyboard
+Tastatură
+
+Typing, shortcuts
+Tastare, comenzi rapide
+
+Date & time
+Dată și oră
+
+Time zone, clock
+Fus orar, ceas
+
+Region, keyboards
+Regiune, tastaturi
+
+Accounts
+Conturi
+
+Your info
+Informațiile tale
+
+Privacy
+Confidențialitate
+
+Permissions
+Permisiuni
+
+Gaming
+Jocuri
+
+Game mode, captures
+Mod joc, capturi
+
+Night light settings
+Setări lumină de noapte
+
+Warmer colours
+Culori mai calde
+
+Multitasking
+Multitasking
+
+Snap, desktops
+Fixare, desktopuri
+
+About this PC
+Despre acest PC
+
+Specs, name
+Specificații, nume
+
+Troubleshoot
+Depanare
+
+Fix problems
+Rezolvă probleme
+
+Fonts
+Fonturi
+
+Add and view fonts
+Adaugă și vezi fonturi
+
+Accessibility
+Accesibilitate
+
+Text size, contrast
+Mărimea textului, contrast
+
+Printers & scanners
+Imprimante și scanere
+
+Add a printer
+Adaugă o imprimantă
+
+Private networks
+Rețele private
+
+Switch light and dark
+Comută între luminos și întunecat
+
+Warmer screen colours
+Culori de ecran mai calde
+
+Lock this PC
+Blochează acest PC
+
+Put this PC to sleep
+Pune acest PC în repaus
+
+Stop this PC sleeping, or let it sleep again
+Oprește PC-ul din a intra în repaus sau lasă-l din nou
+
+Restart
+Repornește
+
+Asks first
+Întreabă întâi
+
+Shut Down
+Închide PC-ul
+
+Empty Recycle Bin
+Golește Coșul de reciclare
+
+Capture part of the screen
+Capturează o parte din ecran
+
+Record Screen
+Înregistrează ecranul
+
+Record a video
+Înregistrează un videoclip
+
+Hide every window
+Ascunde toate ferestrele
+
+See everything that's open
+Vezi tot ce e deschis
+
+Mute
+Fără sunet
+
+Turn sound on or off
+Pornește sau oprește sunetul
+
+Play or Pause
+Redă sau pune pauză
+
+Control your music
+Controlează-ți muzica
+
+Next Track
+Piesa următoare
+
+Skip this song
+Sari peste melodie
+
+5 Minute Timer
+Cronometru de 5 minute
+
+Counts down at the top
+Numără invers sus
+
+10 Minute Timer
+Cronometru de 10 minute
+
+25 Minute Timer
+Cronometru de 25 de minute
+
+Stop Timer
+Oprește cronometrul
+
+Ends the countdown
+Încheie numărătoarea
+
+Wallpapers
+Imagini de fundal
+
+Browse them on the whole screen
+Răsfoiește-le pe tot ecranul
+
+Change the whole look with one click
+Schimbă tot aspectul cu un clic
+
+Undo Setup
+Anulează setul
+
+Go back to how your desktop was
+Revino la desktopul de dinainte
+
+Put things on your desktop, or make your own
+Pune lucruri pe desktop sau fă-le pe ale tale
+
+Show or hide the words of songs
+Arată sau ascunde versurile
+
+Focus Timer
+Cronometru de concentrare
+
+Starts the minutes you picked for the focus widget
+Pornește minutele alese pentru widgetul de concentrare
+
+Look, dock and bar
+Aspect, dock și bară
+
+Bring back the normal taskbar
+Adu înapoi bara de activități obișnuită
+
+Setup, changes the whole look
+Set, schimbă tot aspectul
+
+Calculator · Press Enter to copy
+Calculator · Apasă Enter ca să copiezi
+
+Timer · Press Enter to start
+Cronometru · Apasă Enter ca să pornești
+
+Web · Your browser
+Web · Browserul tău
+
+App
+Aplicație
+
+Search apps
+Caută aplicații
+
+Run
+Rulează
+
+Moving
+În mișcare
+
+Your Windows wallpaper
+Fundalul tău din Windows
+
+Picture
+Imagine
+
+Video
+Videoclip
+
+Asking Wallpaper Engine…
+Întrebăm Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Apare treptat, pentru că îl arată chiar Wallpaper Engine
+
+Next kind
+Tipul următor
+
+Use it
+Folosește
+
+Close
+Închide
+
+Silk
+Mătase
+
+Tide
+Maree
+
+Dunes
+Dune
+
+Fern
+Ferigă
+
+Petals
+Petale
+
+Graphite
+Grafit
+
+Cut paper
+Hârtie decupată
+
+Marbled ink
+Cerneală marmorată
+
+Retro print
+Tipar retro
+
+Black hole
+Gaură neagră
+
+Galaxy
+Galaxie
+
+Eclipse
+Eclipsă
+
+Bars
+Bare
+
+Dot matrix
+Matrice de puncte
+
+Ring
+Inel
+
+Wave
+Val
+
+Ridges
+Creste
+
+Record
+Disc
+
+Ripples
+Unduiri
+
+Skyline
+Linia orașului
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine nu a vrut să o arate. Deschide Wallpaper Engine și alege-o de acolo.
+
+This wallpaper couldn't be shown.
+Acest fundal nu a putut fi afișat.
+
+That video isn't there any more.
+Videoclipul nu mai e acolo.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows nu poate reda acest videoclip. Încearcă un MP4 (H.264).
+
+There's no picture in this video.
+Acest videoclip nu are imagine.
+
+Top left
+Stânga sus
+
+Top right
+Dreapta sus
+
+Bottom left
+Stânga jos
+
+Bottom right
+Dreapta jos
+
+All apps
+Toate aplicațiile
+
+Show the desktop
+Arată desktopul
+
+All open windows
+Toate ferestrele deschise
+
+Lock the PC
+Blochează PC-ul
+
+Push your mouse into the glowing corner
+Împinge mouse-ul în colțul care strălucește
+
+Skip
+Sari peste
+
+That's a hot corner!
+Acesta e un colț activ!
+
+You're all set
+Totul e gata
+
+Set more corners
+Setează mai multe colțuri
+
+Looking for the lyrics…
+Se caută versurile…
+
+No timed lyrics for this one
+Nu există versuri sincronizate
+
+Looking…
+Se caută…
+
+You have the newest version.
+Ai cea mai nouă versiune.
+
+Restarting…
+Se repornește…
+
+See if there's a newer Flipside.
+Vezi dacă există un Flipside mai nou.
+
+Update
+Actualizează
+
+Check
+Verifică
+
+A new version
+O versiune nouă
+
+Couldn't reach GitHub. Try again later.
+Nu s-a putut ajunge la GitHub. Încearcă mai târziu.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside nu poate schimba fișierele din dosarul său. Ia versiunea nouă de pe GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Descărcarea a venit deteriorată, așa că nu s-a schimbat nimic. Încearcă din nou.
+
+The download stopped, so nothing was changed. Try again.
+Descărcarea s-a oprit, așa că nu s-a schimbat nimic. Încearcă din nou.
+
+Flipside will be back in a moment.
+Flipside revine imediat.
+
+The update didn't work
+Actualizarea nu a reușit
+
+Would you like to update?
+Vrei să actualizezi?
+
+All your settings are just how you left them.
+Toate setările sunt exact cum le-ai lăsat.
+
+Not now
+Nu acum
+
+Yes, update
+Da, actualizează
+
+Open GitHub
+Deschide GitHub
+
+Nice
+Grozav
+
+What's new in Flipside
+Noutăți în Flipside
+
+Welcome to Flipside
+Bun venit la Flipside
+
+Continue
+Continuă
+
+Start using Flipside
+Începe să folosești Flipside
+
+How do you want it laid out?
+Cum vrei să fie aranjat?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Alege unul și privește cum se schimbă ecranul. Te poți răzgândi mai târziu în Setări.
+
+Dock and top bar
+Dock și bara de sus
+
+The full Flipside look
+Aspectul Flipside complet
+
+Just the dock
+Doar dock-ul
+
+Nothing at the top
+Nimic sus
+
+Just the top bar
+Doar bara de sus
+
+Keeps the Windows taskbar
+Păstrează bara de activități Windows
+
+Show it on
+Arată pe
+
+Every monitor
+Toate monitoarele
+
+My main monitor only
+Doar monitorul principal
+
+It comes straight back if you quit Flipside.
+Revine imediat dacă închizi Flipside.
+
+Your dock
+Dock-ul tău
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Ai ales aranjarea fără dock, așa că nu e nimic de setat aici.
+
+Show the dock after all
+Arată totuși dock-ul
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+E acum în partea de jos a ecranului. Mută acestea și privește-l, apoi treci mouse-ul peste el.
+
+How much icons grow
+Cât cresc pictogramele
+
+When your mouse is over them.
+Când mouse-ul e peste ele.
+
+Show open windows
+Arată ferestrele deschise
+
+Small live pictures when you hover over an app.
+Imagini mici în direct când treci peste o aplicație.
+
+The Island and widgets
+Insula și widgeturile
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widgeturile stau pe fundal, în spatele ferestrelor, așa că le vei vedea când termini aici.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+O pastilă sus care apare la muzică, volum și cronometre. Ține mouse-ul pe ea ca să se deschidă. Pentru un cronometru, deschide căutarea și scrie „timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Rămân blocate pe loc. Pornește asta ca să le tragi după ce termini aici, apoi dă clic pe bifa albastră ca să le blochezi din nou.
+
+Pick your look
+Alege-ți aspectul
+
+This changes the dock, the menus and every panel.
+Schimbă dock-ul, meniurile și fiecare panou.
+
+Changes Windows and your apps too.
+Schimbă și Windows și aplicațiile tale.
+
+Icon colour
+Culoarea pictogramelor
+
+Sound and everyday things
+Sunet și lucruri de zi cu zi
+
+The volume changes as you move it.
+Volumul se schimbă pe măsură ce tragi.
+
+Volume
+Volum
+
+Shortcuts like Win+E still work.
+Combinațiile ca Win+E funcționează în continuare.
+
+Red closes, yellow minimises, green fills the screen.
+Roșu închide, galben minimizează, verde umple ecranul.
+
+Windows pour into the dock
+Ferestrele se scurg în dock
+
+When you open, close or minimise them.
+Când le deschizi, le închizi sau le minimizezi.
+
+How to use it
+Cum se folosește
+
+Try them now if you like. Click anywhere else to close what opens.
+Încearcă acum dacă vrei. Dă clic oriunde altundeva ca să închizi ce s-a deschis.
+
+Tap the Windows key
+Apasă tasta Windows
+
+Click the magnifying glass at the top
+Dă clic pe lupa de sus
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Clic pe o aplicație ca să o deschizi, din nou ca să o minimizezi. Trage ca să rearanjezi, clic dreapta pentru mai multe.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Meniurile din stânga aparțin aplicației pe care o folosești. Muzica, volumul și ceasul sunt în dreapta.
+
+Control centre
+Centru de control
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Cele două comutatoare mici de lângă ceas. Sunet, luminozitate, mod întunecat și capturi de ecran.
+
+Window buttons
+Butoanele ferestrelor
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+În dreapta fiecărei ferestre. Roșu o închide, galben o minimizează, verde umple ecranul.
+
+Ask an AI
+Întreabă un AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Alege Claude, ChatGPT, Gemini, Muse sau unul care rulează pe PC-ul tău. Nu se trimite nimic până nu întrebi.
+
+Settings and quitting
+Setări și închidere
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Caută "Flipside" ca să găsești Setările sau "Închide Flipside" ca să revii la Windows normal.
+
+This is what it looks like once you've picked one.
+Așa arată după ce alegi unul.
+
+Easiest
+Cel mai ușor
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Aplicația Claude sau site-ul ChatGPT. Întrebarea se deschide acolo, gata de trimis.
+
+Free, right in the bar
+Gratuit, chiar în bară
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini cu o cheie gratuită de la Google sau Ollama, care rulează pe PC-ul tău.
+
+With your own API key
+Cu propria cheie API
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT sau Muse în bară. Le plătești pentru ce folosești.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Dă clic pe Adaugă AI în bara de sus ca să alegi. Poți sări peste asta.
+
+Ask your AI
+Întreabă AI-ul tău
+
+Allow user tracking?
+Permiți urmărirea utilizatorilor?
+
+It shows the person who makes Flipside how many people are using it.
+Îi arată celui care face Flipside câți oameni îl folosesc.
+
+What it sends
+Ce trimite
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Că Flipside e pornit, o dată la zece minute, cu versiunea și un cod aleatoriu care se schimbă la fiecare pornire.
+
+What it never sends
+Ce nu trimite niciodată
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Numele tău, fișierele tale sau orice faci pe PC. Adresa ta de internet nu se salvează.
+
+Yes, allow
+Da, permit
+
+No thanks
+Nu, mulțumesc
+
+You can change this any time in Settings, under About.
+Poți schimba asta oricând în Setări, la Despre.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Dă clic pe pictograma Flipside din colțul din stânga sus pentru Setări sau ca să închizi și să revii la Windows normal.\nPoți vedea asta din nou din Setări, la Despre.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Caută "Flipside" ca să deschizi Setările sau "Închide Flipside" ca să revii la Windows normal.\nPoți vedea asta din nou din Setări, la Despre.
+
+It didn't send. Check your internet and try again.
+Nu s-a trimis. Verifică internetul și încearcă din nou.
+
+Your complaint
+Plângerea ta
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Trimite ce scrii, versiunea Flipside și versiunea Windows. Te rugăm să nu scrii nume, parole sau ceva personal.
+
+Send
+Trimite
+
+Write a few words first.
+Scrie mai întâi câteva cuvinte.
+
+Sending…
+Se trimite…
+
+Something wrong?
+Ceva nu merge?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Spune-i celui care face Flipside. Se citesc toate, dar nu se poate răspunde de aici.
+
+Complaints
+Plângeri
+
+Test
+Test
+
+Server and Clients
+Server și clienți
+
+Find in All Scripts
+Caută în toate scripturile
+
+Recent places
+Locuri recente
+
+Play
+Redă
+
+Play or Stop
+Redă sau oprește
+
+Pause
+Pauză
+
+Next Frame
+Cadrul următor
+
+Build Settings…
+Setări de build…
+
+Build and Run
+Build și rulare
+
+Recent projects
+Proiecte recente
+
+Start Debugging
+Pornește depanarea
+
+Run Without Debugging
+Rulează fără depanare
+
+Command Palette…
+Paletă de comenzi…
+
+Go to File…
+Mergi la fișier…
+
+Find in All Files
+Caută în toate fișierele
+
+Render
+Randare
+
+Render Image
+Randează imaginea
+
+Render Animation
+Randează animația
+
+Play Animation
+Redă animația
+
+Recent files
+Fișiere recente
+
+Speakers
+Difuzoare
+
+Not connected
+Neconectat
+
+Data
+Date
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Ștergi definitiv tot din Coșul de reciclare? Nu se poate anula.
+
+Restart your PC now? Save your work first.
+Repornești PC-ul acum? Salvează-ți mai întâi lucrul.
+
+Shut down your PC now? Save your work first.
+Închizi PC-ul acum? Salvează-ți mai întâi lucrul.
+
+Stopped.
+Oprit.
+
+Choose your AI
+Alege-ți AI-ul
+
+Switch AI
+Schimbă AI-ul
+
+Try again
+Încearcă din nou
+
+Settings, AI
+Setări, AI
+
+AI settings
+Setări AI
+
+Google gives you one free.
+Google îți dă una gratuit.
+
+Making one is free, then you pay for what you use.
+Crearea e gratuită, apoi plătești pentru ce folosești.
+
+Add key
+Adaugă cheie
+
+Ask, and it opens in Claude
+Întreabă și se deschide în Claude
+
+Ask, and it opens in ChatGPT
+Întreabă și se deschide în ChatGPT
+
+Claude app
+Aplicația Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Gratuit, fără cheie. Îți deschide întrebarea în aplicația sau pe site-ul Claude.
+
+ChatGPT website
+Site-ul ChatGPT
+
+Free, no key. Opens your question in your browser.
+Gratuit, fără cheie. Îți deschide întrebarea în browser.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Gratuit, fără cheie. Rulează pe PC-ul tău, așa că nimic nu pleacă de acolo.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Are nevoie de o cheie. Google are un nivel gratuit și poate folosi ce scrii acolo ca să-și îmbunătățească produsele.
+
+Get a key
+Obține o cheie
+
+Needs an API key. You pay Anthropic for what you use.
+Are nevoie de o cheie API. Plătești Anthropic pentru ce folosești.
+
+Needs an API key. You pay OpenAI for what you use.
+Are nevoie de o cheie API. Plătești OpenAI pentru ce folosești.
+
+Needs an API key. You pay Meta for what you use.
+Are nevoie de o cheie API. Plătești Meta pentru ce folosești.
+
+Counting
+Numărare
+
+Count me
+Numără-mă
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Îi arată celui care face Flipside că încă o copie e pornită și ce versiune. Nu spune niciodată cine ești.
+
+left
+stânga
+
+right
+dreapta
+
+bottom
+jos
+
+top left
+stânga sus
+
+top right
+dreapta sus
+
+bottom left
+stânga jos
+
+bottom right
+dreapta jos
+
+Folder
+Dosar
+
+Speaks your language
+Vorbește limba ta
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Alege-o în Setări, la General. Și o dată pe zi, o notă mică îți arată ceva ce nu ai încercat încă.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Seturile schimbă împreună fundalul, culorile, pictogramele, dock-ul și widgeturile. Le găsești în Setări, la Seturi, și poți reveni oricând.
+
+Make every part your own
+Fă fiecare parte a ta
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Unsprezece stiluri de pictograme, opt forme și stiluri separate pentru dock, bara de sus, Insulă, widgeturi, ceas și font. Setări, apoi Stiluri.
+
+See your wallpapers big
+Vezi-ți fundalurile mari
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Dă clic pe sigla Flipside, apoi pe Imagini de fundal. Sunt acolo și cele din Wallpaper Engine, dacă îl ai.
+
+Says hello to your AirPods
+Îți salută AirPods-urile
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Când se conectează AirPods, un iPhone sau orice ai asociat, Insula îl arată, cu bateria dacă o spune. Setări, apoi Insulă.
+
+Lyrics, and wallpapers that hear music
+Versuri și fundaluri care aud muzica
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Ține mouse-ul pe Insulă pentru un player complet. Versurile sunt oprite până le pornești. Opt fundaluri noi se mișcă pe muzica ta.
+
+Make your own widgets
+Fă-ți propriile widgeturi
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Alege ce arată și dă-i fiecăruia culorile lui. Mai sunt Se redă acum, un cronometru de concentrare, ceasuri din lume și o fotografie.
+
+Dotted icons and folders
+Pictograme punctate și dosare
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Pictogramele punctate se aprind în toate culorile sub mouse. Trage o aplicație peste alta în dock ca să faci un dosar.
+
+For people who make things
+Pentru cei care creează lucruri
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender și VS Code au propriul meniu în bara de sus. Dă clic dreapta pe unul în dock pentru cele mai recente proiecte.
+
+AI
+AI
+
+Search languages
+Caută limbi
+
+No language with that name.
+Nicio limbă cu acest nume.
+
+Choose your language
+Alege-ți limba
+
+You can change it later in Settings, under General.
+O poți schimba mai târziu în Setări, la General.
+
+Write a script that says hello
+Scrie un script care spune salut
+
+Here's one in Python:
+Iată unul în Python:
+
+Save it as *hello.py*, then run it.
+Salvează-l ca *hello.py*, apoi rulează-l.
+
+Save it as hello.py, then run it.
+Salvează-l ca hello.py, apoi rulează-l.
+
+Example, not a real answer
+Exemplu, nu un răspuns real
+
+Got an idea for dinner tonight?
+Ai vreo idee pentru cina de azi?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Ce zici de *paste cu unt și usturoi*? Durează vreo 15 minute și probabil ai deja aproape tot.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Ce zici de paste cu unt și usturoi? Durează vreo 15 minute și probabil ai deja aproape tot.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Împinge oricând în colțul din {0} pentru „{1}”. Ca să schimbi, mergi la Setări, apoi Desktop și dock.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+E acum în partea de {0} a ecranului. Mută acestea și privește-l, apoi treci mouse-ul peste el.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Mergi până la marginea din {0} a ecranului și ține mouse-ul acolo o clipă.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} e gata. E o versiune beta, așa că poate avea câteva erori.
+
+Push your mouse to the {0} edge to bring it back.
+Împinge mouse-ul la marginea din {0} ca să-l aduci înapoi.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} are nevoie întâi de o cheie. Adaugă una în Setări, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} e gata. Setările tale rămân cum sunt.
+
+{0}, then type an app, a file or a setting.
+{0}, apoi scrie o aplicație, un fișier sau o setare.
+
+{0} needs a key before it can answer here. 
+{0} are nevoie de o cheie înainte să răspundă aici. 
+
+Tap the Windows key or press {0}
+Apasă tasta Windows sau {0}
+
+What should the {0} corner do?
+Ce să facă colțul din {0}?
+
+Search “{0}” on the web
+Caută „{0}” pe web
+
+Windows Settings · {0}
+Setări Windows · {0}
+
+Clipboard · Copied {0}
+Clipboard · Copiat {0}
+
+Updated to version {0}
+Actualizat la versiunea {0}
+
+You have {0} monitors.
+Ai {0} monitoare.
+
+Start a timer for {0}
+Pornește un cronometru de {0}
+
+You've tried {0} of {1}
+Ai încercat {0} din {1}
+
+Downloading {0}… {1}%
+Se descarcă {0}… {1}%
+
+Folder · {0} items
+Dosar · {0} elemente
+
+Ready, {0} models
+Gata, {0} modele
+
+Close {0} Windows
+Închide {0} ferestre
+
+Downloading {0}
+Se descarcă {0}
+
+Processor {0}%
+Procesor {0}%
+
+{0} is out now
+A apărut {0}
+
+You're on {0}
+Ai versiunea {0}
+
+Storage {0}%
+Stocare {0}%
+
+Battery {0}%
+Baterie {0}%
+
+Action · {0}
+Acțiune · {0}
+
+Starting {0}
+Se pornește {0}
+
+Version {0}
+Versiunea {0}
+
+Memory {0}%
+Memorie {0}%
+
+{0} minutes
+{0} minute
+
+{0} widget
+Widget {0}
+
+{0} lines
+{0} rânduri
+
+Press {0}
+Apasă {0}
+
+Hide {0}
+Ascunde {0}
+
+Quit {0}
+Închide {0}
+
+Line {0}
+Rândul {0}
+
+{0} key
+Cheie {0}
+
+{0} of {1}
+{0} din {1}
+
+Ask {0}
+Întreabă {0}
+
+—  {0}
+—  {0}

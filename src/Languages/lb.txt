@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Glas
+
+Frosted
+Matt
+
+Pills
+Kapsel
+
+Shade
+Schiet
+
+None
+Keen
+
+Solid
+Voll
+
+Desktop
+Schreifdësch
+
+File
+Datei
+
+Edit
+Änneren
+
+View
+Usiicht
+
+Go
+Goen
+
+Window
+Fënster
+
+Add AI
+KI derbäisetzen
+
+Update Flipside…
+Flipside aktualiséieren…
+
+About Flipside
+Iwwer Flipside
+
+About
+Iwwer
+
+Wallpapers…
+Hannergrënn…
+
+Setups…
+Kombinatiounen…
+
+Settings…
+Astellungen…
+
+Appearance
+Ausgesinn
+
+Report a problem…
+E Problem mellen…
+
+Windows Settings…
+Windows-Astellungen…
+
+Task Manager
+Task-Manager
+
+Sleep
+Schlofen
+
+Restart…
+Nei starten…
+
+Shut Down…
+Ausschalten…
+
+Lock Screen
+Ecran spären
+
+Quit Flipside
+Flipside zoumaachen
+
+New Window
+Nei Fënster
+
+Show Desktop
+Schreifdësch weisen
+
+New
+Nei
+
+New Tab
+Neien Tab
+
+Open…
+Opmaachen…
+
+Save
+Späicheren
+
+Print…
+Drécken…
+
+Close Window
+Fënster zoumaachen
+
+Undo
+Réckgängeg
+
+Redo
+Widderhuelen
+
+Cut
+Ausschneiden
+
+Copy
+Kopéieren
+
+Paste
+Apechen
+
+Select All
+Alles auswielen
+
+Find…
+Sichen…
+
+Emoji & Symbols
+Emojien a Symboler
+
+Zoom In
+Vergréisseren
+
+Zoom Out
+Verklengeren
+
+Actual Size
+Richteg Gréisst
+
+Reload
+Nei lueden
+
+Full Screen
+Ganzen Ecran
+
+All Windows
+All Fënsteren
+
+Back
+Zréck
+
+Forward
+No vir
+
+Home
+Doheem
+
+Documents
+Dokumenter
+
+Downloads
+Downloads
+
+Pictures
+Biller
+
+This PC
+Dëse PC
+
+Recycle Bin
+Poubelle
+
+Minimise
+Minimiséieren
+
+Restore Size
+Gréisst zrécksetzen
+
+Fill Screen
+Ecran fëllen
+
+Left Half
+Lénks Halschent
+
+Right Half
+Riets Halschent
+
+Try it
+Probéieren
+
+Wallpapers that move
+Hannergrënn, déi sech beweegen
+
+Twenty of them, and some dance to your music.
+Et ginn der zwanzeg, an e puer danze mat denger Musek.
+
+Pick one
+Eng eraussichen
+
+Search everything
+Sich no allem
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Dréck d’Windows-Tast a fänk un ze tippen. Appen, Dateien an Astellungen kommen all.
+
+Peek at open windows
+Kuck an deng oppe Fënsteren
+
+Rest your mouse on an app in the dock to see its windows live.
+Hal d’Maus iwwer eng App am Dock, fir hir Fënsteren live ze gesinn.
+
+Wi-Fi, sound and brightness
+Wi-Fi, Toun an Hellegkeet
+
+They're all behind this button, with dark mode and screenshots.
+Alles ass hannert dësem Knäppchen, mam donkele Modus a mat Screenshots.
+
+Open it
+Opmaachen
+
+A whole new look in one click
+E ganz neien Ausgesinn mat engem Klick
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Eng Kombinatioun ännert Hannergrond, Symboler, Dock a Widgeten zesummen.
+
+See them
+Kucken
+
+Setups
+Kombinatiounen
+
+Set a timer by typing
+Stell en Timer andeems de tipps
+
+Open search and type “timer 10” for ten minutes.
+Maach d’Sich op an tipp “timer 10” fir zéng Minutten.
+
+Put a clock on your desktop
+Setz eng Auer op de Schreifdësch
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Oder e Kalenner, eng Foto, wéi et dem PC geet, oder eppes Eegenes.
+
+Choose widgets
+Widgeten eraussichen
+
+Widgets
+Widgeten
+
+Make a folder in the dock
+Maach en Dossier am Dock
+
+Drag one app onto another and hold it there for a moment.
+Zéi eng App op eng aner an hal se do e Moment.
+
+Change every part
+Änner all Deel
+
+Icons, dock, top bar, clock and font each have their own styles.
+Symboler, Dock, déi iewescht Läischt, Auer a Schrëft hunn hir eege Stiler.
+
+Open Styles
+Stiler opmaachen
+
+Styles
+Stiler
+
+Transparent
+Duerchsiichteg
+
+Normal
+Normal
+
+Classic
+Klassesch
+
+Scroll to change the volume
+Dréin, fir de Volume ze änneren
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Hal d’Maus op de Lautsprecher an dréi um Rad. Riets klicken mécht en stomm.
+
+Hot corners
+Aktiv Ecker
+
+Push your mouse into a corner of the screen to make something happen.
+Dréck d’Maus an en Eck vum Ecran an et geschitt eppes.
+
+Set one up
+Een astellen
+
+Nothing
+Näischt
+
+Find what you copied earlier
+Fann, wat s de virdru kopéiert hues
+
+Search looks through the things you've copied too.
+D’Sich kuckt och duerch Saachen, déi s de kopéiert hues.
+
+Clipboard
+Zwëschenoflag
+
+Keep your PC awake
+Hal de PC wakreg
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Maach „Wakreg bleiwen“ un fir e laangen Download, da schléift en net an.
+
+Show me
+Weis mer et
+
+The dock can go on the side
+Den Dock kann op der Säit sëtzen
+
+Left or right leaves more room for tall windows.
+Lénks oder riets léisst méi Plaz fir héich Fënsteren.
+
+Move it
+Réckelen
+
+Desktop & Dock
+Schreifdësch an Dock
+
+Bottom
+Ënnen
+
+Do sums in search
+Rechen an der Sich
+
+Type something like 18*24 and press Enter to copy the answer.
+Tipp eppes wéi 18*24 an dréck Enter, fir d’Äntwert ze kopéieren.
+
+Sing along
+Sang mat
+
+The Island at the top can show the words in time with your music.
+D’Insel uewen kann d’Wierder zäitgläich mat denger Musek weisen.
+
+Turn on lyrics
+Songtexter umaachen
+
+Island
+Insel
+
+Right-click for more
+Riets klicken fir méi
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Klick riets op iergendeppes am Dock, fir et unzepinnen, zouzemaachen oder eng nei Fënster opzemaachen.
+
+Ask an AI from the top bar
+Fro eng KI vun der ieweschter Läischt aus
+
+Connect the one you already use. Nothing is sent until you ask something.
+Verbann déi, déi s de scho benotz. Näischt gëtt geschéckt, bis de frees.
+
+Choose one
+Eng eraussichen
+
+Another tip
+Nach en Tipp
+
+Got it
+Verstanen
+
+Light
+Hell
+
+Auto
+Automatesch
+
+General
+Allgemeng
+
+Wallpaper
+Hannergrond
+
+Menu Bar
+Menüläischt
+
+Control Centre
+Kontrollzentrum
+
+Spotlight
+Spotlight
+
+Tips
+Tipps
+
+Search
+Sich
+
+Same as Windows
+Wéi Windows
+
+Language
+Sprooch
+
+Flipside's own words. Apps and Windows keep theirs.
+Nëmme Flipside seng eege Wierder. Appen a Windows behalen hir.
+
+Open Flipside when you sign in
+Flipside beim Umelle opmaachen
+
+Starts with Windows.
+Start zesumme mat Windows.
+
+Hide the Windows taskbar
+Windows-Taskläischt verstoppen
+
+It comes straight back when you quit Flipside.
+Se kënnt zréck, soubal s de Flipside zoumécht.
+
+Show Flipside on every screen
+Flipside op all Ecran weisen
+
+The dock and the bar at the top appear on all your monitors.
+Den Dock an d’Läischt uewen sinn op all dengen Ecranen.
+
+Hide the Windows taskbar on my other screens too
+D’Windows-Taskläischt och op den aneren Ecranen verstoppen
+
+Screenshots
+Screenshots
+
+Show Flipside in screenshots and recordings
+Flipside a Screenshots an Opnamen weisen
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Wann dëst un ass, behält d’Glas e festt Bild vun deem, wat hannendrun ass, a frëscht et op, wann s de d’Fënster wiessels.
+
+Puts your normal taskbar back.
+Bréngt deng normal Taskläischt zréck.
+
+Quit
+Zoumaachen
+
+Dark
+Däischter
+
+Clear to frosted.
+Vu kloer bis matt.
+
+Glass opacity
+Glasdéckt
+
+Everything else
+Alles aneres
+
+Icons, dock, top bar, Island, widgets, clock and font
+Symboler, Dock, iewescht Läischt, Insel, Widgeten, Auer a Schrëft
+
+Each one has its own styles, shapes and colours.
+Jidderee huet seng eege Stiler, Formen a Faarwen.
+
+Dock
+Dock
+
+Show the dock
+Dock weisen
+
+Size
+Gréisst
+
+Where it sits
+Wou e sëtzt
+
+Left
+Lénks
+
+Right
+Riets
+
+Magnification
+Vergréisserung
+
+Hide the dock
+Dock verstoppen
+
+Never
+Ni
+
+When a window covers it
+Wann eng Fënster en ofdeckt
+
+Always
+Ëmmer
+
+Covered
+Ofgedeckt
+
+Coloured window buttons
+Faarweg Fënsterknäppercher
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Rout mécht zou, giel minimiséiert, gréng maximéiert. Appen, déi hir Knäppercher virun anere Programmer verstoppen, behalen hir eegen.
+
+Open and close animations
+Animatiounen beim Op- an Zoumaachen
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Fënsteren wuessen aus dem Dock a fléissen erëm dran zréck. Op dengem Haaptecran.
+
+Never used them?
+Nach ni een benotzt?
+
+Try one out, it takes ten seconds.
+Probéier een, dat dauert zéng Sekonnen.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Dréck d’Maus an en Eck vum Ecran an hal se do e Moment. Si raschten, wann e Spill oder Video den Ecran fëllt.
+
+Apps
+Appen
+
+Show window previews
+Fënster-Virschau weisen
+
+Rest the mouse on an app that's open.
+Hal d’Maus iwwer eng oppen App.
+
+Mark the apps that are open
+Oppen Appen markéieren
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Punkten, Linnen, Glanz oder Kader. Eraussichen ënner Stiler.
+
+Show open apps that aren't kept in the dock
+Oppen Appen weisen, déi net am Dock bleiwen
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Zéi Symboler, fir se ëmzesetzen. Hal eent iwwer en anert fir en Dossier. Zéi eent aus dem Dock, fir et ewechzehuelen, oder klick riets, fir et ze halen.
+
+Show the menu bar
+Menüläischt weisen
+
+24-hour clock
+24-Stonnen-Auer
+
+Show seconds
+Sekonnen weisen
+
+Other apps' tray icons
+Symboler vun aneren Appen
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Klick op « an der Läischt, fir se ze weisen oder ze verstoppen. Dëst auszeschalten zielt, wann Flipside déi nächst Kéier start.
+
+The Island
+D’Insel
+
+Show the Island
+Insel weisen
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Eng kleng Kapsel uewen um Haaptecran. Si kënnt eraus fir Musek a Volume. Hal d’Maus driwwer, fir se opzemaachen.
+
+Lyrics
+Songtexter
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Weist d’Wierder zäitgläich mam Lidd. Dofir schéckt et Numm, Interpret a Längt vum Lidd un lrclib.net, eng gratis Bibliothéik fir Songtexter. Am Ufank aus.
+
+When a device connects
+Wann en Apparat sech verbënnt
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, en iPhone oder iPad, oder alles, wat mat dësem PC gekoppelt ass. Weist den Numm, an d’Batterie, wa bekannt.
+
+Any device
+All Apparat
+
+Apple only
+Nëmmen Apple
+
+Off
+Aus
+
+Timer
+Timer
+
+Or open search and type “timer 10”.
+Oder maach d’Sich op an tipp “timer 10”.
+
+Start a timer
+Timer starten
+
+1 minute
+1 Minutt
+
+5 minutes
+5 Minutten
+
+10 minutes
+10 Minutten
+
+25 minutes
+25 Minutten
+
+1 hour
+1 Stonn
+
+Music
+Musek
+
+Music wallpapers
+Musek-Hannergrënn
+
+Eight that move to whatever your PC is playing.
+Aacht, déi sech zu deem beweegen, wat däi PC spillt.
+
+Browse
+Duerchkucken
+
+Bars and wallpapers in
+Faarf vun de Balken an Hannergrënn
+
+The colour of everything that moves to music.
+D’Faarf vun allem, wat sech zur Musek beweegt.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Si lauschteren dem Toun, deen däi PC spillt, ni engem Mikro. Näischt gëtt opgeholl, gespäichert oder geschéckt.
+
+Tiles
+Kachelen
+
+Shortcut
+Ofkierzung
+
+Opens search from anywhere.
+Mécht d’Sich vun iwwerall op.
+
+Another program is using this shortcut. Try a different one.
+En anere Programm benotzt dës Ofkierzung. Probéier eng aner.
+
+Windows key opens search
+Windows-Tast mécht d’Sich op
+
+Tap it on its own. Shortcuts like Win+E still work.
+Dréck se eleng. Ofkierzunge wéi Win+E funktionéieren nach ëmmer.
+
+Search files
+Dateie sichen
+
+Uses Windows' own index of your user folder.
+Benotzt Windows sengen eegenen Index vun dengem Benotzerdossier.
+
+Search clipboard history
+An der Zwëschenoflag sichen
+
+Only if clipboard history is on in Windows (Win+V).
+Nëmmen, wann de Verlaf vun der Zwëschenoflag a Windows un ass (Win+V).
+
+Web
+Web
+
+Search with
+Siche mat
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+E Glas-Dock, Menüläischt, Kontrollzentrum a Sich fir Windows 10 an 11.
+
+Welcome screen
+Wëllkommensecran
+
+Set everything up again, and see how it all works.
+Stell alles nach eng Kéier an a kuck, wéi et funktionéiert.
+
+Open
+Opmaachen
+
+What's new
+Wat ass nei
+
+The newest things in Flipside, in moving pictures.
+Dat Neist a Flipside, a bewegte Biller.
+
+Show
+Weisen
+
+Get help, hear about new versions and show off your desktop.
+Kritt Hëllef, héiert vun neie Versiounen a weist äre Schreifdësch.
+
+Join
+Matmaachen
+
+Its files
+Seng Dateien
+
+Your settings and a log. They stay on this PC.
+Deng Astellungen an e Protokoll. Si bleiwen op dësem PC.
+
+Updates
+Aktualiséierungen
+
+Newer versions
+Méi nei Versiounen
+
+Look for new versions
+No neie Versioune sichen
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Freet GitHub eemol am Dag, wat déi neist Versioun ass. Näischt gëtt installéiert, bis de op Aktualiséieren drécks.
+
+Everything Flipside can do that's easy to miss.
+Alles, wat Flipside kann a wat een einfach verpasst.
+
+Point things out
+Weis mer Saachen
+
+A small note about something you haven't used yet. One a day at most.
+Eng kleng Notiz iwwer eppes, wat s de nach net benotzt hues. Héchstens eng am Dag.
+
+Not tried yet
+Nach net probéiert
+
+You've used these
+Dës hues de benotzt
+
+Not chosen yet
+Nach net erausgesicht
+
+Show the AI button
+KI-Knäppche weisen
+
+In the bar at the top of the screen.
+An der Läischt uewen um Ecran.
+
+Your AI
+Deng KI
+
+Pick who answers your questions.
+Sich eraus, wien deng Froen beäntwert.
+
+Model
+Modell
+
+Bigger models answer better and use up more.
+Méi grouss Modeller äntweren besser a verbrauchen méi.
+
+Checking…
+Gëtt nogekuckt…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Eng separat gratis App. Sich hire Modell eraus, andeems de am Chat op den Numm klicks.
+
+Don't have it?
+Hues de se net?
+
+Get Ollama
+Ollama kréien
+
+Not running
+Leeft net
+
+Running, no models yet
+Leeft, nach keng Modeller
+
+Ready, 1 model
+Prett, 1 Modell
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Schlëssele gi mat der Verschlësselung vu Windows gespaart, sou datt nëmmen däi Windows-Kont op dësem PC se opmaache kann. E Schlëssel gëtt nëmmen un déi Firma geschéckt, där en gehéiert.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside schéckt näischt, bis de eppes frees, an dann nëmmen un déi KI, déi s de erausgesicht hues. Et späichert deng Chatten net, mee déi Firma ka behalen, wat s de schécks. En Abo vu Claude oder ChatGPT huet kee Schlëssel, dofir sich fir déi d’Claude-App oder d’ChatGPT-Websäit eraus.
+
+Saved
+Gespäichert
+
+Flipside never shows it again.
+Flipside weist en ni méi.
+
+Remove
+Ewechhuelen
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Dat gesäit net aus wéi e Schlëssel. Kopéier en nach eng Kéier a pech en ganz an.
+
+Windows couldn't save that key.
+Windows konnt dee Schlëssel net späicheren.
+
+Paste your key
+Pech däi Schlëssel an
+
+Google gives you a key for free
+Google gëtt dir e gratis Schlëssel
+
+Make a key
+Schlëssel maachen
+
+Free use has a daily limit.
+Gratis Benotzung huet eng Grenz pro Dag.
+
+Making one is free. You pay for each question, usually a tiny amount.
+En ze maachen ass gratis. Du bezils pro Fro, meeschtens ganz wéineg.
+
+See them big
+Kuck se a grouss
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Kuck se all am ganzen Ecran duerch, och déi aus dengem Wallpaper Engine.
+
+Browse everything on the whole screen.
+Kuck se all am ganzen Ecran duerch.
+
+How a new one arrives
+Wéi en neien erakënnt
+
+Between Flipside's own wallpapers.
+Tëscht Flipside sengen eegenen Hannergrënn.
+
+Circle
+Krees
+
+Wipe
+Wëschen
+
+Slide
+Rutschen
+
+Fade
+Verblaassen
+
+Motion
+Beweegung
+
+Turn it off to keep the picture still. That also saves power.
+Maach dëst aus, fir d’Bild roueg ze halen. Dat spuert och Stroum.
+
+Rest when you're away
+Raschten, wann s de net do bass
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+No fënnef Minutten ouni Maus oder Tastatur bleiwe beweeglech Saachen stoen, bis de zréck bass. Net, wann Musek oder e Video leeft.
+
+Flowing colours
+Faarwen, déi fléissen
+
+Handmade
+Handgemaach
+
+Space
+Weltall
+
+Moves to your music
+Beweege sech zu denger Musek
+
+Colour of the music ones
+Faarf vun de Musek-Hannergrënn
+
+It can follow the cover of the song that's playing.
+Si ka sech no der Hüll vum aktuelle Lidd riichten.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Dës lauschteren dem Toun, deen däi PC spillt, ni engem Mikro. Näischt gëtt opgeholl, gespäichert oder geschéckt.
+
+Add a video
+Video derbäisetzen
+
+Choose a video
+Video eraussichen
+
+Your videos
+Deng Videoen
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Hannergrënn lafen ouni Toun a paus, wann eng Fënster oder e Spill den Ecran ofdeckt.
+
+From your Wallpaper Engine
+Aus dengem Wallpaper Engine
+
+Your Steam wallpapers
+Deng Steam-Hannergrënn
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+A grouss gewisen, mat hiren Nimm. Wallpaper Engine spillt se, dofir ännert de Schalter Beweegung se net. Alles, wat fir Erwuessener markéiert ass, ass ewechgelooss.
+
+From the cover
+Vun der Hüll
+
+White
+Wäiss
+
+Blue
+Blo
+
+Green
+Gréng
+
+Amber
+Bernstein
+
+Coral
+Korall
+
+Pink
+Rosa
+
+Violet
+Violett
+
+Remove from this list
+Aus dëser Lëscht huelen
+
+Move them around
+Se ronderëm réckelen
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Si si fest op hirer Plaz, bis de dëst umécht. Zéi se, wou s de wëlls, a klick dann op dat bloot Heekchen.
+
+1 line
+1 Zeil
+
+Change
+Änneren
+
+Make your own
+Maach däin eegenen
+
+Pick what it shows, how big and in which colours.
+Sich eraus, wat e weist, wéi grouss en ass a wéi eng Faarwen en huet.
+
+New widget
+Neie Widget
+
+My widget
+Mäi Widget
+
+Day
+Dag
+
+Medium
+Mëttel
+
+Time
+Zäit
+
+Huge
+Risegrouss
+
+Date
+Datum
+
+Small
+Kleng
+
+Yours
+Deng
+
+Ready-made
+Fäerdeg
+
+Colours
+Faarwen
+
+Photo
+Foto
+
+No photo yet
+Nach keng Foto
+
+Choose
+Eraussichen
+
+Focus timer
+Fokus-Timer
+
+Minutes
+Minutten
+
+World clocks
+Weltaueren
+
+Middle
+Mëtt
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widgete sëtzen op dengem Hannergrond, hannert de Fënsteren, um Haaptecran. Klick riets op een fir méi.
+
+Text
+Text
+
+Six letters and digits, like FF8800
+Sechs Buschtawen an Zifferen, wéi FF8800
+
+Tall
+Héich
+
+Big
+Grouss
+
+Name
+Numm
+
+Shape
+Form
+
+In the middle
+An der Mëtt
+
+Or against the left side.
+Oder un der lénkser Säit.
+
+Your own words
+Deng eege Wierder
+
+Hello
+Moien
+
+Turn lyrics on under Island to see the words.
+Maach d’Songtexter ënner Insel un, fir d’Wierder ze gesinn.
+
+Line
+Zeil
+
+Up
+Erop
+
+Down
+Erof
+
+Add a line
+Zeil derbäisetzen
+
+Add
+Derbäisetzen
+
+What it shows
+Wat e weist
+
+Pick a pair
+Sich e Puer eraus
+
+Or type your own.
+Oder tipp deng eegen.
+
+Finished?
+Fäerdeg?
+
+It's already on your desktop.
+En ass schonn op dengem Schreifdësch.
+
+Delete
+Läschen
+
+Done
+Fäerdeg
+
+Changed your mind?
+Hues de et dir anescht iwwerluecht?
+
+Puts everything back to how it was before the last setup.
+Setzt alles zréck, wéi et virun der leschter Kombinatioun war.
+
+Go back
+Zréckgoen
+
+Right-click one of yours to remove it.
+Klick riets op eng vun dengen, fir se ewechzehuelen.
+
+Keep the way it looks now
+Den aktuellen Ausgesinn halen
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Späichert Hannergrond, Faarwen, Symboler, Dock a Widgeten.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Eng Kombinatioun ännert Hannergrond, hellen oder donkele Modus, Symboler, Dock a Widgeten. Deng Appen an alles aneres bleiwen, wéi se sinn.
+
+Clear
+Kloer
+
+Outline
+Ëmrëss
+
+Default
+Standard
+
+Tinted
+Gefierft
+
+Bold
+Fett
+
+Pixel
+Pixel
+
+Pastel
+Pastell
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Kreeser
+
+Dotted
+Gepunkt
+
+Squares
+Véierecker
+
+Hexagons
+Sechsecker
+
+Flowers
+Blummen
+
+After hours
+Nom Schluss
+
+Ink
+Tënt
+
+Sunday paper
+Sonndeszeitung
+
+Glass tiles
+Glaskachelen
+
+Paper
+Pabeier
+
+Red
+Rout
+
+Sherbet
+Sorbet
+
+Butter
+Botter
+
+Mint
+Mënz
+
+Rose
+Rous
+
+Lilac
+Flieder
+
+Deep end
+Déift Waasser
+
+Navy
+Donkelblo
+
+Record shop
+Plackebuttek
+
+Greenhouse
+Planzenhaus
+
+Forest
+Bësch
+
+Arcade
+Spillhal
+
+Far out
+Wäit ewech
+
+Bare
+Einfach
+
+No tile
+Keng Kachel
+
+Late shift
+Nuetsschicht
+
+Glow
+Glanz
+
+Rings
+Réng
+
+Black
+Schwaarz
+
+Cartridge
+Kartusch
+
+Lines
+Linnen
+
+Typewriter
+Schreifmaschinn
+
+Soft play
+Mëllt Spill
+
+Minimal
+Minimal
+
+Friendly
+Frëndlech
+
+Cover
+Hüll
+
+Dots
+Punkten
+
+Before
+Virdrun
+
+Go back to how it was
+Zrécksetzen, wéi et war
+
+Save this one…
+Dëst späicheren…
+
+Drops
+Drëpsen
+
+Leaves
+Blieder
+
+Frame
+Kader
+
+Roman
+Réimesch
+
+Digital
+Digital
+
+Clean
+Propper
+
+Bookish
+Buch
+
+Handwritten
+Handgeschriwwen
+
+Comic
+Comic
+
+Style
+Stil
+
+Colour
+Faarf
+
+No colour
+Keng Faarf
+
+Corners
+Ecker
+
+Square to round.
+Vu véiereckeg bis ronn.
+
+Surprise me
+Iwwerrasch mech
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Mëscht en neien Ausgesinn. Hannergrond a Widgete bleiwen, wou se sinn.
+
+Back to normal
+Zréck op normal
+
+Every style on this page, the way Flipside comes.
+All Stil op dëser Säit, wéi Flipside kënnt.
+
+Reset
+Zrécksetzen
+
+Icons
+Symboler
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Gepunkt, Ëmrëss a Mono weisen hir Faarwen, wann d’Maus drop ass.
+
+Rounded
+Ofgerënnt
+
+For the Tinted style.
+Fir de Stil Gefierft.
+
+Stretch across the screen
+Iwwer de ganzen Ecran strecken
+
+From one side to the other, like a taskbar.
+Vun enger Säit op déi aner, wéi eng Taskläischt.
+
+Open apps
+Oppen Appen
+
+Mark
+Markéierung
+
+Turned off right now. Picking one turns them back on.
+Elo aus. Eng erauszesichen mécht et erëm un.
+
+Black or white, whichever shows best
+Schwaarz oder wäiss, wat ëmmer een besser gesäit
+
+Top bar
+Iewescht Läischt
+
+Not for Shade or None.
+Net fir Schiet oder Keen.
+
+Cover takes its colour from the song that's playing.
+Hüll hëlt seng Faarf vum aktuelle Lidd.
+
+Always dark enough to read.
+Ëmmer däischter genuch fir ze liesen.
+
+Widgets you've given their own colours keep them.
+Widgeten, deenen s de eege Faarwen ginn hues, behale se.
+
+Clock
+Auer
+
+Menus, search and control centre
+Menüen, Sich a Kontrollzentrum
+
+Letters
+Buschtawen
+
+Font
+Schrëft
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Hellen an donkele Modus a wéi kloer d’Glas ass, fënns de ënner Ausgesinn. Späicher e ganzen Ausgesinn ënner Kombinatiounen.
+
+The time on a glass dial.
+D’Zäit op engem Zifferblat aus Glas.
+
+PC stats
+PC-Zoustand
+
+Processor, memory and storage.
+Prozessor, Aarbechtsspäicher a Späicherplaz.
+
+Calendar
+Kalenner
+
+Today and the month around it.
+Haut, an de Mount dozou.
+
+Now playing
+Leeft elo
+
+The song, its cover and buttons, with bars that follow the sound.
+D’Lidd, seng Hüll a Knäppercher, mat Balken, déi dem Toun nogoen.
+
+The words, in time with the song.
+D’Wierder, zäitgläich mam Lidd.
+
+Visualizer
+Visualiséierung
+
+Just the bars, moving to your music.
+Nëmmen d’Balken, déi sech zu denger Musek beweegen.
+
+Click to start. Scroll on it to change the minutes.
+Klick, fir ze starten. Dréi drop, fir d’Minutten z’änneren.
+
+The time in three places.
+D’Zäit op dräi Plazen.
+
+One of your pictures, on your desktop.
+Eent vun denge Biller, um Schreifdësch.
+
+Processor
+Prozessor
+
+Memory
+Aarbechtsspäicher
+
+Storage
+Späicherplaz
+
+Done editing
+Fäerdeg mat Änneren
+
+Edit widgets
+Widgeten änneren
+
+Hide this widget
+Dëse Widget verstoppen
+
+Put widgets back in the corner
+Widgeten zréck an den Eck setzen
+
+Widget Settings…
+Widget-Astellungen…
+
+Sky
+Himmel
+
+Your own
+Eegen
+
+Square
+Véiereckeg
+
+Wide
+Breet
+
+Music bars
+Musekbalken
+
+Nothing playing
+Et leeft näischt
+
+Play something in any app
+Spill eppes an iergendenger App
+
+Lyrics are off
+D’Songtexter sinn aus
+
+This player doesn't say where it is
+Dëse Player seet net, wou en ass
+
+Asks lrclib.net for the words of each song
+Freet lrclib.net no de Wierder vun all Lidd
+
+Turn on
+Umaachen
+
+Click to stop
+Klick, fir ze stoppen
+
+min focus
+Min Fokus
+
+Tomorrow
+Muer
+
+Yesterday
+Gëschter
+
+Today
+Haut
+
+Click to choose a photo
+Klick, fir eng Foto erauszesichen
+
+That photo isn't there any more
+Déi Foto ass net méi do
+
+Choose a photo
+Foto eraussichen
+
+Time with seconds
+Zäit mat Sekonnen
+
+Greeting
+Begréissung
+
+Battery
+Batterie
+
+Song
+Lidd
+
+Artist
+Interpret
+
+Large
+Grouss
+
+Good night
+Gutt Nuecht
+
+Good morning
+Gudde Moien
+
+Good afternoon
+Gudde Mëtteg
+
+Good evening
+Gudden Owend
+
+Plugged in
+Lued
+
+No timer
+Keen Timer
+
+Empty
+Eidel
+
+Choose a photo…
+Foto eraussichen…
+
+Change this widget…
+Dëse Widget änneren…
+
+Colour…
+Faarf…
+
+Your own…
+Eegen…
+
+Bluetooth
+Bluetooth
+
+Network
+Netzwierk
+
+Now Playing
+Leeft elo
+
+Dark Mode
+Donkele Modus
+
+Night Light
+Nuetsliicht
+
+Second Screen
+Zweeten Ecran
+
+Screenshot
+Screenshot
+
+Screen Recording
+Ecran ophuelen
+
+Keep Awake
+Wakreg bleiwen
+
+Focus
+Fokus
+
+Display
+Ecran
+
+Sound
+Toun
+
+Not available
+Net disponibel
+
+On
+Un
+
+This screen can't be dimmed from Windows
+Dësen Ecran kann net vu Windows aus gedimmt ginn
+
+Edit Controls
+Bedienung änneren
+
+Not Playing
+Leeft net
+
+No paired devices
+Keng gekoppelt Apparater
+
+Bluetooth is off
+Bluetooth ass aus
+
+Bluetooth Settings…
+Bluetooth-Astellungen…
+
+Output
+Ausgang
+
+Looking for speakers…
+Lautsprecher gi gesicht…
+
+Play something and it shows up here
+Spill eppes an et kënnt hei
+
+Time's up
+Zäit ass eriwwer
+
+Again
+Nach eng Kéier
+
+Stop
+Stopp
+
++1 min
++1 Min
+
+This player doesn't say where it is in the song
+Dëse Player seet net, wou en am Lidd ass
+
+Stop the timer
+Timer stoppen
+
+Music wallpapers…
+Musek-Hannergrënn…
+
+Hide the Island
+Insel verstoppen
+
+Island Settings…
+Insel-Astellungen…
+
+Connected
+Verbonnen
+
+Case
+Etui
+
+Empty Recycle Bin…
+Poubelle eidel maachen…
+
+Rename…
+Ëmbenennen…
+
+Take it apart
+Dossier opléisen
+
+Remove from Dock
+Aus dem Dock huelen
+
+Keep in Dock
+Am Dock halen
+
+Put in a folder…
+An en Dossier leeën…
+
+New folder
+Neien Dossier
+
+Show in File Explorer
+Am File Explorer weisen
+
+Dock Settings…
+Dock-Astellungen…
+
+Take out of the folder
+Aus dem Dossier huelen
+
+Name this folder
+Gëff dësem Dossier en Numm
+
+Cancel
+Ofbriechen
+
+Settings
+Astellungen
+
+Files
+Dateien
+
+Actions
+Aktiounen
+
+Default apps
+Standardappen
+
+Browser, music, player
+Browser, Musek, Player
+
+Resolution, scale, HDR
+Opléisung, Skala, HDR
+
+Sound settings
+Toun-Astellungen
+
+Speakers, microphone
+Lautsprecher, Mikro
+
+Wi-Fi settings
+Wi-Fi-Astellungen
+
+Networks
+Netzwierker
+
+Bluetooth & devices
+Bluetooth an Apparater
+
+Headphones, mice, phones
+Kopfhörer, Maus, Handy
+
+Background
+Hannergrond
+
+Dark mode, accent
+Donkele Modus, Akzentfaarf
+
+Themes
+Themen
+
+Windows themes
+Windows-Themen
+
+Lock screen
+Spärecran
+
+Picture, status
+Bild, Status
+
+Taskbar
+Taskläischt
+
+Icons, behaviour
+Symboler, Verhalen
+
+Start menu
+Startmenü
+
+Layout, folders
+Opbau, Dossieren
+
+Installed apps
+Installéiert Appen
+
+Uninstall, change
+Desinstalléieren, änneren
+
+Startup apps
+Appen beim Start
+
+What opens at sign-in
+Wat beim Umellen opgeet
+
+Windows Update
+Windows Update
+
+Get updates
+Aktualiséierungen huelen
+
+Free up space
+Plaz maachen
+
+Notifications
+Notifikatiounen
+
+Alerts, do not disturb
+Warnungen, net stéieren
+
+Power
+Stroum
+
+Screen and sleep times
+Zäite fir Ecran a Schlof
+
+Mouse
+Maus
+
+Speed, buttons
+Vitess, Knäppercher
+
+Keyboard
+Tastatur
+
+Typing, shortcuts
+Tippen, Ofkierzungen
+
+Date & time
+Datum an Zäit
+
+Time zone, clock
+Zäitzon, Auer
+
+Region, keyboards
+Regioun, Tastaturen
+
+Accounts
+Konten
+
+Your info
+Deng Infoen
+
+Privacy
+Privatsphär
+
+Permissions
+Rechter
+
+Gaming
+Spiller
+
+Game mode, captures
+Spillmodus, Opnamen
+
+Night light settings
+Nuetsliicht-Astellungen
+
+Warmer colours
+Méi waarm Faarwen
+
+Multitasking
+Multitasking
+
+Snap, desktops
+Fënsteren androcken, Schreifdëscher
+
+About this PC
+Iwwer dëse PC
+
+Specs, name
+Donnéeën, Numm
+
+Troubleshoot
+Feeler sichen
+
+Fix problems
+Problemer flécken
+
+Fonts
+Schrëften
+
+Add and view fonts
+Schrëften derbäisetzen a kucken
+
+Accessibility
+Accessibilitéit
+
+Text size, contrast
+Textgréisst, Kontrast
+
+Printers & scanners
+Dréckeren a Scanneren
+
+Add a printer
+Drécker derbäisetzen
+
+Private networks
+Privat Netzwierker
+
+Switch light and dark
+Tëscht hell an däischter wiesselen
+
+Warmer screen colours
+Méi waarm Faarwen um Ecran
+
+Lock this PC
+Dëse PC spären
+
+Put this PC to sleep
+Dëse PC schlofe leeën
+
+Stop this PC sleeping, or let it sleep again
+De PC net aschlofe loossen, oder erëm erlaben
+
+Restart
+Nei starten
+
+Asks first
+Freet fir d’éischt
+
+Shut Down
+Ausschalten
+
+Empty Recycle Bin
+Poubelle eidel maachen
+
+Capture part of the screen
+En Deel vum Ecran ophuelen
+
+Record Screen
+Den Ecran ophuelen
+
+Record a video
+E Video ophuelen
+
+Hide every window
+All Fënster verstoppen
+
+See everything that's open
+Alles gesinn, wat op ass
+
+Mute
+Stomm
+
+Turn sound on or off
+Toun un- oder ausmaachen
+
+Play or Pause
+Spillen oder paus
+
+Control your music
+Steier deng Musek
+
+Next Track
+Nächst Lidd
+
+Skip this song
+Dëst Lidd iwwersprangen
+
+5 Minute Timer
+5-Minutten-Timer
+
+Counts down at the top
+Zielt uewen erof
+
+10 Minute Timer
+10-Minutten-Timer
+
+25 Minute Timer
+25-Minutten-Timer
+
+Stop Timer
+Timer stoppen
+
+Ends the countdown
+Mécht de Countdown fäerdeg
+
+Wallpapers
+Hannergrënn
+
+Browse them on the whole screen
+Kuck se am ganzen Ecran duerch
+
+Change the whole look with one click
+Änner de ganzen Ausgesinn mat engem Klick
+
+Undo Setup
+Kombinatioun réckgängeg maachen
+
+Go back to how your desktop was
+De Schreifdësch zrécksetzen, wéi e war
+
+Put things on your desktop, or make your own
+Setz Saachen op de Schreifdësch, oder maach deng eegen
+
+Show or hide the words of songs
+D’Wierder vu Lidder weisen oder verstoppen
+
+Focus Timer
+Fokus-Timer
+
+Starts the minutes you picked for the focus widget
+Start d’Minutten, déi s de fir de Fokus-Widget erausgesicht hues
+
+Look, dock and bar
+Ausgesinn, Dock a Läischt
+
+Bring back the normal taskbar
+Normal Taskläischt zréckbréngen
+
+Setup, changes the whole look
+Kombinatioun, ännert de ganzen Ausgesinn
+
+Calculator · Press Enter to copy
+Rechner · Dréck Enter fir ze kopéieren
+
+Timer · Press Enter to start
+Timer · Dréck Enter fir ze starten
+
+Web · Your browser
+Web · Däi Browser
+
+App
+App
+
+Search apps
+Appe sichen
+
+Run
+Ausféieren
+
+Moving
+Beweegt
+
+Your Windows wallpaper
+Däi Windows-Hannergrond
+
+Picture
+Bild
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Wallpaper Engine gëtt gefrot…
+
+Fades in, as Wallpaper Engine shows this one itself
+Kënnt lues, well Wallpaper Engine et selwer weist
+
+Next kind
+Nächst Zort
+
+Use it
+Benotzen
+
+Close
+Zoumaachen
+
+Silk
+Seid
+
+Tide
+Flut
+
+Dunes
+Dünen
+
+Fern
+Far
+
+Petals
+Bléieblieder
+
+Graphite
+Graphit
+
+Cut paper
+Pabeierschnëtt
+
+Marbled ink
+Marmortënt
+
+Retro print
+Retro-Drock
+
+Black hole
+Schwaarzt Lach
+
+Galaxy
+Galaxis
+
+Eclipse
+Däischtert
+
+Bars
+Balken
+
+Dot matrix
+Punktmatrix
+
+Ring
+Rank
+
+Wave
+Well
+
+Ridges
+Réck
+
+Record
+Plack
+
+Ripples
+Wellercher
+
+Skyline
+Skyline
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine wollt deen net weisen. Maach Wallpaper Engine op a sich en do eraus.
+
+This wallpaper couldn't be shown.
+Dësen Hannergrond konnt net gewise ginn.
+
+That video isn't there any more.
+Dee Video ass net méi do.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows kann dëse Video net spillen. Probéier en MP4 (H.264).
+
+There's no picture in this video.
+An dësem Video ass kee Bild.
+
+Top left
+Uewe lénks
+
+Top right
+Uewe riets
+
+Bottom left
+Ënne lénks
+
+Bottom right
+Ënne riets
+
+All apps
+All Appen
+
+Show the desktop
+Schreifdësch weisen
+
+All open windows
+All oppe Fënsteren
+
+Lock the PC
+PC spären
+
+Push your mouse into the glowing corner
+Dréck d’Maus an den Eck, dee blénkt
+
+Skip
+Iwwersprangen
+
+That's a hot corner!
+Dat ass en aktiven Eck!
+
+You're all set
+Alles prett
+
+Set more corners
+Méi Ecker astellen
+
+Looking for the lyrics…
+Songtext gëtt gesicht…
+
+No timed lyrics for this one
+Kee Songtext mat Zäiten fir dëst
+
+Looking…
+Gëtt gesicht…
+
+You have the newest version.
+Du hues déi neist Versioun.
+
+Restarting…
+Start nei…
+
+See if there's a newer Flipside.
+Kuck, ob et e méi neit Flipside gëtt.
+
+Update
+Aktualiséieren
+
+Check
+Nokucken
+
+A new version
+Eng nei Versioun
+
+Couldn't reach GitHub. Try again later.
+GitHub war net z’erreechen. Probéier méi spéit nach eng Kéier.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside kann d’Dateien a sengem Dossier net änneren. Huel déi nei Versioun vu GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Den Download koum futti un, dofir huet sech näischt geännert. Probéier nach eng Kéier.
+
+The download stopped, so nothing was changed. Try again.
+Den Download huet gestoppt, dofir huet sech näischt geännert. Probéier nach eng Kéier.
+
+Flipside will be back in a moment.
+Flipside ass an engem Moment zréck.
+
+The update didn't work
+D’Aktualiséierung huet net geklappt
+
+Would you like to update?
+Wëlls de aktualiséieren?
+
+All your settings are just how you left them.
+All deng Astellungen sinn nach genee sou, wéi s de se gelooss hues.
+
+Not now
+Net elo
+
+Yes, update
+Jo, aktualiséieren
+
+Open GitHub
+GitHub opmaachen
+
+Nice
+Super
+
+What's new in Flipside
+Wat ass nei a Flipside
+
+Welcome to Flipside
+Wëllkomm bei Flipside
+
+Continue
+Weider
+
+Start using Flipside
+Flipside benotzen
+
+How do you want it laid out?
+Wéi hätts de et gär?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Sich eent eraus a kuck, wéi den Ecran sech ännert. Du kanns et méi spéit an den Astellungen änneren.
+
+Dock and top bar
+Dock an iewescht Läischt
+
+The full Flipside look
+De ganze Flipside-Ausgesinn
+
+Just the dock
+Nëmmen den Dock
+
+Nothing at the top
+Näischt uewen
+
+Just the top bar
+Nëmmen déi iewescht Läischt
+
+Keeps the Windows taskbar
+Behält d’Windows-Taskläischt
+
+Show it on
+Weisen op
+
+Every monitor
+All Ecran
+
+My main monitor only
+Nëmmen op mengem Haaptecran
+
+It comes straight back if you quit Flipside.
+Se kënnt direkt zréck, wann s de Flipside zoumécht.
+
+Your dock
+Däin Dock
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Du hues en Opbau ouni Dock erausgesicht, dofir gëtt et hei näischt anzestellen.
+
+Show the dock after all
+Den Dock trotzdeem weisen
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+En ass elo ënnen um Ecran. Réckel dës a kuck en, a fuer dann mat der Maus driwwer.
+
+How much icons grow
+Wéi vill d’Symboler wuessen
+
+When your mouse is over them.
+Wann deng Maus driwwer ass.
+
+Show open windows
+Oppe Fënsteren weisen
+
+Small live pictures when you hover over an app.
+Kleng live Biller, wann s de op eng App weis.
+
+The Island and widgets
+D’Insel an d’Widgeten
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widgete sëtzen op dengem Hannergrond, hannert de Fënsteren, dofir gesäis de se, wann s de hei fäerdeg bass.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Eng Kapsel uewen, déi fir Musek, Volume an Timere rauskënnt. Hal d’Maus driwwer, fir se opzemaachen. Fir en Timer maach d’Sich op an tipp “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Si si fest op hirer Plaz. Maach dëst un, fir se ze réckelen, wann s de hei fäerdeg bass, a klick dann op dat bloot Heekchen, fir se erëm festzemaachen.
+
+Pick your look
+Sich däin Ausgesinn eraus
+
+This changes the dock, the menus and every panel.
+Dëst ännert den Dock, d’Menüen an all Panneau.
+
+Changes Windows and your apps too.
+Ännert och Windows an deng Appen.
+
+Icon colour
+Faarf vun de Symboler
+
+Sound and everyday things
+Toun an alldeeglech Saachen
+
+The volume changes as you move it.
+De Volume ännert sech, wann s de en réckels.
+
+Volume
+Volume
+
+Shortcuts like Win+E still work.
+Ofkierzunge wéi Win+E funktionéieren nach ëmmer.
+
+Red closes, yellow minimises, green fills the screen.
+Rout mécht zou, giel minimiséiert, gréng fëllt den Ecran.
+
+Windows pour into the dock
+Fënsteren fléissen an den Dock
+
+When you open, close or minimise them.
+Wann s de se opméchs, zoumécht oder minimiséiers.
+
+How to use it
+Wéi een et benotzt
+
+Try them now if you like. Click anywhere else to close what opens.
+Probéier et elo, wann s de wëlls. Klick soss anzwousch, fir zouzemaachen, wat opgeet.
+
+Tap the Windows key
+Dréck d’Windows-Tast
+
+Click the magnifying glass at the top
+Klick uewen op d’Lup
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Klick op eng App, fir se opzemaachen, nach eng Kéier, fir se ze minimiséieren. Zéi, fir ëmzesetzen, klick riets fir méi.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+D’Menüe lénks gehéieren zu der App, déi s de benotz. Musek, Volume an d’Auer sinn riets.
+
+Control centre
+Kontrollzentrum
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Déi zwee kleng Schalteren nieft der Auer. Toun, Hellegkeet, donkele Modus a Screenshots.
+
+Window buttons
+Fënsterknäppercher
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Riets op all Fënster. Rout mécht se zou, giel minimiséiert se, gréng fëllt den Ecran.
+
+Ask an AI
+Eng KI froen
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Sich Claude, ChatGPT, Gemini, Muse oder eng eraus, déi op dengem PC leeft. Näischt gëtt geschéckt, bis de frees.
+
+Settings and quitting
+Astellungen an Zoumaachen
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Sich no "Flipside" fir d’Astellungen, oder no "Flipside zoumaachen", fir normaalt Windows zréckzekréien.
+
+This is what it looks like once you've picked one.
+Sou gesäit et aus, wann s de eng erausgesicht hues.
+
+Easiest
+Am einfachsten
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+D’Claude-App oder d’Websäit vu ChatGPT. Deng Fro geet do op, prett fir ze schécken.
+
+Free, right in the bar
+Gratis, direkt an der Läischt
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini mat engem gratis Schlëssel vu Google, oder Ollama, dat op dengem eegene PC leeft.
+
+With your own API key
+Mat dengem eegenen API-Schlëssel
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT oder Muse an der Läischt. Du bezils hinnen, wat s de verbrauchs.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Klick op KI derbäisetzen an der ieweschter Läischt, fir eng erauszesichen. Dëst ze iwwersprangen ass och an der Rei.
+
+Ask your AI
+Fro deng KI
+
+Allow user tracking?
+Benotzer-Tracking erlaben?
+
+It shows the person who makes Flipside how many people are using it.
+Et weist deem, dee Flipside mécht, wéi vill Leit et benotzen.
+
+What it sends
+Wat et schéckt
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Datt Flipside un ass, all zéng Minutten eemol, mat der Versioun an engem zoufällege Code, dee bei all Start wiesselt.
+
+What it never sends
+Wat et ni schéckt
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Däin Numm, deng Dateien oder iergendeppes, wat s de um PC méchs. Deng Internetadress gëtt net gespäichert.
+
+Yes, allow
+Jo, erlaben
+
+No thanks
+Nee, merci
+
+You can change this any time in Settings, under About.
+Du kanns dëst ëmmer an den Astellungen änneren, ënner Iwwer.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Klick op d’Flipside-Symbol uewe lénks fir d’Astellungen, oder fir zouzemaachen an normaalt Windows zréckzekréien.\nDu kanns dëst nach eng Kéier an den Astellungen gesinn, ënner Iwwer.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Sich no "Flipside", fir d’Astellungen opzemaachen, oder no "Flipside zoumaachen", fir normaalt Windows zréckzekréien.\nDu kanns dëst nach eng Kéier an den Astellungen gesinn, ënner Iwwer.
+
+It didn't send. Check your internet and try again.
+Net geschéckt. Kuck däin Internet no a probéier nach eng Kéier.
+
+Your complaint
+Deng Reklamatioun
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Schéckt, wat s de schreifs, deng Flipside-Versioun an deng Windows-Versioun. Schreif w.e.g. keng Nimm, Passwierder oder eppes Privates.
+
+Send
+Schécken
+
+Write a few words first.
+Schreif fir d’éischt e puer Wierder.
+
+Sending…
+Gëtt geschéckt…
+
+Something wrong?
+Stëmmt eppes net?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+So et deem, dee Flipside mécht. All gëtt gelies, mee vun hei aus ka keen äntweren.
+
+Complaints
+Reklamatiounen
+
+Test
+Test
+
+Server and Clients
+Server a Clienten
+
+Find in All Scripts
+An alle Skripter sichen
+
+Recent places
+Lescht Plazen
+
+Play
+Spillen
+
+Play or Stop
+Spillen oder stoppen
+
+Pause
+Paus
+
+Next Frame
+Nächst Bild
+
+Build Settings…
+Build-Astellungen…
+
+Build and Run
+Bauen a starten
+
+Recent projects
+Lescht Projeten
+
+Start Debugging
+Debugging starten
+
+Run Without Debugging
+Ouni Debugging starten
+
+Command Palette…
+Kommando-Palett…
+
+Go to File…
+Bei Datei goen…
+
+Find in All Files
+An allen Dateie sichen
+
+Render
+Rendern
+
+Render Image
+Bild rendern
+
+Render Animation
+Animatioun rendern
+
+Play Animation
+Animatioun spillen
+
+Recent files
+Lescht Dateien
+
+Speakers
+Lautsprecher
+
+Not connected
+Net verbonnen
+
+Data
+Daten
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Alles an der Poubelle fir ëmmer läschen? Dat kann net réckgängeg gemaach ginn.
+
+Restart your PC now? Save your work first.
+Däi PC elo nei starten? Späicher fir d’éischt deng Aarbecht.
+
+Shut down your PC now? Save your work first.
+Däi PC elo ausschalten? Späicher fir d’éischt deng Aarbecht.
+
+Stopped.
+Gestoppt.
+
+Choose your AI
+Sich deng KI eraus
+
+Switch AI
+KI wiesselen
+
+Try again
+Nach eng Kéier probéieren
+
+Settings, AI
+Astellungen, KI
+
+AI settings
+KI-Astellungen
+
+Google gives you one free.
+Google gëtt dir een ëmsoss.
+
+Making one is free, then you pay for what you use.
+Gratis ze maachen, duerno bezils de, wat s de verbrauchs.
+
+Add key
+Schlëssel derbäisetzen
+
+Ask, and it opens in Claude
+Fro, an et geet a Claude op
+
+Ask, and it opens in ChatGPT
+Fro, an et geet a ChatGPT op
+
+Claude app
+Claude-App
+
+Free, no key. Opens your question in the Claude app or website.
+Gratis, kee Schlëssel. Mécht deng Fro an der App oder op der Websäit vu Claude op.
+
+ChatGPT website
+ChatGPT-Websäit
+
+Free, no key. Opens your question in your browser.
+Gratis, kee Schlëssel. Mécht deng Fro an dengem Browser op.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Gratis, kee Schlëssel. Leeft op dengem eegene PC, dofir geet näischt eraus.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Brauch e Schlëssel. Google huet eng gratis Stuf a ka benotzen, wat s de do tipps, fir seng Produkter ze verbesseren.
+
+Get a key
+Schlëssel kréien
+
+Needs an API key. You pay Anthropic for what you use.
+Brauch en API-Schlëssel. Du bezils Anthropic, wat s de verbrauchs.
+
+Needs an API key. You pay OpenAI for what you use.
+Brauch en API-Schlëssel. Du bezils OpenAI, wat s de verbrauchs.
+
+Needs an API key. You pay Meta for what you use.
+Brauch en API-Schlëssel. Du bezils Meta, wat s de verbrauchs.
+
+Counting
+Zielen
+
+Count me
+Ziel mech mat
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Weist deem, dee Flipside mécht, datt nach eng Kopie un ass, a wéi eng Versioun. Et seet ni, wien s de bass.
+
+left
+lénks
+
+right
+riets
+
+bottom
+ënnen
+
+top left
+uewe lénks
+
+top right
+uewe riets
+
+bottom left
+ënne lénks
+
+bottom right
+ënne riets
+
+Folder
+Dossier
+
+Speaks your language
+Schwätzt deng Sprooch
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Sich se an den Astellungen eraus, ënner Allgemeng. An eemol am Dag weist eng kleng Notiz eppes, wat s de nach net probéiert hues.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Kombinatiounen ännere Hannergrond, Faarwen, Symboler, Dock a Widgeten zesummen. Si sinn an den Astellungen, ënner Kombinatiounen, an du kanns ëmmer zréckgoen.
+
+Make every part your own
+Maach all Deel zu dengem
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Eelef Symbolstiler, aacht Formen, an eege Stiler fir Dock, iewescht Läischt, Insel, Widgeten, Auer a Schrëft. Astellungen, dann Stiler.
+
+See your wallpapers big
+Kuck deng Hannergrënn a grouss
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Klick op de Flipside-Logo, dann op Hannergrënn. Déi aus dengem Wallpaper Engine sinn och do, wann s de et hues.
+
+Says hello to your AirPods
+Seet dengen AirPods moien
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Wann AirPods, en iPhone oder eppes Gekoppeltes sech verbënnt, weist d’Insel et, mat der Batterie, wa bekannt. Astellungen, dann Insel.
+
+Lyrics, and wallpapers that hear music
+Songtexter, an Hannergrënn, déi Musek héieren
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Hal d’Maus iwwer d’Insel fir e vollstännege Player. Songtexter sinn aus, bis de se umécht. Aacht nei Hannergrënn beweege sech zu denger Musek.
+
+Make your own widgets
+Maach deng eege Widgeten
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Sich eraus, wat se weisen, a gëff jidderengem seng eege Faarwen. Et ginn och Leeft elo, e Fokus-Timer, Weltaueren an eng Foto.
+
+Dotted icons and folders
+Gepunkte Symboler an Dossieren
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Gepunkte Symboler liichten ënner der Maus a voller Faarf op. Zéi am Dock eng App op eng aner, fir en Dossier ze maachen.
+
+For people who make things
+Fir Leit, déi eppes maachen
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender a VS Code kréien hiren eegene Menü an der ieweschter Läischt. Klick se am Dock riets un fir deng lescht Projeten.
+
+AI
+KI
+
+Search languages
+Sprooche sichen
+
+No language with that name.
+Keng Sprooch mat deem Numm.
+
+Choose your language
+Sich deng Sprooch eraus
+
+You can change it later in Settings, under General.
+Du kanns se méi spéit an den Astellungen änneren, ënner Allgemeng.
+
+Write a script that says hello
+Schreif e Skript, dat moien seet
+
+Here's one in Python:
+Hei ass eent a Python:
+
+Save it as *hello.py*, then run it.
+Späicher et als *hello.py*, a start et dann.
+
+Save it as hello.py, then run it.
+Späicher et als hello.py, a start et dann.
+
+Example, not a real answer
+E Beispill, keng richteg Äntwert
+
+Got an idea for dinner tonight?
+Iergendeng Iddi fir d’Nuechtiessen haut?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Wéi wier et mat *Nuddelen mat Knuewelek a Botter*? Et dauert ongeféier 15 Minutten, an dat meescht hues de wahrscheinlech schonn.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Wéi wier et mat Nuddelen mat Knuewelek a Botter? Et dauert ongeféier 15 Minutten, an dat meescht hues de wahrscheinlech schonn.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Dréck d’Maus ëmmer an den Eck {0} fir „{1}“. Fir et ze änneren, géi op Astellungen, dann Schreifdësch an Dock.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+En ass elo {0} um Ecran. Réckel dës a kuck en, a fuer dann mat der Maus driwwer.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Géi ganz bis un de Rand {0} vum Ecran an hal d’Maus do e Moment.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} ass prett. Et ass eng Beta, dofir kënnen e puer Feeler dra sinn.
+
+Push your mouse to the {0} edge to bring it back.
+Dréck d’Maus un de Rand {0}, fir en zréckzebréngen.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} brauch fir d’éischt e Schlëssel. Setz een an den Astellungen, KI derbäi.
+
+{0} is ready. Your settings stay as they are.
+{0} ass prett. Deng Astellungen bleiwen, wéi se sinn.
+
+{0}, then type an app, a file or a setting.
+{0}, dann tipp eng App, Datei oder Astellung.
+
+{0} needs a key before it can answer here. 
+{0} brauch e Schlëssel, ier et hei äntwere kann. 
+
+Tap the Windows key or press {0}
+Dréck d’Windows-Tast oder {0}
+
+What should the {0} corner do?
+Wat soll den Eck {0} maachen?
+
+Search “{0}” on the web
+Am Web no „{0}“ sichen
+
+Windows Settings · {0}
+Windows-Astellungen · {0}
+
+Clipboard · Copied {0}
+Zwëschenoflag · Kopéiert {0}
+
+Updated to version {0}
+Op Versioun {0} aktualiséiert
+
+You have {0} monitors.
+Du hues {0} Ecranen.
+
+Start a timer for {0}
+Timer vun {0} starten
+
+You've tried {0} of {1}
+Du hues {0} vu(n) {1} probéiert
+
+Downloading {0}… {1}%
+{0} gëtt erofgelueden… {1} %
+
+Folder · {0} items
+Dossier · {0} Elementer
+
+Ready, {0} models
+Prett, {0} Modeller
+
+Close {0} Windows
+{0} Fënsteren zoumaachen
+
+Downloading {0}
+{0} gëtt erofgelueden
+
+Processor {0}%
+Prozessor {0} %
+
+{0} is out now
+{0} ass do
+
+You're on {0}
+Du hues {0}
+
+Storage {0}%
+Späicherplaz {0} %
+
+Battery {0}%
+Batterie {0} %
+
+Action · {0}
+Aktioun · {0}
+
+Starting {0}
+{0} start
+
+Version {0}
+Versioun {0}
+
+Memory {0}%
+Aarbechtsspäicher {0} %
+
+{0} minutes
+{0} Minutten
+
+{0} widget
+{0}-Widget
+
+{0} lines
+{0} Zeilen
+
+Press {0}
+Dréck {0}
+
+Hide {0}
+{0} verstoppen
+
+Quit {0}
+{0} zoumaachen
+
+Line {0}
+Zeil {0}
+
+{0} key
+{0}-Schlëssel
+
+{0} of {1}
+{0} vu(n) {1}
+
+Ask {0}
+{0} froen
+
+—  {0}
+—  {0}

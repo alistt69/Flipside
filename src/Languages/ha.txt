@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Gilashi
+
+Frosted
+Mai hazo
+
+Pills
+Kafsul
+
+Shade
+Inuwa
+
+None
+Babu
+
+Solid
+Cikakke
+
+Desktop
+Tebur
+
+File
+Fayil
+
+Edit
+Gyara
+
+View
+Duba
+
+Go
+Je
+
+Window
+Taga
+
+Add AI
+Ƙara AI
+
+Update Flipside…
+Sabunta Flipside…
+
+About Flipside
+Game da Flipside
+
+About
+Game da
+
+Wallpapers…
+Hotunan bango…
+
+Setups…
+Shirye-shirye…
+
+Settings…
+Saituna…
+
+Appearance
+Kamanni
+
+Report a problem…
+Kai rahoton matsala…
+
+Windows Settings…
+Saitunan Windows…
+
+Task Manager
+Manajan Ayyuka
+
+Sleep
+Barci
+
+Restart…
+Sake kunnawa…
+
+Shut Down…
+Kashe…
+
+Lock Screen
+Kulle allo
+
+Quit Flipside
+Fita daga Flipside
+
+New Window
+Sabuwar taga
+
+Show Desktop
+Nuna tebur
+
+New
+Sabo
+
+New Tab
+Sabon shafi
+
+Open…
+Buɗe…
+
+Save
+Ajiye
+
+Print…
+Buga…
+
+Close Window
+Rufe taga
+
+Undo
+Soke
+
+Redo
+Sake yi
+
+Cut
+Yanke
+
+Copy
+Kwafi
+
+Paste
+Liƙa
+
+Select All
+Zaɓi duka
+
+Find…
+Nemo…
+
+Emoji & Symbols
+Emoji da alamomi
+
+Zoom In
+Ƙara girma
+
+Zoom Out
+Rage girma
+
+Actual Size
+Ainihin girma
+
+Reload
+Sake lodawa
+
+Full Screen
+Cikakken allo
+
+All Windows
+Duk tagogi
+
+Back
+Baya
+
+Forward
+Gaba
+
+Home
+Gida
+
+Documents
+Takardu
+
+Downloads
+Saukewa
+
+Pictures
+Hotuna
+
+This PC
+Wannan PC
+
+Recycle Bin
+Kwandon shara
+
+Minimise
+Rage taga
+
+Restore Size
+Mayar da girma
+
+Fill Screen
+Cika allo
+
+Left Half
+Rabin hagu
+
+Right Half
+Rabin dama
+
+Try it
+Gwada
+
+Wallpapers that move
+Hotunan bango masu motsi
+
+Twenty of them, and some dance to your music.
+Guda ashirin ne, wasu kuma suna rawa da kiɗanka.
+
+Pick one
+Zaɓi ɗaya
+
+Search everything
+Nemi komai
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Danna maɓallin Windows ka fara rubutu. Manhajoji, fayiloli da saituna duk za su fito.
+
+Peek at open windows
+Leƙa tagogin da ke buɗe
+
+Rest your mouse on an app in the dock to see its windows live.
+Ajiye linzami kan manhaja a dok, tagoginta za su bayyana kai tsaye.
+
+Wi-Fi, sound and brightness
+Wi-Fi, sauti da haske
+
+They're all behind this button, with dark mode and screenshots.
+Duk suna bayan wannan maɓallin, tare da yanayin duhu da hotunan allo.
+
+Open it
+Buɗe
+
+A whole new look in one click
+Sabon kamanni gaba ɗaya da dannawa ɗaya
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Shiri yana canza hoton bango, gumaka, dok da widget tare.
+
+See them
+Duba
+
+Setups
+Shirye-shirye
+
+Set a timer by typing
+Saita mai ƙidaya ta rubutu
+
+Open search and type “timer 10” for ten minutes.
+Buɗe bincike ka rubuta “timer 10” don minti goma.
+
+Put a clock on your desktop
+Sa agogo a tebur
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Ko kalanda, hoto, yanayin PC, ko wanda ka yi da kanka.
+
+Choose widgets
+Zaɓi widget
+
+Widgets
+Widget
+
+Make a folder in the dock
+Yi babban fayil a dok
+
+Drag one app onto another and hold it there for a moment.
+Ja manhaja kan wata ka riƙe ta na ɗan lokaci.
+
+Change every part
+Canza kowane ɓangare
+
+Icons, dock, top bar, clock and font each have their own styles.
+Gumaka, dok, sandar sama, agogo da harafi duk suna da nasu salo.
+
+Open Styles
+Buɗe salo
+
+Styles
+Salo
+
+Transparent
+A bayyane
+
+Normal
+Na yau da kullum
+
+Classic
+Na gargajiya
+
+Scroll to change the volume
+Gungura don canza sauti
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Ajiye linzami kan lasifika ka juya ƙafa. Dannan dama yana kashe sauti.
+
+Hot corners
+Kusurwoyi masu aiki
+
+Push your mouse into a corner of the screen to make something happen.
+Tura linzami zuwa kusurwar allo, wani abu zai faru.
+
+Set one up
+Saita ɗaya
+
+Nothing
+Babu komai
+
+Find what you copied earlier
+Nemo abin da ka kwafa a baya
+
+Search looks through the things you've copied too.
+Bincike yana duba abubuwan da ka kwafa ma.
+
+Clipboard
+Allon kwafi
+
+Keep your PC awake
+Hana PC barci
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Kunna “Kada a yi barci” don dogon saukewa, ba zai yi barci ba.
+
+Show me
+Nuna mini
+
+The dock can go on the side
+Dok zai iya zama a gefe
+
+Left or right leaves more room for tall windows.
+Hagu ko dama yana barin ƙarin wuri ga dogayen tagogi.
+
+Move it
+Matsar da shi
+
+Desktop & Dock
+Tebur da dok
+
+Bottom
+Ƙasa
+
+Do sums in search
+Yi lissafi a bincike
+
+Type something like 18*24 and press Enter to copy the answer.
+Rubuta abu kamar 18*24 ka danna Enter don kwafar amsar.
+
+Sing along
+Rera tare
+
+The Island at the top can show the words in time with your music.
+Tsibirin da ke sama zai iya nuna kalmomi tare da kiɗanka.
+
+Turn on lyrics
+Kunna kalmomin waƙa
+
+Island
+Tsibiri
+
+Right-click for more
+Danna dama don ƙari
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Danna dama kan komai a dok don liƙa shi, rufe shi ko buɗe sabuwar taga.
+
+Ask an AI from the top bar
+Tambayi AI daga sandar sama
+
+Connect the one you already use. Nothing is sent until you ask something.
+Haɗa wanda kake amfani da shi. Ba a aika komai sai ka tambaya.
+
+Choose one
+Zaɓi ɗaya
+
+Another tip
+Wata shawara
+
+Got it
+Na gane
+
+Light
+Haske
+
+Auto
+Na kansa
+
+General
+Gabaɗaya
+
+Wallpaper
+Hoton bango
+
+Menu Bar
+Sandar menu
+
+Control Centre
+Cibiyar sarrafawa
+
+Spotlight
+Spotlight
+
+Tips
+Shawarwari
+
+Search
+Bincike
+
+Same as Windows
+Kamar Windows
+
+Language
+Harshe
+
+Flipside's own words. Apps and Windows keep theirs.
+Kalmomin Flipside kawai. Manhajoji da Windows suna riƙe nasu.
+
+Open Flipside when you sign in
+Buɗe Flipside idan na shiga
+
+Starts with Windows.
+Yana farawa tare da Windows.
+
+Hide the Windows taskbar
+Ɓoye sandar ayyuka ta Windows
+
+It comes straight back when you quit Flipside.
+Tana dawowa da zarar ka fita daga Flipside.
+
+Show Flipside on every screen
+Nuna Flipside a kowane allo
+
+The dock and the bar at the top appear on all your monitors.
+Dok da sandar sama suna bayyana a duk allonka.
+
+Hide the Windows taskbar on my other screens too
+Ɓoye sandar Windows a sauran allo ma
+
+Screenshots
+Hotunan allo
+
+Show Flipside in screenshots and recordings
+Nuna Flipside a hotunan allo da rikodi
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Idan wannan yana kunne, gilashin yana riƙe hoton abin da ke bayansa, yana kuma sabuntawa idan ka canza taga.
+
+Puts your normal taskbar back.
+Yana mayar da sandar ayyukanka ta yau da kullum.
+
+Quit
+Fita
+
+Dark
+Duhu
+
+Clear to frosted.
+Daga fili zuwa hazo.
+
+Glass opacity
+Kaurin gilashi
+
+Everything else
+Duk sauran
+
+Icons, dock, top bar, Island, widgets, clock and font
+Gumaka, dok, sandar sama, tsibiri, widget, agogo da harafi
+
+Each one has its own styles, shapes and colours.
+Kowanne yana da nasa salo, siffofi da launuka.
+
+Dock
+Dok
+
+Show the dock
+Nuna dok
+
+Size
+Girma
+
+Where it sits
+Inda yake zama
+
+Left
+Hagu
+
+Right
+Dama
+
+Magnification
+Ƙara girma
+
+Hide the dock
+Ɓoye dok
+
+Never
+Taɓa
+
+When a window covers it
+Idan taga ta rufe shi
+
+Always
+Koyaushe
+
+Covered
+An rufe
+
+Coloured window buttons
+Maɓallan taga masu launi
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Ja yana rufewa, rawaya yana ragewa, kore yana faɗaɗawa. Manhajojin da ke ɓoye maɓallansu daga sauran shirye-shirye suna riƙe nasu.
+
+Open and close animations
+Motsin buɗewa da rufewa
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Tagogi suna fitowa daga dok su kuma koma cikinsa. A babban allonka.
+
+Never used them?
+Ba ka taɓa amfani da su ba?
+
+Try one out, it takes ten seconds.
+Gwada ɗaya, daƙiƙa goma ne kawai.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Tura linzami zuwa kusurwar allo ka bar shi na ɗan lokaci. Suna hutawa idan wasa ko bidiyo ya cika allo.
+
+Apps
+Manhajoji
+
+Show window previews
+Nuna samfurin taga
+
+Rest the mouse on an app that's open.
+Ajiye linzami kan manhajar da ke buɗe.
+
+Mark the apps that are open
+Yi alama ga manhajojin da ke buɗe
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Ɗigogi, layuka, haske ko firam. Zaɓa a Salo.
+
+Show open apps that aren't kept in the dock
+Nuna manhajojin da ke buɗe waɗanda ba a ajiye a dok ba
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Ja gumaka don tsara su. Riƙe ɗaya kan wani don yin babban fayil. Ja daga dok don cirewa, danna dama don ajiyewa.
+
+Show the menu bar
+Nuna sandar menu
+
+24-hour clock
+Agogon sa’o’i 24
+
+Show seconds
+Nuna daƙiƙoƙi
+
+Other apps' tray icons
+Gumakan tire na sauran manhajoji
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Danna « a sanda don nuna su ko ɓoye su. Kashe wannan zai fara aiki idan Flipside ya sake farawa.
+
+The Island
+Tsibiri
+
+Show the Island
+Nuna tsibirin
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Ƙaramin kafsul a saman babban allo. Yana fitowa don kiɗa da sauti. Ajiye linzami a kansa don buɗe shi.
+
+Lyrics
+Kalmomin waƙa
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Yana nuna kalmomi tare da waƙar. Don haka yana aika sunan waƙar, mawaƙi da tsawonta zuwa lrclib.net, ɗakin karatun kalmomin waƙa na kyauta. A kashe yake da farko.
+
+When a device connects
+Idan na’ura ta haɗu
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad ko duk abin da aka haɗa da wannan PC. Yana nuna sunansa, da batirinsa idan an sani.
+
+Any device
+Kowace na’ura
+
+Apple only
+Apple kawai
+
+Off
+A kashe
+
+Timer
+Mai ƙidaya
+
+Or open search and type “timer 10”.
+Ko ka buɗe bincike ka rubuta “timer 10”.
+
+Start a timer
+Fara mai ƙidaya
+
+1 minute
+Minti 1
+
+5 minutes
+Minti 5
+
+10 minutes
+Minti 10
+
+25 minutes
+Minti 25
+
+1 hour
+Awa 1
+
+Music
+Kiɗa
+
+Music wallpapers
+Hotunan bango na kiɗa
+
+Eight that move to whatever your PC is playing.
+Takwas da ke motsi da abin da PC ɗinka ke kunnawa.
+
+Browse
+Duba su
+
+Bars and wallpapers in
+Launin sanduna da hotunan bango
+
+The colour of everything that moves to music.
+Launin duk abin da ke motsi da kiɗa.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Suna sauraron sautin da PC ɗinka ke kunnawa, ba makirufo ba. Ba a rikodin komai, ba a ajiyewa ba a kuma aikawa.
+
+Tiles
+Tayil
+
+Shortcut
+Gajeriyar hanya
+
+Opens search from anywhere.
+Tana buɗe bincike daga ko’ina.
+
+Another program is using this shortcut. Try a different one.
+Wani shiri yana amfani da wannan gajeriyar hanyar. Gwada wata.
+
+Windows key opens search
+Maɓallin Windows yana buɗe bincike
+
+Tap it on its own. Shortcuts like Win+E still work.
+Danna shi kaɗai. Gajerun hanyoyi kamar Win+E har yanzu suna aiki.
+
+Search files
+Nemo fayiloli
+
+Uses Windows' own index of your user folder.
+Yana amfani da jadawalin Windows na babban fayil ɗinka.
+
+Search clipboard history
+Nemi tarihin kwafi
+
+Only if clipboard history is on in Windows (Win+V).
+Sai idan tarihin allon kwafi yana kunne a Windows (Win+V).
+
+Web
+Yanar gizo
+
+Search with
+Bincika da
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Dok na gilashi, sandar menu, cibiyar sarrafawa da bincike don Windows 10 da 11.
+
+Welcome screen
+Allon maraba
+
+Set everything up again, and see how it all works.
+Sake saita komai, ka ga yadda yake aiki.
+
+Open
+Buɗe
+
+What's new
+Me ke sabo
+
+The newest things in Flipside, in moving pictures.
+Sababbin abubuwan Flipside, cikin hotuna masu motsi.
+
+Show
+Nuna
+
+Get help, hear about new versions and show off your desktop.
+Samu taimako, ji labarin sababbin sigogi ka nuna teburinka.
+
+Join
+Shiga
+
+Its files
+Fayilolinsa
+
+Your settings and a log. They stay on this PC.
+Saitunanka da wani rahoto. Suna zama a wannan PC.
+
+Updates
+Sabuntawa
+
+Newer versions
+Sababbin sigogi
+
+Look for new versions
+Nemi sababbin sigogi
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Yana tambayar GitHub sau ɗaya a rana wace ce sabuwa. Ba a girka komai sai ka danna Sabunta.
+
+Everything Flipside can do that's easy to miss.
+Duk abin da Flipside zai iya yi wanda sauƙi a rasa ganinsa.
+
+Point things out
+Ci gaba da nuna mini abubuwa
+
+A small note about something you haven't used yet. One a day at most.
+Ƙaramin saƙo game da abin da ba ka yi amfani da shi ba tukuna. Sau ɗaya a rana kawai.
+
+Not tried yet
+Ba a gwada ba tukuna
+
+You've used these
+Ka yi amfani da waɗannan
+
+Not chosen yet
+Ba a zaɓa ba tukuna
+
+Show the AI button
+Nuna maɓallin AI
+
+In the bar at the top of the screen.
+A sandar da ke saman allo.
+
+Your AI
+AI ɗinka
+
+Pick who answers your questions.
+Zaɓi wanda zai amsa tambayoyinka.
+
+Model
+Samfuri
+
+Bigger models answer better and use up more.
+Manyan samfura sun fi amsawa da kyau kuma suna cin ƙari.
+
+Checking…
+Ana dubawa…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Wata manhaja ta kyauta. Zaɓi samfurinka ta danna suna a hira.
+
+Don't have it?
+Ba ka da ita?
+
+Get Ollama
+Samu Ollama
+
+Not running
+Ba ta aiki
+
+Running, no models yet
+Tana aiki, babu samfuri tukuna
+
+Ready, 1 model
+A shirye, samfuri 1
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Ana kulle maɓallai da ɓoyewar Windows, don haka asusunka na Windows a wannan PC kaɗai zai iya buɗe su. Ana aika maɓalli ga kamfaninsa kawai.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside ba ya aika komai sai ka tambayi wani abu, sannan ga AI ɗin da ka zaɓa kawai. Ba ya ajiye hirarka, amma kamfanin zai iya riƙe abin da ka aika. Biyan kuɗin Claude ko ChatGPT ba ya zuwa da maɓalli, don haka zaɓi manhajar Claude ko shafin ChatGPT.
+
+Saved
+An ajiye
+
+Flipside never shows it again.
+Flipside ba zai sake nuna shi ba.
+
+Remove
+Cire
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Wannan bai yi kama da maɓalli ba. Sake kwafa ka liƙa shi duka.
+
+Windows couldn't save that key.
+Windows ta kasa ajiye wannan maɓallin.
+
+Paste your key
+Liƙa maɓallinka
+
+Google gives you a key for free
+Google yana ba ka maɓalli kyauta
+
+Make a key
+Ƙirƙiri maɓalli
+
+Free use has a daily limit.
+Amfanin kyauta yana da iyaka a rana.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Ƙirƙira kyauta ne. Kana biya ga kowace tambaya, yawanci kaɗan sosai.
+
+See them big
+Gan su manya
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Duba duka a cikakken allo, har da na Wallpaper Engine ɗinka.
+
+Browse everything on the whole screen.
+Duba duka a cikakken allo.
+
+How a new one arrives
+Yadda sabo ke shigowa
+
+Between Flipside's own wallpapers.
+Tsakanin hotunan bangon Flipside.
+
+Circle
+Da’ira
+
+Wipe
+Gogewa
+
+Slide
+Zamewa
+
+Fade
+Dushewa
+
+Motion
+Motsi
+
+Turn it off to keep the picture still. That also saves power.
+Kashe shi don hoton ya tsaya cak. Hakan yana adana wuta ma.
+
+Rest when you're away
+Huta idan ba na nan
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Bayan minti biyar ba tare da linzami ko madanni ba, abubuwa masu motsi suna tsayawa har ka dawo. Ba lokacin da kiɗa ko bidiyo ke kunne ba.
+
+Flowing colours
+Launuka masu gudana
+
+Handmade
+Aikin hannu
+
+Space
+Sararin samaniya
+
+Moves to your music
+Suna motsi da kiɗanka
+
+Colour of the music ones
+Launin na kiɗa
+
+It can follow the cover of the song that's playing.
+Zai iya bin bangon waƙar da ke kunne.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Waɗannan suna sauraron sautin da PC ɗinka ke kunnawa, ba makirufo ba. Ba a rikodin komai, ba a ajiyewa ba a kuma aikawa.
+
+Add a video
+Ƙara bidiyo
+
+Choose a video
+Zaɓi bidiyo
+
+Your videos
+Bidiyoyinka
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Hotunan bango suna aiki ba sauti kuma suna tsayawa idan taga ko wasa ya rufe allo.
+
+From your Wallpaper Engine
+Daga Wallpaper Engine ɗinka
+
+Your Steam wallpapers
+Hotunan bangonka na Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+An nuna su manya da sunayensu. Wallpaper Engine ke kunna su, don haka makunnin motsi ba ya canza su. An bar duk abin da aka yi wa alamar na manya.
+
+From the cover
+Daga bango
+
+White
+Fari
+
+Blue
+Shuɗi
+
+Green
+Kore
+
+Amber
+Amba
+
+Coral
+Murjani
+
+Pink
+Ruwan hoda
+
+Violet
+Shunayya
+
+Remove from this list
+Cire daga wannan jerin
+
+Move them around
+Matsar da su
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Suna kulle a wurinsu sai ka kunna wannan. Ja su inda kake so, sannan danna alamar shuɗi.
+
+1 line
+Layi 1
+
+Change
+Canza
+
+Make your own
+Yi naka
+
+Pick what it shows, how big and in which colours.
+Zaɓi abin da zai nuna, girmansa da launukansa.
+
+New widget
+Sabon widget
+
+My widget
+Widget ɗina
+
+Day
+Rana
+
+Medium
+Matsakaici
+
+Time
+Lokaci
+
+Huge
+Babba sosai
+
+Date
+Kwanan wata
+
+Small
+Ƙarami
+
+Yours
+Naka
+
+Ready-made
+Shiryayye
+
+Colours
+Launuka
+
+Photo
+Hoto
+
+No photo yet
+Babu hoto tukuna
+
+Choose
+Zaɓi
+
+Focus timer
+Mai ƙidayar mayar da hankali
+
+Minutes
+Mintuna
+
+World clocks
+Agogon duniya
+
+Middle
+Tsakiya
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widget suna zama kan hoton bango a babban allo, bayan tagogi. Danna dama don ƙari.
+
+Text
+Rubutu
+
+Six letters and digits, like FF8800
+Haruffa da lambobi shida, kamar FF8800
+
+Tall
+Tsayi
+
+Big
+Babba
+
+Name
+Suna
+
+Shape
+Siffa
+
+In the middle
+A tsakiya
+
+Or against the left side.
+Ko a gefen hagu.
+
+Your own words
+Kalmominka
+
+Hello
+Sannu
+
+Turn lyrics on under Island to see the words.
+Kunna kalmomin waƙa a Tsibiri don ganin su.
+
+Line
+Layi
+
+Up
+Sama
+
+Down
+Ƙasa
+
+Add a line
+Ƙara layi
+
+Add
+Ƙara
+
+What it shows
+Abin da yake nunawa
+
+Pick a pair
+Zaɓi biyu
+
+Or type your own.
+Ko rubuta naka.
+
+Finished?
+Ka gama?
+
+It's already on your desktop.
+Tuni yana kan teburinka.
+
+Delete
+Goge
+
+Done
+An gama
+
+Changed your mind?
+Ka canza ra’ayi?
+
+Puts everything back to how it was before the last setup.
+Yana mayar da komai yadda yake kafin shirin ƙarshe.
+
+Go back
+Koma baya
+
+Right-click one of yours to remove it.
+Danna dama kan ɗaya naka don cire shi.
+
+Keep the way it looks now
+Riƙe kamannin yanzu
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Yana ajiye hoton bango, launuka, gumaka, dok da widget.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Shiri yana canza hoton bango, yanayin haske ko duhu, gumaka, dok da widget. Manhajojinka da sauran komai suna nan yadda suke.
+
+Clear
+Fili
+
+Outline
+Zane
+
+Default
+Na asali
+
+Tinted
+Mai launi
+
+Bold
+Mai kauri
+
+Pixel
+Pixel
+
+Pastel
+Launi mai laushi
+
+Neon
+Neon
+
+Mono
+Launi ɗaya
+
+Circles
+Da’irori
+
+Dotted
+Mai ɗigo
+
+Squares
+Murabba’ai
+
+Hexagons
+Masu gefe shida
+
+Flowers
+Furanni
+
+After hours
+Bayan rufewa
+
+Ink
+Tawada
+
+Sunday paper
+Jaridar Lahadi
+
+Glass tiles
+Tayil na gilashi
+
+Paper
+Takarda
+
+Red
+Ja
+
+Sherbet
+Sharbat
+
+Butter
+Man shanu
+
+Mint
+Na’ana’a
+
+Rose
+Fure
+
+Lilac
+Lailak
+
+Deep end
+Ruwa mai zurfi
+
+Navy
+Shuɗi mai duhu
+
+Record shop
+Shagon faifai
+
+Greenhouse
+Gidan shuka
+
+Forest
+Daji
+
+Arcade
+Gidan wasanni
+
+Far out
+Nesa sosai
+
+Bare
+Mai sauƙi
+
+No tile
+Babu tayil
+
+Late shift
+Aikin dare
+
+Glow
+Haske-haske
+
+Rings
+Zobba
+
+Black
+Baƙi
+
+Cartridge
+Katiriji
+
+Lines
+Layuka
+
+Typewriter
+Na’urar rubutu
+
+Soft play
+Wasa mai laushi
+
+Minimal
+Kaɗan
+
+Friendly
+Mai fara’a
+
+Cover
+Bango
+
+Dots
+Ɗigogi
+
+Before
+Kafin
+
+Go back to how it was
+Mayar da yadda yake
+
+Save this one…
+Ajiye wannan…
+
+Drops
+Ɗigon ruwa
+
+Leaves
+Ganyaye
+
+Frame
+Firam
+
+Roman
+Na Romawa
+
+Digital
+Na dijital
+
+Clean
+Mai tsari
+
+Bookish
+Na littafi
+
+Handwritten
+Rubutun hannu
+
+Comic
+Na ban dariya
+
+Style
+Tsari
+
+Colour
+Launi
+
+No colour
+Babu launi
+
+Corners
+Kusurwoyi
+
+Square to round.
+Daga murabba’i zuwa zagaye.
+
+Surprise me
+Ba ni mamaki
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Yana haɗa sabon kamanni. Hoton bango da widget suna tsaye a wurinsu.
+
+Back to normal
+Koma na yau da kullum
+
+Every style on this page, the way Flipside comes.
+Kowane salo a wannan shafin, yadda Flipside ke zuwa.
+
+Reset
+Sake saitawa
+
+Icons
+Gumaka
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Mai ɗigo, Zane da Launi ɗaya suna nuna launukansu idan linzami yana kansu.
+
+Rounded
+Zagaye
+
+For the Tinted style.
+Don salon Mai launi.
+
+Stretch across the screen
+Shimfiɗa a faɗin allo
+
+From one side to the other, like a taskbar.
+Daga gefe zuwa gefe, kamar sandar ayyuka.
+
+Open apps
+Manhajoji a buɗe
+
+Mark
+Alama
+
+Turned off right now. Picking one turns them back on.
+A kashe yake yanzu. Zaɓar ɗaya zai sake kunna shi.
+
+Black or white, whichever shows best
+Baƙi ko fari, wanda ya fi bayyana
+
+Top bar
+Sandar sama
+
+Not for Shade or None.
+Ba don Inuwa ko Babu ba.
+
+Cover takes its colour from the song that's playing.
+Bangon yana ɗaukar launi daga waƙar da ke kunne.
+
+Always dark enough to read.
+Koyaushe yana da duhun da zai isa a karanta.
+
+Widgets you've given their own colours keep them.
+Widget ɗin da ka ba nasu launuka suna riƙe su.
+
+Clock
+Agogo
+
+Menus, search and control centre
+Menu, bincike da cibiyar sarrafawa
+
+Letters
+Haruffa
+
+Font
+Nau’in harafi
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Yanayin haske da duhu da yadda gilashi yake a fili suna ƙarƙashin Kamanni. Ajiye duka kamannin a Shirye-shirye.
+
+The time on a glass dial.
+Lokaci a fuskar agogon gilashi.
+
+PC stats
+Yanayin PC
+
+Processor, memory and storage.
+Processor, ƙwaƙwalwa da ma’aji.
+
+Calendar
+Kalanda
+
+Today and the month around it.
+Yau, da watansa.
+
+Now playing
+Ana kunnawa yanzu
+
+The song, its cover and buttons, with bars that follow the sound.
+Waƙar, bangonta da maɓallai, da sanduna masu bin sautin.
+
+The words, in time with the song.
+Kalmomi, tare da waƙar.
+
+Visualizer
+Mai nuna sauti
+
+Just the bars, moving to your music.
+Sanduna kawai, suna motsi da kiɗanka.
+
+Click to start. Scroll on it to change the minutes.
+Danna don farawa. Gungura a kansa don canza mintuna.
+
+The time in three places.
+Lokaci a wurare uku.
+
+One of your pictures, on your desktop.
+Ɗaya daga hotunanka a tebur.
+
+Processor
+Processor
+
+Memory
+Ƙwaƙwalwa
+
+Storage
+Ma’aji
+
+Done editing
+Gama gyarawa
+
+Edit widgets
+Gyara widget
+
+Hide this widget
+Ɓoye wannan widget
+
+Put widgets back in the corner
+Mayar da widget kusurwa
+
+Widget Settings…
+Saitunan widget…
+
+Sky
+Sama mai shuɗi
+
+Your own
+Zaɓinka
+
+Square
+Murabba’i
+
+Wide
+Mai faɗi
+
+Music bars
+Sandunan kiɗa
+
+Nothing playing
+Babu abin da ke kunne
+
+Play something in any app
+Kunna wani abu a kowace manhaja
+
+Lyrics are off
+Kalmomin waƙa a kashe suke
+
+This player doesn't say where it is
+Wannan mai kunnawa ba ya faɗin inda yake
+
+Asks lrclib.net for the words of each song
+Yana tambayar lrclib.net kalmomin kowace waƙa
+
+Turn on
+Kunna
+
+Click to stop
+Danna don tsayawa
+
+min focus
+minti na mayar da hankali
+
+Tomorrow
+Gobe
+
+Yesterday
+Jiya
+
+Today
+Yau
+
+Click to choose a photo
+Danna don zaɓar hoto
+
+That photo isn't there any more
+Wannan hoton ba ya nan yanzu
+
+Choose a photo
+Zaɓi hoto
+
+Time with seconds
+Lokaci da daƙiƙoƙi
+
+Greeting
+Gaisuwa
+
+Battery
+Baturi
+
+Song
+Waƙa
+
+Artist
+Mawaƙi
+
+Large
+Ƙari babba
+
+Good night
+Sai da safe
+
+Good morning
+Barka da safiya
+
+Good afternoon
+Barka da rana
+
+Good evening
+Barka da yamma
+
+Plugged in
+Yana caji
+
+No timer
+Babu mai ƙidaya
+
+Empty
+Babu komai a ciki
+
+Choose a photo…
+Zaɓi hoto…
+
+Change this widget…
+Canza wannan widget…
+
+Colour…
+Launi…
+
+Your own…
+Zaɓinka…
+
+Bluetooth
+Bluetooth
+
+Network
+Hanyar sadarwa
+
+Now Playing
+Ana kunnawa yanzu
+
+Dark Mode
+Yanayin duhu
+
+Night Light
+Hasken dare
+
+Second Screen
+Allo na biyu
+
+Screenshot
+Hoton allo
+
+Screen Recording
+Rikodin allo
+
+Keep Awake
+Kada a yi barci
+
+Focus
+Mayar da hankali
+
+Display
+Allo
+
+Sound
+Sauti
+
+Not available
+Babu shi
+
+On
+A kunne
+
+This screen can't be dimmed from Windows
+Ba za a iya rage hasken wannan allon daga Windows ba
+
+Edit Controls
+Gyara sarrafawa
+
+Not Playing
+Ba ya kunne
+
+No paired devices
+Babu na’urorin da aka haɗa
+
+Bluetooth is off
+Bluetooth a kashe yake
+
+Bluetooth Settings…
+Saitunan Bluetooth…
+
+Output
+Fitarwa
+
+Looking for speakers…
+Ana neman lasifikoki…
+
+Play something and it shows up here
+Kunna wani abu, zai bayyana a nan
+
+Time's up
+Lokaci ya cika
+
+Again
+Kuma
+
+Stop
+Tsaya
+
++1 min
++1 minti
+
+This player doesn't say where it is in the song
+Wannan mai kunnawa ba ya faɗin inda waƙar take
+
+Stop the timer
+Tsayar da mai ƙidaya
+
+Music wallpapers…
+Hotunan bango na kiɗa…
+
+Hide the Island
+Ɓoye tsibirin
+
+Island Settings…
+Saitunan tsibiri…
+
+Connected
+An haɗa
+
+Case
+Akwati
+
+Empty Recycle Bin…
+Zubar da kwandon shara…
+
+Rename…
+Canza suna…
+
+Take it apart
+Wargaza babban fayil
+
+Remove from Dock
+Cire daga dok
+
+Keep in Dock
+Riƙe a dok
+
+Put in a folder…
+Sa a babban fayil…
+
+New folder
+Sabon babban fayil
+
+Show in File Explorer
+Nuna a File Explorer
+
+Dock Settings…
+Saitunan dok…
+
+Take out of the folder
+Fitar daga babban fayil
+
+Name this folder
+Sa wa wannan babban fayil suna
+
+Cancel
+Soke
+
+Settings
+Saituna
+
+Files
+Fayiloli
+
+Actions
+Ayyuka
+
+Default apps
+Manhajojin asali
+
+Browser, music, player
+Burauza, kiɗa, mai kunnawa
+
+Resolution, scale, HDR
+Ƙuduri, girma, HDR
+
+Sound settings
+Saitunan sauti
+
+Speakers, microphone
+Lasifikoki, makirufo
+
+Wi-Fi settings
+Saitunan Wi-Fi
+
+Networks
+Hanyoyin sadarwa
+
+Bluetooth & devices
+Bluetooth da na’urori
+
+Headphones, mice, phones
+Belun kunne, linzami, waya
+
+Background
+Bango na baya
+
+Dark mode, accent
+Yanayin duhu, launin ado
+
+Themes
+Jigogi
+
+Windows themes
+Jigogin Windows
+
+Lock screen
+Allon kulle
+
+Picture, status
+Hoto, matsayi
+
+Taskbar
+Sandar ayyuka
+
+Icons, behaviour
+Gumaka, ɗabi’a
+
+Start menu
+Menu na farawa
+
+Layout, folders
+Tsari, manyan fayiloli
+
+Installed apps
+Manhajojin da aka girka
+
+Uninstall, change
+Cirewa, canzawa
+
+Startup apps
+Manhajojin farawa
+
+What opens at sign-in
+Abin da ke buɗewa idan ka shiga
+
+Windows Update
+Windows Update
+
+Get updates
+Samu sabuntawa
+
+Free up space
+’Yantar da wuri
+
+Notifications
+Sanarwa
+
+Alerts, do not disturb
+Faɗakarwa, kada a dame ni
+
+Power
+Wuta
+
+Screen and sleep times
+Lokacin allo da barci
+
+Mouse
+Linzami
+
+Speed, buttons
+Gudu, maɓallai
+
+Keyboard
+Madanni
+
+Typing, shortcuts
+Rubutu, gajerun hanyoyi
+
+Date & time
+Kwanan wata da lokaci
+
+Time zone, clock
+Yankin lokaci, agogo
+
+Region, keyboards
+Yanki, madannai
+
+Accounts
+Asusu
+
+Your info
+Bayananka
+
+Privacy
+Sirri
+
+Permissions
+Izini
+
+Gaming
+Wasanni
+
+Game mode, captures
+Yanayin wasa, rikodi
+
+Night light settings
+Saitunan hasken dare
+
+Warmer colours
+Launuka masu ɗumi
+
+Multitasking
+Ayyuka da yawa
+
+Snap, desktops
+Manne tagogi, tebura
+
+About this PC
+Game da wannan PC
+
+Specs, name
+Bayani, suna
+
+Troubleshoot
+Magance matsala
+
+Fix problems
+Gyara matsaloli
+
+Fonts
+Haruffan rubutu
+
+Add and view fonts
+Ƙara ka duba haruffa
+
+Accessibility
+Sauƙin amfani
+
+Text size, contrast
+Girman rubutu, bambanci
+
+Printers & scanners
+Firintoci da na’urar ɗaukar hoto
+
+Add a printer
+Ƙara firinta
+
+Private networks
+Hanyoyin sadarwa na sirri
+
+Switch light and dark
+Canza tsakanin haske da duhu
+
+Warmer screen colours
+Launukan allo masu ɗumi
+
+Lock this PC
+Kulle wannan PC
+
+Put this PC to sleep
+Sa wannan PC barci
+
+Stop this PC sleeping, or let it sleep again
+Hana PC barci, ko sake barin shi
+
+Restart
+Sake kunnawa
+
+Asks first
+Yana tambaya da farko
+
+Shut Down
+Kashe
+
+Empty Recycle Bin
+Zubar da kwandon shara
+
+Capture part of the screen
+Ɗauki wani ɓangare na allo
+
+Record Screen
+Yi rikodin allo
+
+Record a video
+Yi rikodin bidiyo
+
+Hide every window
+Ɓoye kowace taga
+
+See everything that's open
+Ga duk abin da ke buɗe
+
+Mute
+Kashe sauti
+
+Turn sound on or off
+Kunna ko kashe sauti
+
+Play or Pause
+Kunna ko dakatarwa
+
+Control your music
+Sarrafa kiɗanka
+
+Next Track
+Waƙa ta gaba
+
+Skip this song
+Tsallake wannan waƙar
+
+5 Minute Timer
+Mai ƙidaya na minti 5
+
+Counts down at the top
+Yana ƙidaya baya a sama
+
+10 Minute Timer
+Mai ƙidaya na minti 10
+
+25 Minute Timer
+Mai ƙidaya na minti 25
+
+Stop Timer
+Tsayar da mai ƙidaya
+
+Ends the countdown
+Yana kawo ƙarshen ƙidaya
+
+Wallpapers
+Hotunan bango
+
+Browse them on the whole screen
+Duba su a cikakken allo
+
+Change the whole look with one click
+Canza duka kamanni da dannawa ɗaya
+
+Undo Setup
+Soke shiri
+
+Go back to how your desktop was
+Mayar da tebur yadda yake
+
+Put things on your desktop, or make your own
+Sa abubuwa a tebur, ko yi naka
+
+Show or hide the words of songs
+Nuna ko ɓoye kalmomin waƙoƙi
+
+Focus Timer
+Mai ƙidayar mayar da hankali
+
+Starts the minutes you picked for the focus widget
+Yana fara mintunan da ka zaɓa wa widget ɗin mayar da hankali
+
+Look, dock and bar
+Kamanni, dok da sanda
+
+Bring back the normal taskbar
+Mayar da sandar ayyuka ta yau da kullum
+
+Setup, changes the whole look
+Shiri, yana canza duka kamanni
+
+Calculator · Press Enter to copy
+Kalkuleta · Danna Enter don kwafi
+
+Timer · Press Enter to start
+Mai ƙidaya · Danna Enter don farawa
+
+Web · Your browser
+Yanar gizo · Burauzarka
+
+App
+Manhaja
+
+Search apps
+Nemo manhajoji
+
+Run
+Gudanar
+
+Moving
+Mai motsi
+
+Your Windows wallpaper
+Hoton bangonka na Windows
+
+Picture
+Hoto
+
+Video
+Bidiyo
+
+Asking Wallpaper Engine…
+Ana tambayar Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+A hankali yake bayyana, domin Wallpaper Engine ke nuna shi da kansa
+
+Next kind
+Nau’i na gaba
+
+Use it
+Yi amfani
+
+Close
+Rufe
+
+Silk
+Siliki
+
+Tide
+Igiyar ruwa
+
+Dunes
+Tudun yashi
+
+Fern
+Ganyen fern
+
+Petals
+Ganyen fure
+
+Graphite
+Graphite
+
+Cut paper
+Yankakkiyar takarda
+
+Marbled ink
+Tawadar marmara
+
+Retro print
+Tsohon bugu
+
+Black hole
+Baƙin rami
+
+Galaxy
+Taurari
+
+Eclipse
+Kisfewar rana
+
+Bars
+Sanduna
+
+Dot matrix
+Jerin ɗigogi
+
+Ring
+Zobe
+
+Wave
+Raƙuman ruwa
+
+Ridges
+Tsaunuka
+
+Record
+Faifai
+
+Ripples
+Ƙananan raƙuma
+
+Skyline
+Siffar birni
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine bai so ya nuna wannan ba. Buɗe Wallpaper Engine ka zaɓa a can.
+
+This wallpaper couldn't be shown.
+Ba a iya nuna wannan hoton bango ba.
+
+That video isn't there any more.
+Wannan bidiyon ba ya nan yanzu.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows ba za ta iya kunna wannan bidiyon ba. Gwada MP4 (H.264).
+
+There's no picture in this video.
+Wannan bidiyon ba shi da hoto.
+
+Top left
+Sama a hagu
+
+Top right
+Sama a dama
+
+Bottom left
+Ƙasa a hagu
+
+Bottom right
+Ƙasa a dama
+
+All apps
+Duk manhajoji
+
+Show the desktop
+Nuna tebur
+
+All open windows
+Duk tagogin da ke buɗe
+
+Lock the PC
+Kulle PC
+
+Push your mouse into the glowing corner
+Tura linzami zuwa kusurwar da ke haske
+
+Skip
+Tsallake
+
+That's a hot corner!
+Wannan ce kusurwa mai aiki!
+
+You're all set
+An shirya
+
+Set more corners
+Saita ƙarin kusurwoyi
+
+Looking for the lyrics…
+Ana neman kalmomin waƙa…
+
+No timed lyrics for this one
+Babu kalmomi masu lokaci na wannan
+
+Looking…
+Ana nema…
+
+You have the newest version.
+Kana da sabuwar sigar.
+
+Restarting…
+Ana sake kunnawa…
+
+See if there's a newer Flipside.
+Duba ko akwai sabon Flipside.
+
+Update
+Sabunta
+
+Check
+Duba yanzu
+
+A new version
+Sabuwar siga
+
+Couldn't reach GitHub. Try again later.
+An kasa kaiwa GitHub. Gwada daga baya.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside ba zai iya canza fayilolin babban fayil ɗinsa ba. Ɗauko sabuwar sigar daga GitHub maimakon haka.
+
+The download came through damaged, so nothing was changed. Try again.
+Saukewar ta zo a lalace, don haka ba a canza komai ba. Sake gwadawa.
+
+The download stopped, so nothing was changed. Try again.
+Saukewar ta tsaya, don haka ba a canza komai ba. Sake gwadawa.
+
+Flipside will be back in a moment.
+Flipside zai dawo nan da ɗan lokaci.
+
+The update didn't work
+Sabuntawar ba ta yi aiki ba
+
+Would you like to update?
+Kana so ka sabunta?
+
+All your settings are just how you left them.
+Duk saitunanka suna nan yadda ka bar su.
+
+Not now
+Ba yanzu ba
+
+Yes, update
+E, sabunta
+
+Open GitHub
+Buɗe GitHub
+
+Nice
+Da kyau
+
+What's new in Flipside
+Me ke sabo a Flipside
+
+Welcome to Flipside
+Barka da zuwa Flipside
+
+Continue
+Ci gaba
+
+Start using Flipside
+Fara amfani da Flipside
+
+How do you want it laid out?
+Yaya kake so a tsara shi?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Zaɓi ɗaya ka kalli allonka yana canzawa. Za ka iya canzawa daga baya a Saituna.
+
+Dock and top bar
+Dok da sandar sama
+
+The full Flipside look
+Cikakken kamannin Flipside
+
+Just the dock
+Dok kawai
+
+Nothing at the top
+Babu komai a sama
+
+Just the top bar
+Sandar sama kawai
+
+Keeps the Windows taskbar
+Yana riƙe sandar ayyuka ta Windows
+
+Show it on
+Inda za a nuna shi
+
+Every monitor
+Kowane allo
+
+My main monitor only
+Babban allona kawai
+
+It comes straight back if you quit Flipside.
+Idan ka fita daga Flipside, tana dawowa nan take.
+
+Your dock
+Dok ɗinka
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Ka zaɓi tsari ba tare da dok ba, don haka babu abin saitawa a nan.
+
+Show the dock after all
+Nuna dok duk da haka
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Yanzu yana ƙasan allo. Matsar da waɗannan ka kalle shi, sannan bi linzami a kansa.
+
+How much icons grow
+Yadda gumaka ke girma
+
+When your mouse is over them.
+Idan linzami yana kansu.
+
+Show open windows
+Nuna tagogin da ke buɗe
+
+Small live pictures when you hover over an app.
+Ƙananan hotuna kai tsaye idan ka nuna manhaja.
+
+The Island and widgets
+Tsibiri da widget
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widget suna zama kan hoton bango, bayan tagogi, don haka za ka gan su idan ka gama a nan.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Kafsul ɗin sama da ke fitowa don kiɗa, sauti da masu ƙidaya. Ajiye linzami a kansa don buɗe shi. Don mai ƙidaya, buɗe bincike ka rubuta “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Suna kulle a wurinsu. Kunna wannan don jan su idan ka gama a nan, sannan danna alamar shuɗi don sake kulle su.
+
+Pick your look
+Zaɓi kamanninka
+
+This changes the dock, the menus and every panel.
+Wannan yana canza dok, menu da kowane allo.
+
+Changes Windows and your apps too.
+Yana canza Windows da manhajojinka ma.
+
+Icon colour
+Launin gumaka
+
+Sound and everyday things
+Sauti da abubuwan yau da kullum
+
+The volume changes as you move it.
+Sauti yana canzawa yayin da kake matsawa.
+
+Volume
+Matakin sauti
+
+Shortcuts like Win+E still work.
+Gajerun hanyoyi kamar Win+E har yanzu suna aiki.
+
+Red closes, yellow minimises, green fills the screen.
+Ja yana rufewa, rawaya yana ragewa, kore yana cika allo.
+
+Windows pour into the dock
+Tagogi suna shiga cikin dok
+
+When you open, close or minimise them.
+Idan ka buɗe, rufe ko rage su.
+
+How to use it
+Yadda ake amfani da shi
+
+Try them now if you like. Click anywhere else to close what opens.
+Gwada yanzu idan kana so. Danna wani wuri don rufe abin da ya buɗe.
+
+Tap the Windows key
+Danna maɓallin Windows
+
+Click the magnifying glass at the top
+Danna gilashin ƙara girma a sama
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Danna manhaja don buɗe ta, sake danna don rage ta. Ja don tsarawa, danna dama don ƙari.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Menu na hagu na manhajar da kake amfani da ita ne. Kiɗa, sauti da agogo suna a dama.
+
+Control centre
+Cibiyar sarrafawa
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Ƙananan makunna biyu kusa da agogo. Sauti, haske, yanayin duhu da hotunan allo.
+
+Window buttons
+Maɓallan taga
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+A daman kowace taga. Ja yana rufewa, rawaya yana ragewa, kore yana cika allo.
+
+Ask an AI
+Tambayi AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Zaɓi Claude, ChatGPT, Gemini, Muse ko wanda ke aiki a PC ɗinka. Ba a aika komai sai ka tambaya.
+
+Settings and quitting
+Saituna da fita
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Nemi "Flipside" don saituna, ko "Fita daga Flipside" don dawo da Windows na yau da kullum.
+
+This is what it looks like once you've picked one.
+Haka yake kama idan ka zaɓi ɗaya.
+
+Easiest
+Mafi sauƙi
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Manhajar Claude ko shafin ChatGPT. Tambayarka tana buɗewa a can, a shirye don aikawa.
+
+Free, right in the bar
+Kyauta, a cikin sanda
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini da maɓallin Google na kyauta, ko Ollama da ke aiki a PC ɗinka.
+
+With your own API key
+Da maɓallin API naka
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT ko Muse a cikin sanda. Kana biyansu abin da ka yi amfani da shi.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Danna “Ƙara AI” a sandar sama don zaɓa. Za ka iya tsallake wannan ma.
+
+Ask your AI
+Tambayi AI ɗinka
+
+Allow user tracking?
+A bar bin diddigin mai amfani?
+
+It shows the person who makes Flipside how many people are using it.
+Yana nuna wa mai yin Flipside yawan mutanen da ke amfani da shi.
+
+What it sends
+Abin da yake aikawa
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Cewa Flipside yana kunne, sau ɗaya a kowane minti goma, da sigarsa da wata lamba ta bazuwar da ke canzawa duk lokacin da ya fara.
+
+What it never sends
+Abin da ba ya taɓa aikawa
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Sunanka, fayilolinka ko duk abin da kake yi a PC. Ba a ajiye adireshin intanet ɗinka.
+
+Yes, allow
+E, na yarda
+
+No thanks
+A’a, na gode
+
+You can change this any time in Settings, under About.
+Za ka iya canza wannan a kowane lokaci a Saituna, ƙarƙashin Game da.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Danna gunkin Flipside a kusurwar sama ta hagu don saituna, ko don fita ka dawo da Windows na yau da kullum.\nZa ka iya sake ganin wannan a Saituna, ƙarƙashin Game da.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Nemi "Flipside" don buɗe saituna, ko "Fita daga Flipside" don dawo da Windows na yau da kullum.\nZa ka iya sake ganin wannan a Saituna, ƙarƙashin Game da.
+
+It didn't send. Check your internet and try again.
+Ba a aika ba. Duba intanet ka sake gwadawa.
+
+Your complaint
+Ƙorafinka
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Yana aika abin da ka rubuta, sigar Flipside da sigar Windows. Don Allah kada ka rubuta sunaye, kalmomin sirri ko wani abu na sirri.
+
+Send
+Aika
+
+Write a few words first.
+Rubuta ’yan kalmomi da farko.
+
+Sending…
+Ana aikawa…
+
+Something wrong?
+Akwai matsala?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Gaya wa mai yin Flipside. Ana karanta kowanne, amma ba za a iya amsawa daga nan ba.
+
+Complaints
+Ƙorafe-ƙorafe
+
+Test
+Gwaji
+
+Server and Clients
+Sabar da abokan ciniki
+
+Find in All Scripts
+Nemo a duk rubutun shiri
+
+Recent places
+Wuraren kwanan nan
+
+Play
+Kunna
+
+Play or Stop
+Kunna ko tsaya
+
+Pause
+Dakata
+
+Next Frame
+Firam na gaba
+
+Build Settings…
+Saitunan ginawa…
+
+Build and Run
+Gina ka gudanar
+
+Recent projects
+Ayyukan kwanan nan
+
+Start Debugging
+Fara gyaran kuskure
+
+Run Without Debugging
+Gudanar ba tare da gyaran kuskure ba
+
+Command Palette…
+Jerin umarni…
+
+Go to File…
+Je zuwa fayil…
+
+Find in All Files
+Nemo a duk fayiloli
+
+Render
+Render
+
+Render Image
+Samar da hoto
+
+Render Animation
+Samar da motsi
+
+Play Animation
+Kunna motsi
+
+Recent files
+Fayilolin kwanan nan
+
+Speakers
+Lasifikoki
+
+Not connected
+Ba a haɗa ba
+
+Data
+Bayanai
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+A goge komai a kwandon shara har abada? Ba za a iya mayarwa ba.
+
+Restart your PC now? Save your work first.
+A sake kunna PC yanzu? Ajiye aikinka da farko.
+
+Shut down your PC now? Save your work first.
+A kashe PC yanzu? Ajiye aikinka da farko.
+
+Stopped.
+An tsaya.
+
+Choose your AI
+Zaɓi AI ɗinka
+
+Switch AI
+Canza AI
+
+Try again
+Sake gwadawa
+
+Settings, AI
+Saituna, AI
+
+AI settings
+Saitunan AI
+
+Google gives you one free.
+Google yana ba ka ɗaya kyauta.
+
+Making one is free, then you pay for what you use.
+Ƙirƙira kyauta ne, sannan ka biya abin da ka yi amfani da shi.
+
+Add key
+Ƙara maɓalli
+
+Ask, and it opens in Claude
+Tambaya, zai buɗe a Claude
+
+Ask, and it opens in ChatGPT
+Tambaya, zai buɗe a ChatGPT
+
+Claude app
+Manhajar Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Kyauta, ba maɓalli. Yana buɗe tambayarka a manhajar Claude ko shafin yanar gizo.
+
+ChatGPT website
+Shafin ChatGPT
+
+Free, no key. Opens your question in your browser.
+Kyauta, ba maɓalli. Yana buɗe tambayarka a burauzarka.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Kyauta, ba maɓalli. Yana aiki a PC ɗinka, don haka babu abin da ke fita.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Yana buƙatar maɓalli. Google yana da matakin kyauta, kuma zai iya amfani da abin da ka rubuta a can don inganta kayayyakinsa.
+
+Get a key
+Samu maɓalli
+
+Needs an API key. You pay Anthropic for what you use.
+Yana buƙatar maɓallin API. Kana biyan Anthropic abin da ka yi amfani da shi.
+
+Needs an API key. You pay OpenAI for what you use.
+Yana buƙatar maɓallin API. Kana biyan OpenAI abin da ka yi amfani da shi.
+
+Needs an API key. You pay Meta for what you use.
+Yana buƙatar maɓallin API. Kana biyan Meta abin da ka yi amfani da shi.
+
+Counting
+Ƙidaya
+
+Count me
+Ƙidaya ni
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Yana nuna wa mai yin Flipside cewa ƙarin kwafi ɗaya yana kunne, da wace siga ce. Ba ya taɓa faɗin ko kai wane ne.
+
+left
+hagu
+
+right
+dama
+
+bottom
+ƙasa
+
+top left
+sama ta hagu
+
+top right
+sama ta dama
+
+bottom left
+ƙasa ta hagu
+
+bottom right
+ƙasa ta dama
+
+Folder
+Babban fayil
+
+Speaks your language
+Yana magana da harshenka
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Zaɓe shi a Saituna, ƙarƙashin Gabaɗaya. Kuma sau ɗaya a rana ƙaramin saƙo yana nuna maka abin da ba ka gwada ba tukuna.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Shirye-shirye suna canza hoton bango, launuka, gumaka, dok da widget tare. Suna a Saituna, ƙarƙashin Shirye-shirye, kuma za ka iya komawa a kowane lokaci.
+
+Make every part your own
+Mayar da kowane ɓangare naka
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Salon gumaka goma sha ɗaya, siffofi takwas, da salo daban-daban na dok, sandar sama, tsibiri, widget, agogo da harafi. Saituna, sannan Salo.
+
+See your wallpapers big
+Ga hotunan bangonka manya
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Danna tambarin Flipside, sannan Hotunan bango. Idan kana da Wallpaper Engine, nasa ma suna can.
+
+Says hello to your AirPods
+Yana gaishe da AirPods ɗinka
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Idan AirPods, iPhone ko wani abu da aka haɗa ya haɗu, tsibirin yana nuna shi, da batirinsa idan an sani. Saituna, sannan Tsibiri.
+
+Lyrics, and wallpapers that hear music
+Kalmomin waƙa, da hotunan bango masu sauraron kiɗa
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Ajiye linzami kan tsibirin don cikakken mai kunnawa. Kalmomi a kashe suke sai ka kunna. Sababbin hotunan bango takwas suna motsi da kiɗanka.
+
+Make your own widgets
+Yi widget naka
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Zaɓi abin da za su nuna ka ba kowanne launukansa. Akwai kuma ana kunnawa yanzu, mai ƙidayar mayar da hankali, agogon duniya da hoto.
+
+Dotted icons and folders
+Gumaka masu ɗigo da manyan fayiloli
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Gumaka masu ɗigo suna haskakawa da cikakken launi ƙarƙashin linzami. Ja manhaja kan wata a dok don yin babban fayil.
+
+For people who make things
+Ga masu ƙirƙirar abubuwa
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender da VS Code suna samun nasu menu a sandar sama. Danna dama a kansu a dok don ayyukanka na kwanan nan.
+
+AI
+AI
+
+Search languages
+Nemi harsuna
+
+No language with that name.
+Babu harshe mai wannan sunan.
+
+Choose your language
+Zaɓi harshenka
+
+You can change it later in Settings, under General.
+Za ka iya canza shi daga baya a Saituna, ƙarƙashin Gabaɗaya.
+
+Write a script that says hello
+Rubuta shirin da ke cewa sannu
+
+Here's one in Python:
+Ga ɗaya a Python:
+
+Save it as *hello.py*, then run it.
+Ajiye shi da suna *hello.py*, sannan ka gudanar da shi.
+
+Save it as hello.py, then run it.
+Ajiye shi da suna hello.py, sannan ka gudanar da shi.
+
+Example, not a real answer
+Misali, ba ainihin amsa ba
+
+Got an idea for dinner tonight?
+Kana da ra’ayin abincin dare na yau?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Yaya game da *taliyar man shanu da tafarnuwa*? Tana ɗaukar kusan minti 15, kuma wataƙila kana da yawancin kayan.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Yaya game da taliyar man shanu da tafarnuwa? Tana ɗaukar kusan minti 15, kuma wataƙila kana da yawancin kayan.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Tura linzami zuwa kusurwar {0} a kowane lokaci don “{1}”. Don canza shi, je Saituna, sannan Tebur da dok.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Yanzu yana {0} na allo. Matsar da waɗannan ka kalle shi, sannan bi linzami a kansa.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Je har zuwa gefen {0} na allo ka bar linzami a can na ɗan lokaci.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} ya shirya. Beta ne, don haka zai iya samun ’yan kurakurai.
+
+Push your mouse to the {0} edge to bring it back.
+Tura linzami zuwa gefen {0} don dawo da shi.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} yana buƙatar maɓalli da farko. Ƙara shi a Saituna, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} ya shirya. Saitunanka suna nan yadda suke.
+
+{0}, then type an app, a file or a setting.
+{0}, sannan rubuta manhaja, fayil ko saiti.
+
+{0} needs a key before it can answer here. 
+{0} yana buƙatar maɓalli don amsawa a nan. 
+
+Tap the Windows key or press {0}
+Danna maɓallin Windows ko {0}
+
+What should the {0} corner do?
+Me kusurwar {0} za ta yi?
+
+Search “{0}” on the web
+Nemi “{0}” a yanar gizo
+
+Windows Settings · {0}
+Saitunan Windows · {0}
+
+Clipboard · Copied {0}
+Allon kwafi · An kwafa {0}
+
+Updated to version {0}
+An sabunta zuwa siga {0}
+
+You have {0} monitors.
+Kana da allo {0}.
+
+Start a timer for {0}
+Fara mai ƙidaya na {0}
+
+You've tried {0} of {1}
+Ka gwada {0} daga cikin {1}
+
+Downloading {0}… {1}%
+Ana sauke {0}… {1}%
+
+Folder · {0} items
+Babban fayil · abubuwa {0}
+
+Ready, {0} models
+A shirye, samfura {0}
+
+Close {0} Windows
+Rufe tagogi {0}
+
+Downloading {0}
+Ana sauke {0}
+
+Processor {0}%
+Processor {0}%
+
+{0} is out now
+{0} ya fito
+
+You're on {0}
+Kana da {0}
+
+Storage {0}%
+Ma’aji {0}%
+
+Battery {0}%
+Baturi {0}%
+
+Action · {0}
+Aiki · {0}
+
+Starting {0}
+Ana fara {0}
+
+Version {0}
+Siga {0}
+
+Memory {0}%
+Ƙwaƙwalwa {0}%
+
+{0} minutes
+Minti {0}
+
+{0} widget
+Widget ɗin {0}
+
+{0} lines
+Layuka {0}
+
+Press {0}
+Danna {0}
+
+Hide {0}
+Ɓoye {0}
+
+Quit {0}
+Fita daga {0}
+
+Line {0}
+Layi {0}
+
+{0} key
+Maɓallin {0}
+
+{0} of {1}
+{0} daga cikin {1}
+
+Ask {0}
+Tambayi {0}
+
+—  {0}
+—  {0}

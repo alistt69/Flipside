@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+شیشه
+
+Frosted
+مات
+
+Pills
+کپسول
+
+Shade
+سایه
+
+None
+هیچ
+
+Solid
+یکدست
+
+Desktop
+دسکتاپ
+
+File
+فایل
+
+Edit
+ویرایش
+
+View
+نما
+
+Go
+برو
+
+Window
+پنجره
+
+Add AI
+افزودن هوش مصنوعی
+
+Update Flipside…
+به‌روزرسانی Flipside…
+
+About Flipside
+درباره Flipside
+
+About
+درباره
+
+Wallpapers…
+تصویر زمینه‌ها…
+
+Setups…
+چیدمان‌ها…
+
+Settings…
+تنظیمات…
+
+Appearance
+ظاهر
+
+Report a problem…
+گزارش مشکل…
+
+Windows Settings…
+تنظیمات Windows…
+
+Task Manager
+مدیر وظیفه
+
+Sleep
+خواب
+
+Restart…
+راه‌اندازی مجدد…
+
+Shut Down…
+خاموش کردن…
+
+Lock Screen
+قفل صفحه
+
+Quit Flipside
+بستن Flipside
+
+New Window
+پنجره جدید
+
+Show Desktop
+نمایش دسکتاپ
+
+New
+جدید
+
+New Tab
+برگه جدید
+
+Open…
+باز کردن…
+
+Save
+ذخیره
+
+Print…
+چاپ…
+
+Close Window
+بستن پنجره
+
+Undo
+واگرد
+
+Redo
+ازنو
+
+Cut
+برش
+
+Copy
+کپی
+
+Paste
+چسباندن
+
+Select All
+انتخاب همه
+
+Find…
+یافتن…
+
+Emoji & Symbols
+ایموجی و نمادها
+
+Zoom In
+بزرگ‌نمایی
+
+Zoom Out
+کوچک‌نمایی
+
+Actual Size
+اندازه واقعی
+
+Reload
+بارگذاری مجدد
+
+Full Screen
+تمام‌صفحه
+
+All Windows
+همه پنجره‌ها
+
+Back
+عقب
+
+Forward
+جلو
+
+Home
+خانه
+
+Documents
+اسناد
+
+Downloads
+بارگیری‌ها
+
+Pictures
+تصویرها
+
+This PC
+این رایانه
+
+Recycle Bin
+سطل بازیافت
+
+Minimise
+کوچک کردن
+
+Restore Size
+بازگرداندن اندازه
+
+Fill Screen
+پر کردن صفحه
+
+Left Half
+نیمه چپ
+
+Right Half
+نیمه راست
+
+Try it
+امتحان کن
+
+Wallpapers that move
+تصویر زمینه‌هایی که حرکت می‌کنند
+
+Twenty of them, and some dance to your music.
+بیست تا هستند و بعضی با موسیقی تو می‌رقصند.
+
+Pick one
+یکی را انتخاب کن
+
+Search everything
+هر چیزی را جستجو کن
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+کلید Windows را بزن و شروع به نوشتن کن. برنامه‌ها، فایل‌ها و تنظیمات پیدا می‌شوند.
+
+Peek at open windows
+نگاهی به پنجره‌های باز
+
+Rest your mouse on an app in the dock to see its windows live.
+موس را روی یک برنامه در داک نگه دار تا پنجره‌هایش را زنده ببینی.
+
+Wi-Fi, sound and brightness
+وای‌فای، صدا و روشنایی
+
+They're all behind this button, with dark mode and screenshots.
+همه پشت این دکمه هستند، همراه حالت تیره و عکس از صفحه.
+
+Open it
+باز کن
+
+A whole new look in one click
+ظاهری کاملاً تازه با یک کلیک
+
+A setup changes the wallpaper, icons, dock and widgets together.
+هر چیدمان تصویر زمینه، نمادها، داک و ابزارک‌ها را با هم عوض می‌کند.
+
+See them
+ببین
+
+Setups
+چیدمان‌ها
+
+Set a timer by typing
+با نوشتن تایمر بگذار
+
+Open search and type “timer 10” for ten minutes.
+جستجو را باز کن و برای ده دقیقه بنویس «timer 10».
+
+Put a clock on your desktop
+یک ساعت روی دسکتاپ بگذار
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+یا تقویم، عکس، وضعیت رایانه، یا چیزی که خودت می‌سازی.
+
+Choose widgets
+انتخاب ابزارک
+
+Widgets
+ابزارک‌ها
+
+Make a folder in the dock
+در داک پوشه بساز
+
+Drag one app onto another and hold it there for a moment.
+یک برنامه را روی دیگری بکش و لحظه‌ای نگه دار.
+
+Change every part
+هر بخش را تغییر بده
+
+Icons, dock, top bar, clock and font each have their own styles.
+نمادها، داک، نوار بالا، ساعت و قلم هر کدام سبک خودشان را دارند.
+
+Open Styles
+باز کردن سبک‌ها
+
+Styles
+سبک‌ها
+
+Transparent
+شفاف
+
+Normal
+معمولی
+
+Classic
+کلاسیک
+
+Scroll to change the volume
+برای تغییر صدا بچرخان
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+موس را روی بلندگو ببر و چرخ را بچرخان. راست‌کلیک صدا را قطع می‌کند.
+
+Hot corners
+گوشه‌های فعال
+
+Push your mouse into a corner of the screen to make something happen.
+موس را به گوشه صفحه هل بده تا اتفاقی بیفتد.
+
+Set one up
+یکی را تنظیم کن
+
+Nothing
+هیچ
+
+Find what you copied earlier
+آنچه قبلاً کپی کردی را پیدا کن
+
+Search looks through the things you've copied too.
+جستجو چیزهایی را که کپی کرده‌ای هم می‌گردد.
+
+Clipboard
+کلیپ‌بورد
+
+Keep your PC awake
+رایانه را بیدار نگه دار
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+برای یک بارگیری طولانی «بیدار ماندن» را روشن کن تا به خواب نرود.
+
+Show me
+نشانم بده
+
+The dock can go on the side
+داک می‌تواند کنار صفحه باشد
+
+Left or right leaves more room for tall windows.
+در چپ یا راست، جای بیشتری برای پنجره‌های بلند می‌ماند.
+
+Move it
+جابه‌جا کن
+
+Desktop & Dock
+دسکتاپ و داک
+
+Bottom
+پایین
+
+Do sums in search
+در جستجو حساب کن
+
+Type something like 18*24 and press Enter to copy the answer.
+چیزی مثل 18*24 بنویس و Enter را بزن تا جواب کپی شود.
+
+Sing along
+همراهش بخوان
+
+The Island at the top can show the words in time with your music.
+جزیره بالای صفحه می‌تواند متن ترانه را هماهنگ با موسیقی نشان دهد.
+
+Turn on lyrics
+روشن کردن متن ترانه
+
+Island
+جزیره
+
+Right-click for more
+راست‌کلیک برای گزینه‌های بیشتر
+
+Right-click anything in the dock to pin it, close it or open a new window.
+روی هر چیزی در داک راست‌کلیک کن تا آن را سنجاق کنی، ببندی یا پنجره جدید باز کنی.
+
+Ask an AI from the top bar
+از نوار بالا از هوش مصنوعی بپرس
+
+Connect the one you already use. Nothing is sent until you ask something.
+همانی را که استفاده می‌کنی وصل کن. تا نپرسی چیزی فرستاده نمی‌شود.
+
+Choose one
+یکی را انتخاب کن
+
+Another tip
+یک نکته دیگر
+
+Got it
+فهمیدم
+
+Light
+روشن
+
+Auto
+خودکار
+
+General
+عمومی
+
+Wallpaper
+تصویر زمینه
+
+Menu Bar
+نوار منو
+
+Control Centre
+مرکز کنترل
+
+Spotlight
+Spotlight
+
+Tips
+نکته‌ها
+
+Search
+جستجو
+
+Same as Windows
+مانند Windows
+
+Language
+زبان
+
+Flipside's own words. Apps and Windows keep theirs.
+فقط واژه‌های خود Flipside. برنامه‌ها و Windows زبان خودشان را دارند.
+
+Open Flipside when you sign in
+باز شدن Flipside هنگام ورود
+
+Starts with Windows.
+همراه Windows شروع می‌شود.
+
+Hide the Windows taskbar
+پنهان کردن نوار وظیفه Windows
+
+It comes straight back when you quit Flipside.
+به محض بستن Flipside برمی‌گردد.
+
+Show Flipside on every screen
+نمایش Flipside در همه صفحه‌ها
+
+The dock and the bar at the top appear on all your monitors.
+داک و نوار بالا در همه نمایشگرهایت دیده می‌شوند.
+
+Hide the Windows taskbar on my other screens too
+پنهان کردن نوار وظیفه Windows در صفحه‌های دیگر هم
+
+Screenshots
+عکس از صفحه
+
+Show Flipside in screenshots and recordings
+نمایش Flipside در عکس‌ها و فیلم‌های صفحه
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+تا وقتی این روشن است، شیشه تصویری ثابت از پشت خود نشان می‌دهد و با عوض کردن پنجره تازه می‌شود.
+
+Puts your normal taskbar back.
+نوار وظیفه معمولی را برمی‌گرداند.
+
+Quit
+بستن
+
+Dark
+تیره
+
+Clear to frosted.
+از شفاف تا مات.
+
+Glass opacity
+ماتی شیشه
+
+Everything else
+بقیه چیزها
+
+Icons, dock, top bar, Island, widgets, clock and font
+نمادها، داک، نوار بالا، جزیره، ابزارک‌ها، ساعت و قلم
+
+Each one has its own styles, shapes and colours.
+هر کدام سبک‌ها، شکل‌ها و رنگ‌های خودش را دارد.
+
+Dock
+داک
+
+Show the dock
+نمایش داک
+
+Size
+اندازه
+
+Where it sits
+جای آن
+
+Left
+چپ
+
+Right
+راست
+
+Magnification
+بزرگ‌نمایی
+
+Hide the dock
+پنهان کردن داک
+
+Never
+هرگز
+
+When a window covers it
+وقتی پنجره‌ای آن را بپوشاند
+
+Always
+همیشه
+
+Covered
+پوشیده
+
+Coloured window buttons
+دکمه‌های رنگی پنجره
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+قرمز می‌بندد، زرد کوچک می‌کند، سبز بزرگ می‌کند. برنامه‌هایی که دکمه‌هایشان را از برنامه‌های دیگر پنهان می‌کنند، دکمه‌های خودشان را نگه می‌دارند.
+
+Open and close animations
+پویانمایی باز و بسته شدن
+
+Windows grow out of the dock and pour back into it. On your main screen.
+پنجره‌ها از داک بیرون می‌آیند و دوباره به آن برمی‌گردند. در صفحه اصلی.
+
+Never used them?
+تا حالا استفاده نکرده‌ای؟
+
+Try one out, it takes ten seconds.
+یکی را امتحان کن، ده ثانیه طول می‌کشد.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+موس را به گوشه صفحه هل بده و لحظه‌ای نگه دار. وقتی بازی یا ویدیو صفحه را پر کند، استراحت می‌کنند.
+
+Apps
+برنامه‌ها
+
+Show window previews
+پیش‌نمایش پنجره‌ها
+
+Rest the mouse on an app that's open.
+موس را روی یک برنامه باز نگه دار.
+
+Mark the apps that are open
+علامت‌گذاری برنامه‌های باز
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+نقطه، خط، درخشش یا قاب. در سبک‌ها انتخاب کن.
+
+Show open apps that aren't kept in the dock
+نمایش برنامه‌های بازی که در داک نگه داشته نشده‌اند
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+نمادها را بکش تا ترتیبشان عوض شود. یکی را روی دیگری نگه دار تا پوشه ساخته شود. برای حذف، آن را دور از داک بکش، یا برای نگه داشتن راست‌کلیک کن.
+
+Show the menu bar
+نمایش نوار منو
+
+24-hour clock
+ساعت ۲۴ ساعته
+
+Show seconds
+نمایش ثانیه
+
+Other apps' tray icons
+نمادهای برنامه‌های دیگر در نوار
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+برای نمایش یا پنهان کردنشان روی « در نوار کلیک کن. خاموش کردن این گزینه از شروع بعدی Flipside اثر می‌کند.
+
+The Island
+جزیره
+
+Show the Island
+نمایش جزیره
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+کپسولی کوچک در بالای صفحه اصلی. هنگام موسیقی و تغییر صدا ظاهر می‌شود. موس را رویش نگه دار تا باز شود.
+
+Lyrics
+متن ترانه
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+متن را هماهنگ با آهنگ نشان می‌دهد. برای این کار نام آهنگ، هنرمند و مدت آن به lrclib.net، کتابخانه رایگان متن ترانه، فرستاده می‌شود. در ابتدا خاموش است.
+
+When a device connects
+وقتی دستگاهی وصل می‌شود
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods، iPhone، iPad یا هر چیز دیگری که با این رایانه جفت شده. نامش را نشان می‌دهد و اگر معلوم باشد، باتری‌اش را.
+
+Any device
+هر دستگاهی
+
+Apple only
+فقط Apple
+
+Off
+خاموش
+
+Timer
+تایمر
+
+Or open search and type “timer 10”.
+یا جستجو را باز کن و بنویس «timer 10».
+
+Start a timer
+شروع تایمر
+
+1 minute
+۱ دقیقه
+
+5 minutes
+۵ دقیقه
+
+10 minutes
+۱۰ دقیقه
+
+25 minutes
+۲۵ دقیقه
+
+1 hour
+۱ ساعت
+
+Music
+موسیقی
+
+Music wallpapers
+تصویر زمینه‌های موسیقی
+
+Eight that move to whatever your PC is playing.
+هشت تا که با هر چه رایانه پخش می‌کند حرکت می‌کنند.
+
+Browse
+مرور
+
+Bars and wallpapers in
+رنگ میله‌ها و تصویر زمینه‌ها
+
+The colour of everything that moves to music.
+رنگ هر چیزی که با موسیقی حرکت می‌کند.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+به صدایی که رایانه پخش می‌کند گوش می‌دهند، هرگز به میکروفون. هیچ چیز ضبط، ذخیره یا فرستاده نمی‌شود.
+
+Tiles
+کاشی‌ها
+
+Shortcut
+میانبر
+
+Opens search from anywhere.
+جستجو را از هر جایی باز می‌کند.
+
+Another program is using this shortcut. Try a different one.
+برنامه دیگری از این میانبر استفاده می‌کند. یکی دیگر را امتحان کن.
+
+Windows key opens search
+کلید Windows جستجو را باز می‌کند
+
+Tap it on its own. Shortcuts like Win+E still work.
+آن را تنها بزن. میانبرهایی مثل Win+E همچنان کار می‌کنند.
+
+Search files
+جستجوی فایل‌ها
+
+Uses Windows' own index of your user folder.
+از فهرست خود Windows برای پوشه کاربری‌ات استفاده می‌کند.
+
+Search clipboard history
+جستجو در تاریخچه کلیپ‌بورد
+
+Only if clipboard history is on in Windows (Win+V).
+فقط اگر تاریخچه کلیپ‌بورد در Windows روشن باشد (Win+V).
+
+Web
+وب
+
+Search with
+جستجو با
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+داک شیشه‌ای، نوار منو، مرکز کنترل و جستجو برای Windows 10 و 11.
+
+Welcome screen
+صفحه خوشامد
+
+Set everything up again, and see how it all works.
+همه چیز را دوباره تنظیم کن و ببین چطور کار می‌کند.
+
+Open
+باز کردن
+
+What's new
+چه خبر تازه
+
+The newest things in Flipside, in moving pictures.
+تازه‌ترین چیزهای Flipside، با تصاویر متحرک.
+
+Show
+نمایش
+
+Get help, hear about new versions and show off your desktop.
+کمک بگیر، از نسخه‌های جدید باخبر شو و دسکتاپت را نشان بده.
+
+Join
+پیوستن
+
+Its files
+فایل‌های آن
+
+Your settings and a log. They stay on this PC.
+تنظیماتت و یک گزارش. روی همین رایانه می‌مانند.
+
+Updates
+به‌روزرسانی‌ها
+
+Newer versions
+نسخه‌های جدیدتر
+
+Look for new versions
+جستجوی نسخه‌های جدید
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+روزی یک بار از GitHub می‌پرسد کدام نسخه جدیدتر است. تا دکمه به‌روزرسانی را نزنی چیزی نصب نمی‌شود.
+
+Everything Flipside can do that's easy to miss.
+همه کارهایی که Flipside می‌کند و راحت از چشم می‌افتند.
+
+Point things out
+چیزها را نشانم بده
+
+A small note about something you haven't used yet. One a day at most.
+یادداشتی کوچک درباره چیزی که هنوز استفاده نکرده‌ای. حداکثر روزی یکی.
+
+Not tried yet
+هنوز امتحان نشده
+
+You've used these
+از این‌ها استفاده کرده‌ای
+
+Not chosen yet
+هنوز انتخاب نشده
+
+Show the AI button
+نمایش دکمه هوش مصنوعی
+
+In the bar at the top of the screen.
+در نوار بالای صفحه.
+
+Your AI
+هوش مصنوعی تو
+
+Pick who answers your questions.
+انتخاب کن چه کسی به پرسش‌هایت پاسخ دهد.
+
+Model
+مدل
+
+Bigger models answer better and use up more.
+مدل‌های بزرگ‌تر بهتر پاسخ می‌دهند و بیشتر مصرف می‌کنند.
+
+Checking…
+در حال بررسی…
+
+A separate free app. Pick its model by clicking the name in the chat.
+یک برنامه رایگان جدا. مدلش را با کلیک روی نام در گفتگو انتخاب کن.
+
+Don't have it?
+آن را نداری؟
+
+Get Ollama
+دریافت Ollama
+
+Not running
+اجرا نمی‌شود
+
+Running, no models yet
+در حال اجرا، هنوز بدون مدل
+
+Ready, 1 model
+آماده، ۱ مدل
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+کلیدها با رمزگذاری خود Windows قفل می‌شوند، پس فقط حساب Windows تو در این رایانه می‌تواند بازشان کند. هر کلید فقط به شرکتی فرستاده می‌شود که متعلق به آن است.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside تا چیزی نپرسی هیچ چیز نمی‌فرستد، و بعد هم فقط به هوش مصنوعی‌ای که انتخاب کرده‌ای. گفتگوهایت را ذخیره نمی‌کند، اما آن شرکت ممکن است آنچه می‌فرستی نگه دارد. اشتراک Claude یا ChatGPT کلید ندارد، پس برای آن‌ها برنامه Claude یا وب‌سایت ChatGPT را انتخاب کن.
+
+Saved
+ذخیره شد
+
+Flipside never shows it again.
+Flipside دیگر هرگز آن را نشان نمی‌دهد.
+
+Remove
+حذف
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+این شبیه کلید نیست. دوباره کپی کن و کاملش را بچسبان.
+
+Windows couldn't save that key.
+Windows نتوانست آن کلید را ذخیره کند.
+
+Paste your key
+کلیدت را بچسبان
+
+Google gives you a key for free
+Google یک کلید رایگان به تو می‌دهد
+
+Make a key
+ساختن کلید
+
+Free use has a daily limit.
+استفاده رایگان محدودیت روزانه دارد.
+
+Making one is free. You pay for each question, usually a tiny amount.
+ساختنش رایگان است. برای هر پرسش پول می‌دهی، معمولاً خیلی کم.
+
+See them big
+بزرگ ببینشان
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+همه را تمام‌صفحه مرور کن، حتی آن‌هایی که از Wallpaper Engine داری.
+
+Browse everything on the whole screen.
+همه را تمام‌صفحه مرور کن.
+
+How a new one arrives
+تصویر جدید چطور ظاهر شود
+
+Between Flipside's own wallpapers.
+بین تصویر زمینه‌های خود Flipside.
+
+Circle
+دایره
+
+Wipe
+پاک شدن
+
+Slide
+لغزش
+
+Fade
+محو شدن
+
+Motion
+حرکت
+
+Turn it off to keep the picture still. That also saves power.
+خاموشش کن تا تصویر ثابت بماند. در مصرف برق هم صرفه‌جویی می‌کند.
+
+Rest when you're away
+استراحت وقتی نیستی
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+پس از پنج دقیقه بدون موس یا صفحه‌کلید، چیزهای متحرک می‌ایستند تا برگردی. نه وقتی موسیقی یا ویدیو پخش می‌شود.
+
+Flowing colours
+رنگ‌های روان
+
+Handmade
+دست‌ساز
+
+Space
+فضا
+
+Moves to your music
+با موسیقی تو حرکت می‌کنند
+
+Colour of the music ones
+رنگ تصویرهای موسیقی
+
+It can follow the cover of the song that's playing.
+می‌تواند از جلد آهنگ در حال پخش پیروی کند.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+این‌ها به صدایی که رایانه پخش می‌کند گوش می‌دهند، هرگز به میکروفون. هیچ چیز ضبط، ذخیره یا فرستاده نمی‌شود.
+
+Add a video
+افزودن ویدیو
+
+Choose a video
+انتخاب ویدیو
+
+Your videos
+ویدیوهای تو
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+تصویر زمینه‌ها بی‌صدا پخش می‌شوند و وقتی پنجره یا بازی صفحه را بپوشاند می‌ایستند.
+
+From your Wallpaper Engine
+از Wallpaper Engine تو
+
+Your Steam wallpapers
+تصویر زمینه‌های Steam تو
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+بزرگ و با نام نشان داده می‌شوند. Wallpaper Engine آن‌ها را پخش می‌کند، پس کلید حرکت تغییرشان نمی‌دهد. هر چیزی با برچسب بزرگسالان کنار گذاشته شده.
+
+From the cover
+از جلد آهنگ
+
+White
+سفید
+
+Blue
+آبی
+
+Green
+سبز
+
+Amber
+کهربایی
+
+Coral
+مرجانی
+
+Pink
+صورتی
+
+Violet
+بنفش
+
+Remove from this list
+حذف از این فهرست
+
+Move them around
+جابه‌جا کردنشان
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+تا این را روشن نکنی سر جایشان قفل‌اند. هر جا خواستی بکششان و بعد روی تیک آبی کلیک کن.
+
+1 line
+۱ خط
+
+Change
+تغییر
+
+Make your own
+مال خودت را بساز
+
+Pick what it shows, how big and in which colours.
+انتخاب کن چه نشان دهد، چه اندازه و با چه رنگ‌هایی.
+
+New widget
+ابزارک جدید
+
+My widget
+ابزارک من
+
+Day
+روز
+
+Medium
+متوسط
+
+Time
+زمان
+
+Huge
+خیلی بزرگ
+
+Date
+تاریخ
+
+Small
+کوچک
+
+Yours
+مال تو
+
+Ready-made
+آماده
+
+Colours
+رنگ‌ها
+
+Photo
+عکس
+
+No photo yet
+هنوز عکسی نیست
+
+Choose
+انتخاب
+
+Focus timer
+تایمر تمرکز
+
+Minutes
+دقیقه
+
+World clocks
+ساعت‌های جهانی
+
+Middle
+وسط
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+ابزارک‌ها روی تصویر زمینه و پشت پنجره‌ها در صفحه اصلی هستند. برای گزینه‌های بیشتر راست‌کلیک کن.
+
+Text
+متن
+
+Six letters and digits, like FF8800
+شش حرف و رقم، مثل FF8800
+
+Tall
+بلند
+
+Big
+بزرگ
+
+Name
+نام
+
+Shape
+شکل
+
+In the middle
+در وسط
+
+Or against the left side.
+یا چسبیده به سمت چپ.
+
+Your own words
+نوشته خودت
+
+Hello
+سلام
+
+Turn lyrics on under Island to see the words.
+برای دیدن متن، متن ترانه را در بخش جزیره روشن کن.
+
+Line
+خط
+
+Up
+بالا
+
+Down
+پایین
+
+Add a line
+افزودن خط
+
+Add
+افزودن
+
+What it shows
+چه نشان می‌دهد
+
+Pick a pair
+یک جفت انتخاب کن
+
+Or type your own.
+یا مال خودت را بنویس.
+
+Finished?
+تمام شد؟
+
+It's already on your desktop.
+همین حالا روی دسکتاپت است.
+
+Delete
+حذف
+
+Done
+انجام شد
+
+Changed your mind?
+پشیمان شدی؟
+
+Puts everything back to how it was before the last setup.
+همه چیز را به قبل از آخرین چیدمان برمی‌گرداند.
+
+Go back
+برگشت
+
+Right-click one of yours to remove it.
+برای حذف یکی از مال خودت، راست‌کلیک کن.
+
+Keep the way it looks now
+نگه داشتن ظاهر فعلی
+
+Saves the wallpaper, colours, icons, dock and widgets.
+تصویر زمینه، رنگ‌ها، نمادها، داک و ابزارک‌ها را ذخیره می‌کند.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+هر چیدمان تصویر زمینه، حالت روشن یا تیره، نمادها، داک و ابزارک‌ها را عوض می‌کند. برنامه‌ها و بقیه چیزها همان‌طور می‌مانند.
+
+Clear
+شفاف
+
+Outline
+خط دور
+
+Default
+پیش‌فرض
+
+Tinted
+رنگی
+
+Bold
+پررنگ
+
+Pixel
+پیکسلی
+
+Pastel
+پاستلی
+
+Neon
+نئون
+
+Mono
+تک‌رنگ
+
+Circles
+دایره‌ها
+
+Dotted
+نقطه‌چین
+
+Squares
+مربع‌ها
+
+Hexagons
+شش‌ضلعی‌ها
+
+Flowers
+گل‌ها
+
+After hours
+بعد از تعطیلی
+
+Ink
+جوهر
+
+Sunday paper
+روزنامه یکشنبه
+
+Glass tiles
+کاشی شیشه‌ای
+
+Paper
+کاغذ
+
+Red
+قرمز
+
+Sherbet
+شربت
+
+Butter
+کره
+
+Mint
+نعنا
+
+Rose
+رز
+
+Lilac
+یاسی
+
+Deep end
+آب عمیق
+
+Navy
+سرمه‌ای
+
+Record shop
+صفحه‌فروشی
+
+Greenhouse
+گلخانه
+
+Forest
+جنگل
+
+Arcade
+سالن بازی
+
+Far out
+خیلی دور
+
+Bare
+ساده
+
+No tile
+بدون کاشی
+
+Late shift
+شیفت شب
+
+Glow
+درخشش
+
+Rings
+حلقه‌ها
+
+Black
+سیاه
+
+Cartridge
+کارتریج
+
+Lines
+خط‌ها
+
+Typewriter
+ماشین تحریر
+
+Soft play
+بازی نرم
+
+Minimal
+ساده و کم
+
+Friendly
+دوستانه
+
+Cover
+جلد
+
+Dots
+نقطه‌ها
+
+Before
+قبلاً
+
+Go back to how it was
+برگشت به حالت قبل
+
+Save this one…
+ذخیره این…
+
+Drops
+قطره‌ها
+
+Leaves
+برگ‌ها
+
+Frame
+قاب
+
+Roman
+رومی
+
+Digital
+دیجیتال
+
+Clean
+تمیز
+
+Bookish
+کتابی
+
+Handwritten
+دست‌نویس
+
+Comic
+کمیک
+
+Style
+سبک
+
+Colour
+رنگ
+
+No colour
+بدون رنگ
+
+Corners
+گوشه‌ها
+
+Square to round.
+از مربع تا گرد.
+
+Surprise me
+غافلگیرم کن
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+ظاهر تازه‌ای می‌سازد. تصویر زمینه و ابزارک‌ها سر جایشان می‌مانند.
+
+Back to normal
+برگشت به حالت عادی
+
+Every style on this page, the way Flipside comes.
+همه سبک‌های این صفحه، همان‌طور که Flipside در ابتدا هست.
+
+Reset
+بازنشانی
+
+Icons
+نمادها
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+نقطه‌چین، خط دور و تک‌رنگ وقتی موس رویشان است رنگشان را نشان می‌دهند.
+
+Rounded
+گرد
+
+For the Tinted style.
+برای سبک رنگی.
+
+Stretch across the screen
+کشیدن در عرض صفحه
+
+From one side to the other, like a taskbar.
+از یک سمت تا سمت دیگر، مثل نوار وظیفه.
+
+Open apps
+برنامه‌های باز
+
+Mark
+علامت
+
+Turned off right now. Picking one turns them back on.
+فعلاً خاموش است. انتخاب یکی دوباره روشنش می‌کند.
+
+Black or white, whichever shows best
+سیاه یا سفید، هر کدام بهتر دیده شود
+
+Top bar
+نوار بالا
+
+Not for Shade or None.
+نه برای سایه یا هیچ.
+
+Cover takes its colour from the song that's playing.
+«جلد» رنگش را از آهنگ در حال پخش می‌گیرد.
+
+Always dark enough to read.
+همیشه آن‌قدر تیره که خوانده شود.
+
+Widgets you've given their own colours keep them.
+ابزارک‌هایی که رنگ خودشان را دارند، آن را نگه می‌دارند.
+
+Clock
+ساعت
+
+Menus, search and control centre
+منوها، جستجو و مرکز کنترل
+
+Letters
+حروف
+
+Font
+قلم
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+حالت روشن و تیره و میزان شفافیت شیشه در بخش ظاهر است. کل ظاهر را در چیدمان‌ها ذخیره کن.
+
+The time on a glass dial.
+زمان روی صفحه‌ای شیشه‌ای.
+
+PC stats
+وضعیت رایانه
+
+Processor, memory and storage.
+پردازنده، حافظه و فضای ذخیره.
+
+Calendar
+تقویم
+
+Today and the month around it.
+امروز و ماهی که در آنیم.
+
+Now playing
+در حال پخش
+
+The song, its cover and buttons, with bars that follow the sound.
+آهنگ، جلد و دکمه‌ها، با میله‌هایی که صدا را دنبال می‌کنند.
+
+The words, in time with the song.
+متن، هماهنگ با آهنگ.
+
+Visualizer
+نمایشگر صدا
+
+Just the bars, moving to your music.
+فقط میله‌ها، در حرکت با موسیقی تو.
+
+Click to start. Scroll on it to change the minutes.
+برای شروع کلیک کن. برای تغییر دقیقه‌ها رویش بچرخان.
+
+The time in three places.
+زمان در سه جا.
+
+One of your pictures, on your desktop.
+یکی از عکس‌هایت روی دسکتاپ.
+
+Processor
+پردازنده
+
+Memory
+حافظه
+
+Storage
+فضای ذخیره
+
+Done editing
+پایان ویرایش
+
+Edit widgets
+ویرایش ابزارک‌ها
+
+Hide this widget
+پنهان کردن این ابزارک
+
+Put widgets back in the corner
+برگرداندن ابزارک‌ها به گوشه
+
+Widget Settings…
+تنظیمات ابزارک…
+
+Sky
+آسمان
+
+Your own
+دلخواه
+
+Square
+مربع
+
+Wide
+پهن
+
+Music bars
+میله‌های موسیقی
+
+Nothing playing
+چیزی پخش نمی‌شود
+
+Play something in any app
+در هر برنامه‌ای چیزی پخش کن
+
+Lyrics are off
+متن ترانه خاموش است
+
+This player doesn't say where it is
+این پخش‌کننده نمی‌گوید کجاست
+
+Asks lrclib.net for the words of each song
+متن هر آهنگ را از lrclib.net می‌پرسد
+
+Turn on
+روشن کردن
+
+Click to stop
+برای توقف کلیک کن
+
+min focus
+دقیقه تمرکز
+
+Tomorrow
+فردا
+
+Yesterday
+دیروز
+
+Today
+امروز
+
+Click to choose a photo
+برای انتخاب عکس کلیک کن
+
+That photo isn't there any more
+آن عکس دیگر آنجا نیست
+
+Choose a photo
+انتخاب عکس
+
+Time with seconds
+زمان با ثانیه
+
+Greeting
+خوشامد
+
+Battery
+باتری
+
+Song
+آهنگ
+
+Artist
+هنرمند
+
+Large
+بزرگ
+
+Good night
+شب بخیر
+
+Good morning
+صبح بخیر
+
+Good afternoon
+ظهر بخیر
+
+Good evening
+عصر بخیر
+
+Plugged in
+به برق وصل است
+
+No timer
+بدون تایمر
+
+Empty
+خالی
+
+Choose a photo…
+انتخاب عکس…
+
+Change this widget…
+تغییر این ابزارک…
+
+Colour…
+رنگ…
+
+Your own…
+دلخواه…
+
+Bluetooth
+بلوتوث
+
+Network
+شبکه
+
+Now Playing
+در حال پخش
+
+Dark Mode
+حالت تیره
+
+Night Light
+نور شب
+
+Second Screen
+صفحه دوم
+
+Screenshot
+عکس از صفحه
+
+Screen Recording
+ضبط صفحه
+
+Keep Awake
+بیدار ماندن
+
+Focus
+تمرکز
+
+Display
+نمایشگر
+
+Sound
+صدا
+
+Not available
+در دسترس نیست
+
+On
+روشن
+
+This screen can't be dimmed from Windows
+این صفحه را نمی‌توان از Windows کم‌نور کرد
+
+Edit Controls
+ویرایش کنترل‌ها
+
+Not Playing
+پخش نمی‌شود
+
+No paired devices
+هیچ دستگاه جفت‌شده‌ای نیست
+
+Bluetooth is off
+بلوتوث خاموش است
+
+Bluetooth Settings…
+تنظیمات بلوتوث…
+
+Output
+خروجی
+
+Looking for speakers…
+در جستجوی بلندگو…
+
+Play something and it shows up here
+چیزی پخش کن تا اینجا دیده شود
+
+Time's up
+وقت تمام شد
+
+Again
+دوباره
+
+Stop
+توقف
+
++1 min
++۱ دقیقه
+
+This player doesn't say where it is in the song
+این پخش‌کننده نمی‌گوید کجای آهنگ است
+
+Stop the timer
+توقف تایمر
+
+Music wallpapers…
+تصویر زمینه‌های موسیقی…
+
+Hide the Island
+پنهان کردن جزیره
+
+Island Settings…
+تنظیمات جزیره…
+
+Connected
+وصل شد
+
+Case
+جعبه
+
+Empty Recycle Bin…
+خالی کردن سطل بازیافت…
+
+Rename…
+تغییر نام…
+
+Take it apart
+باز کردن پوشه از هم
+
+Remove from Dock
+حذف از داک
+
+Keep in Dock
+نگه داشتن در داک
+
+Put in a folder…
+گذاشتن در پوشه…
+
+New folder
+پوشه جدید
+
+Show in File Explorer
+نمایش در File Explorer
+
+Dock Settings…
+تنظیمات داک…
+
+Take out of the folder
+بیرون آوردن از پوشه
+
+Name this folder
+نام این پوشه
+
+Cancel
+لغو
+
+Settings
+تنظیمات
+
+Files
+فایل‌ها
+
+Actions
+کارها
+
+Default apps
+برنامه‌های پیش‌فرض
+
+Browser, music, player
+مرورگر، موسیقی، پخش‌کننده
+
+Resolution, scale, HDR
+وضوح، مقیاس، HDR
+
+Sound settings
+تنظیمات صدا
+
+Speakers, microphone
+بلندگوها، میکروفون
+
+Wi-Fi settings
+تنظیمات وای‌فای
+
+Networks
+شبکه‌ها
+
+Bluetooth & devices
+بلوتوث و دستگاه‌ها
+
+Headphones, mice, phones
+هدفون، موس، تلفن
+
+Background
+پس‌زمینه
+
+Dark mode, accent
+حالت تیره، رنگ تأکید
+
+Themes
+تم‌ها
+
+Windows themes
+تم‌های Windows
+
+Lock screen
+صفحه قفل
+
+Picture, status
+تصویر، وضعیت
+
+Taskbar
+نوار وظیفه
+
+Icons, behaviour
+نمادها، رفتار
+
+Start menu
+منوی شروع
+
+Layout, folders
+چیدمان، پوشه‌ها
+
+Installed apps
+برنامه‌های نصب‌شده
+
+Uninstall, change
+حذف نصب، تغییر
+
+Startup apps
+برنامه‌های راه‌اندازی
+
+What opens at sign-in
+چه چیزی هنگام ورود باز می‌شود
+
+Windows Update
+Windows Update
+
+Get updates
+دریافت به‌روزرسانی
+
+Free up space
+آزاد کردن فضا
+
+Notifications
+اعلان‌ها
+
+Alerts, do not disturb
+هشدارها، مزاحم نشوید
+
+Power
+برق
+
+Screen and sleep times
+زمان خاموشی صفحه و خواب
+
+Mouse
+موس
+
+Speed, buttons
+سرعت، دکمه‌ها
+
+Keyboard
+صفحه‌کلید
+
+Typing, shortcuts
+تایپ، میانبرها
+
+Date & time
+تاریخ و زمان
+
+Time zone, clock
+منطقه زمانی، ساعت
+
+Region, keyboards
+منطقه، صفحه‌کلیدها
+
+Accounts
+حساب‌ها
+
+Your info
+اطلاعات تو
+
+Privacy
+حریم خصوصی
+
+Permissions
+مجوزها
+
+Gaming
+بازی
+
+Game mode, captures
+حالت بازی، ضبط‌ها
+
+Night light settings
+تنظیمات نور شب
+
+Warmer colours
+رنگ‌های گرم‌تر
+
+Multitasking
+چندوظیفگی
+
+Snap, desktops
+چسباندن پنجره، دسکتاپ‌ها
+
+About this PC
+درباره این رایانه
+
+Specs, name
+مشخصات، نام
+
+Troubleshoot
+عیب‌یابی
+
+Fix problems
+رفع مشکلات
+
+Fonts
+قلم‌ها
+
+Add and view fonts
+افزودن و دیدن قلم‌ها
+
+Accessibility
+دسترس‌پذیری
+
+Text size, contrast
+اندازه متن، کنتراست
+
+Printers & scanners
+چاپگرها و اسکنرها
+
+Add a printer
+افزودن چاپگر
+
+Private networks
+شبکه‌های خصوصی
+
+Switch light and dark
+تعویض روشن و تیره
+
+Warmer screen colours
+رنگ‌های گرم‌تر صفحه
+
+Lock this PC
+قفل کردن این رایانه
+
+Put this PC to sleep
+به خواب بردن این رایانه
+
+Stop this PC sleeping, or let it sleep again
+جلوگیری از خواب رایانه یا اجازه دوباره
+
+Restart
+راه‌اندازی مجدد
+
+Asks first
+اول می‌پرسد
+
+Shut Down
+خاموش کردن
+
+Empty Recycle Bin
+خالی کردن سطل بازیافت
+
+Capture part of the screen
+گرفتن عکس از بخشی از صفحه
+
+Record Screen
+ضبط صفحه
+
+Record a video
+ضبط ویدیو
+
+Hide every window
+پنهان کردن همه پنجره‌ها
+
+See everything that's open
+دیدن همه چیزهای باز
+
+Mute
+بی‌صدا
+
+Turn sound on or off
+روشن یا خاموش کردن صدا
+
+Play or Pause
+پخش یا مکث
+
+Control your music
+کنترل موسیقی
+
+Next Track
+آهنگ بعدی
+
+Skip this song
+رد کردن این آهنگ
+
+5 Minute Timer
+تایمر ۵ دقیقه‌ای
+
+Counts down at the top
+در بالای صفحه می‌شمارد
+
+10 Minute Timer
+تایمر ۱۰ دقیقه‌ای
+
+25 Minute Timer
+تایمر ۲۵ دقیقه‌ای
+
+Stop Timer
+توقف تایمر
+
+Ends the countdown
+شمارش را پایان می‌دهد
+
+Wallpapers
+تصویر زمینه‌ها
+
+Browse them on the whole screen
+مرور تمام‌صفحه
+
+Change the whole look with one click
+تغییر کل ظاهر با یک کلیک
+
+Undo Setup
+واگرد چیدمان
+
+Go back to how your desktop was
+برگشت به دسکتاپ قبلی
+
+Put things on your desktop, or make your own
+چیزهایی روی دسکتاپ بگذار یا بساز
+
+Show or hide the words of songs
+نمایش یا پنهان کردن متن ترانه
+
+Focus Timer
+تایمر تمرکز
+
+Starts the minutes you picked for the focus widget
+دقیقه‌هایی را که برای ابزارک تمرکز انتخاب کرده‌ای شروع می‌کند
+
+Look, dock and bar
+ظاهر، داک و نوار
+
+Bring back the normal taskbar
+برگرداندن نوار وظیفه معمولی
+
+Setup, changes the whole look
+چیدمان، کل ظاهر را عوض می‌کند
+
+Calculator · Press Enter to copy
+ماشین حساب · برای کپی Enter را بزن
+
+Timer · Press Enter to start
+تایمر · برای شروع Enter را بزن
+
+Web · Your browser
+وب · مرورگر تو
+
+App
+برنامه
+
+Search apps
+جستجوی برنامه‌ها
+
+Run
+اجرا
+
+Moving
+متحرک
+
+Your Windows wallpaper
+تصویر زمینه Windows تو
+
+Picture
+تصویر
+
+Video
+ویدیو
+
+Asking Wallpaper Engine…
+در حال پرسیدن از Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+آرام ظاهر می‌شود، چون خود Wallpaper Engine نشانش می‌دهد
+
+Next kind
+نوع بعدی
+
+Use it
+استفاده
+
+Close
+بستن
+
+Silk
+ابریشم
+
+Tide
+جزر و مد
+
+Dunes
+تپه‌های شنی
+
+Fern
+سرخس
+
+Petals
+گلبرگ‌ها
+
+Graphite
+گرافیت
+
+Cut paper
+کاغذ بریده
+
+Marbled ink
+جوهر ابری
+
+Retro print
+چاپ قدیمی
+
+Black hole
+سیاه‌چاله
+
+Galaxy
+کهکشان
+
+Eclipse
+خورشیدگرفتگی
+
+Bars
+میله‌ها
+
+Dot matrix
+ماتریس نقطه‌ای
+
+Ring
+حلقه
+
+Wave
+موج
+
+Ridges
+پشته‌ها
+
+Record
+صفحه گرامافون
+
+Ripples
+موجک‌ها
+
+Skyline
+خط آسمان شهر
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine نخواست آن را نشان دهد. Wallpaper Engine را باز کن و همان‌جا انتخابش کن.
+
+This wallpaper couldn't be shown.
+این تصویر زمینه نشان داده نشد.
+
+That video isn't there any more.
+آن ویدیو دیگر آنجا نیست.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows نمی‌تواند این ویدیو را پخش کند. یک MP4 (H.264) امتحان کن.
+
+There's no picture in this video.
+این ویدیو تصویر ندارد.
+
+Top left
+بالا چپ
+
+Top right
+بالا راست
+
+Bottom left
+پایین چپ
+
+Bottom right
+پایین راست
+
+All apps
+همه برنامه‌ها
+
+Show the desktop
+نمایش دسکتاپ
+
+All open windows
+همه پنجره‌های باز
+
+Lock the PC
+قفل کردن رایانه
+
+Push your mouse into the glowing corner
+موس را به گوشه درخشان هل بده
+
+Skip
+رد کردن
+
+That's a hot corner!
+این یک گوشه فعال است!
+
+You're all set
+همه چیز آماده است
+
+Set more corners
+تنظیم گوشه‌های بیشتر
+
+Looking for the lyrics…
+در جستجوی متن ترانه…
+
+No timed lyrics for this one
+برای این آهنگ متن زمان‌دار نیست
+
+Looking…
+در حال جستجو…
+
+You have the newest version.
+جدیدترین نسخه را داری.
+
+Restarting…
+در حال راه‌اندازی مجدد…
+
+See if there's a newer Flipside.
+ببین Flipside جدیدتری هست یا نه.
+
+Update
+به‌روزرسانی
+
+Check
+بررسی
+
+A new version
+یک نسخه جدید
+
+Couldn't reach GitHub. Try again later.
+دسترسی به GitHub ممکن نشد. بعداً دوباره امتحان کن.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside نمی‌تواند فایل‌های پوشه خودش را تغییر دهد. نسخه جدید را از GitHub بگیر.
+
+The download came through damaged, so nothing was changed. Try again.
+فایل بارگیری‌شده خراب بود، پس چیزی تغییر نکرد. دوباره امتحان کن.
+
+The download stopped, so nothing was changed. Try again.
+بارگیری متوقف شد، پس چیزی تغییر نکرد. دوباره امتحان کن.
+
+Flipside will be back in a moment.
+Flipside لحظه‌ای دیگر برمی‌گردد.
+
+The update didn't work
+به‌روزرسانی انجام نشد
+
+Would you like to update?
+می‌خواهی به‌روزرسانی کنی؟
+
+All your settings are just how you left them.
+همه تنظیماتت دقیقاً همان‌طور است که گذاشته بودی.
+
+Not now
+حالا نه
+
+Yes, update
+بله، به‌روزرسانی کن
+
+Open GitHub
+باز کردن GitHub
+
+Nice
+عالی
+
+What's new in Flipside
+تازه‌های Flipside
+
+Welcome to Flipside
+به Flipside خوش آمدی
+
+Continue
+ادامه
+
+Start using Flipside
+شروع استفاده از Flipside
+
+How do you want it laid out?
+چیدمانش چطور باشد؟
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+یکی را انتخاب کن و تغییر صفحه را ببین. بعداً می‌توانی در تنظیمات عوضش کنی.
+
+Dock and top bar
+داک و نوار بالا
+
+The full Flipside look
+ظاهر کامل Flipside
+
+Just the dock
+فقط داک
+
+Nothing at the top
+بالا چیزی نباشد
+
+Just the top bar
+فقط نوار بالا
+
+Keeps the Windows taskbar
+نوار وظیفه Windows می‌ماند
+
+Show it on
+نمایش در
+
+Every monitor
+همه نمایشگرها
+
+My main monitor only
+فقط نمایشگر اصلی
+
+It comes straight back if you quit Flipside.
+اگر Flipside را ببندی فوراً برمی‌گردد.
+
+Your dock
+داک تو
+
+You've chosen the layout without a dock, so there's nothing to set here.
+چیدمان بدون داک را انتخاب کرده‌ای، پس اینجا چیزی برای تنظیم نیست.
+
+Show the dock after all
+با این حال داک را نشان بده
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+حالا پایین صفحه است. این‌ها را تکان بده و نگاهش کن، بعد موس را رویش ببر.
+
+How much icons grow
+نمادها چقدر بزرگ شوند
+
+When your mouse is over them.
+وقتی موس رویشان است.
+
+Show open windows
+نمایش پنجره‌های باز
+
+Small live pictures when you hover over an app.
+تصویرهای کوچک زنده وقتی روی برنامه‌ای می‌روی.
+
+The Island and widgets
+جزیره و ابزارک‌ها
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+ابزارک‌ها روی تصویر زمینه و پشت پنجره‌ها هستند، پس وقتی اینجا تمام شد می‌بینی‌شان.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+کپسولی در بالا که برای موسیقی، صدا و تایمر ظاهر می‌شود. موس را رویش نگه دار تا باز شود. برای تایمر، جستجو را باز کن و بنویس «timer 10».
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+سر جایشان قفل‌اند. این را روشن کن تا بعد از پایان اینجا بتوانی بکشی‌شان، بعد روی تیک آبی کلیک کن تا دوباره قفل شوند.
+
+Pick your look
+ظاهرت را انتخاب کن
+
+This changes the dock, the menus and every panel.
+این داک، منوها و همه پنل‌ها را عوض می‌کند.
+
+Changes Windows and your apps too.
+Windows و برنامه‌هایت را هم عوض می‌کند.
+
+Icon colour
+رنگ نمادها
+
+Sound and everyday things
+صدا و کارهای روزمره
+
+The volume changes as you move it.
+با حرکت دادنش صدا تغییر می‌کند.
+
+Volume
+بلندی صدا
+
+Shortcuts like Win+E still work.
+میانبرهایی مثل Win+E همچنان کار می‌کنند.
+
+Red closes, yellow minimises, green fills the screen.
+قرمز می‌بندد، زرد کوچک می‌کند، سبز صفحه را پر می‌کند.
+
+Windows pour into the dock
+پنجره‌ها به داک می‌ریزند
+
+When you open, close or minimise them.
+وقتی بازشان می‌کنی، می‌بندی یا کوچک می‌کنی.
+
+How to use it
+روش استفاده
+
+Try them now if you like. Click anywhere else to close what opens.
+اگر خواستی همین حالا امتحان کن. برای بستن چیزی که باز شده جای دیگری کلیک کن.
+
+Tap the Windows key
+کلید Windows را بزن
+
+Click the magnifying glass at the top
+روی ذره‌بین بالا کلیک کن
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+روی برنامه کلیک کن تا باز شود، دوباره کلیک کن تا کوچک شود. برای جابه‌جایی بکش و برای گزینه‌های بیشتر راست‌کلیک کن.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+منوهای سمت چپ مال برنامه‌ای است که با آن کار می‌کنی. موسیقی، صدا و ساعت سمت راست‌اند.
+
+Control centre
+مرکز کنترل
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+دو کلید کوچک نزدیک ساعت. صدا، روشنایی، حالت تیره و عکس از صفحه.
+
+Window buttons
+دکمه‌های پنجره
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+سمت راست هر پنجره. قرمز می‌بندد، زرد کوچک می‌کند، سبز صفحه را پر می‌کند.
+
+Ask an AI
+از هوش مصنوعی بپرس
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude، ChatGPT، Gemini، Muse یا یکی که روی رایانه خودت اجرا می‌شود را انتخاب کن. تا نپرسی چیزی فرستاده نمی‌شود.
+
+Settings and quitting
+تنظیمات و بستن
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+برای یافتن تنظیمات "Flipside" را جستجو کن، یا برای برگشت به Windows معمولی "بستن Flipside" را.
+
+This is what it looks like once you've picked one.
+بعد از انتخاب، این شکلی می‌شود.
+
+Easiest
+ساده‌ترین
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+برنامه Claude یا وب‌سایت ChatGPT. پرسشت آنجا باز می‌شود، آماده فرستادن.
+
+Free, right in the bar
+رایگان، همین‌جا در نوار
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini با کلید رایگان Google، یا Ollama که روی رایانه خودت اجرا می‌شود.
+
+With your own API key
+با کلید API خودت
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude، ChatGPT یا Muse در نوار. به اندازه مصرفت به آن‌ها پول می‌دهی.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+برای انتخاب، در نوار بالا روی «افزودن هوش مصنوعی» کلیک کن. می‌توانی از این هم بگذری.
+
+Ask your AI
+از هوش مصنوعی‌ات بپرس
+
+Allow user tracking?
+اجازه ردیابی کاربران؟
+
+It shows the person who makes Flipside how many people are using it.
+به سازنده Flipside نشان می‌دهد چند نفر از آن استفاده می‌کنند.
+
+What it sends
+چه می‌فرستد
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+اینکه Flipside روشن است، هر ده دقیقه یک بار، با نسخه و کدی تصادفی که در هر بار شروع عوض می‌شود.
+
+What it never sends
+چه چیزی را هرگز نمی‌فرستد
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+نامت، فایل‌هایت یا هر کاری که با رایانه می‌کنی. نشانی اینترنتت ذخیره نمی‌شود.
+
+Yes, allow
+بله، اجازه بده
+
+No thanks
+نه، ممنون
+
+You can change this any time in Settings, under About.
+هر وقت خواستی می‌توانی در تنظیمات، بخش درباره، عوضش کنی.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+برای تنظیمات، یا بستن و برگشت به Windows معمولی، روی نماد Flipside در گوشه بالا چپ کلیک کن.\nاین را دوباره می‌توانی در تنظیمات، بخش درباره، ببینی.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+برای باز کردن تنظیمات "Flipside" را جستجو کن، یا برای برگشت به Windows معمولی "بستن Flipside" را.\nاین را دوباره می‌توانی در تنظیمات، بخش درباره، ببینی.
+
+It didn't send. Check your internet and try again.
+فرستاده نشد. اینترنتت را بررسی کن و دوباره امتحان کن.
+
+Your complaint
+شکایت تو
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+نوشته‌ات، نسخه Flipside و نسخه Windows را می‌فرستد. لطفاً نام، گذرواژه یا چیز خصوصی ننویس.
+
+Send
+فرستادن
+
+Write a few words first.
+اول چند کلمه بنویس.
+
+Sending…
+در حال فرستادن…
+
+Something wrong?
+مشکلی هست؟
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+به سازنده Flipside بگو. همه خوانده می‌شوند، اما از اینجا نمی‌شود پاسخ داد.
+
+Complaints
+شکایت‌ها
+
+Test
+آزمایش
+
+Server and Clients
+سرور و کلاینت‌ها
+
+Find in All Scripts
+یافتن در همه اسکریپت‌ها
+
+Recent places
+مکان‌های اخیر
+
+Play
+پخش
+
+Play or Stop
+پخش یا توقف
+
+Pause
+مکث
+
+Next Frame
+فریم بعدی
+
+Build Settings…
+تنظیمات ساخت…
+
+Build and Run
+ساخت و اجرا
+
+Recent projects
+پروژه‌های اخیر
+
+Start Debugging
+شروع اشکال‌زدایی
+
+Run Without Debugging
+اجرا بدون اشکال‌زدایی
+
+Command Palette…
+پالت فرمان…
+
+Go to File…
+رفتن به فایل…
+
+Find in All Files
+یافتن در همه فایل‌ها
+
+Render
+رندر
+
+Render Image
+رندر تصویر
+
+Render Animation
+رندر پویانمایی
+
+Play Animation
+پخش پویانمایی
+
+Recent files
+فایل‌های اخیر
+
+Speakers
+بلندگوها
+
+Not connected
+وصل نیست
+
+Data
+داده
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+همه چیز سطل بازیافت برای همیشه حذف شود؟ این کار برگشت‌پذیر نیست.
+
+Restart your PC now? Save your work first.
+رایانه حالا دوباره راه‌اندازی شود؟ اول کارت را ذخیره کن.
+
+Shut down your PC now? Save your work first.
+رایانه حالا خاموش شود؟ اول کارت را ذخیره کن.
+
+Stopped.
+متوقف شد.
+
+Choose your AI
+هوش مصنوعی‌ات را انتخاب کن
+
+Switch AI
+تعویض هوش مصنوعی
+
+Try again
+دوباره امتحان کن
+
+Settings, AI
+تنظیمات، هوش مصنوعی
+
+AI settings
+تنظیمات هوش مصنوعی
+
+Google gives you one free.
+Google یکی رایگان به تو می‌دهد.
+
+Making one is free, then you pay for what you use.
+ساختنش رایگان است، بعد به اندازه مصرف پول می‌دهی.
+
+Add key
+افزودن کلید
+
+Ask, and it opens in Claude
+بپرس تا در Claude باز شود
+
+Ask, and it opens in ChatGPT
+بپرس تا در ChatGPT باز شود
+
+Claude app
+برنامه Claude
+
+Free, no key. Opens your question in the Claude app or website.
+رایگان، بدون کلید. پرسشت را در برنامه یا وب‌سایت Claude باز می‌کند.
+
+ChatGPT website
+وب‌سایت ChatGPT
+
+Free, no key. Opens your question in your browser.
+رایگان، بدون کلید. پرسشت را در مرورگر باز می‌کند.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+رایگان، بدون کلید. روی رایانه خودت اجرا می‌شود، پس چیزی از آن بیرون نمی‌رود.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+کلید لازم دارد. Google سطح رایگان دارد و ممکن است از نوشته‌هایت برای بهتر کردن محصولاتش استفاده کند.
+
+Get a key
+گرفتن کلید
+
+Needs an API key. You pay Anthropic for what you use.
+کلید API لازم دارد. به اندازه مصرف به Anthropic پول می‌دهی.
+
+Needs an API key. You pay OpenAI for what you use.
+کلید API لازم دارد. به اندازه مصرف به OpenAI پول می‌دهی.
+
+Needs an API key. You pay Meta for what you use.
+کلید API لازم دارد. به اندازه مصرف به Meta پول می‌دهی.
+
+Counting
+شمارش
+
+Count me
+مرا بشمار
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+به سازنده Flipside نشان می‌دهد یک نسخه دیگر روشن است و کدام نسخه. هرگز نمی‌گوید تو کی هستی.
+
+left
+چپ
+
+right
+راست
+
+bottom
+پایین
+
+top left
+بالا چپ
+
+top right
+بالا راست
+
+bottom left
+پایین چپ
+
+bottom right
+پایین راست
+
+Folder
+پوشه
+
+Speaks your language
+به زبان تو حرف می‌زند
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+آن را در تنظیمات، بخش عمومی، انتخاب کن. و روزی یک بار یادداشتی کوچک چیزی را که هنوز امتحان نکرده‌ای نشان می‌دهد.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+چیدمان‌ها تصویر زمینه، رنگ‌ها، نمادها، داک و ابزارک‌ها را با هم عوض می‌کنند. در تنظیمات، بخش چیدمان‌ها هستند و هر وقت خواستی می‌توانی برگردی.
+
+Make every part your own
+هر بخش را مال خودت کن
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+یازده سبک نماد، هشت شکل و سبک‌های جدا برای داک، نوار بالا، جزیره، ابزارک‌ها، ساعت و قلم. تنظیمات، بعد سبک‌ها.
+
+See your wallpapers big
+تصویر زمینه‌هایت را بزرگ ببین
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+روی نشان Flipside کلیک کن، بعد تصویر زمینه‌ها. اگر Wallpaper Engine داری، مال آن هم آنجاست.
+
+Says hello to your AirPods
+به AirPods تو سلام می‌کند
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+وقتی AirPods، iPhone یا هر چیز جفت‌شده‌ای وصل شود، جزیره نشانش می‌دهد، و اگر معلوم باشد با باتری‌اش. تنظیمات، بعد جزیره.
+
+Lyrics, and wallpapers that hear music
+متن ترانه، و تصویرهایی که موسیقی را می‌شنوند
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+موس را روی جزیره نگه دار تا پخش‌کننده کامل باز شود. متن ترانه تا روشنش نکنی خاموش است. هشت تصویر زمینه جدید با موسیقی تو حرکت می‌کنند.
+
+Make your own widgets
+ابزارک‌های خودت را بساز
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+انتخاب کن چه نشان دهند و به هر کدام رنگ خودش را بده. در حال پخش، تایمر تمرکز، ساعت‌های جهانی و عکس هم هست.
+
+Dotted icons and folders
+نمادهای نقطه‌چین و پوشه‌ها
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+نمادهای نقطه‌چین زیر موس با همه رنگ‌هایشان روشن می‌شوند. در داک یک برنامه را روی دیگری بکش تا پوشه ساخته شود.
+
+For people who make things
+برای کسانی که چیزی می‌سازند
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio، Unity، Blender و VS Code منوی خودشان را در نوار بالا دارند. در داک رویشان راست‌کلیک کن تا آخرین پروژه‌هایت را ببینی.
+
+AI
+هوش مصنوعی
+
+Search languages
+جستجوی زبان‌ها
+
+No language with that name.
+زبانی با این نام نیست.
+
+Choose your language
+زبانت را انتخاب کن
+
+You can change it later in Settings, under General.
+بعداً می‌توانی در تنظیمات، بخش عمومی، عوضش کنی.
+
+Write a script that says hello
+اسکریپتی بنویس که سلام کند
+
+Here's one in Python:
+این یکی با Python است:
+
+Save it as *hello.py*, then run it.
+آن را با نام *hello.py* ذخیره کن و بعد اجرا کن.
+
+Save it as hello.py, then run it.
+آن را با نام hello.py ذخیره کن و بعد اجرا کن.
+
+Example, not a real answer
+نمونه است، پاسخ واقعی نیست
+
+Got an idea for dinner tonight?
+برای شام امشب فکری داری؟
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*پاستا با کره و سیر* چطور است؟ حدود ۱۵ دقیقه طول می‌کشد و احتمالاً بیشتر موادش را داری.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+پاستا با کره و سیر چطور است؟ حدود ۱۵ دقیقه طول می‌کشد و احتمالاً بیشتر موادش را داری.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+هر وقت خواستی موس را به گوشه {0} هل بده برای «{1}». برای تغییر به تنظیمات و بعد دسکتاپ و داک برو.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+حالا در {0} صفحه است. این‌ها را تکان بده و نگاهش کن، بعد موس را رویش ببر.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+تا انتهای لبه {0} صفحه برو و موس را لحظه‌ای آنجا نگه دار.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} آماده است. نسخه بتاست، پس شاید چند اشکال داشته باشد.
+
+Push your mouse to the {0} edge to bring it back.
+موس را به لبه {0} هل بده تا برگردد.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} اول به کلید نیاز دارد. در تنظیمات، هوش مصنوعی، اضافه کن.
+
+{0} is ready. Your settings stay as they are.
+{0} آماده است. تنظیماتت همان‌طور می‌ماند.
+
+{0}, then type an app, a file or a setting.
+{0}، بعد نام یک برنامه، فایل یا تنظیم را بنویس.
+
+{0} needs a key before it can answer here. 
+{0} برای پاسخ دادن در اینجا کلید لازم دارد. 
+
+Tap the Windows key or press {0}
+کلید Windows یا {0} را بزن
+
+What should the {0} corner do?
+گوشه {0} چه کار کند؟
+
+Search “{0}” on the web
+جستجوی «{0}» در وب
+
+Windows Settings · {0}
+تنظیمات Windows · {0}
+
+Clipboard · Copied {0}
+کلیپ‌بورد · کپی‌شده {0}
+
+Updated to version {0}
+به نسخه {0} به‌روزرسانی شد
+
+You have {0} monitors.
+{0} نمایشگر داری.
+
+Start a timer for {0}
+شروع تایمر {0}
+
+You've tried {0} of {1}
+{0} از {1} را امتحان کرده‌ای
+
+Downloading {0}… {1}%
+در حال بارگیری {0}… {1}٪
+
+Folder · {0} items
+پوشه · {0} مورد
+
+Ready, {0} models
+آماده، {0} مدل
+
+Close {0} Windows
+بستن {0} پنجره
+
+Downloading {0}
+در حال بارگیری {0}
+
+Processor {0}%
+پردازنده {0}٪
+
+{0} is out now
+{0} منتشر شد
+
+You're on {0}
+نسخه تو {0} است
+
+Storage {0}%
+فضای ذخیره {0}٪
+
+Battery {0}%
+باتری {0}٪
+
+Action · {0}
+کار · {0}
+
+Starting {0}
+در حال شروع {0}
+
+Version {0}
+نسخه {0}
+
+Memory {0}%
+حافظه {0}٪
+
+{0} minutes
+{0} دقیقه
+
+{0} widget
+ابزارک {0}
+
+{0} lines
+{0} خط
+
+Press {0}
+{0} را بزن
+
+Hide {0}
+پنهان کردن {0}
+
+Quit {0}
+بستن {0}
+
+Line {0}
+خط {0}
+
+{0} key
+کلید {0}
+
+{0} of {1}
+{0} از {1}
+
+Ask {0}
+پرسیدن از {0}
+
+—  {0}
+—  {0}

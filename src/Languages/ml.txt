@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+ഗ്ലാസ്
+
+Frosted
+മങ്ങിയത്
+
+Pills
+ക്യാപ്സ്യൂൾ
+
+Shade
+നിഴൽ
+
+None
+ഒന്നുമില്ല
+
+Solid
+കട്ടി
+
+Desktop
+ഡെസ്ക്ടോപ്പ്
+
+File
+ഫയൽ
+
+Edit
+എഡിറ്റ്
+
+View
+കാഴ്ച
+
+Go
+പോകുക
+
+Window
+വിൻഡോ
+
+Add AI
+AI ചേർക്കുക
+
+Update Flipside…
+Flipside അപ്ഡേറ്റ് ചെയ്യുക…
+
+About Flipside
+Flipside-നെക്കുറിച്ച്
+
+About
+വിവരം
+
+Wallpapers…
+വാൾപേപ്പറുകൾ…
+
+Setups…
+സെറ്റപ്പുകൾ…
+
+Settings…
+ക്രമീകരണങ്ങൾ…
+
+Appearance
+രൂപം
+
+Report a problem…
+പ്രശ്നം അറിയിക്കുക…
+
+Windows Settings…
+Windows ക്രമീകരണങ്ങൾ…
+
+Task Manager
+ടാസ്ക് മാനേജർ
+
+Sleep
+ഉറക്കം
+
+Restart…
+റീസ്റ്റാർട്ട്…
+
+Shut Down…
+ഓഫാക്കുക…
+
+Lock Screen
+സ്ക്രീൻ ലോക്ക് ചെയ്യുക
+
+Quit Flipside
+Flipside വിടുക
+
+New Window
+പുതിയ വിൻഡോ
+
+Show Desktop
+ഡെസ്ക്ടോപ്പ് കാണിക്കുക
+
+New
+പുതിയത്
+
+New Tab
+പുതിയ ടാബ്
+
+Open…
+തുറക്കുക…
+
+Save
+സേവ് ചെയ്യുക
+
+Print…
+പ്രിന്റ്…
+
+Close Window
+വിൻഡോ അടയ്ക്കുക
+
+Undo
+പഴയപടിയാക്കുക
+
+Redo
+വീണ്ടും ചെയ്യുക
+
+Cut
+കട്ട്
+
+Copy
+കോപ്പി
+
+Paste
+പേസ്റ്റ്
+
+Select All
+എല്ലാം തിരഞ്ഞെടുക്കുക
+
+Find…
+കണ്ടെത്തുക…
+
+Emoji & Symbols
+ഇമോജിയും ചിഹ്നങ്ങളും
+
+Zoom In
+വലുതാക്കുക
+
+Zoom Out
+ചെറുതാക്കുക
+
+Actual Size
+യഥാർത്ഥ വലുപ്പം
+
+Reload
+വീണ്ടും ലോഡ് ചെയ്യുക
+
+Full Screen
+പൂർണ്ണ സ്ക്രീൻ
+
+All Windows
+എല്ലാ വിൻഡോകളും
+
+Back
+പിന്നോട്ട്
+
+Forward
+മുന്നോട്ട്
+
+Home
+ഹോം
+
+Documents
+രേഖകൾ
+
+Downloads
+ഡൗൺലോഡുകൾ
+
+Pictures
+ചിത്രങ്ങൾ
+
+This PC
+ഈ PC
+
+Recycle Bin
+റീസൈക്കിൾ ബിൻ
+
+Minimise
+മിനിമൈസ്
+
+Restore Size
+വലുപ്പം പുനഃസ്ഥാപിക്കുക
+
+Fill Screen
+സ്ക്രീൻ നിറയ്ക്കുക
+
+Left Half
+ഇടത് പകുതി
+
+Right Half
+വലത് പകുതി
+
+Try it
+പരീക്ഷിക്കൂ
+
+Wallpapers that move
+ചലിക്കുന്ന വാൾപേപ്പറുകൾ
+
+Twenty of them, and some dance to your music.
+ഇരുപതെണ്ണമുണ്ട്, ചിലത് നിങ്ങളുടെ സംഗീതത്തിനൊപ്പം നൃത്തം ചെയ്യും.
+
+Pick one
+ഒന്ന് തിരഞ്ഞെടുക്കുക
+
+Search everything
+എന്തും തിരയൂ
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Windows കീ അമർത്തി ടൈപ്പ് ചെയ്തുതുടങ്ങൂ. ആപ്പുകളും ഫയലുകളും ക്രമീകരണങ്ങളും എല്ലാം വരും.
+
+Peek at open windows
+തുറന്ന വിൻഡോകൾ എത്തിനോക്കൂ
+
+Rest your mouse on an app in the dock to see its windows live.
+ഡോക്കിലെ ആപ്പിനു മുകളിൽ മൗസ് വച്ചാൽ അതിന്റെ വിൻഡോകൾ ലൈവായി കാണാം.
+
+Wi-Fi, sound and brightness
+Wi-Fi, ശബ്ദം, തെളിച്ചം
+
+They're all behind this button, with dark mode and screenshots.
+എല്ലാം ഈ ബട്ടണിനു പിന്നിലുണ്ട്, ഡാർക്ക് മോഡും സ്ക്രീൻഷോട്ടുകളും ഉൾപ്പെടെ.
+
+Open it
+തുറക്കുക
+
+A whole new look in one click
+ഒറ്റ ക്ലിക്കിൽ തികച്ചും പുതിയ രൂപം
+
+A setup changes the wallpaper, icons, dock and widgets together.
+സെറ്റപ്പ് വാൾപേപ്പറും ഐക്കണുകളും ഡോക്കും വിജറ്റുകളും ഒരുമിച്ച് മാറ്റുന്നു.
+
+See them
+നോക്കൂ
+
+Setups
+സെറ്റപ്പുകൾ
+
+Set a timer by typing
+ടൈപ്പ് ചെയ്ത് ടൈമർ വയ്ക്കൂ
+
+Open search and type “timer 10” for ten minutes.
+തിരയൽ തുറന്ന് പത്തു മിനിറ്റിന് “timer 10” എന്ന് ടൈപ്പ് ചെയ്യൂ.
+
+Put a clock on your desktop
+ഡെസ്ക്ടോപ്പിൽ ക്ലോക്ക് വയ്ക്കൂ
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+അല്ലെങ്കിൽ കലണ്ടർ, ഫോട്ടോ, PC-യുടെ നില, അല്ലെങ്കിൽ നിങ്ങൾ ഉണ്ടാക്കിയത്.
+
+Choose widgets
+വിജറ്റുകൾ തിരഞ്ഞെടുക്കുക
+
+Widgets
+വിജറ്റുകൾ
+
+Make a folder in the dock
+ഡോക്കിൽ ഫോൾഡർ ഉണ്ടാക്കൂ
+
+Drag one app onto another and hold it there for a moment.
+ഒരു ആപ്പ് മറ്റൊന്നിനു മുകളിലേക്ക് വലിച്ച് ഒരു നിമിഷം പിടിക്കൂ.
+
+Change every part
+ഓരോ ഭാഗവും മാറ്റൂ
+
+Icons, dock, top bar, clock and font each have their own styles.
+ഐക്കണുകൾ, ഡോക്ക്, മുകളിലെ ബാർ, ക്ലോക്ക്, ഫോണ്ട് എല്ലാത്തിനും സ്വന്തം സ്റ്റൈലുകളുണ്ട്.
+
+Open Styles
+സ്റ്റൈലുകൾ തുറക്കുക
+
+Styles
+സ്റ്റൈലുകൾ
+
+Transparent
+സുതാര്യം
+
+Normal
+സാധാരണം
+
+Classic
+ക്ലാസിക്
+
+Scroll to change the volume
+ശബ്ദം മാറ്റാൻ സ്ക്രോൾ ചെയ്യൂ
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+മൗസ് സ്പീക്കറിൽ വച്ച് ചക്രം തിരിക്കൂ. വലത് ക്ലിക്ക് ശബ്ദം നിർത്തും.
+
+Hot corners
+ഹോട്ട് കോർണറുകൾ
+
+Push your mouse into a corner of the screen to make something happen.
+മൗസ് സ്ക്രീനിന്റെ മൂലയിലേക്ക് തള്ളൂ, എന്തെങ്കിലും സംഭവിക്കും.
+
+Set one up
+ഒന്ന് സജ്ജമാക്കുക
+
+Nothing
+ഒന്നും വേണ്ട
+
+Find what you copied earlier
+മുമ്പ് കോപ്പി ചെയ്തത് കണ്ടെത്തൂ
+
+Search looks through the things you've copied too.
+നിങ്ങൾ കോപ്പി ചെയ്തവയിലും തിരയൽ നോക്കും.
+
+Clipboard
+ക്ലിപ്പ്ബോർഡ്
+
+Keep your PC awake
+PC ഉണർന്നിരിക്കട്ടെ
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+നീണ്ട ഡൗൺലോഡിന് “ഉണർന്നിരിക്കുക” ഓണാക്കൂ, അത് ഉറങ്ങില്ല.
+
+Show me
+എനിക്ക് കാണിക്കൂ
+
+The dock can go on the side
+ഡോക്ക് വശത്തും ഇരിക്കാം
+
+Left or right leaves more room for tall windows.
+ഇടത്തോ വലത്തോ വച്ചാൽ ഉയരമുള്ള വിൻഡോകൾക്ക് കൂടുതൽ ഇടം കിട്ടും.
+
+Move it
+നീക്കുക
+
+Desktop & Dock
+ഡെസ്ക്ടോപ്പും ഡോക്കും
+
+Bottom
+താഴെ
+
+Do sums in search
+തിരയലിൽ കണക്ക് ചെയ്യൂ
+
+Type something like 18*24 and press Enter to copy the answer.
+18*24 പോലെ ടൈപ്പ് ചെയ്ത് ഉത്തരം കോപ്പി ചെയ്യാൻ Enter അമർത്തൂ.
+
+Sing along
+കൂടെ പാടൂ
+
+The Island at the top can show the words in time with your music.
+മുകളിലെ ദ്വീപിന് സംഗീതത്തിനൊപ്പം വരികൾ കാണിക്കാൻ കഴിയും.
+
+Turn on lyrics
+വരികൾ ഓണാക്കുക
+
+Island
+ദ്വീപ്
+
+Right-click for more
+കൂടുതലിന് വലത് ക്ലിക്ക്
+
+Right-click anything in the dock to pin it, close it or open a new window.
+ഡോക്കിലെ എന്തിലും വലത് ക്ലിക്ക് ചെയ്ത് പിൻ ചെയ്യാം, അടയ്ക്കാം, പുതിയ വിൻഡോ തുറക്കാം.
+
+Ask an AI from the top bar
+മുകളിലെ ബാറിൽ നിന്ന് AI-യോട് ചോദിക്കൂ
+
+Connect the one you already use. Nothing is sent until you ask something.
+നിങ്ങൾ ഇപ്പോൾത്തന്നെ ഉപയോഗിക്കുന്നത് ബന്ധിപ്പിക്കൂ. ചോദിക്കുന്നതുവരെ ഒന്നും അയയ്ക്കില്ല.
+
+Choose one
+ഒന്ന് തിരഞ്ഞെടുക്കുക
+
+Another tip
+മറ്റൊരു നുറുങ്ങ്
+
+Got it
+മനസ്സിലായി
+
+Light
+ലൈറ്റ്
+
+Auto
+ഓട്ടോ
+
+General
+പൊതുവായവ
+
+Wallpaper
+വാൾപേപ്പർ
+
+Menu Bar
+മെനു ബാർ
+
+Control Centre
+കൺട്രോൾ സെന്റർ
+
+Spotlight
+Spotlight
+
+Tips
+നുറുങ്ങുകൾ
+
+Search
+തിരയൽ
+
+Same as Windows
+Windows പോലെ തന്നെ
+
+Language
+ഭാഷ
+
+Flipside's own words. Apps and Windows keep theirs.
+Flipside-ന്റെ സ്വന്തം വാക്കുകൾ മാത്രം. ആപ്പുകളും Windows-ഉം അവയുടെ ഭാഷയിൽ തുടരും.
+
+Open Flipside when you sign in
+സൈൻ ഇൻ ചെയ്യുമ്പോൾ Flipside തുറക്കുക
+
+Starts with Windows.
+Windows-നൊപ്പം തുടങ്ങും.
+
+Hide the Windows taskbar
+Windows ടാസ്ക്ബാർ മറയ്ക്കുക
+
+It comes straight back when you quit Flipside.
+Flipside വിട്ടാലുടൻ അത് തിരികെ വരും.
+
+Show Flipside on every screen
+എല്ലാ സ്ക്രീനിലും Flipside കാണിക്കുക
+
+The dock and the bar at the top appear on all your monitors.
+ഡോക്കും മുകളിലെ ബാറും നിങ്ങളുടെ എല്ലാ മോണിറ്ററുകളിലും കാണാം.
+
+Hide the Windows taskbar on my other screens too
+മറ്റു സ്ക്രീനുകളിലും Windows ടാസ്ക്ബാർ മറയ്ക്കുക
+
+Screenshots
+സ്ക്രീൻഷോട്ടുകൾ
+
+Show Flipside in screenshots and recordings
+സ്ക്രീൻഷോട്ടുകളിലും റെക്കോർഡിംഗിലും Flipside കാണിക്കുക
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+ഇത് ഓണായിരിക്കുമ്പോൾ ഗ്ലാസ് പിന്നിലുള്ളതിന്റെ നിശ്ചല ചിത്രം സൂക്ഷിക്കും, വിൻഡോ മാറുമ്പോൾ പുതുക്കും.
+
+Puts your normal taskbar back.
+നിങ്ങളുടെ സാധാരണ ടാസ്ക്ബാർ തിരികെ കൊണ്ടുവരും.
+
+Quit
+വിടുക
+
+Dark
+ഡാർക്ക്
+
+Clear to frosted.
+തെളിഞ്ഞത് മുതൽ മങ്ങിയത് വരെ.
+
+Glass opacity
+ഗ്ലാസിന്റെ കട്ടി
+
+Everything else
+ബാക്കിയെല്ലാം
+
+Icons, dock, top bar, Island, widgets, clock and font
+ഐക്കണുകൾ, ഡോക്ക്, മുകളിലെ ബാർ, ദ്വീപ്, വിജറ്റുകൾ, ക്ലോക്ക്, ഫോണ്ട്
+
+Each one has its own styles, shapes and colours.
+ഓരോന്നിനും സ്വന്തം സ്റ്റൈലുകളും ആകൃതികളും നിറങ്ങളും ഉണ്ട്.
+
+Dock
+ഡോക്ക്
+
+Show the dock
+ഡോക്ക് കാണിക്കുക
+
+Size
+വലുപ്പം
+
+Where it sits
+എവിടെ ഇരിക്കുന്നു
+
+Left
+ഇടത്
+
+Right
+വലത്
+
+Magnification
+വലുതാകൽ
+
+Hide the dock
+ഡോക്ക് മറയ്ക്കുക
+
+Never
+ഒരിക്കലുമില്ല
+
+When a window covers it
+വിൻഡോ മൂടുമ്പോൾ
+
+Always
+എപ്പോഴും
+
+Covered
+മൂടിയിരിക്കുന്നു
+
+Coloured window buttons
+നിറമുള്ള വിൻഡോ ബട്ടണുകൾ
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+ചുവപ്പ് അടയ്ക്കും, മഞ്ഞ മിനിമൈസ് ചെയ്യും, പച്ച വലുതാക്കും. മറ്റു പ്രോഗ്രാമുകളിൽ നിന്ന് ബട്ടണുകൾ മറയ്ക്കുന്ന ആപ്പുകൾ സ്വന്തമായവ നിലനിർത്തും.
+
+Open and close animations
+തുറക്കുന്നതിന്റെയും അടയ്ക്കുന്നതിന്റെയും ആനിമേഷനുകൾ
+
+Windows grow out of the dock and pour back into it. On your main screen.
+വിൻഡോകൾ ഡോക്കിൽ നിന്ന് വളർന്ന് തിരികെ അതിലേക്ക് ഒഴുകും. നിങ്ങളുടെ പ്രധാന സ്ക്രീനിൽ.
+
+Never used them?
+ഇതുവരെ ഉപയോഗിച്ചിട്ടില്ലേ?
+
+Try one out, it takes ten seconds.
+ഒന്ന് പരീക്ഷിക്കൂ, പത്തു സെക്കൻഡ് മതി.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+മൗസ് സ്ക്രീനിന്റെ മൂലയിലേക്ക് തള്ളി ഒരു നിമിഷം അവിടെ വയ്ക്കൂ. ഗെയിമോ വീഡിയോയോ സ്ക്രീൻ നിറയ്ക്കുമ്പോൾ ഇവ വിശ്രമിക്കും.
+
+Apps
+ആപ്പുകൾ
+
+Show window previews
+വിൻഡോ പ്രിവ്യൂ കാണിക്കുക
+
+Rest the mouse on an app that's open.
+തുറന്ന ആപ്പിനു മുകളിൽ മൗസ് വയ്ക്കൂ.
+
+Mark the apps that are open
+തുറന്ന ആപ്പുകൾ അടയാളപ്പെടുത്തുക
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+കുത്തുകൾ, വരകൾ, തിളക്കം അല്ലെങ്കിൽ ഫ്രെയിം. സ്റ്റൈലുകളിൽ തിരഞ്ഞെടുക്കൂ.
+
+Show open apps that aren't kept in the dock
+ഡോക്കിൽ സൂക്ഷിക്കാത്ത തുറന്ന ആപ്പുകൾ കാണിക്കുക
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+ക്രമം മാറ്റാൻ ഐക്കണുകൾ വലിക്കൂ. ഫോൾഡറിന് ഒന്നിനെ മറ്റൊന്നിനു മുകളിൽ പിടിക്കൂ. നീക്കാൻ ഡോക്കിൽ നിന്ന് പുറത്തേക്ക് വലിക്കൂ, സൂക്ഷിക്കാൻ വലത് ക്ലിക്ക് ചെയ്യൂ.
+
+Show the menu bar
+മെനു ബാർ കാണിക്കുക
+
+24-hour clock
+24 മണിക്കൂർ ക്ലോക്ക്
+
+Show seconds
+സെക്കൻഡ് കാണിക്കുക
+
+Other apps' tray icons
+മറ്റ് ആപ്പുകളുടെ ട്രേ ഐക്കണുകൾ
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+അവ കാണിക്കാനോ മറയ്ക്കാനോ ബാറിലെ « ക്ലിക്ക് ചെയ്യൂ. ഇത് ഓഫാക്കുന്നത് Flipside അടുത്ത തവണ തുടങ്ങുമ്പോൾ ബാധകമാകും.
+
+The Island
+ദ്വീപ്
+
+Show the Island
+ദ്വീപ് കാണിക്കുക
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+പ്രധാന സ്ക്രീനിന്റെ മുകളിൽ ഒരു ചെറിയ ക്യാപ്സ്യൂൾ. സംഗീതത്തിനും ശബ്ദത്തിനും പുറത്തുവരും. തുറക്കാൻ അതിനു മുകളിൽ മൗസ് വയ്ക്കൂ.
+
+Lyrics
+വരികൾ
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+പാട്ടിനൊപ്പം വാക്കുകൾ കാണിക്കും. അതിന് പാട്ടിന്റെ പേരും കലാകാരനും ദൈർഘ്യവും lrclib.net എന്ന സൗജന്യ വരി ലൈബ്രറിയിലേക്ക് അയയ്ക്കും. തുടക്കത്തിൽ ഓഫാണ്.
+
+When a device connects
+ഉപകരണം ബന്ധിപ്പിക്കുമ്പോൾ
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad അല്ലെങ്കിൽ ഈ PC-യുമായി ജോടിയാക്കിയ എന്തും. പേരും, അറിയാമെങ്കിൽ ബാറ്ററിയും കാണിക്കും.
+
+Any device
+ഏത് ഉപകരണവും
+
+Apple only
+Apple മാത്രം
+
+Off
+ഓഫ്
+
+Timer
+ടൈമർ
+
+Or open search and type “timer 10”.
+അല്ലെങ്കിൽ തിരയൽ തുറന്ന് “timer 10” എന്ന് ടൈപ്പ് ചെയ്യൂ.
+
+Start a timer
+ടൈമർ തുടങ്ങുക
+
+1 minute
+1 മിനിറ്റ്
+
+5 minutes
+5 മിനിറ്റ്
+
+10 minutes
+10 മിനിറ്റ്
+
+25 minutes
+25 മിനിറ്റ്
+
+1 hour
+1 മണിക്കൂർ
+
+Music
+സംഗീതം
+
+Music wallpapers
+സംഗീത വാൾപേപ്പറുകൾ
+
+Eight that move to whatever your PC is playing.
+നിങ്ങളുടെ PC പ്ലേ ചെയ്യുന്നതിനൊപ്പം ചലിക്കുന്ന എട്ടെണ്ണം.
+
+Browse
+കണ്ടുനോക്കൂ
+
+Bars and wallpapers in
+ബാറുകളുടെയും വാൾപേപ്പറുകളുടെയും നിറം
+
+The colour of everything that moves to music.
+സംഗീതത്തിനൊപ്പം ചലിക്കുന്ന എല്ലാത്തിന്റെയും നിറം.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+ഇവ നിങ്ങളുടെ PC പ്ലേ ചെയ്യുന്ന ശബ്ദമാണ് കേൾക്കുന്നത്, മൈക്രോഫോൺ ഒരിക്കലുമല്ല. ഒന്നും റെക്കോർഡ് ചെയ്യുകയോ സേവ് ചെയ്യുകയോ അയയ്ക്കുകയോ ഇല്ല.
+
+Tiles
+ടൈലുകൾ
+
+Shortcut
+കുറുക്കുവഴി
+
+Opens search from anywhere.
+എവിടെ നിന്നും തിരയൽ തുറക്കും.
+
+Another program is using this shortcut. Try a different one.
+മറ്റൊരു പ്രോഗ്രാം ഈ കുറുക്കുവഴി ഉപയോഗിക്കുന്നു. വേറൊന്ന് പരീക്ഷിക്കൂ.
+
+Windows key opens search
+Windows കീ തിരയൽ തുറക്കും
+
+Tap it on its own. Shortcuts like Win+E still work.
+അതുമാത്രം അമർത്തൂ. Win+E പോലുള്ള കുറുക്കുവഴികൾ പഴയതുപോലെ പ്രവർത്തിക്കും.
+
+Search files
+ഫയലുകൾ തിരയുക
+
+Uses Windows' own index of your user folder.
+നിങ്ങളുടെ യൂസർ ഫോൾഡറിന് Windows-ന്റെ സ്വന്തം സൂചിക ഉപയോഗിക്കും.
+
+Search clipboard history
+ക്ലിപ്പ്ബോർഡ് ചരിത്രത്തിൽ തിരയുക
+
+Only if clipboard history is on in Windows (Win+V).
+Windows-ൽ ക്ലിപ്പ്ബോർഡ് ചരിത്രം ഓണാണെങ്കിൽ മാത്രം (Win+V).
+
+Web
+വെബ്
+
+Search with
+ഇതുപയോഗിച്ച് തിരയുക
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Windows 10, 11 എന്നിവയ്ക്കുള്ള ഗ്ലാസ് ഡോക്ക്, മെനു ബാർ, കൺട്രോൾ സെന്റർ, തിരയൽ.
+
+Welcome screen
+സ്വാഗത സ്ക്രീൻ
+
+Set everything up again, and see how it all works.
+എല്ലാം വീണ്ടും സജ്ജമാക്കി എങ്ങനെ പ്രവർത്തിക്കുന്നുവെന്ന് കാണൂ.
+
+Open
+തുറക്കുക
+
+What's new
+പുതിയതെന്ത്
+
+The newest things in Flipside, in moving pictures.
+Flipside-ലെ ഏറ്റവും പുതിയവ, ചലിക്കുന്ന ചിത്രങ്ങളിൽ.
+
+Show
+കാണിക്കുക
+
+Get help, hear about new versions and show off your desktop.
+സഹായം നേടൂ, പുതിയ പതിപ്പുകളെക്കുറിച്ച് അറിയൂ, നിങ്ങളുടെ ഡെസ്ക്ടോപ്പ് കാണിക്കൂ.
+
+Join
+ചേരുക
+
+Its files
+അതിന്റെ ഫയലുകൾ
+
+Your settings and a log. They stay on this PC.
+നിങ്ങളുടെ ക്രമീകരണങ്ങളും ഒരു ലോഗും. അവ ഈ PC-യിൽ തന്നെ ഇരിക്കും.
+
+Updates
+അപ്ഡേറ്റുകൾ
+
+Newer versions
+പുതിയ പതിപ്പുകൾ
+
+Look for new versions
+പുതിയ പതിപ്പുകൾ നോക്കുക
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+ഏറ്റവും പുതിയ പതിപ്പ് ഏതെന്ന് ദിവസത്തിലൊരിക്കൽ GitHub-നോട് ചോദിക്കും. അപ്ഡേറ്റ് അമർത്തുന്നതുവരെ ഒന്നും ഇൻസ്റ്റാൾ ആകില്ല.
+
+Everything Flipside can do that's easy to miss.
+Flipside-ന് ചെയ്യാനാകുന്ന, എളുപ്പം ശ്രദ്ധയിൽപ്പെടാത്ത എല്ലാം.
+
+Point things out
+എനിക്ക് കാര്യങ്ങൾ കാണിച്ചുതരൂ
+
+A small note about something you haven't used yet. One a day at most.
+നിങ്ങൾ ഇതുവരെ ഉപയോഗിക്കാത്ത ഒന്നിനെക്കുറിച്ചുള്ള ചെറിയ കുറിപ്പ്. ദിവസം പരമാവധി ഒന്ന്.
+
+Not tried yet
+ഇതുവരെ പരീക്ഷിച്ചിട്ടില്ല
+
+You've used these
+ഇവ നിങ്ങൾ ഉപയോഗിച്ചിട്ടുണ്ട്
+
+Not chosen yet
+ഇതുവരെ തിരഞ്ഞെടുത്തിട്ടില്ല
+
+Show the AI button
+AI ബട്ടൺ കാണിക്കുക
+
+In the bar at the top of the screen.
+സ്ക്രീനിന്റെ മുകളിലെ ബാറിൽ.
+
+Your AI
+നിങ്ങളുടെ AI
+
+Pick who answers your questions.
+നിങ്ങളുടെ ചോദ്യങ്ങൾക്ക് ആര് ഉത്തരം നൽകണമെന്ന് തിരഞ്ഞെടുക്കൂ.
+
+Model
+മോഡൽ
+
+Bigger models answer better and use up more.
+വലിയ മോഡലുകൾ നന്നായി ഉത്തരം നൽകും, കൂടുതൽ ഉപയോഗിക്കും.
+
+Checking…
+പരിശോധിക്കുന്നു…
+
+A separate free app. Pick its model by clicking the name in the chat.
+വേറൊരു സൗജന്യ ആപ്പ്. ചാറ്റിലെ പേരിൽ ക്ലിക്ക് ചെയ്ത് മോഡൽ തിരഞ്ഞെടുക്കൂ.
+
+Don't have it?
+നിങ്ങളുടെ കൈവശമില്ലേ?
+
+Get Ollama
+Ollama നേടുക
+
+Not running
+പ്രവർത്തിക്കുന്നില്ല
+
+Running, no models yet
+പ്രവർത്തിക്കുന്നു, മോഡലുകളില്ല
+
+Ready, 1 model
+തയ്യാർ, 1 മോഡൽ
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+കീകൾ Windows-ന്റെ സ്വന്തം എൻക്രിപ്ഷൻ കൊണ്ട് പൂട്ടിയിരിക്കുന്നു, അതിനാൽ ഈ PC-യിലെ നിങ്ങളുടെ Windows അക്കൗണ്ടിനു മാത്രമേ തുറക്കാനാകൂ. കീ അതിന്റെ കമ്പനിക്ക് മാത്രമേ അയയ്ക്കൂ.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+നിങ്ങൾ എന്തെങ്കിലും ചോദിക്കുന്നതുവരെ Flipside ഒന്നും അയയ്ക്കില്ല, അപ്പോഴും നിങ്ങൾ തിരഞ്ഞെടുത്ത AI-ക്ക് മാത്രം. അത് ചാറ്റുകൾ സേവ് ചെയ്യില്ല, പക്ഷേ ആ കമ്പനി നിങ്ങൾ അയച്ചത് സൂക്ഷിച്ചേക്കാം. Claude അല്ലെങ്കിൽ ChatGPT സബ്സ്ക്രിപ്ഷനിൽ കീ ഇല്ല, അതിനാൽ അവയ്ക്ക് Claude ആപ്പോ ChatGPT വെബ്സൈറ്റോ തിരഞ്ഞെടുക്കൂ.
+
+Saved
+സേവ് ചെയ്തു
+
+Flipside never shows it again.
+Flipside അത് പിന്നീടൊരിക്കലും കാണിക്കില്ല.
+
+Remove
+നീക്കുക
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+അതൊരു കീ പോലെ തോന്നുന്നില്ല. വീണ്ടും കോപ്പി ചെയ്ത് മുഴുവനായി പേസ്റ്റ് ചെയ്യൂ.
+
+Windows couldn't save that key.
+Windows-ന് ആ കീ സേവ് ചെയ്യാനായില്ല.
+
+Paste your key
+നിങ്ങളുടെ കീ പേസ്റ്റ് ചെയ്യുക
+
+Google gives you a key for free
+Google നിങ്ങൾക്ക് സൗജന്യ കീ തരും
+
+Make a key
+കീ ഉണ്ടാക്കുക
+
+Free use has a daily limit.
+സൗജന്യ ഉപയോഗത്തിന് ദിവസപരിധിയുണ്ട്.
+
+Making one is free. You pay for each question, usually a tiny amount.
+ഉണ്ടാക്കാൻ സൗജന്യം. ഓരോ ചോദ്യത്തിനും പണം നൽകണം, സാധാരണ വളരെ കുറച്ച്.
+
+See them big
+വലുതായി കാണൂ
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+നിങ്ങളുടെ Wallpaper Engine-ലേതടക്കം എല്ലാം പൂർണ്ണ സ്ക്രീനിൽ കാണൂ.
+
+Browse everything on the whole screen.
+എല്ലാം പൂർണ്ണ സ്ക്രീനിൽ കാണൂ.
+
+How a new one arrives
+പുതിയത് എങ്ങനെ വരും
+
+Between Flipside's own wallpapers.
+Flipside-ന്റെ സ്വന്തം വാൾപേപ്പറുകൾക്കിടയിൽ.
+
+Circle
+വൃത്തം
+
+Wipe
+തുടയ്ക്കൽ
+
+Slide
+തെന്നൽ
+
+Fade
+മങ്ങൽ
+
+Motion
+ചലനം
+
+Turn it off to keep the picture still. That also saves power.
+ചിത്രം നിശ്ചലമാക്കാൻ ഇത് ഓഫാക്കൂ. അത് വൈദ്യുതിയും ലാഭിക്കും.
+
+Rest when you're away
+നിങ്ങൾ ഇല്ലാത്തപ്പോൾ വിശ്രമം
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+മൗസോ കീബോർഡോ ഇല്ലാതെ അഞ്ചു മിനിറ്റ് കഴിഞ്ഞാൽ, നിങ്ങൾ മടങ്ങുന്നതുവരെ ചലിക്കുന്നവ നിൽക്കും. സംഗീതമോ വീഡിയോയോ പ്ലേ ചെയ്യുമ്പോഴല്ല.
+
+Flowing colours
+ഒഴുകുന്ന നിറങ്ങൾ
+
+Handmade
+കൈകൊണ്ട് ഉണ്ടാക്കിയവ
+
+Space
+ബഹിരാകാശം
+
+Moves to your music
+നിങ്ങളുടെ സംഗീതത്തിനൊപ്പം ചലിക്കും
+
+Colour of the music ones
+സംഗീത വാൾപേപ്പറുകളുടെ നിറം
+
+It can follow the cover of the song that's playing.
+പ്ലേ ചെയ്യുന്ന പാട്ടിന്റെ കവറിനെ പിന്തുടരാൻ കഴിയും.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+ഇവ നിങ്ങളുടെ PC പ്ലേ ചെയ്യുന്ന ശബ്ദമാണ് കേൾക്കുന്നത്, മൈക്രോഫോൺ ഒരിക്കലുമല്ല. ഒന്നും റെക്കോർഡ് ചെയ്യുകയോ സേവ് ചെയ്യുകയോ അയയ്ക്കുകയോ ഇല്ല.
+
+Add a video
+വീഡിയോ ചേർക്കുക
+
+Choose a video
+വീഡിയോ തിരഞ്ഞെടുക്കുക
+
+Your videos
+നിങ്ങളുടെ വീഡിയോകൾ
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+വാൾപേപ്പറുകൾ ശബ്ദമില്ലാതെ പ്ലേ ചെയ്യും, വിൻഡോയോ ഗെയിമോ സ്ക്രീൻ മൂടുമ്പോൾ നിൽക്കും.
+
+From your Wallpaper Engine
+നിങ്ങളുടെ Wallpaper Engine-ൽ നിന്ന്
+
+Your Steam wallpapers
+നിങ്ങളുടെ Steam വാൾപേപ്പറുകൾ
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+പേരുകളോടെ വലുതായി കാണിക്കുന്നു. Wallpaper Engine ആണ് ഇവ പ്ലേ ചെയ്യുന്നത്, അതിനാൽ ചലനം സ്വിച്ച് ഇവയെ മാറ്റില്ല. മുതിർന്നവർക്കെന്ന് അടയാളപ്പെടുത്തിയവ ഒഴിവാക്കിയിട്ടുണ്ട്.
+
+From the cover
+കവറിൽ നിന്ന്
+
+White
+വെള്ള
+
+Blue
+നീല
+
+Green
+പച്ച
+
+Amber
+ആംബർ
+
+Coral
+പവിഴം
+
+Pink
+പിങ്ക്
+
+Violet
+വയലറ്റ്
+
+Remove from this list
+ഈ പട്ടികയിൽ നിന്ന് നീക്കുക
+
+Move them around
+അവ സ്ഥലം മാറ്റുക
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+ഇത് ഓണാക്കുന്നതുവരെ അവ സ്ഥാനത്ത് പൂട്ടിയിരിക്കും. ഇഷ്ടമുള്ളിടത്തേക്ക് വലിച്ച്, നീല ടിക്കിൽ ക്ലിക്ക് ചെയ്യൂ.
+
+1 line
+1 വരി
+
+Change
+മാറ്റുക
+
+Make your own
+സ്വന്തമായി ഉണ്ടാക്കൂ
+
+Pick what it shows, how big and in which colours.
+എന്തു കാണിക്കണം, എത്ര വലുത്, ഏതു നിറത്തിൽ എന്ന് തിരഞ്ഞെടുക്കൂ.
+
+New widget
+പുതിയ വിജറ്റ്
+
+My widget
+എന്റെ വിജറ്റ്
+
+Day
+ദിവസം
+
+Medium
+ഇടത്തരം
+
+Time
+സമയം
+
+Huge
+ഭീമൻ
+
+Date
+തീയതി
+
+Small
+ചെറുത്
+
+Yours
+നിങ്ങളുടേത്
+
+Ready-made
+തയ്യാറായവ
+
+Colours
+നിറങ്ങൾ
+
+Photo
+ഫോട്ടോ
+
+No photo yet
+ഇതുവരെ ഫോട്ടോയില്ല
+
+Choose
+തിരഞ്ഞെടുക്കുക
+
+Focus timer
+ഫോക്കസ് ടൈമർ
+
+Minutes
+മിനിറ്റുകൾ
+
+World clocks
+ലോക ക്ലോക്കുകൾ
+
+Middle
+നടുവ്
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+വിജറ്റുകൾ പ്രധാന സ്ക്രീനിൽ വാൾപേപ്പറിനു മുകളിൽ, വിൻഡോകൾക്ക് പിന്നിൽ ഇരിക്കും. കൂടുതലിന് വലത് ക്ലിക്ക് ചെയ്യൂ.
+
+Text
+വാചകം
+
+Six letters and digits, like FF8800
+FF8800 പോലെ ആറ് അക്ഷരങ്ങളും അക്കങ്ങളും
+
+Tall
+ഉയരമുള്ളത്
+
+Big
+വലുത്
+
+Name
+പേര്
+
+Shape
+ആകൃതി
+
+In the middle
+മധ്യത്തിൽ
+
+Or against the left side.
+അല്ലെങ്കിൽ ഇടതുവശത്ത്.
+
+Your own words
+നിങ്ങളുടെ സ്വന്തം വാക്കുകൾ
+
+Hello
+നമസ്കാരം
+
+Turn lyrics on under Island to see the words.
+വാക്കുകൾ കാണാൻ ദ്വീപിനു കീഴിൽ വരികൾ ഓണാക്കൂ.
+
+Line
+വരി
+
+Up
+മുകളിലേക്ക്
+
+Down
+താഴേക്ക്
+
+Add a line
+വരി ചേർക്കുക
+
+Add
+ചേർക്കുക
+
+What it shows
+എന്തു കാണിക്കുന്നു
+
+Pick a pair
+ഒരു ജോടി തിരഞ്ഞെടുക്കൂ
+
+Or type your own.
+അല്ലെങ്കിൽ സ്വന്തമായി ടൈപ്പ് ചെയ്യൂ.
+
+Finished?
+കഴിഞ്ഞോ?
+
+It's already on your desktop.
+അത് ഇപ്പോൾത്തന്നെ നിങ്ങളുടെ ഡെസ്ക്ടോപ്പിലുണ്ട്.
+
+Delete
+ഇല്ലാതാക്കുക
+
+Done
+കഴിഞ്ഞു
+
+Changed your mind?
+മനസ്സ് മാറിയോ?
+
+Puts everything back to how it was before the last setup.
+അവസാന സെറ്റപ്പിനു മുമ്പുണ്ടായിരുന്നതുപോലെ എല്ലാം തിരികെ വയ്ക്കും.
+
+Go back
+തിരികെ പോകുക
+
+Right-click one of yours to remove it.
+നിങ്ങളുടേത് നീക്കാൻ അതിൽ വലത് ക്ലിക്ക് ചെയ്യൂ.
+
+Keep the way it looks now
+ഇപ്പോഴത്തെ രൂപം സൂക്ഷിക്കുക
+
+Saves the wallpaper, colours, icons, dock and widgets.
+വാൾപേപ്പർ, നിറങ്ങൾ, ഐക്കണുകൾ, ഡോക്ക്, വിജറ്റുകൾ എന്നിവ സേവ് ചെയ്യും.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+സെറ്റപ്പ് വാൾപേപ്പറും ലൈറ്റ് അല്ലെങ്കിൽ ഡാർക്ക് മോഡും ഐക്കണുകളും ഡോക്കും വിജറ്റുകളും മാറ്റും. ആപ്പുകളും ബാക്കിയെല്ലാം അതേപടി തുടരും.
+
+Clear
+തെളിഞ്ഞത്
+
+Outline
+ഔട്ട്ലൈൻ
+
+Default
+ഡിഫോൾട്ട്
+
+Tinted
+നിറച്ഛായ
+
+Bold
+ബോൾഡ്
+
+Pixel
+പിക്സൽ
+
+Pastel
+പാസ്റ്റൽ
+
+Neon
+നിയോൺ
+
+Mono
+മോണോ
+
+Circles
+വൃത്തങ്ങൾ
+
+Dotted
+കുത്തുള്ളത്
+
+Squares
+ചതുരങ്ങൾ
+
+Hexagons
+ഷഡ്ഭുജങ്ങൾ
+
+Flowers
+പൂക്കൾ
+
+After hours
+അടച്ചതിനു ശേഷം
+
+Ink
+മഷി
+
+Sunday paper
+ഞായറാഴ്ച പത്രം
+
+Glass tiles
+ഗ്ലാസ് ടൈലുകൾ
+
+Paper
+കടലാസ്
+
+Red
+ചുവപ്പ്
+
+Sherbet
+സർബത്ത്
+
+Butter
+വെണ്ണ
+
+Mint
+പുതിന
+
+Rose
+റോസ്
+
+Lilac
+ലൈലാക്ക്
+
+Deep end
+ആഴമുള്ള വെള്ളം
+
+Navy
+കടുംനീല
+
+Record shop
+റെക്കോർഡ് കട
+
+Greenhouse
+ഗ്രീൻഹൗസ്
+
+Forest
+കാട്
+
+Arcade
+ആർക്കേഡ്
+
+Far out
+വളരെ ദൂരെ
+
+Bare
+ലളിതം
+
+No tile
+ടൈൽ ഇല്ല
+
+Late shift
+രാത്രി ഷിഫ്റ്റ്
+
+Glow
+തിളക്കം
+
+Rings
+വളയങ്ങൾ
+
+Black
+കറുപ്പ്
+
+Cartridge
+കാർട്രിഡ്ജ്
+
+Lines
+വരകൾ
+
+Typewriter
+ടൈപ്പ്റൈറ്റർ
+
+Soft play
+മൃദുവായ കളി
+
+Minimal
+ഏറ്റവും ലളിതം
+
+Friendly
+സൗഹൃദം
+
+Cover
+കവർ
+
+Dots
+കുത്തുകൾ
+
+Before
+മുമ്പ്
+
+Go back to how it was
+പഴയതുപോലെ ആക്കുക
+
+Save this one…
+ഇത് സേവ് ചെയ്യുക…
+
+Drops
+തുള്ളികൾ
+
+Leaves
+ഇലകൾ
+
+Frame
+ഫ്രെയിം
+
+Roman
+റോമൻ
+
+Digital
+ഡിജിറ്റൽ
+
+Clean
+വൃത്തിയുള്ളത്
+
+Bookish
+പുസ്തക ശൈലി
+
+Handwritten
+കൈയെഴുത്ത്
+
+Comic
+കോമിക്
+
+Style
+സ്റ്റൈൽ
+
+Colour
+നിറം
+
+No colour
+നിറമില്ല
+
+Corners
+മൂലകൾ
+
+Square to round.
+ചതുരം മുതൽ വൃത്തം വരെ.
+
+Surprise me
+എന്നെ അത്ഭുതപ്പെടുത്തൂ
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+പുതിയ രൂപം കലർത്തും. വാൾപേപ്പറും വിജറ്റുകളും അവിടെത്തന്നെ ഇരിക്കും.
+
+Back to normal
+സാധാരണയിലേക്ക് മടങ്ങുക
+
+Every style on this page, the way Flipside comes.
+ഈ പേജിലെ എല്ലാ സ്റ്റൈലും, Flipside വരുമ്പോഴുള്ളതുപോലെ.
+
+Reset
+റീസെറ്റ്
+
+Icons
+ഐക്കണുകൾ
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+മൗസ് മുകളിലുള്ളപ്പോൾ കുത്തുള്ളത്, ഔട്ട്ലൈൻ, മോണോ എന്നിവ നിറങ്ങൾ കാണിക്കും.
+
+Rounded
+ഉരുണ്ടത്
+
+For the Tinted style.
+നിറച്ഛായ സ്റ്റൈലിന്.
+
+Stretch across the screen
+സ്ക്രീനിനു കുറുകെ നീട്ടുക
+
+From one side to the other, like a taskbar.
+ടാസ്ക്ബാർ പോലെ ഒരു വശത്തു നിന്ന് മറുവശം വരെ.
+
+Open apps
+തുറന്ന ആപ്പുകൾ
+
+Mark
+അടയാളം
+
+Turned off right now. Picking one turns them back on.
+ഇപ്പോൾ ഓഫാണ്. ഒന്ന് തിരഞ്ഞെടുത്താൽ വീണ്ടും ഓണാകും.
+
+Black or white, whichever shows best
+കറുപ്പോ വെളുപ്പോ, ഏതാണോ നന്നായി കാണുന്നത്
+
+Top bar
+മുകളിലെ ബാർ
+
+Not for Shade or None.
+നിഴലിനോ ഒന്നുമില്ല എന്നതിനോ അല്ല.
+
+Cover takes its colour from the song that's playing.
+കവർ പ്ലേ ചെയ്യുന്ന പാട്ടിൽ നിന്ന് നിറം എടുക്കും.
+
+Always dark enough to read.
+എപ്പോഴും വായിക്കാൻ മതിയായ ഇരുട്ട്.
+
+Widgets you've given their own colours keep them.
+നിങ്ങൾ സ്വന്തം നിറം നൽകിയ വിജറ്റുകൾ അത് നിലനിർത്തും.
+
+Clock
+ക്ലോക്ക്
+
+Menus, search and control centre
+മെനുകൾ, തിരയൽ, കൺട്രോൾ സെന്റർ
+
+Letters
+അക്ഷരങ്ങൾ
+
+Font
+ഫോണ്ട്
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+ലൈറ്റ്, ഡാർക്ക് മോഡും ഗ്ലാസിന്റെ തെളിച്ചവും രൂപത്തിനു കീഴിലാണ്. മുഴുവൻ രൂപം സെറ്റപ്പുകളിൽ സേവ് ചെയ്യൂ.
+
+The time on a glass dial.
+ഗ്ലാസ് ക്ലോക്കിലെ സമയം.
+
+PC stats
+PC-യുടെ നില
+
+Processor, memory and storage.
+പ്രോസസർ, മെമ്മറി, സ്റ്റോറേജ്.
+
+Calendar
+കലണ്ടർ
+
+Today and the month around it.
+ഇന്നും ഈ മാസവും.
+
+Now playing
+ഇപ്പോൾ പ്ലേ ചെയ്യുന്നു
+
+The song, its cover and buttons, with bars that follow the sound.
+പാട്ട്, കവർ, ബട്ടണുകൾ, ശബ്ദത്തെ പിന്തുടരുന്ന ബാറുകളോടെ.
+
+The words, in time with the song.
+പാട്ടിനൊപ്പം വാക്കുകൾ.
+
+Visualizer
+വിഷ്വലൈസർ
+
+Just the bars, moving to your music.
+ബാറുകൾ മാത്രം, നിങ്ങളുടെ സംഗീതത്തിനൊപ്പം ചലിക്കുന്നു.
+
+Click to start. Scroll on it to change the minutes.
+തുടങ്ങാൻ ക്ലിക്ക് ചെയ്യൂ. മിനിറ്റ് മാറ്റാൻ അതിനു മുകളിൽ സ്ക്രോൾ ചെയ്യൂ.
+
+The time in three places.
+മൂന്നു സ്ഥലങ്ങളിലെ സമയം.
+
+One of your pictures, on your desktop.
+ഡെസ്ക്ടോപ്പിൽ നിങ്ങളുടെ ഒരു ചിത്രം.
+
+Processor
+പ്രോസസർ
+
+Memory
+മെമ്മറി
+
+Storage
+സ്റ്റോറേജ്
+
+Done editing
+എഡിറ്റിംഗ് പൂർത്തിയാക്കുക
+
+Edit widgets
+വിജറ്റുകൾ എഡിറ്റ് ചെയ്യുക
+
+Hide this widget
+ഈ വിജറ്റ് മറയ്ക്കുക
+
+Put widgets back in the corner
+വിജറ്റുകൾ മൂലയിലേക്ക് തിരികെ വയ്ക്കുക
+
+Widget Settings…
+വിജറ്റ് ക്രമീകരണങ്ങൾ…
+
+Sky
+ആകാശം
+
+Your own
+സ്വന്തം ഇഷ്ടം
+
+Square
+ചതുരം
+
+Wide
+വീതിയുള്ളത്
+
+Music bars
+സംഗീത ബാറുകൾ
+
+Nothing playing
+ഒന്നും പ്ലേ ചെയ്യുന്നില്ല
+
+Play something in any app
+ഏതെങ്കിലും ആപ്പിൽ എന്തെങ്കിലും പ്ലേ ചെയ്യൂ
+
+Lyrics are off
+വരികൾ ഓഫാണ്
+
+This player doesn't say where it is
+ഈ പ്ലെയർ എവിടെയാണെന്ന് പറയുന്നില്ല
+
+Asks lrclib.net for the words of each song
+ഓരോ പാട്ടിന്റെയും വാക്കുകൾ lrclib.net-നോട് ചോദിക്കും
+
+Turn on
+ഓണാക്കുക
+
+Click to stop
+നിർത്താൻ ക്ലിക്ക് ചെയ്യൂ
+
+min focus
+മിനിറ്റ് ഫോക്കസ്
+
+Tomorrow
+നാളെ
+
+Yesterday
+ഇന്നലെ
+
+Today
+ഇന്ന്
+
+Click to choose a photo
+ഫോട്ടോ തിരഞ്ഞെടുക്കാൻ ക്ലിക്ക് ചെയ്യൂ
+
+That photo isn't there any more
+ആ ഫോട്ടോ ഇപ്പോൾ അവിടെയില്ല
+
+Choose a photo
+ഫോട്ടോ തിരഞ്ഞെടുക്കുക
+
+Time with seconds
+സെക്കൻഡുള്ള സമയം
+
+Greeting
+ആശംസ
+
+Battery
+ബാറ്ററി
+
+Song
+പാട്ട്
+
+Artist
+കലാകാരർ
+
+Large
+വലിയത്
+
+Good night
+ശുഭരാത്രി
+
+Good morning
+സുപ്രഭാതം
+
+Good afternoon
+ശുഭ ഉച്ച
+
+Good evening
+ശുഭ സായാഹ്നം
+
+Plugged in
+ചാർജ് ചെയ്യുന്നു
+
+No timer
+ടൈമർ ഇല്ല
+
+Empty
+ശൂന്യം
+
+Choose a photo…
+ഫോട്ടോ തിരഞ്ഞെടുക്കുക…
+
+Change this widget…
+ഈ വിജറ്റ് മാറ്റുക…
+
+Colour…
+നിറം…
+
+Your own…
+സ്വന്തം ഇഷ്ടം…
+
+Bluetooth
+Bluetooth
+
+Network
+നെറ്റ്‌വർക്ക്
+
+Now Playing
+ഇപ്പോൾ പ്ലേ ചെയ്യുന്നു
+
+Dark Mode
+ഡാർക്ക് മോഡ്
+
+Night Light
+നൈറ്റ് ലൈറ്റ്
+
+Second Screen
+രണ്ടാം സ്ക്രീൻ
+
+Screenshot
+സ്ക്രീൻഷോട്ട്
+
+Screen Recording
+സ്ക്രീൻ റെക്കോർഡിംഗ്
+
+Keep Awake
+ഉണർന്നിരിക്കുക
+
+Focus
+ഫോക്കസ്
+
+Display
+ഡിസ്പ്ലേ
+
+Sound
+ശബ്ദം
+
+Not available
+ലഭ്യമല്ല
+
+On
+ഓൺ
+
+This screen can't be dimmed from Windows
+ഈ സ്ക്രീൻ Windows-ൽ നിന്ന് മങ്ങിക്കാനാകില്ല
+
+Edit Controls
+കൺട്രോളുകൾ എഡിറ്റ് ചെയ്യുക
+
+Not Playing
+പ്ലേ ചെയ്യുന്നില്ല
+
+No paired devices
+ജോടിയാക്കിയ ഉപകരണങ്ങളില്ല
+
+Bluetooth is off
+Bluetooth ഓഫാണ്
+
+Bluetooth Settings…
+Bluetooth ക്രമീകരണങ്ങൾ…
+
+Output
+ഔട്ട്പുട്ട്
+
+Looking for speakers…
+സ്പീക്കറുകൾ തിരയുന്നു…
+
+Play something and it shows up here
+എന്തെങ്കിലും പ്ലേ ചെയ്യൂ, ഇവിടെ കാണാം
+
+Time's up
+സമയം കഴിഞ്ഞു
+
+Again
+വീണ്ടും
+
+Stop
+നിർത്തുക
+
++1 min
++1 മിനിറ്റ്
+
+This player doesn't say where it is in the song
+ഈ പ്ലെയർ പാട്ടിൽ എവിടെയാണെന്ന് പറയുന്നില്ല
+
+Stop the timer
+ടൈമർ നിർത്തുക
+
+Music wallpapers…
+സംഗീത വാൾപേപ്പറുകൾ…
+
+Hide the Island
+ദ്വീപ് മറയ്ക്കുക
+
+Island Settings…
+ദ്വീപ് ക്രമീകരണങ്ങൾ…
+
+Connected
+ബന്ധിപ്പിച്ചു
+
+Case
+കേസ്
+
+Empty Recycle Bin…
+റീസൈക്കിൾ ബിൻ ശൂന്യമാക്കുക…
+
+Rename…
+പേരു മാറ്റുക…
+
+Take it apart
+ഫോൾഡർ പിരിക്കുക
+
+Remove from Dock
+ഡോക്കിൽ നിന്ന് നീക്കുക
+
+Keep in Dock
+ഡോക്കിൽ സൂക്ഷിക്കുക
+
+Put in a folder…
+ഫോൾഡറിൽ ഇടുക…
+
+New folder
+പുതിയ ഫോൾഡർ
+
+Show in File Explorer
+File Explorer-ൽ കാണിക്കുക
+
+Dock Settings…
+ഡോക്ക് ക്രമീകരണങ്ങൾ…
+
+Take out of the folder
+ഫോൾഡറിൽ നിന്ന് എടുക്കുക
+
+Name this folder
+ഈ ഫോൾഡറിന് പേരിടൂ
+
+Cancel
+റദ്ദാക്കുക
+
+Settings
+ക്രമീകരണങ്ങൾ
+
+Files
+ഫയലുകൾ
+
+Actions
+പ്രവർത്തനങ്ങൾ
+
+Default apps
+ഡിഫോൾട്ട് ആപ്പുകൾ
+
+Browser, music, player
+ബ്രൗസർ, സംഗീതം, പ്ലെയർ
+
+Resolution, scale, HDR
+റെസല്യൂഷൻ, സ്കെയിൽ, HDR
+
+Sound settings
+ശബ്ദ ക്രമീകരണങ്ങൾ
+
+Speakers, microphone
+സ്പീക്കറുകൾ, മൈക്രോഫോൺ
+
+Wi-Fi settings
+Wi-Fi ക്രമീകരണങ്ങൾ
+
+Networks
+നെറ്റ്‌വർക്കുകൾ
+
+Bluetooth & devices
+Bluetooth-ഉം ഉപകരണങ്ങളും
+
+Headphones, mice, phones
+ഹെഡ്ഫോൺ, മൗസ്, ഫോൺ
+
+Background
+പശ്ചാത്തലം
+
+Dark mode, accent
+ഡാർക്ക് മോഡ്, പ്രധാന നിറം
+
+Themes
+തീമുകൾ
+
+Windows themes
+Windows തീമുകൾ
+
+Lock screen
+ലോക്ക് സ്ക്രീൻ
+
+Picture, status
+ചിത്രം, നില
+
+Taskbar
+ടാസ്ക്ബാർ
+
+Icons, behaviour
+ഐക്കണുകൾ, പെരുമാറ്റം
+
+Start menu
+സ്റ്റാർട്ട് മെനു
+
+Layout, folders
+ലേഔട്ട്, ഫോൾഡറുകൾ
+
+Installed apps
+ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ
+
+Uninstall, change
+അൺഇൻസ്റ്റാൾ, മാറ്റം
+
+Startup apps
+സ്റ്റാർട്ടപ്പ് ആപ്പുകൾ
+
+What opens at sign-in
+സൈൻ ഇൻ ചെയ്യുമ്പോൾ തുറക്കുന്നവ
+
+Windows Update
+Windows Update
+
+Get updates
+അപ്ഡേറ്റുകൾ നേടുക
+
+Free up space
+ഇടം ഒഴിവാക്കുക
+
+Notifications
+അറിയിപ്പുകൾ
+
+Alerts, do not disturb
+മുന്നറിയിപ്പുകൾ, ശല്യപ്പെടുത്തരുത്
+
+Power
+പവർ
+
+Screen and sleep times
+സ്ക്രീൻ, ഉറക്ക സമയങ്ങൾ
+
+Mouse
+മൗസ്
+
+Speed, buttons
+വേഗത, ബട്ടണുകൾ
+
+Keyboard
+കീബോർഡ്
+
+Typing, shortcuts
+ടൈപ്പിംഗ്, കുറുക്കുവഴികൾ
+
+Date & time
+തീയതിയും സമയവും
+
+Time zone, clock
+സമയമേഖല, ക്ലോക്ക്
+
+Region, keyboards
+പ്രദേശം, കീബോർഡുകൾ
+
+Accounts
+അക്കൗണ്ടുകൾ
+
+Your info
+നിങ്ങളുടെ വിവരങ്ങൾ
+
+Privacy
+സ്വകാര്യത
+
+Permissions
+അനുമതികൾ
+
+Gaming
+ഗെയിമിംഗ്
+
+Game mode, captures
+ഗെയിം മോഡ്, ക്യാപ്ചറുകൾ
+
+Night light settings
+നൈറ്റ് ലൈറ്റ് ക്രമീകരണങ്ങൾ
+
+Warmer colours
+ചൂടുള്ള നിറങ്ങൾ
+
+Multitasking
+മൾട്ടിടാസ്കിംഗ്
+
+Snap, desktops
+വിൻഡോ സ്നാപ്പ്, ഡെസ്ക്ടോപ്പുകൾ
+
+About this PC
+ഈ PC-യെക്കുറിച്ച്
+
+Specs, name
+വിശദാംശങ്ങൾ, പേര്
+
+Troubleshoot
+പ്രശ്നപരിഹാരം
+
+Fix problems
+പ്രശ്നങ്ങൾ ശരിയാക്കുക
+
+Fonts
+ഫോണ്ടുകൾ
+
+Add and view fonts
+ഫോണ്ടുകൾ ചേർക്കുക, കാണുക
+
+Accessibility
+പ്രവേശനക്ഷമത
+
+Text size, contrast
+വാചക വലുപ്പം, കോൺട്രാസ്റ്റ്
+
+Printers & scanners
+പ്രിന്ററുകളും സ്കാനറുകളും
+
+Add a printer
+പ്രിന്റർ ചേർക്കുക
+
+Private networks
+സ്വകാര്യ നെറ്റ്‌വർക്കുകൾ
+
+Switch light and dark
+ലൈറ്റും ഡാർക്കും മാറ്റുക
+
+Warmer screen colours
+ചൂടുള്ള സ്ക്രീൻ നിറങ്ങൾ
+
+Lock this PC
+ഈ PC ലോക്ക് ചെയ്യുക
+
+Put this PC to sleep
+ഈ PC ഉറക്കുക
+
+Stop this PC sleeping, or let it sleep again
+PC ഉറങ്ങാതെ നോക്കുക, അല്ലെങ്കിൽ വീണ്ടും അനുവദിക്കുക
+
+Restart
+റീസ്റ്റാർട്ട്
+
+Asks first
+ആദ്യം ചോദിക്കും
+
+Shut Down
+ഓഫാക്കുക
+
+Empty Recycle Bin
+റീസൈക്കിൾ ബിൻ ശൂന്യമാക്കുക
+
+Capture part of the screen
+സ്ക്രീനിന്റെ ഭാഗം പകർത്തുക
+
+Record Screen
+സ്ക്രീൻ റെക്കോർഡ് ചെയ്യുക
+
+Record a video
+വീഡിയോ റെക്കോർഡ് ചെയ്യുക
+
+Hide every window
+എല്ലാ വിൻഡോയും മറയ്ക്കുക
+
+See everything that's open
+തുറന്നതെല്ലാം കാണുക
+
+Mute
+മ്യൂട്ട്
+
+Turn sound on or off
+ശബ്ദം ഓണോ ഓഫോ ആക്കുക
+
+Play or Pause
+പ്ലേ അല്ലെങ്കിൽ നിർത്തുക
+
+Control your music
+നിങ്ങളുടെ സംഗീതം നിയന്ത്രിക്കൂ
+
+Next Track
+അടുത്ത പാട്ട്
+
+Skip this song
+ഈ പാട്ട് ഒഴിവാക്കുക
+
+5 Minute Timer
+5 മിനിറ്റ് ടൈമർ
+
+Counts down at the top
+മുകളിൽ പിന്നോട്ട് എണ്ണും
+
+10 Minute Timer
+10 മിനിറ്റ് ടൈമർ
+
+25 Minute Timer
+25 മിനിറ്റ് ടൈമർ
+
+Stop Timer
+ടൈമർ നിർത്തുക
+
+Ends the countdown
+കൗണ്ട്ഡൗൺ അവസാനിപ്പിക്കും
+
+Wallpapers
+വാൾപേപ്പറുകൾ
+
+Browse them on the whole screen
+പൂർണ്ണ സ്ക്രീനിൽ കാണൂ
+
+Change the whole look with one click
+ഒറ്റ ക്ലിക്കിൽ മുഴുവൻ രൂപം മാറ്റൂ
+
+Undo Setup
+സെറ്റപ്പ് പഴയപടിയാക്കുക
+
+Go back to how your desktop was
+ഡെസ്ക്ടോപ്പ് പഴയതുപോലെ ആക്കുക
+
+Put things on your desktop, or make your own
+ഡെസ്ക്ടോപ്പിൽ സാധനങ്ങൾ വയ്ക്കൂ, അല്ലെങ്കിൽ സ്വന്തമായി ഉണ്ടാക്കൂ
+
+Show or hide the words of songs
+പാട്ടുകളുടെ വാക്കുകൾ കാണിക്കുക അല്ലെങ്കിൽ മറയ്ക്കുക
+
+Focus Timer
+ഫോക്കസ് ടൈമർ
+
+Starts the minutes you picked for the focus widget
+ഫോക്കസ് വിജറ്റിന് തിരഞ്ഞെടുത്ത മിനിറ്റുകൾ തുടങ്ങും
+
+Look, dock and bar
+രൂപം, ഡോക്ക്, ബാർ
+
+Bring back the normal taskbar
+സാധാരണ ടാസ്ക്ബാർ തിരികെ കൊണ്ടുവരിക
+
+Setup, changes the whole look
+സെറ്റപ്പ്, മുഴുവൻ രൂപം മാറ്റും
+
+Calculator · Press Enter to copy
+കാൽക്കുലേറ്റർ · കോപ്പി ചെയ്യാൻ Enter അമർത്തൂ
+
+Timer · Press Enter to start
+ടൈമർ · തുടങ്ങാൻ Enter അമർത്തൂ
+
+Web · Your browser
+വെബ് · നിങ്ങളുടെ ബ്രൗസർ
+
+App
+ആപ്പ്
+
+Search apps
+ആപ്പുകൾ തിരയുക
+
+Run
+പ്രവർത്തിപ്പിക്കുക
+
+Moving
+ചലിക്കുന്നവ
+
+Your Windows wallpaper
+നിങ്ങളുടെ Windows വാൾപേപ്പർ
+
+Picture
+ചിത്രം
+
+Video
+വീഡിയോ
+
+Asking Wallpaper Engine…
+Wallpaper Engine-നോട് ചോദിക്കുന്നു…
+
+Fades in, as Wallpaper Engine shows this one itself
+പതുക്കെ കാണും, കാരണം Wallpaper Engine തന്നെയാണ് അത് കാണിക്കുന്നത്
+
+Next kind
+അടുത്ത തരം
+
+Use it
+ഉപയോഗിക്കുക
+
+Close
+അടയ്ക്കുക
+
+Silk
+പട്ട്
+
+Tide
+വേലിയേറ്റം
+
+Dunes
+മണൽക്കൂനകൾ
+
+Fern
+പന്നൽ
+
+Petals
+ഇതളുകൾ
+
+Graphite
+ഗ്രാഫൈറ്റ്
+
+Cut paper
+മുറിച്ച കടലാസ്
+
+Marbled ink
+മാർബിൾ മഷി
+
+Retro print
+റെട്രോ പ്രിന്റ്
+
+Black hole
+തമോഗർത്തം
+
+Galaxy
+ഗാലക്സി
+
+Eclipse
+ഗ്രഹണം
+
+Bars
+ബാറുകൾ
+
+Dot matrix
+കുത്തുകളുടെ ഗ്രിഡ്
+
+Ring
+വളയം
+
+Wave
+തിര
+
+Ridges
+മലനിരകൾ
+
+Record
+റെക്കോർഡ്
+
+Ripples
+അലകൾ
+
+Skyline
+നഗരക്കാഴ്ച
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine അത് കാണിക്കാൻ തയ്യാറായില്ല. Wallpaper Engine തുറന്ന് അവിടെ തിരഞ്ഞെടുക്കൂ.
+
+This wallpaper couldn't be shown.
+ഈ വാൾപേപ്പർ കാണിക്കാനായില്ല.
+
+That video isn't there any more.
+ആ വീഡിയോ ഇപ്പോൾ അവിടെയില്ല.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows-ന് ഈ വീഡിയോ പ്ലേ ചെയ്യാനാകില്ല. MP4 (H.264) പരീക്ഷിക്കൂ.
+
+There's no picture in this video.
+ഈ വീഡിയോയിൽ ചിത്രമില്ല.
+
+Top left
+മുകളിൽ ഇടത്
+
+Top right
+മുകളിൽ വലത്
+
+Bottom left
+താഴെ ഇടത്
+
+Bottom right
+താഴെ വലത്
+
+All apps
+എല്ലാ ആപ്പുകളും
+
+Show the desktop
+ഡെസ്ക്ടോപ്പ് കാണിക്കുക
+
+All open windows
+തുറന്ന എല്ലാ വിൻഡോകളും
+
+Lock the PC
+PC ലോക്ക് ചെയ്യുക
+
+Push your mouse into the glowing corner
+തിളങ്ങുന്ന മൂലയിലേക്ക് മൗസ് തള്ളൂ
+
+Skip
+ഒഴിവാക്കുക
+
+That's a hot corner!
+അതാണ് ഹോട്ട് കോർണർ!
+
+You're all set
+എല്ലാം തയ്യാർ
+
+Set more corners
+കൂടുതൽ മൂലകൾ സജ്ജമാക്കുക
+
+Looking for the lyrics…
+വരികൾ തിരയുന്നു…
+
+No timed lyrics for this one
+ഇതിന് സമയമുള്ള വരികളില്ല
+
+Looking…
+തിരയുന്നു…
+
+You have the newest version.
+നിങ്ങൾക്ക് ഏറ്റവും പുതിയ പതിപ്പുണ്ട്.
+
+Restarting…
+റീസ്റ്റാർട്ട് ചെയ്യുന്നു…
+
+See if there's a newer Flipside.
+പുതിയ Flipside ഉണ്ടോ എന്ന് നോക്കൂ.
+
+Update
+അപ്ഡേറ്റ്
+
+Check
+പരിശോധിക്കുക
+
+A new version
+പുതിയ പതിപ്പ്
+
+Couldn't reach GitHub. Try again later.
+GitHub-ൽ എത്താനായില്ല. പിന്നീട് ശ്രമിക്കൂ.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside-ന് അതിന്റെ ഫോൾഡറിലെ ഫയലുകൾ മാറ്റാനാകില്ല. പകരം GitHub-ൽ നിന്ന് പുതിയ പതിപ്പ് എടുക്കൂ.
+
+The download came through damaged, so nothing was changed. Try again.
+ഡൗൺലോഡ് കേടായി എത്തി, അതിനാൽ ഒന്നും മാറിയിട്ടില്ല. വീണ്ടും ശ്രമിക്കൂ.
+
+The download stopped, so nothing was changed. Try again.
+ഡൗൺലോഡ് നിന്നുപോയി, അതിനാൽ ഒന്നും മാറിയിട്ടില്ല. വീണ്ടും ശ്രമിക്കൂ.
+
+Flipside will be back in a moment.
+Flipside ഒരു നിമിഷത്തിൽ തിരികെ വരും.
+
+The update didn't work
+അപ്ഡേറ്റ് നടന്നില്ല
+
+Would you like to update?
+അപ്ഡേറ്റ് ചെയ്യണോ?
+
+All your settings are just how you left them.
+നിങ്ങളുടെ എല്ലാ ക്രമീകരണങ്ങളും നിങ്ങൾ വിട്ടതുപോലെ തന്നെയുണ്ട്.
+
+Not now
+ഇപ്പോൾ വേണ്ട
+
+Yes, update
+അതെ, അപ്ഡേറ്റ് ചെയ്യൂ
+
+Open GitHub
+GitHub തുറക്കുക
+
+Nice
+കൊള്ളാം
+
+What's new in Flipside
+Flipside-ൽ പുതിയതെന്ത്
+
+Welcome to Flipside
+Flipside-ലേക്ക് സ്വാഗതം
+
+Continue
+തുടരുക
+
+Start using Flipside
+Flipside ഉപയോഗിച്ചു തുടങ്ങുക
+
+How do you want it laid out?
+എങ്ങനെ ക്രമീകരിക്കണം?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+ഒന്ന് തിരഞ്ഞെടുത്ത് സ്ക്രീൻ മാറുന്നത് കാണൂ. പിന്നീട് ക്രമീകരണങ്ങളിൽ മാറ്റാം.
+
+Dock and top bar
+ഡോക്കും മുകളിലെ ബാറും
+
+The full Flipside look
+Flipside-ന്റെ പൂർണ്ണ രൂപം
+
+Just the dock
+ഡോക്ക് മാത്രം
+
+Nothing at the top
+മുകളിൽ ഒന്നുമില്ല
+
+Just the top bar
+മുകളിലെ ബാർ മാത്രം
+
+Keeps the Windows taskbar
+Windows ടാസ്ക്ബാർ നിലനിർത്തും
+
+Show it on
+എവിടെ കാണിക്കണം
+
+Every monitor
+എല്ലാ മോണിറ്ററുകളിലും
+
+My main monitor only
+എന്റെ പ്രധാന മോണിറ്ററിൽ മാത്രം
+
+It comes straight back if you quit Flipside.
+Flipside വിട്ടാൽ അത് ഉടൻ തിരികെ വരും.
+
+Your dock
+നിങ്ങളുടെ ഡോക്ക്
+
+You've chosen the layout without a dock, so there's nothing to set here.
+നിങ്ങൾ ഡോക്കില്ലാത്ത ലേഔട്ട് തിരഞ്ഞെടുത്തു, അതിനാൽ ഇവിടെ സജ്ജമാക്കാൻ ഒന്നുമില്ല.
+
+Show the dock after all
+എന്നാലും ഡോക്ക് കാണിക്കുക
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+അത് ഇപ്പോൾ സ്ക്രീനിന്റെ താഴെയുണ്ട്. ഇവ നീക്കി അതിനെ നോക്കൂ, പിന്നെ അതിനു മുകളിലൂടെ മൗസ് ഓടിക്കൂ.
+
+How much icons grow
+ഐക്കണുകൾ എത്ര വളരും
+
+When your mouse is over them.
+മൗസ് അവയ്ക്കു മുകളിലുള്ളപ്പോൾ.
+
+Show open windows
+തുറന്ന വിൻഡോകൾ കാണിക്കുക
+
+Small live pictures when you hover over an app.
+ആപ്പിലേക്ക് ചൂണ്ടുമ്പോൾ ചെറിയ ലൈവ് ചിത്രങ്ങൾ.
+
+The Island and widgets
+ദ്വീപും വിജറ്റുകളും
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+വിജറ്റുകൾ വാൾപേപ്പറിനു മുകളിൽ, വിൻഡോകൾക്ക് പിന്നിൽ ഇരിക്കും, അതിനാൽ ഇവിടെ കഴിയുമ്പോൾ കാണാം.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+സംഗീതത്തിനും ശബ്ദത്തിനും ടൈമറുകൾക്കും പുറത്തുവരുന്ന മുകളിലെ ക്യാപ്സ്യൂൾ. തുറക്കാൻ അതിനു മുകളിൽ മൗസ് വയ്ക്കൂ. ടൈമറിന് തിരയൽ തുറന്ന് “timer 10” എന്ന് ടൈപ്പ് ചെയ്യൂ.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+അവ സ്ഥാനത്ത് പൂട്ടിയിരിക്കുന്നു. ഇവിടെ കഴിഞ്ഞ് വലിക്കാൻ ഇത് ഓണാക്കൂ, പിന്നെ വീണ്ടും പൂട്ടാൻ നീല ടിക്കിൽ ക്ലിക്ക് ചെയ്യൂ.
+
+Pick your look
+നിങ്ങളുടെ രൂപം തിരഞ്ഞെടുക്കൂ
+
+This changes the dock, the menus and every panel.
+ഇത് ഡോക്കും മെനുകളും എല്ലാ പാനലും മാറ്റും.
+
+Changes Windows and your apps too.
+Windows-ഉം നിങ്ങളുടെ ആപ്പുകളും കൂടി മാറ്റും.
+
+Icon colour
+ഐക്കൺ നിറം
+
+Sound and everyday things
+ശബ്ദവും ദൈനംദിന കാര്യങ്ങളും
+
+The volume changes as you move it.
+നിങ്ങൾ നീക്കുന്നതിനനുസരിച്ച് ശബ്ദം മാറും.
+
+Volume
+ശബ്ദ നില
+
+Shortcuts like Win+E still work.
+Win+E പോലുള്ള കുറുക്കുവഴികൾ പഴയതുപോലെ പ്രവർത്തിക്കും.
+
+Red closes, yellow minimises, green fills the screen.
+ചുവപ്പ് അടയ്ക്കും, മഞ്ഞ മിനിമൈസ് ചെയ്യും, പച്ച സ്ക്രീൻ നിറയ്ക്കും.
+
+Windows pour into the dock
+വിൻഡോകൾ ഡോക്കിലേക്ക് ഒഴുകും
+
+When you open, close or minimise them.
+നിങ്ങൾ തുറക്കുമ്പോഴും അടയ്ക്കുമ്പോഴും മിനിമൈസ് ചെയ്യുമ്പോഴും.
+
+How to use it
+എങ്ങനെ ഉപയോഗിക്കാം
+
+Try them now if you like. Click anywhere else to close what opens.
+വേണമെങ്കിൽ ഇപ്പോൾ പരീക്ഷിക്കൂ. തുറന്നത് അടയ്ക്കാൻ മറ്റെവിടെയെങ്കിലും ക്ലിക്ക് ചെയ്യൂ.
+
+Tap the Windows key
+Windows കീ അമർത്തൂ
+
+Click the magnifying glass at the top
+മുകളിലെ ഭൂതക്കണ്ണാടിയിൽ ക്ലിക്ക് ചെയ്യൂ
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+ആപ്പ് തുറക്കാൻ ക്ലിക്ക്, മിനിമൈസ് ചെയ്യാൻ വീണ്ടും ക്ലിക്ക്. ക്രമീകരിക്കാൻ വലിക്കൂ, കൂടുതലിന് വലത് ക്ലിക്ക്.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+ഇടതുവശത്തെ മെനുകൾ നിങ്ങൾ ഉപയോഗിക്കുന്ന ആപ്പിന്റേതാണ്. സംഗീതവും ശബ്ദവും ക്ലോക്കും വലതുവശത്താണ്.
+
+Control centre
+കൺട്രോൾ സെന്റർ
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+ക്ലോക്കിനടുത്തുള്ള രണ്ടു ചെറിയ സ്വിച്ചുകൾ. ശബ്ദം, തെളിച്ചം, ഡാർക്ക് മോഡ്, സ്ക്രീൻഷോട്ടുകൾ.
+
+Window buttons
+വിൻഡോ ബട്ടണുകൾ
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+ഓരോ വിൻഡോയുടെയും വലതുവശത്ത്. ചുവപ്പ് അടയ്ക്കും, മഞ്ഞ മിനിമൈസ് ചെയ്യും, പച്ച സ്ക്രീൻ നിറയ്ക്കും.
+
+Ask an AI
+AI-യോട് ചോദിക്കൂ
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude, ChatGPT, Gemini, Muse അല്ലെങ്കിൽ നിങ്ങളുടെ PC-യിൽ പ്രവർത്തിക്കുന്ന ഒന്ന് തിരഞ്ഞെടുക്കൂ. ചോദിക്കുന്നതുവരെ ഒന്നും അയയ്ക്കില്ല.
+
+Settings and quitting
+ക്രമീകരണങ്ങളും വിടലും
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+ക്രമീകരണങ്ങൾക്ക് "Flipside" എന്നും, സാധാരണ Windows തിരികെ കിട്ടാൻ "Flipside വിടുക" എന്നും തിരയൂ.
+
+This is what it looks like once you've picked one.
+ഒന്ന് തിരഞ്ഞെടുത്താൽ ഇങ്ങനെയിരിക്കും.
+
+Easiest
+ഏറ്റവും എളുപ്പം
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude ആപ്പ് അല്ലെങ്കിൽ ChatGPT വെബ്സൈറ്റ്. നിങ്ങളുടെ ചോദ്യം അവിടെ തുറക്കും, അയയ്ക്കാൻ തയ്യാറായി.
+
+Free, right in the bar
+സൗജന്യം, ബാറിൽത്തന്നെ
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Google-ന്റെ സൗജന്യ കീ ഉള്ള Gemini, അല്ലെങ്കിൽ നിങ്ങളുടെ സ്വന്തം PC-യിൽ പ്രവർത്തിക്കുന്ന Ollama.
+
+With your own API key
+നിങ്ങളുടെ സ്വന്തം API കീ ഉപയോഗിച്ച്
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+ബാറിൽ Claude, ChatGPT അല്ലെങ്കിൽ Muse. ഉപയോഗിക്കുന്നതിന് അവർക്ക് പണം നൽകും.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+തിരഞ്ഞെടുക്കാൻ മുകളിലെ ബാറിൽ “AI ചേർക്കുക” ക്ലിക്ക് ചെയ്യൂ. ഇത് ഒഴിവാക്കിയാലും കുഴപ്പമില്ല.
+
+Ask your AI
+നിങ്ങളുടെ AI-യോട് ചോദിക്കൂ
+
+Allow user tracking?
+യൂസർ ട്രാക്കിംഗ് അനുവദിക്കണോ?
+
+It shows the person who makes Flipside how many people are using it.
+എത്രപേർ ഉപയോഗിക്കുന്നുവെന്ന് Flipside ഉണ്ടാക്കിയ ആൾക്ക് കാണിക്കും.
+
+What it sends
+എന്ത് അയയ്ക്കും
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Flipside ഓണാണെന്ന്, പത്തു മിനിറ്റിലൊരിക്കൽ, പതിപ്പും ഓരോ തവണ തുടങ്ങുമ്പോഴും മാറുന്ന ക്രമരഹിത കോഡും സഹിതം.
+
+What it never sends
+ഒരിക്കലും അയയ്ക്കാത്തത്
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+നിങ്ങളുടെ പേര്, ഫയലുകൾ അല്ലെങ്കിൽ PC-യിൽ ചെയ്യുന്ന എന്തും. നിങ്ങളുടെ ഇന്റർനെറ്റ് വിലാസം സേവ് ചെയ്യില്ല.
+
+Yes, allow
+അതെ, അനുവദിക്കൂ
+
+No thanks
+വേണ്ട, നന്ദി
+
+You can change this any time in Settings, under About.
+ഇത് എപ്പോൾ വേണമെങ്കിലും ക്രമീകരണങ്ങളിൽ, വിവരത്തിനു കീഴിൽ മാറ്റാം.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+ക്രമീകരണങ്ങൾക്കോ, വിട്ട് സാധാരണ Windows തിരികെ കിട്ടാനോ മുകളിൽ ഇടത് മൂലയിലെ Flipside ഐക്കണിൽ ക്ലിക്ക് ചെയ്യൂ.\nഇത് വീണ്ടും ക്രമീകരണങ്ങളിൽ, വിവരത്തിനു കീഴിൽ കാണാം.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+ക്രമീകരണങ്ങൾ തുറക്കാൻ "Flipside" എന്നും, സാധാരണ Windows തിരികെ കിട്ടാൻ "Flipside വിടുക" എന്നും തിരയൂ.\nഇത് വീണ്ടും ക്രമീകരണങ്ങളിൽ, വിവരത്തിനു കീഴിൽ കാണാം.
+
+It didn't send. Check your internet and try again.
+അയച്ചില്ല. ഇന്റർനെറ്റ് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കൂ.
+
+Your complaint
+നിങ്ങളുടെ പരാതി
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+നിങ്ങൾ എഴുതുന്നതും Flipside പതിപ്പും Windows പതിപ്പും അയയ്ക്കും. പേരുകളോ പാസ്‌വേഡുകളോ സ്വകാര്യമായതോ എഴുതരുത്.
+
+Send
+അയയ്ക്കുക
+
+Write a few words first.
+ആദ്യം കുറച്ചു വാക്കുകൾ എഴുതൂ.
+
+Sending…
+അയയ്ക്കുന്നു…
+
+Something wrong?
+എന്തെങ്കിലും കുഴപ്പമുണ്ടോ?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Flipside ഉണ്ടാക്കിയ ആളോട് പറയൂ. ഓരോന്നും വായിക്കും, പക്ഷേ ഇവിടെ നിന്ന് മറുപടി നൽകാനാകില്ല.
+
+Complaints
+പരാതികൾ
+
+Test
+ടെസ്റ്റ്
+
+Server and Clients
+സെർവറും ക്ലയന്റുകളും
+
+Find in All Scripts
+എല്ലാ സ്ക്രിപ്റ്റുകളിലും കണ്ടെത്തുക
+
+Recent places
+സമീപകാല സ്ഥലങ്ങൾ
+
+Play
+പ്ലേ
+
+Play or Stop
+പ്ലേ അല്ലെങ്കിൽ സ്റ്റോപ്പ്
+
+Pause
+താൽക്കാലികമായി നിർത്തുക
+
+Next Frame
+അടുത്ത ഫ്രെയിം
+
+Build Settings…
+ബിൽഡ് ക്രമീകരണങ്ങൾ…
+
+Build and Run
+ബിൽഡ് ചെയ്ത് പ്രവർത്തിപ്പിക്കുക
+
+Recent projects
+സമീപകാല പ്രോജക്ടുകൾ
+
+Start Debugging
+ഡീബഗ്ഗിംഗ് തുടങ്ങുക
+
+Run Without Debugging
+ഡീബഗ്ഗിംഗ് ഇല്ലാതെ പ്രവർത്തിപ്പിക്കുക
+
+Command Palette…
+കമാൻഡ് പാലറ്റ്…
+
+Go to File…
+ഫയലിലേക്ക് പോകുക…
+
+Find in All Files
+എല്ലാ ഫയലുകളിലും കണ്ടെത്തുക
+
+Render
+റെൻഡർ
+
+Render Image
+ചിത്രം റെൻഡർ ചെയ്യുക
+
+Render Animation
+ആനിമേഷൻ റെൻഡർ ചെയ്യുക
+
+Play Animation
+ആനിമേഷൻ പ്ലേ ചെയ്യുക
+
+Recent files
+സമീപകാല ഫയലുകൾ
+
+Speakers
+സ്പീക്കറുകൾ
+
+Not connected
+ബന്ധിപ്പിച്ചിട്ടില്ല
+
+Data
+ഡാറ്റ
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+റീസൈക്കിൾ ബിന്നിലെ എല്ലാം എന്നെന്നേക്കുമായി ഇല്ലാതാക്കണോ? ഇത് പഴയപടിയാക്കാനാകില്ല.
+
+Restart your PC now? Save your work first.
+PC ഇപ്പോൾ റീസ്റ്റാർട്ട് ചെയ്യണോ? ആദ്യം ജോലി സേവ് ചെയ്യൂ.
+
+Shut down your PC now? Save your work first.
+PC ഇപ്പോൾ ഓഫാക്കണോ? ആദ്യം ജോലി സേവ് ചെയ്യൂ.
+
+Stopped.
+നിർത്തി.
+
+Choose your AI
+നിങ്ങളുടെ AI തിരഞ്ഞെടുക്കൂ
+
+Switch AI
+AI മാറ്റുക
+
+Try again
+വീണ്ടും ശ്രമിക്കുക
+
+Settings, AI
+ക്രമീകരണങ്ങൾ, AI
+
+AI settings
+AI ക്രമീകരണങ്ങൾ
+
+Google gives you one free.
+Google നിങ്ങൾക്ക് ഒന്ന് സൗജന്യമായി തരും.
+
+Making one is free, then you pay for what you use.
+ഉണ്ടാക്കാൻ സൗജന്യം, പിന്നെ ഉപയോഗിക്കുന്നതിന് പണം നൽകും.
+
+Add key
+കീ ചേർക്കുക
+
+Ask, and it opens in Claude
+ചോദിക്കൂ, അത് Claude-ൽ തുറക്കും
+
+Ask, and it opens in ChatGPT
+ചോദിക്കൂ, അത് ChatGPT-യിൽ തുറക്കും
+
+Claude app
+Claude ആപ്പ്
+
+Free, no key. Opens your question in the Claude app or website.
+സൗജന്യം, കീ വേണ്ട. നിങ്ങളുടെ ചോദ്യം Claude ആപ്പിലോ വെബ്സൈറ്റിലോ തുറക്കും.
+
+ChatGPT website
+ChatGPT വെബ്സൈറ്റ്
+
+Free, no key. Opens your question in your browser.
+സൗജന്യം, കീ വേണ്ട. നിങ്ങളുടെ ചോദ്യം ബ്രൗസറിൽ തുറക്കും.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+സൗജന്യം, കീ വേണ്ട. നിങ്ങളുടെ സ്വന്തം PC-യിൽ പ്രവർത്തിക്കും, അതിനാൽ ഒന്നും പുറത്തുപോകില്ല.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+കീ വേണം. Google-ന് സൗജന്യ തലമുണ്ട്, അവിടെ ടൈപ്പ് ചെയ്യുന്നത് അതിന്റെ ഉൽപ്പന്നങ്ങൾ മെച്ചപ്പെടുത്താൻ ഉപയോഗിച്ചേക്കാം.
+
+Get a key
+കീ നേടുക
+
+Needs an API key. You pay Anthropic for what you use.
+API കീ വേണം. ഉപയോഗിക്കുന്നതിന് Anthropic-ന് പണം നൽകും.
+
+Needs an API key. You pay OpenAI for what you use.
+API കീ വേണം. ഉപയോഗിക്കുന്നതിന് OpenAI-ക്ക് പണം നൽകും.
+
+Needs an API key. You pay Meta for what you use.
+API കീ വേണം. ഉപയോഗിക്കുന്നതിന് Meta-ക്ക് പണം നൽകും.
+
+Counting
+എണ്ണൽ
+
+Count me
+എന്നെ എണ്ണൂ
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+ഒരു കോപ്പി കൂടി ഓണാണെന്നും ഏതു പതിപ്പെന്നും Flipside ഉണ്ടാക്കിയ ആൾക്ക് കാണിക്കും. നിങ്ങൾ ആരെന്ന് ഒരിക്കലും പറയില്ല.
+
+left
+ഇടത്
+
+right
+വലത്
+
+bottom
+താഴത്തെ
+
+top left
+മുകളിൽ ഇടത്
+
+top right
+മുകളിൽ വലത്
+
+bottom left
+താഴെ ഇടത്
+
+bottom right
+താഴെ വലത്
+
+Folder
+ഫോൾഡർ
+
+Speaks your language
+നിങ്ങളുടെ ഭാഷ സംസാരിക്കും
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+ക്രമീകരണങ്ങളിൽ, പൊതുവായവയ്ക്കു കീഴിൽ തിരഞ്ഞെടുക്കൂ. ദിവസത്തിലൊരിക്കൽ ഒരു ചെറിയ കുറിപ്പ് നിങ്ങൾ പരീക്ഷിക്കാത്ത എന്തെങ്കിലും കാണിക്കും.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+സെറ്റപ്പുകൾ വാൾപേപ്പർ, നിറങ്ങൾ, ഐക്കണുകൾ, ഡോക്ക്, വിജറ്റുകൾ എന്നിവ ഒരുമിച്ച് മാറ്റും. അവ ക്രമീകരണങ്ങളിൽ, സെറ്റപ്പുകൾക്കു കീഴിലുണ്ട്, എപ്പോൾ വേണമെങ്കിലും തിരികെ പോകാം.
+
+Make every part your own
+ഓരോ ഭാഗവും നിങ്ങളുടേതാക്കൂ
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+പതിനൊന്ന് ഐക്കൺ സ്റ്റൈലുകൾ, എട്ട് ആകൃതികൾ, ഡോക്ക്, മുകളിലെ ബാർ, ദ്വീപ്, വിജറ്റുകൾ, ക്ലോക്ക്, ഫോണ്ട് എന്നിവയ്ക്ക് വെവ്വേറെ സ്റ്റൈലുകൾ. ക്രമീകരണങ്ങൾ, പിന്നെ സ്റ്റൈലുകൾ.
+
+See your wallpapers big
+നിങ്ങളുടെ വാൾപേപ്പറുകൾ വലുതായി കാണൂ
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Flipside ലോഗോയിലും പിന്നെ വാൾപേപ്പറുകളിലും ക്ലിക്ക് ചെയ്യൂ. Wallpaper Engine ഉണ്ടെങ്കിൽ അതിലേതും അവിടെയുണ്ട്.
+
+Says hello to your AirPods
+നിങ്ങളുടെ AirPods-നോട് ഹലോ പറയും
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods, iPhone അല്ലെങ്കിൽ ജോടിയാക്കിയ എന്തെങ്കിലും ബന്ധിപ്പിക്കുമ്പോൾ ദ്വീപ് കാണിക്കും, അറിയാമെങ്കിൽ ബാറ്ററിയോടെ. ക്രമീകരണങ്ങൾ, പിന്നെ ദ്വീപ്.
+
+Lyrics, and wallpapers that hear music
+വരികളും സംഗീതം കേൾക്കുന്ന വാൾപേപ്പറുകളും
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+പൂർണ്ണ പ്ലെയറിന് ദ്വീപിനു മുകളിൽ മൗസ് വയ്ക്കൂ. ഓണാക്കുന്നതുവരെ വരികൾ ഓഫാണ്. എട്ടു പുതിയ വാൾപേപ്പറുകൾ സംഗീതത്തിനൊപ്പം ചലിക്കും.
+
+Make your own widgets
+സ്വന്തം വിജറ്റുകൾ ഉണ്ടാക്കൂ
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+എന്തു കാണിക്കണമെന്ന് തിരഞ്ഞെടുത്ത് ഓരോന്നിനും സ്വന്തം നിറം നൽകൂ. ഇപ്പോൾ പ്ലേ ചെയ്യുന്നു, ഫോക്കസ് ടൈമർ, ലോക ക്ലോക്കുകൾ, ഫോട്ടോ എന്നിവയുമുണ്ട്.
+
+Dotted icons and folders
+കുത്തുള്ള ഐക്കണുകളും ഫോൾഡറുകളും
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+കുത്തുള്ള ഐക്കണുകൾ മൗസിനു കീഴിൽ മുഴുവൻ നിറത്തിൽ തെളിയും. ഫോൾഡറിന് ഡോക്കിൽ ഒരു ആപ്പ് മറ്റൊന്നിനു മുകളിലേക്ക് വലിക്കൂ.
+
+For people who make things
+എന്തെങ്കിലും ഉണ്ടാക്കുന്നവർക്കായി
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender, VS Code എന്നിവയ്ക്ക് മുകളിലെ ബാറിൽ സ്വന്തം മെനു കിട്ടും. സമീപകാല പ്രോജക്ടുകൾക്ക് ഡോക്കിൽ അവയിൽ വലത് ക്ലിക്ക് ചെയ്യൂ.
+
+AI
+AI
+
+Search languages
+ഭാഷകൾ തിരയുക
+
+No language with that name.
+ആ പേരിൽ ഭാഷയില്ല.
+
+Choose your language
+നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുക്കൂ
+
+You can change it later in Settings, under General.
+പിന്നീട് ക്രമീകരണങ്ങളിൽ, പൊതുവായവയ്ക്കു കീഴിൽ മാറ്റാം.
+
+Write a script that says hello
+ഹലോ പറയുന്ന സ്ക്രിപ്റ്റ് എഴുതൂ
+
+Here's one in Python:
+Python-ൽ ഒന്ന് ഇതാ:
+
+Save it as *hello.py*, then run it.
+ഇത് *hello.py* എന്ന് സേവ് ചെയ്ത് പ്രവർത്തിപ്പിക്കൂ.
+
+Save it as hello.py, then run it.
+ഇത് hello.py എന്ന് സേവ് ചെയ്ത് പ്രവർത്തിപ്പിക്കൂ.
+
+Example, not a real answer
+ഉദാഹരണം, യഥാർത്ഥ ഉത്തരമല്ല
+
+Got an idea for dinner tonight?
+ഇന്ന് രാത്രി ഭക്ഷണത്തിന് എന്തെങ്കിലും ആശയം?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*വെളുത്തുള്ളി ബട്ടർ പാസ്ത* ആയാലോ? ഏകദേശം 15 മിനിറ്റ് മതി, മിക്കതും നിങ്ങളുടെ കൈവശം ഉണ്ടാകും.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+വെളുത്തുള്ളി ബട്ടർ പാസ്ത ആയാലോ? ഏകദേശം 15 മിനിറ്റ് മതി, മിക്കതും നിങ്ങളുടെ കൈവശം ഉണ്ടാകും.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+“{1}” കിട്ടാൻ എപ്പോൾ വേണമെങ്കിലും മൗസ് {0} മൂലയിലേക്ക് തള്ളൂ. മാറ്റാൻ ക്രമീകരണങ്ങൾ, പിന്നെ ഡെസ്ക്ടോപ്പും ഡോക്കും എന്നതിലേക്ക് പോകൂ.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+അത് ഇപ്പോൾ സ്ക്രീനിന്റെ {0} ഭാഗത്താണ്. ഇവ നീക്കി അതിനെ നോക്കൂ, പിന്നെ അതിനു മുകളിലൂടെ മൗസ് ഓടിക്കൂ.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+സ്ക്രീനിന്റെ {0} അറ്റം വരെ പോയി മൗസ് ഒരു നിമിഷം അവിടെ വയ്ക്കൂ.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} തയ്യാറാണ്. ഇതൊരു ബീറ്റയാണ്, അതിനാൽ ചില പിശകുകൾ ഉണ്ടാകാം.
+
+Push your mouse to the {0} edge to bring it back.
+തിരികെ കൊണ്ടുവരാൻ മൗസ് {0} അറ്റത്തേക്ക് തള്ളൂ.
+
+{0} needs a key first. Add one in Settings, AI.
+{0}-ന് ആദ്യം കീ വേണം. ക്രമീകരണങ്ങൾ, AI എന്നതിൽ ചേർക്കൂ.
+
+{0} is ready. Your settings stay as they are.
+{0} തയ്യാറാണ്. നിങ്ങളുടെ ക്രമീകരണങ്ങൾ അതേപടി തുടരും.
+
+{0}, then type an app, a file or a setting.
+{0}, പിന്നെ ആപ്പോ ഫയലോ ക്രമീകരണമോ ടൈപ്പ് ചെയ്യൂ.
+
+{0} needs a key before it can answer here. 
+ഇവിടെ ഉത്തരം നൽകാൻ {0}-ന് കീ വേണം. 
+
+Tap the Windows key or press {0}
+Windows കീ അല്ലെങ്കിൽ {0} അമർത്തൂ
+
+What should the {0} corner do?
+{0} മൂല എന്തു ചെയ്യണം?
+
+Search “{0}” on the web
+വെബിൽ “{0}” തിരയുക
+
+Windows Settings · {0}
+Windows ക്രമീകരണങ്ങൾ · {0}
+
+Clipboard · Copied {0}
+ക്ലിപ്പ്ബോർഡ് · കോപ്പി ചെയ്തു {0}
+
+Updated to version {0}
+പതിപ്പ് {0}-ലേക്ക് അപ്ഡേറ്റ് ചെയ്തു
+
+You have {0} monitors.
+നിങ്ങൾക്ക് {0} മോണിറ്ററുകളുണ്ട്.
+
+Start a timer for {0}
+{0} ടൈമർ തുടങ്ങുക
+
+You've tried {0} of {1}
+{1}-ൽ {0} നിങ്ങൾ പരീക്ഷിച്ചു
+
+Downloading {0}… {1}%
+{0} ഡൗൺലോഡ് ചെയ്യുന്നു… {1}%
+
+Folder · {0} items
+ഫോൾഡർ · {0} ഇനങ്ങൾ
+
+Ready, {0} models
+തയ്യാർ, {0} മോഡലുകൾ
+
+Close {0} Windows
+{0} വിൻഡോകൾ അടയ്ക്കുക
+
+Downloading {0}
+{0} ഡൗൺലോഡ് ചെയ്യുന്നു
+
+Processor {0}%
+പ്രോസസർ {0}%
+
+{0} is out now
+{0} പുറത്തിറങ്ങി
+
+You're on {0}
+നിങ്ങൾക്ക് {0} ആണ്
+
+Storage {0}%
+സ്റ്റോറേജ് {0}%
+
+Battery {0}%
+ബാറ്ററി {0}%
+
+Action · {0}
+പ്രവർത്തനം · {0}
+
+Starting {0}
+{0} തുടങ്ങുന്നു
+
+Version {0}
+പതിപ്പ് {0}
+
+Memory {0}%
+മെമ്മറി {0}%
+
+{0} minutes
+{0} മിനിറ്റ്
+
+{0} widget
+{0} വിജറ്റ്
+
+{0} lines
+{0} വരികൾ
+
+Press {0}
+{0} അമർത്തൂ
+
+Hide {0}
+{0} മറയ്ക്കുക
+
+Quit {0}
+{0} വിടുക
+
+Line {0}
+വരി {0}
+
+{0} key
+{0} കീ
+
+{0} of {1}
+{1}-ൽ {0}
+
+Ask {0}
+{0}-നോട് ചോദിക്കുക
+
+—  {0}
+—  {0}

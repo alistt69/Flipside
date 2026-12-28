@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Стъкло
+
+Frosted
+Матово
+
+Pills
+Хапчета
+
+Shade
+Сянка
+
+None
+Няма
+
+Solid
+Плътно
+
+Desktop
+Работен плот
+
+File
+Файл
+
+Edit
+Редактиране
+
+View
+Изглед
+
+Go
+Отиди
+
+Window
+Прозорец
+
+Add AI
+Добави AI
+
+Update Flipside…
+Обнови Flipside…
+
+About Flipside
+Относно Flipside
+
+About
+Относно
+
+Wallpapers…
+Тапети…
+
+Setups…
+Комплекти…
+
+Settings…
+Настройки…
+
+Appearance
+Облик
+
+Report a problem…
+Съобщи за проблем…
+
+Windows Settings…
+Настройки на Windows…
+
+Task Manager
+Диспечер на задачите
+
+Sleep
+Заспиване
+
+Restart…
+Рестартиране…
+
+Shut Down…
+Изключване…
+
+Lock Screen
+Заключи екрана
+
+Quit Flipside
+Затвори Flipside
+
+New Window
+Нов прозорец
+
+Show Desktop
+Покажи работния плот
+
+New
+Ново
+
+New Tab
+Нов раздел
+
+Open…
+Отвори…
+
+Save
+Запази
+
+Print…
+Печат…
+
+Close Window
+Затвори прозореца
+
+Undo
+Отмени
+
+Redo
+Повтори
+
+Cut
+Изрежи
+
+Copy
+Копирай
+
+Paste
+Постави
+
+Select All
+Избери всичко
+
+Find…
+Намери…
+
+Emoji & Symbols
+Емоджи и символи
+
+Zoom In
+Увеличи
+
+Zoom Out
+Намали
+
+Actual Size
+Действителен размер
+
+Reload
+Презареди
+
+Full Screen
+Цял екран
+
+All Windows
+Всички прозорци
+
+Back
+Назад
+
+Forward
+Напред
+
+Home
+Начало
+
+Documents
+Документи
+
+Downloads
+Изтегляния
+
+Pictures
+Снимки
+
+This PC
+Този компютър
+
+Recycle Bin
+Кошче
+
+Minimise
+Минимизирай
+
+Restore Size
+Върни размера
+
+Fill Screen
+Запълни екрана
+
+Left Half
+Лява половина
+
+Right Half
+Дясна половина
+
+Try it
+Пробвай
+
+Wallpapers that move
+Тапети, които се движат
+
+Twenty of them, and some dance to your music.
+Общо двайсет, а някои танцуват на твоята музика.
+
+Pick one
+Избери един
+
+Search everything
+Търси всичко
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Натисни клавиша Windows и започни да пишеш. Излизат приложения, файлове и настройки.
+
+Peek at open windows
+Надникни в отворените прозорци
+
+Rest your mouse on an app in the dock to see its windows live.
+Задръж мишката върху приложение в дока, за да видиш прозорците му на живо.
+
+Wi-Fi, sound and brightness
+Wi-Fi, звук и яркост
+
+They're all behind this button, with dark mode and screenshots.
+Всичко е зад този бутон, заедно с тъмния режим и екранните снимки.
+
+Open it
+Отвори го
+
+A whole new look in one click
+Изцяло нов облик с едно щракване
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Комплектът сменя наведнъж тапета, иконите, дока и уиджетите.
+
+See them
+Виж ги
+
+Setups
+Комплекти
+
+Set a timer by typing
+Пусни таймер с писане
+
+Open search and type “timer 10” for ten minutes.
+Отвори търсенето и напиши „timer 10“ за десет минути.
+
+Put a clock on your desktop
+Сложи часовник на работния плот
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Или календар, снимка, състояние на компютъра или нещо твое.
+
+Choose widgets
+Избери уиджети
+
+Widgets
+Уиджети
+
+Make a folder in the dock
+Направи папка в дока
+
+Drag one app onto another and hold it there for a moment.
+Плъзни едно приложение върху друго и го задръж за миг.
+
+Change every part
+Промени всяка част
+
+Icons, dock, top bar, clock and font each have their own styles.
+Иконите, докът, горната лента, часовникът и шрифтът имат свои стилове.
+
+Open Styles
+Отвори Стилове
+
+Styles
+Стилове
+
+Transparent
+Прозрачно
+
+Normal
+Нормално
+
+Classic
+Класическо
+
+Scroll to change the volume
+Превърти, за да смениш звука
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Сложи мишката върху високоговорителя и завърти колелцето. Десен бутон спира звука.
+
+Hot corners
+Активни ъгли
+
+Push your mouse into a corner of the screen to make something happen.
+Бутни мишката в ъгъл на екрана и нещо се случва.
+
+Set one up
+Настрой един
+
+Nothing
+Нищо
+
+Find what you copied earlier
+Намери това, което копира по-рано
+
+Search looks through the things you've copied too.
+Търсенето гледа и в нещата, които си копирал/а.
+
+Clipboard
+Клипборд
+
+Keep your PC awake
+Дръж компютъра буден
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Включи „Остани буден“ при дълго изтегляне и няма да заспи.
+
+Show me
+Покажи ми
+
+The dock can go on the side
+Докът може да е отстрани
+
+Left or right leaves more room for tall windows.
+Отляво или отдясно остава повече място за високи прозорци.
+
+Move it
+Премести го
+
+Desktop & Dock
+Работен плот и док
+
+Bottom
+Долу
+
+Do sums in search
+Смятай в търсенето
+
+Type something like 18*24 and press Enter to copy the answer.
+Напиши нещо като 18*24 и натисни Enter, за да копираш отговора.
+
+Sing along
+Пей заедно
+
+The Island at the top can show the words in time with your music.
+Островът горе може да показва думите в такт с музиката.
+
+Turn on lyrics
+Включи текстовете
+
+Island
+Остров
+
+Right-click for more
+Десен бутон за още
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Щракни с десния бутон върху нещо в дока, за да го закачиш, затвориш или отвориш нов прозорец.
+
+Ask an AI from the top bar
+Попитай AI от горната лента
+
+Connect the one you already use. Nothing is sent until you ask something.
+Свържи този, който вече ползваш. Нищо не се изпраща, докато не попиташ.
+
+Choose one
+Избери един
+
+Another tip
+Още един съвет
+
+Got it
+Ясно
+
+Light
+Светло
+
+Auto
+Автоматично
+
+General
+Общи
+
+Wallpaper
+Тапет
+
+Menu Bar
+Лента с менюта
+
+Control Centre
+Контролен център
+
+Spotlight
+Spotlight
+
+Tips
+Съвети
+
+Search
+Търсене
+
+Same as Windows
+Като в Windows
+
+Language
+Език
+
+Flipside's own words. Apps and Windows keep theirs.
+Само думите на Flipside. Приложенията и Windows запазват своите.
+
+Open Flipside when you sign in
+Отваряй Flipside при влизане
+
+Starts with Windows.
+Стартира заедно с Windows.
+
+Hide the Windows taskbar
+Скрий лентата на задачите на Windows
+
+It comes straight back when you quit Flipside.
+Връща се веднага щом затвориш Flipside.
+
+Show Flipside on every screen
+Показвай Flipside на всички екрани
+
+The dock and the bar at the top appear on all your monitors.
+Докът и горната лента се появяват на всичките ти монитори.
+
+Hide the Windows taskbar on my other screens too
+Скрий лентата на задачите и на другите ми екрани
+
+Screenshots
+Екранни снимки
+
+Show Flipside in screenshots and recordings
+Показвай Flipside в екранни снимки и записи
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Докато е включено, стъклото държи неподвижна картина на това зад него и се опреснява при смяна на прозореца.
+
+Puts your normal taskbar back.
+Връща обичайната лента на задачите.
+
+Quit
+Затвори
+
+Dark
+Тъмно
+
+Clear to frosted.
+От прозрачно до матово.
+
+Glass opacity
+Плътност на стъклото
+
+Everything else
+Всичко останало
+
+Icons, dock, top bar, Island, widgets, clock and font
+Икони, док, горна лента, Остров, уиджети, часовник и шрифт
+
+Each one has its own styles, shapes and colours.
+Всяко има свои стилове, форми и цветове.
+
+Dock
+Док
+
+Show the dock
+Показвай дока
+
+Size
+Размер
+
+Where it sits
+Къде стои
+
+Left
+Ляво
+
+Right
+Дясно
+
+Magnification
+Увеличение
+
+Hide the dock
+Скривай дока
+
+Never
+Никога
+
+When a window covers it
+Когато прозорец го покрие
+
+Always
+Винаги
+
+Covered
+Покрит
+
+Coloured window buttons
+Цветни бутони на прозорците
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Червеното затваря, жълтото минимизира, зеленото уголемява. Приложенията, които крият бутоните си от други програми, запазват своите.
+
+Open and close animations
+Анимации при отваряне и затваряне
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Прозорците израстват от дока и се вливат обратно в него. На главния екран.
+
+Never used them?
+Още не си ги пробвал/а?
+
+Try one out, it takes ten seconds.
+Пробвай един, отнема десет секунди.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Бутни мишката в ъгъл на екрана и я задръж за миг. Ъглите почиват, докато игра или видео запълва екрана.
+
+Apps
+Приложения
+
+Show window previews
+Показвай визуализации на прозорците
+
+Rest the mouse on an app that's open.
+Задръж мишката върху отворено приложение.
+
+Mark the apps that are open
+Отбелязвай отворените приложения
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Точки, линии, сияние или рамка. Избери в Стилове.
+
+Show open apps that aren't kept in the dock
+Показвай отворени приложения, които не са запазени в дока
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Плъзгай иконите, за да ги пренаредиш. Задръж една върху друга за папка. Издърпай я далеч от дока, за да я махнеш, или щракни с десния бутон, за да я запазиш.
+
+Show the menu bar
+Показвай лентата с менюта
+
+24-hour clock
+24-часов формат
+
+Show seconds
+Показвай секундите
+
+Other apps' tray icons
+Икони на други приложения
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Щракни « в лентата, за да ги покажеш или скриеш. Изключването важи от следващото стартиране на Flipside.
+
+The Island
+Островът
+
+Show the Island
+Показвай Острова
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Малко хапче в горната част на главния екран. Появява се за музика и звук. Задръж мишката върху него, за да се отвори.
+
+Lyrics
+Текстове на песни
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Показва думите в такт с песента. За целта изпраща името, изпълнителя и дължината до lrclib.net, безплатна библиотека с текстове. Първоначално е изключено.
+
+When a device connects
+Когато се свърже устройство
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad или каквото е сдвоено с този компютър. Показва името, а и батерията, ако е известна.
+
+Any device
+Всяко устройство
+
+Apple only
+Само Apple
+
+Off
+Изключено
+
+Timer
+Таймер
+
+Or open search and type “timer 10”.
+Или отвори търсенето и напиши „timer 10“.
+
+Start a timer
+Пусни таймер
+
+1 minute
+1 минута
+
+5 minutes
+5 минути
+
+10 minutes
+10 минути
+
+25 minutes
+25 минути
+
+1 hour
+1 час
+
+Music
+Музика
+
+Music wallpapers
+Музикални тапети
+
+Eight that move to whatever your PC is playing.
+Осем, които се движат според това, което компютърът свири.
+
+Browse
+Разгледай
+
+Bars and wallpapers in
+Цвят на лентите и тапетите
+
+The colour of everything that moves to music.
+Цветът на всичко, което се движи с музиката.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Слушат звука, който компютърът свири, никога микрофона. Нищо не се записва, пази или изпраща.
+
+Tiles
+Плочки
+
+Shortcut
+Клавишна комбинация
+
+Opens search from anywhere.
+Отваря търсенето отвсякъде.
+
+Another program is using this shortcut. Try a different one.
+Друга програма ползва тази комбинация. Пробвай друга.
+
+Windows key opens search
+Клавишът Windows отваря търсенето
+
+Tap it on its own. Shortcuts like Win+E still work.
+Натисни го самостоятелно. Комбинации като Win+E продължават да работят.
+
+Search files
+Търси файлове
+
+Uses Windows' own index of your user folder.
+Ползва собствения индекс на Windows за потребителската ти папка.
+
+Search clipboard history
+Търси в историята на клипборда
+
+Only if clipboard history is on in Windows (Win+V).
+Само ако историята на клипборда е включена в Windows (Win+V).
+
+Web
+Интернет
+
+Search with
+Търси с
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Стъклен док, лента с менюта, контролен център и търсене за Windows 10 и 11.
+
+Welcome screen
+Начален екран
+
+Set everything up again, and see how it all works.
+Настрой всичко отначало и виж как работи.
+
+Open
+Отвори
+
+What's new
+Какво ново
+
+The newest things in Flipside, in moving pictures.
+Най-новото във Flipside, в движещи се картинки.
+
+Show
+Покажи
+
+Get help, hear about new versions and show off your desktop.
+Получи помощ, научавай за нови версии и покажи работния си плот.
+
+Join
+Включи се
+
+Its files
+Файловете му
+
+Your settings and a log. They stay on this PC.
+Твоите настройки и дневник. Остават на този компютър.
+
+Updates
+Обновления
+
+Newer versions
+По-нови версии
+
+Look for new versions
+Проверявай за нови версии
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Пита GitHub веднъж на ден коя версия е най-нова. Нищо не се инсталира, докато не натиснеш „Обнови“.
+
+Everything Flipside can do that's easy to miss.
+Всичко, което Flipside може и лесно се пропуска.
+
+Point things out
+Подсказвай ми неща
+
+A small note about something you haven't used yet. One a day at most.
+Малка бележка за нещо, което още не си ползвал/а. Най-много една на ден.
+
+Not tried yet
+Още непробвани
+
+You've used these
+Тези вече си ги ползвал/а
+
+Not chosen yet
+Още няма избран
+
+Show the AI button
+Показвай бутона AI
+
+In the bar at the top of the screen.
+В лентата в горната част на екрана.
+
+Your AI
+Твоят AI
+
+Pick who answers your questions.
+Избери кой да отговаря на въпросите ти.
+
+Model
+Модел
+
+Bigger models answer better and use up more.
+По-големите модели отговарят по-добре и харчат повече.
+
+Checking…
+Проверява се…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Отделно безплатно приложение. Избираш модел, като щракнеш името в чата.
+
+Don't have it?
+Нямаш го?
+
+Get Ollama
+Вземи Ollama
+
+Not running
+Не работи
+
+Running, no models yet
+Работи, още няма модели
+
+Ready, 1 model
+Готово, 1 модел
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Ключовете са заключени с шифроването на Windows, така че само твоят акаунт в Windows на този компютър може да ги отвори. Ключът се изпраща само на компанията, на която принадлежи.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside не изпраща нищо, докато не попиташ, и то само на избрания AI. Не пази чатовете ти, но компанията може да запази изпратеното. Абонаментът за Claude или ChatGPT не включва ключ, затова за тях избери приложението Claude или сайта на ChatGPT.
+
+Saved
+Запазено
+
+Flipside never shows it again.
+Flipside няма да го покаже повече.
+
+Remove
+Премахни
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Това не прилича на ключ. Копирай го пак и го постави целия.
+
+Windows couldn't save that key.
+Windows не можа да запази ключа.
+
+Paste your key
+Постави ключа си
+
+Google gives you a key for free
+Google ти дава ключ безплатно
+
+Make a key
+Създай ключ
+
+Free use has a daily limit.
+Безплатното ползване има дневен лимит.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Създаването е безплатно. Плащаш за всеки въпрос, обикновено много малко.
+
+See them big
+Виж ги големи
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Разгледай всичко на цял екран, включително от Wallpaper Engine.
+
+Browse everything on the whole screen.
+Разгледай всичко на цял екран.
+
+How a new one arrives
+Как се появява нов
+
+Between Flipside's own wallpapers.
+Между собствените тапети на Flipside.
+
+Circle
+Кръг
+
+Wipe
+Изтриване
+
+Slide
+Плъзгане
+
+Fade
+Преливане
+
+Motion
+Движение
+
+Turn it off to keep the picture still. That also saves power.
+Изключи го, за да стои картината неподвижна. Пести и енергия.
+
+Rest when you're away
+Почивай, когато ме няма
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+След пет минути без мишка и клавиатура движещите се неща спират, докато се върнеш. Не и докато върви музика или видео.
+
+Flowing colours
+Преливащи цветове
+
+Handmade
+Ръчно направени
+
+Space
+Космос
+
+Moves to your music
+Движат се с твоята музика
+
+Colour of the music ones
+Цвят на музикалните
+
+It can follow the cover of the song that's playing.
+Може да следва обложката на текущата песен.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Те слушат звука, който компютърът свири, никога микрофона. Нищо не се записва, пази или изпраща.
+
+Add a video
+Добави видео
+
+Choose a video
+Избери видео
+
+Your videos
+Твоите видеа
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Тапетите вървят без звук и спират на пауза, когато прозорец или игра покрие екрана.
+
+From your Wallpaper Engine
+От твоя Wallpaper Engine
+
+Your Steam wallpapers
+Твоите тапети от Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Показани големи, с имената си. Пуска ги Wallpaper Engine, затова ключът „Движение“ не им влияе. Всичко, отбелязано за възрастни, е пропуснато.
+
+From the cover
+От обложката
+
+White
+Бяло
+
+Blue
+Синьо
+
+Green
+Зелено
+
+Amber
+Кехлибар
+
+Coral
+Корал
+
+Pink
+Розово
+
+Violet
+Виолетово
+
+Remove from this list
+Премахни от списъка
+
+Move them around
+Мести ги
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Заключени са на място, докато не включиш това. Плъзни ги където искаш, после щракни синята отметка.
+
+1 line
+1 ред
+
+Change
+Смени
+
+Make your own
+Направи свой
+
+Pick what it shows, how big and in which colours.
+Избери какво показва, колко е голям и в какви цветове.
+
+New widget
+Нов уиджет
+
+My widget
+Моят уиджет
+
+Day
+Ден
+
+Medium
+Среден
+
+Time
+Час
+
+Huge
+Огромен
+
+Date
+Дата
+
+Small
+Малък
+
+Yours
+Твои
+
+Ready-made
+Готови
+
+Colours
+Цветове
+
+Photo
+Снимка
+
+No photo yet
+Още няма снимка
+
+Choose
+Избери
+
+Focus timer
+Таймер за фокус
+
+Minutes
+Минути
+
+World clocks
+Световни часовници
+
+Middle
+Среда
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Уиджетите стоят върху тапета, зад прозорците, на главния екран. Щракни с десния бутон за още.
+
+Text
+Текст
+
+Six letters and digits, like FF8800
+Шест букви и цифри, като FF8800
+
+Tall
+Висок
+
+Big
+Голям
+
+Name
+Име
+
+Shape
+Форма
+
+In the middle
+В средата
+
+Or against the left side.
+Или до лявата страна.
+
+Your own words
+Твои думи
+
+Hello
+Здравей
+
+Turn lyrics on under Island to see the words.
+Включи текстовете в „Остров“, за да видиш думите.
+
+Line
+Ред
+
+Up
+Нагоре
+
+Down
+Надолу
+
+Add a line
+Добави ред
+
+Add
+Добави
+
+What it shows
+Какво показва
+
+Pick a pair
+Избери двойка
+
+Or type your own.
+Или въведи свои.
+
+Finished?
+Готово?
+
+It's already on your desktop.
+Вече е на работния ти плот.
+
+Delete
+Изтрий
+
+Done
+Готово
+
+Changed your mind?
+Размисли ли?
+
+Puts everything back to how it was before the last setup.
+Връща всичко, както беше преди последния комплект.
+
+Go back
+Върни се
+
+Right-click one of yours to remove it.
+Щракни с десния бутон върху свой, за да го махнеш.
+
+Keep the way it looks now
+Запази сегашния облик
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Запазва тапета, цветовете, иконите, дока и уиджетите.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Комплектът сменя тапета, светлия или тъмния режим, иконите, дока и уиджетите. Приложенията ти и всичко друго остават същите.
+
+Clear
+Прозрачно
+
+Outline
+Контур
+
+Default
+По подразбиране
+
+Tinted
+Тонирано
+
+Bold
+Получерно
+
+Pixel
+Пиксел
+
+Pastel
+Пастел
+
+Neon
+Неон
+
+Mono
+Моно
+
+Circles
+Кръгове
+
+Dotted
+На точки
+
+Squares
+Квадрати
+
+Hexagons
+Шестоъгълници
+
+Flowers
+Цветя
+
+After hours
+След работно време
+
+Ink
+Мастило
+
+Sunday paper
+Неделен вестник
+
+Glass tiles
+Стъклени плочки
+
+Paper
+Хартия
+
+Red
+Червено
+
+Sherbet
+Шербет
+
+Butter
+Масло
+
+Mint
+Мента
+
+Rose
+Роза
+
+Lilac
+Люляк
+
+Deep end
+Дълбока вода
+
+Navy
+Морскосиньо
+
+Record shop
+Магазин за плочи
+
+Greenhouse
+Оранжерия
+
+Forest
+Гора
+
+Arcade
+Аркадна зала
+
+Far out
+Много далеч
+
+Bare
+Голо
+
+No tile
+Без плочка
+
+Late shift
+Нощна смяна
+
+Glow
+Сияние
+
+Rings
+Пръстени
+
+Black
+Черно
+
+Cartridge
+Касета
+
+Lines
+Линии
+
+Typewriter
+Пишеща машина
+
+Soft play
+Мека игра
+
+Minimal
+Минимално
+
+Friendly
+Дружелюбно
+
+Cover
+Обложка
+
+Dots
+Точки
+
+Before
+Преди
+
+Go back to how it was
+Върни както беше
+
+Save this one…
+Запази този…
+
+Drops
+Капки
+
+Leaves
+Листа
+
+Frame
+Рамка
+
+Roman
+Римско
+
+Digital
+Цифрово
+
+Clean
+Изчистено
+
+Bookish
+Книжно
+
+Handwritten
+Ръкописно
+
+Comic
+Комикс
+
+Style
+Стил
+
+Colour
+Цвят
+
+No colour
+Без цвят
+
+Corners
+Ъгли
+
+Square to round.
+От квадратни до кръгли.
+
+Surprise me
+Изненадай ме
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Смесва нов облик. Тапетът и уиджетите остават на мястото си.
+
+Back to normal
+Обратно към нормалното
+
+Every style on this page, the way Flipside comes.
+Всички стилове на тази страница, както Flipside идва.
+
+Reset
+Нулирай
+
+Icons
+Икони
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+„На точки“, „Контур“ и „Моно“ показват цветовете си, когато мишката е върху тях.
+
+Rounded
+Заоблено
+
+For the Tinted style.
+За стила „Тонирано“.
+
+Stretch across the screen
+Разпъни по целия екран
+
+From one side to the other, like a taskbar.
+От единия до другия край, като лента на задачите.
+
+Open apps
+Отворени приложения
+
+Mark
+Знак
+
+Turned off right now. Picking one turns them back on.
+Сега е изключено. Ако избереш един, се включва пак.
+
+Black or white, whichever shows best
+Черно или бяло, което се вижда по-добре
+
+Top bar
+Горна лента
+
+Not for Shade or None.
+Не и за „Сянка“ или „Няма“.
+
+Cover takes its colour from the song that's playing.
+„Обложка“ взима цвета от текущата песен.
+
+Always dark enough to read.
+Винаги достатъчно тъмно за четене.
+
+Widgets you've given their own colours keep them.
+Уиджетите, на които си дал/а свои цветове, ги запазват.
+
+Clock
+Часовник
+
+Menus, search and control centre
+Менюта, търсене и контролен център
+
+Letters
+Букви
+
+Font
+Шрифт
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Светлият и тъмният режим и прозрачността на стъклото са в „Облик“. Запази целия облик в „Комплекти“.
+
+The time on a glass dial.
+Часът на стъклен циферблат.
+
+PC stats
+Състояние на компютъра
+
+Processor, memory and storage.
+Процесор, памет и място.
+
+Calendar
+Календар
+
+Today and the month around it.
+Днес и месецът около него.
+
+Now playing
+Сега звучи
+
+The song, its cover and buttons, with bars that follow the sound.
+Песента, обложката и бутоните, с ленти, които следват звука.
+
+The words, in time with the song.
+Думите, в такт с песента.
+
+Visualizer
+Визуализатор
+
+Just the bars, moving to your music.
+Само лентите, които се движат с твоята музика.
+
+Click to start. Scroll on it to change the minutes.
+Щракни за старт. Превърти върху него, за да смениш минутите.
+
+The time in three places.
+Часът на три места.
+
+One of your pictures, on your desktop.
+Една от снимките ти на работния плот.
+
+Processor
+Процесор
+
+Memory
+Памет
+
+Storage
+Място
+
+Done editing
+Край на редактирането
+
+Edit widgets
+Редактирай уиджетите
+
+Hide this widget
+Скрий този уиджет
+
+Put widgets back in the corner
+Върни уиджетите в ъгъла
+
+Widget Settings…
+Настройки на уиджетите…
+
+Sky
+Небе
+
+Your own
+Свое
+
+Square
+Квадрат
+
+Wide
+Широк
+
+Music bars
+Музикални ленти
+
+Nothing playing
+Нищо не звучи
+
+Play something in any app
+Пусни нещо в което и да е приложение
+
+Lyrics are off
+Текстовете са изключени
+
+This player doesn't say where it is
+Този плейър не казва докъде е
+
+Asks lrclib.net for the words of each song
+Пита lrclib.net за думите на всяка песен
+
+Turn on
+Включи
+
+Click to stop
+Щракни за стоп
+
+min focus
+мин фокус
+
+Tomorrow
+Утре
+
+Yesterday
+Вчера
+
+Today
+Днес
+
+Click to choose a photo
+Щракни, за да избереш снимка
+
+That photo isn't there any more
+Тази снимка вече я няма
+
+Choose a photo
+Избери снимка
+
+Time with seconds
+Час със секунди
+
+Greeting
+Поздрав
+
+Battery
+Батерия
+
+Song
+Песен
+
+Artist
+Изпълнител
+
+Large
+Голямо
+
+Good night
+Лека нощ
+
+Good morning
+Добро утро
+
+Good afternoon
+Добър ден
+
+Good evening
+Добър вечер
+
+Plugged in
+Зарежда се
+
+No timer
+Няма таймер
+
+Empty
+Празно
+
+Choose a photo…
+Избери снимка…
+
+Change this widget…
+Смени този уиджет…
+
+Colour…
+Цвят…
+
+Your own…
+Свое…
+
+Bluetooth
+Bluetooth
+
+Network
+Мрежа
+
+Now Playing
+Сега звучи
+
+Dark Mode
+Тъмен режим
+
+Night Light
+Нощна светлина
+
+Second Screen
+Втори екран
+
+Screenshot
+Екранна снимка
+
+Screen Recording
+Запис на екрана
+
+Keep Awake
+Остани буден
+
+Focus
+Фокус
+
+Display
+Дисплей
+
+Sound
+Звук
+
+Not available
+Не е налично
+
+On
+Включено
+
+This screen can't be dimmed from Windows
+Този екран не може да се затъмни от Windows
+
+Edit Controls
+Редактирай контролите
+
+Not Playing
+Не звучи
+
+No paired devices
+Няма сдвоени устройства
+
+Bluetooth is off
+Bluetooth е изключен
+
+Bluetooth Settings…
+Настройки на Bluetooth…
+
+Output
+Изход
+
+Looking for speakers…
+Търсят се високоговорители…
+
+Play something and it shows up here
+Пусни нещо и ще се появи тук
+
+Time's up
+Времето изтече
+
+Again
+Отново
+
+Stop
+Стоп
+
++1 min
++1 мин
+
+This player doesn't say where it is in the song
+Този плейър не казва докъде е в песента
+
+Stop the timer
+Спри таймера
+
+Music wallpapers…
+Музикални тапети…
+
+Hide the Island
+Скрий Острова
+
+Island Settings…
+Настройки на Острова…
+
+Connected
+Свързано
+
+Case
+Кутийка
+
+Empty Recycle Bin…
+Изпразни кошчето…
+
+Rename…
+Преименувай…
+
+Take it apart
+Разглоби папката
+
+Remove from Dock
+Махни от дока
+
+Keep in Dock
+Запази в дока
+
+Put in a folder…
+Сложи в папка…
+
+New folder
+Нова папка
+
+Show in File Explorer
+Покажи във File Explorer
+
+Dock Settings…
+Настройки на дока…
+
+Take out of the folder
+Извади от папката
+
+Name this folder
+Дай име на папката
+
+Cancel
+Отказ
+
+Settings
+Настройки
+
+Files
+Файлове
+
+Actions
+Действия
+
+Default apps
+Приложения по подразбиране
+
+Browser, music, player
+Браузър, музика, плейър
+
+Resolution, scale, HDR
+Разделителна способност, мащаб, HDR
+
+Sound settings
+Настройки на звука
+
+Speakers, microphone
+Високоговорители, микрофон
+
+Wi-Fi settings
+Настройки на Wi-Fi
+
+Networks
+Мрежи
+
+Bluetooth & devices
+Bluetooth и устройства
+
+Headphones, mice, phones
+Слушалки, мишки, телефони
+
+Background
+Фон
+
+Dark mode, accent
+Тъмен режим, цвят за акцент
+
+Themes
+Теми
+
+Windows themes
+Теми на Windows
+
+Lock screen
+Заключен екран
+
+Picture, status
+Картина, състояние
+
+Taskbar
+Лента на задачите
+
+Icons, behaviour
+Икони, поведение
+
+Start menu
+Меню „Старт“
+
+Layout, folders
+Подредба, папки
+
+Installed apps
+Инсталирани приложения
+
+Uninstall, change
+Деинсталиране, промяна
+
+Startup apps
+Приложения при стартиране
+
+What opens at sign-in
+Какво се отваря при влизане
+
+Windows Update
+Windows Update
+
+Get updates
+Вземи обновления
+
+Free up space
+Освободи място
+
+Notifications
+Известия
+
+Alerts, do not disturb
+Сигнали, не безпокойте
+
+Power
+Захранване
+
+Screen and sleep times
+Времена за екран и заспиване
+
+Mouse
+Мишка
+
+Speed, buttons
+Скорост, бутони
+
+Keyboard
+Клавиатура
+
+Typing, shortcuts
+Писане, комбинации
+
+Date & time
+Дата и час
+
+Time zone, clock
+Часова зона, часовник
+
+Region, keyboards
+Регион, клавиатури
+
+Accounts
+Акаунти
+
+Your info
+Твоята информация
+
+Privacy
+Поверителност
+
+Permissions
+Разрешения
+
+Gaming
+Игри
+
+Game mode, captures
+Режим на игра, записи
+
+Night light settings
+Настройки на нощната светлина
+
+Warmer colours
+По-топли цветове
+
+Multitasking
+Многозадачност
+
+Snap, desktops
+Прилепване, работни плотове
+
+About this PC
+За този компютър
+
+Specs, name
+Характеристики, име
+
+Troubleshoot
+Отстраняване на проблеми
+
+Fix problems
+Поправяне на проблеми
+
+Fonts
+Шрифтове
+
+Add and view fonts
+Добавяне и преглед на шрифтове
+
+Accessibility
+Достъпност
+
+Text size, contrast
+Размер на текста, контраст
+
+Printers & scanners
+Принтери и скенери
+
+Add a printer
+Добавяне на принтер
+
+Private networks
+Частни мрежи
+
+Switch light and dark
+Превключи светло и тъмно
+
+Warmer screen colours
+По-топли цветове на екрана
+
+Lock this PC
+Заключи този компютър
+
+Put this PC to sleep
+Приспи този компютър
+
+Stop this PC sleeping, or let it sleep again
+Не давай на компютъра да заспи или му позволи отново
+
+Restart
+Рестартиране
+
+Asks first
+Първо пита
+
+Shut Down
+Изключване
+
+Empty Recycle Bin
+Изпразни кошчето
+
+Capture part of the screen
+Заснеми част от екрана
+
+Record Screen
+Запиши екрана
+
+Record a video
+Запиши видео
+
+Hide every window
+Скрий всички прозорци
+
+See everything that's open
+Виж всичко отворено
+
+Mute
+Без звук
+
+Turn sound on or off
+Включи или изключи звука
+
+Play or Pause
+Пусни или пауза
+
+Control your music
+Управлявай музиката си
+
+Next Track
+Следваща песен
+
+Skip this song
+Прескочи тази песен
+
+5 Minute Timer
+Таймер за 5 минути
+
+Counts down at the top
+Отброява горе
+
+10 Minute Timer
+Таймер за 10 минути
+
+25 Minute Timer
+Таймер за 25 минути
+
+Stop Timer
+Спри таймера
+
+Ends the countdown
+Прекратява отброяването
+
+Wallpapers
+Тапети
+
+Browse them on the whole screen
+Разгледай ги на цял екран
+
+Change the whole look with one click
+Смени целия облик с едно щракване
+
+Undo Setup
+Отмени комплекта
+
+Go back to how your desktop was
+Върни работния плот, какъвто беше
+
+Put things on your desktop, or make your own
+Сложи неща на работния плот или направи свои
+
+Show or hide the words of songs
+Покажи или скрий думите на песните
+
+Focus Timer
+Таймер за фокус
+
+Starts the minutes you picked for the focus widget
+Пуска минутите, избрани за уиджета за фокус
+
+Look, dock and bar
+Облик, док и лента
+
+Bring back the normal taskbar
+Върни обичайната лента на задачите
+
+Setup, changes the whole look
+Комплект, сменя целия облик
+
+Calculator · Press Enter to copy
+Калкулатор · Enter за копиране
+
+Timer · Press Enter to start
+Таймер · Enter за старт
+
+Web · Your browser
+Интернет · Твоят браузър
+
+App
+Приложение
+
+Search apps
+Търси приложения
+
+Run
+Изпълни
+
+Moving
+Движещи се
+
+Your Windows wallpaper
+Твоят тапет в Windows
+
+Picture
+Картина
+
+Video
+Видео
+
+Asking Wallpaper Engine…
+Питаме Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Появява се постепенно, защото го показва самият Wallpaper Engine
+
+Next kind
+Следващ вид
+
+Use it
+Използвай
+
+Close
+Затвори
+
+Silk
+Коприна
+
+Tide
+Прилив
+
+Dunes
+Дюни
+
+Fern
+Папрат
+
+Petals
+Листенца
+
+Graphite
+Графит
+
+Cut paper
+Изрязана хартия
+
+Marbled ink
+Мраморно мастило
+
+Retro print
+Ретро печат
+
+Black hole
+Черна дупка
+
+Galaxy
+Галактика
+
+Eclipse
+Затъмнение
+
+Bars
+Ленти
+
+Dot matrix
+Точкова матрица
+
+Ring
+Пръстен
+
+Wave
+Вълна
+
+Ridges
+Хребети
+
+Record
+Плоча
+
+Ripples
+Вълнички
+
+Skyline
+Градски силует
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine не пожела да го покаже. Отвори Wallpaper Engine и го избери там.
+
+This wallpaper couldn't be shown.
+Този тапет не можа да се покаже.
+
+That video isn't there any more.
+Това видео вече го няма.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows не може да пусне това видео. Пробвай MP4 (H.264).
+
+There's no picture in this video.
+В това видео няма картина.
+
+Top left
+Горе вляво
+
+Top right
+Горе вдясно
+
+Bottom left
+Долу вляво
+
+Bottom right
+Долу вдясно
+
+All apps
+Всички приложения
+
+Show the desktop
+Покажи работния плот
+
+All open windows
+Всички отворени прозорци
+
+Lock the PC
+Заключи компютъра
+
+Push your mouse into the glowing corner
+Бутни мишката в светещия ъгъл
+
+Skip
+Прескочи
+
+That's a hot corner!
+Това е активен ъгъл!
+
+You're all set
+Всичко е готово
+
+Set more corners
+Настрой още ъгли
+
+Looking for the lyrics…
+Търси се текстът…
+
+No timed lyrics for this one
+Няма синхронизиран текст за тази
+
+Looking…
+Търси се…
+
+You have the newest version.
+Имаш най-новата версия.
+
+Restarting…
+Рестартира се…
+
+See if there's a newer Flipside.
+Виж дали има по-нов Flipside.
+
+Update
+Обнови
+
+Check
+Провери
+
+A new version
+Нова версия
+
+Couldn't reach GitHub. Try again later.
+Няма връзка с GitHub. Опитай по-късно.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside не може да променя файлове в папката си. Вземи новата версия от GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Изтеглянето дойде повредено, затова нищо не е променено. Опитай пак.
+
+The download stopped, so nothing was changed. Try again.
+Изтеглянето спря, затова нищо не е променено. Опитай пак.
+
+Flipside will be back in a moment.
+Flipside ще се върне след миг.
+
+The update didn't work
+Обновяването не успя
+
+Would you like to update?
+Искаш ли да обновиш?
+
+All your settings are just how you left them.
+Всичките ти настройки са точно както ги остави.
+
+Not now
+Не сега
+
+Yes, update
+Да, обнови
+
+Open GitHub
+Отвори GitHub
+
+Nice
+Чудесно
+
+What's new in Flipside
+Какво ново във Flipside
+
+Welcome to Flipside
+Добре дошли във Flipside
+
+Continue
+Продължи
+
+Start using Flipside
+Започни с Flipside
+
+How do you want it laid out?
+Как да бъде подредено?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Избери едно и виж как екранът се променя. После можеш да го смениш в Настройки.
+
+Dock and top bar
+Док и горна лента
+
+The full Flipside look
+Пълният облик на Flipside
+
+Just the dock
+Само докът
+
+Nothing at the top
+Нищо горе
+
+Just the top bar
+Само горната лента
+
+Keeps the Windows taskbar
+Запазва лентата на задачите на Windows
+
+Show it on
+Показвай на
+
+Every monitor
+Всички монитори
+
+My main monitor only
+Само главния ми монитор
+
+It comes straight back if you quit Flipside.
+Връща се веднага, ако затвориш Flipside.
+
+Your dock
+Твоят док
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Избра подредбата без док, така че тук няма какво да се настройва.
+
+Show the dock after all
+Все пак покажи дока
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Сега е в долната част на екрана. Мести тези и го гледай, после мини с мишката през него.
+
+How much icons grow
+Колко растат иконите
+
+When your mouse is over them.
+Когато мишката е над тях.
+
+Show open windows
+Показвай отворените прозорци
+
+Small live pictures when you hover over an app.
+Малки картинки на живо, когато минеш над приложение.
+
+The Island and widgets
+Островът и уиджетите
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Уиджетите стоят върху тапета, зад прозорците, така че ще ги видиш, като приключиш тук.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Хапче горе, което се появява за музика, звук и таймери. Задръж мишката върху него, за да се отвори. За таймер отвори търсенето и напиши „timer 10“.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Заключени са на място. Включи това, за да ги местиш, след като приключиш тук, после щракни синята отметка, за да ги заключиш пак.
+
+Pick your look
+Избери своя облик
+
+This changes the dock, the menus and every panel.
+Това променя дока, менютата и всеки панел.
+
+Changes Windows and your apps too.
+Променя и Windows и приложенията ти.
+
+Icon colour
+Цвят на иконите
+
+Sound and everyday things
+Звук и ежедневни неща
+
+The volume changes as you move it.
+Звукът се променя, докато плъзгаш.
+
+Volume
+Сила на звука
+
+Shortcuts like Win+E still work.
+Комбинации като Win+E продължават да работят.
+
+Red closes, yellow minimises, green fills the screen.
+Червеното затваря, жълтото минимизира, зеленото запълва екрана.
+
+Windows pour into the dock
+Прозорците се вливат в дока
+
+When you open, close or minimise them.
+Когато ги отваряш, затваряш или минимизираш.
+
+How to use it
+Как се ползва
+
+Try them now if you like. Click anywhere else to close what opens.
+Пробвай ги сега, ако искаш. Щракни другаде, за да затвориш каквото се отвори.
+
+Tap the Windows key
+Натисни клавиша Windows
+
+Click the magnifying glass at the top
+Щракни лупата горе
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Щракни приложение, за да го отвориш, пак, за да го минимизираш. Плъзни за пренареждане, десен бутон за още.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Менютата вляво са на приложението, което ползваш. Музиката, звукът и часовникът са вдясно.
+
+Control centre
+Контролен център
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Двата малки ключа до часовника. Звук, яркост, тъмен режим и екранни снимки.
+
+Window buttons
+Бутони на прозорците
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Вдясно на всеки прозорец. Червеното го затваря, жълтото го минимизира, зеленото запълва екрана.
+
+Ask an AI
+Попитай AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Избери Claude, ChatGPT, Gemini, Muse или такъв, който работи на компютъра ти. Нищо не се изпраща, докато не попиташ.
+
+Settings and quitting
+Настройки и затваряне
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Потърси "Flipside" за Настройки или "Затвори Flipside", за да върнеш обичайния Windows.
+
+This is what it looks like once you've picked one.
+Така изглежда, след като избереш един.
+
+Easiest
+Най-лесно
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Приложението Claude или сайтът на ChatGPT. Въпросът ти се отваря там, готов за изпращане.
+
+Free, right in the bar
+Безплатно, направо в лентата
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini с безплатен ключ от Google или Ollama, която работи на твоя компютър.
+
+With your own API key
+Със собствен API ключ
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT или Muse в лентата. Плащаш на тях за използваното.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Щракни „Добави AI“ в горната лента, за да избереш. Може и да го прескочиш.
+
+Ask your AI
+Попитай своя AI
+
+Allow user tracking?
+Да се разреши ли проследяване на потребителите?
+
+It shows the person who makes Flipside how many people are using it.
+Показва на създателя на Flipside колко души го ползват.
+
+What it sends
+Какво изпраща
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Че Flipside е включен, веднъж на десет минути, с версията и случаен код, който се сменя при всяко стартиране.
+
+What it never sends
+Какво никога не изпраща
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Името ти, файловете ти или нещо, което правиш на компютъра. Интернет адресът ти не се записва.
+
+Yes, allow
+Да, разрешавам
+
+No thanks
+Не, благодаря
+
+You can change this any time in Settings, under About.
+Можеш да го промениш по всяко време в Настройки, „Относно“.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Щракни иконата на Flipside горе вляво за Настройки или за да затвориш и да върнеш обичайния Windows.\nМожеш да видиш това отново от Настройки, „Относно“.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Потърси "Flipside" за Настройки или "Затвори Flipside", за да върнеш обичайния Windows.\nМожеш да видиш това отново от Настройки, „Относно“.
+
+It didn't send. Check your internet and try again.
+Не се изпрати. Провери интернета и опитай пак.
+
+Your complaint
+Твоето оплакване
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Изпраща написаното, версията на Flipside и версията на Windows. Моля, не пиши имена, пароли или нещо лично.
+
+Send
+Изпрати
+
+Write a few words first.
+Първо напиши няколко думи.
+
+Sending…
+Изпраща се…
+
+Something wrong?
+Нещо не е наред?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Кажи на създателя на Flipside. Всички се четат, но оттук не може да се отговори.
+
+Complaints
+Оплаквания
+
+Test
+Тест
+
+Server and Clients
+Сървър и клиенти
+
+Find in All Scripts
+Търси във всички скриптове
+
+Recent places
+Скорошни места
+
+Play
+Пусни
+
+Play or Stop
+Пусни или спри
+
+Pause
+Пауза
+
+Next Frame
+Следващ кадър
+
+Build Settings…
+Настройки на компилацията…
+
+Build and Run
+Компилирай и пусни
+
+Recent projects
+Скорошни проекти
+
+Start Debugging
+Започни отстраняване на грешки
+
+Run Without Debugging
+Пусни без отстраняване на грешки
+
+Command Palette…
+Палитра с команди…
+
+Go to File…
+Отиди на файл…
+
+Find in All Files
+Търси във всички файлове
+
+Render
+Рендиране
+
+Render Image
+Рендирай изображение
+
+Render Animation
+Рендирай анимация
+
+Play Animation
+Пусни анимацията
+
+Recent files
+Скорошни файлове
+
+Speakers
+Високоговорители
+
+Not connected
+Не е свързано
+
+Data
+Данни
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Да се изтрие ли завинаги всичко в кошчето? Това не може да се отмени.
+
+Restart your PC now? Save your work first.
+Да се рестартира ли компютърът? Първо запази работата си.
+
+Shut down your PC now? Save your work first.
+Да се изключи ли компютърът? Първо запази работата си.
+
+Stopped.
+Спряно.
+
+Choose your AI
+Избери своя AI
+
+Switch AI
+Смени AI
+
+Try again
+Опитай пак
+
+Settings, AI
+Настройки, AI
+
+AI settings
+Настройки на AI
+
+Google gives you one free.
+Google ти дава един безплатно.
+
+Making one is free, then you pay for what you use.
+Създаването е безплатно, после плащаш за използваното.
+
+Add key
+Добави ключ
+
+Ask, and it opens in Claude
+Попитай и ще се отвори в Claude
+
+Ask, and it opens in ChatGPT
+Попитай и ще се отвори в ChatGPT
+
+Claude app
+Приложението Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Безплатно, без ключ. Отваря въпроса ти в приложението или сайта на Claude.
+
+ChatGPT website
+Сайтът на ChatGPT
+
+Free, no key. Opens your question in your browser.
+Безплатно, без ключ. Отваря въпроса ти в браузъра.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Безплатно, без ключ. Работи на твоя компютър, така че нищо не го напуска.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Нужен е ключ. Google има безплатно ниво и може да ползва написаното там, за да подобрява продуктите си.
+
+Get a key
+Вземи ключ
+
+Needs an API key. You pay Anthropic for what you use.
+Нужен е API ключ. Плащаш на Anthropic за използваното.
+
+Needs an API key. You pay OpenAI for what you use.
+Нужен е API ключ. Плащаш на OpenAI за използваното.
+
+Needs an API key. You pay Meta for what you use.
+Нужен е API ключ. Плащаш на Meta за използваното.
+
+Counting
+Броене
+
+Count me
+Преброй и мен
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Показва на създателя на Flipside, че е включено още едно копие и коя версия. Никога не казва кой си.
+
+left
+левия
+
+right
+десния
+
+bottom
+долния
+
+top left
+горния ляв
+
+top right
+горния десен
+
+bottom left
+долния ляв
+
+bottom right
+долния десен
+
+Folder
+Папка
+
+Speaks your language
+Говори твоя език
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Избери го в Настройки, „Общи“. А веднъж на ден малка бележка ти показва нещо, което още не си пробвал/а.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Комплектите сменят наведнъж тапета, цветовете, иконите, дока и уиджетите. Намираш ги в Настройки, „Комплекти“, и винаги можеш да се върнеш.
+
+Make every part your own
+Направи всяка част своя
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Единайсет стила икони, осем форми и отделни стилове за дока, горната лента, Острова, уиджетите, часовника и шрифта. Настройки, после Стилове.
+
+See your wallpapers big
+Виж тапетите си големи
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Щракни логото на Flipside, после „Тапети“. Там са и тези от Wallpaper Engine, ако го имаш.
+
+Says hello to your AirPods
+Поздравява твоите AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Когато се свържат AirPods, iPhone или нещо сдвоено, Островът го показва, с батерията, ако е известна. Настройки, после Остров.
+
+Lyrics, and wallpapers that hear music
+Текстове и тапети, които чуват музиката
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Задръж мишката върху Острова за пълен плейър. Текстовете са изключени, докато не ги включиш. Осем нови тапета се движат с музиката ти.
+
+Make your own widgets
+Направи свои уиджети
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Избери какво показват и дай на всеки свои цветове. Има и „Сега звучи“, таймер за фокус, световни часовници и снимка.
+
+Dotted icons and folders
+Икони на точки и папки
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Иконите на точки светват в пълните си цветове под мишката. Плъзни едно приложение върху друго в дока за папка.
+
+For people who make things
+За хората, които създават неща
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender и VS Code получават свое меню в горната лента. Щракни ги с десния бутон в дока за последните си проекти.
+
+AI
+AI
+
+Search languages
+Търси езици
+
+No language with that name.
+Няма език с това име.
+
+Choose your language
+Избери своя език
+
+You can change it later in Settings, under General.
+Можеш да го смениш по-късно в Настройки, „Общи“.
+
+Write a script that says hello
+Напиши скрипт, който казва здравей
+
+Here's one in Python:
+Ето един на Python:
+
+Save it as *hello.py*, then run it.
+Запази го като *hello.py*, после го пусни.
+
+Save it as hello.py, then run it.
+Запази го като hello.py, после го пусни.
+
+Example, not a real answer
+Пример, не истински отговор
+
+Got an idea for dinner tonight?
+Имаш ли идея за вечеря?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Какво ще кажеш за *паста с чесново масло*? Отнема около 15 минути и сигурно вече имаш повечето продукти.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Какво ще кажеш за паста с чесново масло? Отнема около 15 минути и сигурно вече имаш повечето продукти.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Бутни мишката в {0} ъгъл по всяко време за „{1}“. Смени го в Настройки, после „Работен плот и док“.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Сега е до {0} край на екрана. Мести тези и го гледай, после мини с мишката през него.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Отиди до самия {0} край на екрана и задръж мишката за миг.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} е готова. Това е бета, така че може да има някой бъг.
+
+Push your mouse to the {0} edge to bring it back.
+Бутни мишката към {0} край, за да го върнеш.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} първо се нуждае от ключ. Добави го в Настройки, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} е готова. Настройките ти остават същите.
+
+{0}, then type an app, a file or a setting.
+{0}, после напиши приложение, файл или настройка.
+
+{0} needs a key before it can answer here. 
+{0} се нуждае от ключ, преди да може да отговаря тук. 
+
+Tap the Windows key or press {0}
+Натисни клавиша Windows или {0}
+
+What should the {0} corner do?
+Какво да прави мишката в {0} ъгъл?
+
+Search “{0}” on the web
+Търси „{0}“ в интернет
+
+Windows Settings · {0}
+Настройки на Windows · {0}
+
+Clipboard · Copied {0}
+Клипборд · Копирано {0}
+
+Updated to version {0}
+Обновено до версия {0}
+
+You have {0} monitors.
+Имаш {0} монитора.
+
+Start a timer for {0}
+Пусни таймер за {0}
+
+You've tried {0} of {1}
+Пробвал/а си {0} от {1}
+
+Downloading {0}… {1}%
+Изтегля се {0}… {1}%
+
+Folder · {0} items
+Папка · {0} елемента
+
+Ready, {0} models
+Готово, {0} модела
+
+Close {0} Windows
+Затвори {0} прозореца
+
+Downloading {0}
+Изтегля се {0}
+
+Processor {0}%
+Процесор {0}%
+
+{0} is out now
+Излезе {0}
+
+You're on {0}
+Имаш {0}
+
+Storage {0}%
+Място {0}%
+
+Battery {0}%
+Батерия {0}%
+
+Action · {0}
+Действие · {0}
+
+Starting {0}
+Стартира се {0}
+
+Version {0}
+Версия {0}
+
+Memory {0}%
+Памет {0}%
+
+{0} minutes
+{0} минути
+
+{0} widget
+Уиджет {0}
+
+{0} lines
+{0} реда
+
+Press {0}
+Натисни {0}
+
+Hide {0}
+Скрий {0}
+
+Quit {0}
+Затвори {0}
+
+Line {0}
+Ред {0}
+
+{0} key
+Ключ за {0}
+
+{0} of {1}
+{0} от {1}
+
+Ask {0}
+Попитай {0}
+
+—  {0}
+—  {0}

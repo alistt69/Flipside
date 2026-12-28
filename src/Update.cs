@@ -73,7 +73,8 @@ public static class Update
             var mine = Tidy_(typeof(App).Assembly.GetName().Version); Version best = null; Release found = null;
             foreach (var r in j.RootElement.EnumerateArray())
             {
-                if (r.GetProperty("draft").GetBoolean() || Number(r.GetProperty("tag_name").GetString()) is not { } v || v <= mine || best != null && v <= best) continue; bool beta = r.GetProperty("prerelease").GetBoolean(); var name = r.GetProperty("name").GetString();
+                if (r.GetProperty("draft").GetBoolean() || Number(r.GetProperty("tag_name").GetString()) is not { } v) continue; bool beta = r.GetProperty("prerelease").GetBoolean(); // a finished version comes after its own beta
+                if (v < mine || v == mine && (beta || !App.Beta) || best != null && (v < best || v == best && (beta || !found.Beta))) continue; var name = r.GetProperty("name").GetString();
                 foreach (var a in r.GetProperty("assets").EnumerateArray()) if (a.GetProperty("name").GetString() == "Flipside.exe")
                     {
                         string url = a.GetProperty("browser_download_url").GetString(), sha = a.TryGetProperty("digest", out var d) ? d.GetString() ?? "" : ""; if (!url.StartsWith(Files) || !sha.StartsWith("sha256:")) continue;

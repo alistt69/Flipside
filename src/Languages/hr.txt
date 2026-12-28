@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Staklo
+
+Frosted
+Mat
+
+Pills
+Pilule
+
+Shade
+Sjena
+
+None
+Ništa
+
+Solid
+Puno
+
+Desktop
+Radna površina
+
+File
+Datoteka
+
+Edit
+Uredi
+
+View
+Prikaz
+
+Go
+Idi
+
+Window
+Prozor
+
+Add AI
+Dodaj AI
+
+Update Flipside…
+Ažuriraj Flipside…
+
+About Flipside
+O aplikaciji Flipside
+
+About
+O aplikaciji
+
+Wallpapers…
+Pozadine…
+
+Setups…
+Postavi…
+
+Settings…
+Postavke…
+
+Appearance
+Izgled
+
+Report a problem…
+Prijavi problem…
+
+Windows Settings…
+Postavke sustava Windows…
+
+Task Manager
+Upravitelj zadataka
+
+Sleep
+Stanje mirovanja
+
+Restart…
+Ponovno pokreni…
+
+Shut Down…
+Isključi…
+
+Lock Screen
+Zaključaj zaslon
+
+Quit Flipside
+Zatvori Flipside
+
+New Window
+Novi prozor
+
+Show Desktop
+Prikaži radnu površinu
+
+New
+Novo
+
+New Tab
+Nova kartica
+
+Open…
+Otvori…
+
+Save
+Spremi
+
+Print…
+Ispiši…
+
+Close Window
+Zatvori prozor
+
+Undo
+Poništi
+
+Redo
+Vrati
+
+Cut
+Izreži
+
+Copy
+Kopiraj
+
+Paste
+Zalijepi
+
+Select All
+Odaberi sve
+
+Find…
+Pronađi…
+
+Emoji & Symbols
+Emoji i simboli
+
+Zoom In
+Povećaj
+
+Zoom Out
+Smanji
+
+Actual Size
+Stvarna veličina
+
+Reload
+Učitaj ponovno
+
+Full Screen
+Cijeli zaslon
+
+All Windows
+Svi prozori
+
+Back
+Natrag
+
+Forward
+Naprijed
+
+Home
+Početna
+
+Documents
+Dokumenti
+
+Downloads
+Preuzimanja
+
+Pictures
+Slike
+
+This PC
+Ovo računalo
+
+Recycle Bin
+Koš za smeće
+
+Minimise
+Minimiziraj
+
+Restore Size
+Vrati veličinu
+
+Fill Screen
+Ispuni zaslon
+
+Left Half
+Lijeva polovica
+
+Right Half
+Desna polovica
+
+Try it
+Isprobaj
+
+Wallpapers that move
+Pozadine koje se miču
+
+Twenty of them, and some dance to your music.
+Ima ih dvadeset, a neke plešu uz tvoju glazbu.
+
+Pick one
+Odaberi jednu
+
+Search everything
+Traži bilo što
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Dodirni tipku Windows i počni pisati. Pojave se aplikacije, datoteke i postavke.
+
+Peek at open windows
+Zaviri u otvorene prozore
+
+Rest your mouse on an app in the dock to see its windows live.
+Zadrži miš na aplikaciji u docku i vidjet ćeš njezine prozore uživo.
+
+Wi-Fi, sound and brightness
+Wi-Fi, zvuk i svjetlina
+
+They're all behind this button, with dark mode and screenshots.
+Sve je iza ovog gumba, zajedno s tamnim načinom i snimkama zaslona.
+
+Open it
+Otvori
+
+A whole new look in one click
+Potpuno novi izgled jednim klikom
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Postav odjednom mijenja pozadinu, ikone, dock i widgete.
+
+See them
+Pogledaj ih
+
+Setups
+Postavi
+
+Set a timer by typing
+Postavi mjerač vremena pisanjem
+
+Open search and type “timer 10” for ten minutes.
+Otvori pretraživanje i napiši „timer 10” za deset minuta.
+
+Put a clock on your desktop
+Stavi sat na radnu površinu
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Ili kalendar, fotografiju, stanje računala ili nešto svoje.
+
+Choose widgets
+Odaberi widgete
+
+Widgets
+Widgeti
+
+Make a folder in the dock
+Napravi mapu u docku
+
+Drag one app onto another and hold it there for a moment.
+Povuci jednu aplikaciju na drugu i zadrži je trenutak.
+
+Change every part
+Promijeni svaki dio
+
+Icons, dock, top bar, clock and font each have their own styles.
+Ikone, dock, gornja traka, sat i font imaju svoje stilove.
+
+Open Styles
+Otvori Stilove
+
+Styles
+Stilovi
+
+Transparent
+Prozirno
+
+Normal
+Normalno
+
+Classic
+Klasično
+
+Scroll to change the volume
+Kotačićem mijenjaj glasnoću
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Stavi miš na zvučnik i okreći kotačić. Desni klik isključuje zvuk.
+
+Hot corners
+Aktivni kutovi
+
+Push your mouse into a corner of the screen to make something happen.
+Gurni miš u kut zaslona i nešto će se dogoditi.
+
+Set one up
+Postavi jedan
+
+Nothing
+Ništa
+
+Find what you copied earlier
+Pronađi ono što je kopirano ranije
+
+Search looks through the things you've copied too.
+Pretraživanje gleda i stvari koje su kopirane.
+
+Clipboard
+Međuspremnik
+
+Keep your PC awake
+Drži računalo budnim
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Uključi Ostani budan tijekom dugog preuzimanja i računalo neće zaspati.
+
+Show me
+Pokaži mi
+
+The dock can go on the side
+Dock može biti sa strane
+
+Left or right leaves more room for tall windows.
+Lijevo ili desno ostavlja više mjesta visokim prozorima.
+
+Move it
+Premjesti ga
+
+Desktop & Dock
+Radna površina i dock
+
+Bottom
+Dolje
+
+Do sums in search
+Računaj u pretraživanju
+
+Type something like 18*24 and press Enter to copy the answer.
+Napiši nešto poput 18*24 i pritisni Enter za kopiranje rezultata.
+
+Sing along
+Pjevaj uz pjesmu
+
+The Island at the top can show the words in time with your music.
+Otok na vrhu može prikazati riječi u ritmu glazbe.
+
+Turn on lyrics
+Uključi tekstove pjesama
+
+Island
+Otok
+
+Right-click for more
+Desni klik za više
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Desnim klikom na bilo što u docku možeš to prikvačiti, zatvoriti ili otvoriti novi prozor.
+
+Ask an AI from the top bar
+Pitaj AI iz gornje trake
+
+Connect the one you already use. Nothing is sent until you ask something.
+Poveži onaj koji već koristiš. Ništa se ne šalje dok nešto ne pitaš.
+
+Choose one
+Odaberi jedan
+
+Another tip
+Još jedan savjet
+
+Got it
+Razumijem
+
+Light
+Svijetlo
+
+Auto
+Automatski
+
+General
+Općenito
+
+Wallpaper
+Pozadina
+
+Menu Bar
+Traka izbornika
+
+Control Centre
+Kontrolni centar
+
+Spotlight
+Spotlight
+
+Tips
+Savjeti
+
+Search
+Pretraživanje
+
+Same as Windows
+Isto kao Windows
+
+Language
+Jezik
+
+Flipside's own words. Apps and Windows keep theirs.
+Samo riječi Flipsidea. Aplikacije i Windows ostaju na svojem.
+
+Open Flipside when you sign in
+Otvori Flipside pri prijavi
+
+Starts with Windows.
+Pokreće se zajedno sa sustavom Windows.
+
+Hide the Windows taskbar
+Sakrij programsku traku sustava Windows
+
+It comes straight back when you quit Flipside.
+Vraća se čim zatvoriš Flipside.
+
+Show Flipside on every screen
+Prikaži Flipside na svim zaslonima
+
+The dock and the bar at the top appear on all your monitors.
+Dock i gornja traka pojavljuju se na svim tvojim monitorima.
+
+Hide the Windows taskbar on my other screens too
+Sakrij programsku traku i na drugim zaslonima
+
+Screenshots
+Snimke zaslona
+
+Show Flipside in screenshots and recordings
+Prikaži Flipside na snimkama zaslona
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Dok je ovo uključeno, staklo drži mirnu sliku onoga iza sebe i osvježava se kad promijeniš prozor.
+
+Puts your normal taskbar back.
+Vraća uobičajenu programsku traku.
+
+Quit
+Zatvori
+
+Dark
+Tamno
+
+Clear to frosted.
+Od prozirnog do mat.
+
+Glass opacity
+Neprozirnost stakla
+
+Everything else
+Sve ostalo
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ikone, dock, gornja traka, Otok, widgeti, sat i font
+
+Each one has its own styles, shapes and colours.
+Svaki ima svoje stilove, oblike i boje.
+
+Dock
+Dock
+
+Show the dock
+Prikaži dock
+
+Size
+Veličina
+
+Where it sits
+Gdje stoji
+
+Left
+Lijevo
+
+Right
+Desno
+
+Magnification
+Povećanje
+
+Hide the dock
+Sakrij dock
+
+Never
+Nikad
+
+When a window covers it
+Kad ga prekrije prozor
+
+Always
+Uvijek
+
+Covered
+Prekriveno
+
+Coloured window buttons
+Gumbi prozora u boji
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Crveni zatvara, žuti minimizira, zeleni maksimizira. Aplikacije koje skrivaju gumbe od drugih programa zadržavaju svoje.
+
+Open and close animations
+Animacije otvaranja i zatvaranja
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Prozori rastu iz docka i slijevaju se natrag u njega. Na glavnom zaslonu.
+
+Never used them?
+Još ih ne koristiš?
+
+Try one out, it takes ten seconds.
+Isprobaj jedan, treba ti deset sekundi.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Gurni miš u kut zaslona i zadrži ga trenutak. Kutovi miruju dok igra ili video ispunjava zaslon.
+
+Apps
+Aplikacije
+
+Show window previews
+Prikaži pretpreglede prozora
+
+Rest the mouse on an app that's open.
+Zadrži miš na otvorenoj aplikaciji.
+
+Mark the apps that are open
+Označi otvorene aplikacije
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Točke, crte, sjaj ili okvir. Odaberi u Stilovima.
+
+Show open apps that aren't kept in the dock
+Prikaži otvorene aplikacije koje nisu spremljene u dock
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Povlačenjem ikona mijenjaš redoslijed. Zadrži jednu iznad druge za mapu. Odvuci je daleko od docka za uklanjanje ili klikni desnom tipkom za zadržavanje.
+
+Show the menu bar
+Prikaži traku izbornika
+
+24-hour clock
+24-satni prikaz
+
+Show seconds
+Prikaži sekunde
+
+Other apps' tray icons
+Ikone drugih aplikacija na traci
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Klikni « u traci za prikaz ili skrivanje. Isključivanje vrijedi pri sljedećem pokretanju Flipsidea.
+
+The Island
+Otok
+
+Show the Island
+Prikaži Otok
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Mala pilula na vrhu glavnog zaslona. Pojavi se za glazbu i glasnoću. Zadrži miš na njoj da se otvori.
+
+Lyrics
+Tekstovi pjesama
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Prikazuje riječi u ritmu pjesme. Za to šalje naziv, izvođača i trajanje na lrclib.net, besplatnu knjižnicu tekstova. U početku isključeno.
+
+When a device connects
+Kad se uređaj poveže
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad ili bilo što upareno s ovim računalom. Prikazuje naziv i bateriju ako je poznata.
+
+Any device
+Bilo koji uređaj
+
+Apple only
+Samo Apple
+
+Off
+Isključeno
+
+Timer
+Mjerač vremena
+
+Or open search and type “timer 10”.
+Ili otvori pretraživanje i napiši „timer 10”.
+
+Start a timer
+Pokreni mjerač
+
+1 minute
+1 minuta
+
+5 minutes
+5 minuta
+
+10 minutes
+10 minuta
+
+25 minutes
+25 minuta
+
+1 hour
+1 sat
+
+Music
+Glazba
+
+Music wallpapers
+Glazbene pozadine
+
+Eight that move to whatever your PC is playing.
+Osam koje se miču prema onome što računalo svira.
+
+Browse
+Pregledaj
+
+Bars and wallpapers in
+Boja stupaca i pozadina
+
+The colour of everything that moves to music.
+Boja svega što se miče uz glazbu.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Slušaju zvuk koji računalo svira, nikad mikrofon. Ništa se ne snima, ne sprema i ne šalje.
+
+Tiles
+Pločice
+
+Shortcut
+Prečac
+
+Opens search from anywhere.
+Otvara pretraživanje s bilo kojeg mjesta.
+
+Another program is using this shortcut. Try a different one.
+Drugi program koristi taj prečac. Probaj drugi.
+
+Windows key opens search
+Tipka Windows otvara pretraživanje
+
+Tap it on its own. Shortcuts like Win+E still work.
+Dodirni je samu. Prečaci poput Win+E i dalje rade.
+
+Search files
+Traži datoteke
+
+Uses Windows' own index of your user folder.
+Koristi vlastiti indeks sustava Windows za tvoju korisničku mapu.
+
+Search clipboard history
+Traži u povijesti međuspremnika
+
+Only if clipboard history is on in Windows (Win+V).
+Samo ako je povijest međuspremnika uključena u sustavu Windows (Win+V).
+
+Web
+Web
+
+Search with
+Traži pomoću
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Stakleni dock, traka izbornika, kontrolni centar i pretraživanje za Windows 10 i 11.
+
+Welcome screen
+Zaslon dobrodošlice
+
+Set everything up again, and see how it all works.
+Postavi sve ispočetka i pogledaj kako radi.
+
+Open
+Otvori
+
+What's new
+Što je novo
+
+The newest things in Flipside, in moving pictures.
+Najnovije stvari u Flipsideu, u pokretnim slikama.
+
+Show
+Prikaži
+
+Get help, hear about new versions and show off your desktop.
+Potraži pomoć, saznaj za nove verzije i pokaži svoju radnu površinu.
+
+Join
+Pridruži se
+
+Its files
+Njegove datoteke
+
+Your settings and a log. They stay on this PC.
+Tvoje postavke i zapisnik. Ostaju na ovom računalu.
+
+Updates
+Ažuriranja
+
+Newer versions
+Novije verzije
+
+Look for new versions
+Traži nove verzije
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Jednom dnevno pita GitHub koja je verzija najnovija. Ništa se ne instalira dok ne pritisneš Ažuriraj.
+
+Everything Flipside can do that's easy to miss.
+Sve što Flipside može, a lako se previdi.
+
+Point things out
+Upozori me na stvari
+
+A small note about something you haven't used yet. One a day at most.
+Mala poruka o nečemu što još ne koristiš. Najviše jedna dnevno.
+
+Not tried yet
+Još neisprobano
+
+You've used these
+Ovo već koristiš
+
+Not chosen yet
+Još nije odabrano
+
+Show the AI button
+Prikaži gumb AI
+
+In the bar at the top of the screen.
+U traci na vrhu zaslona.
+
+Your AI
+Tvoj AI
+
+Pick who answers your questions.
+Odaberi tko odgovara na tvoja pitanja.
+
+Model
+Model
+
+Bigger models answer better and use up more.
+Veći modeli bolje odgovaraju i troše više.
+
+Checking…
+Provjerava se…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Zasebna besplatna aplikacija. Model biraš klikom na naziv u razgovoru.
+
+Don't have it?
+Nemaš ga?
+
+Get Ollama
+Preuzmi Ollama
+
+Not running
+Nije pokrenuto
+
+Running, no models yet
+Pokrenuto, još nema modela
+
+Ready, 1 model
+Spremno, 1 model
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Ključevi su zaključani šifriranjem sustava Windows pa ih može otvoriti samo tvoj Windows račun na ovom računalu. Ključ se šalje samo tvrtki kojoj pripada.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside ne šalje ništa dok nešto ne pitaš, a tada samo odabranom AI-ju. Ne sprema razgovore, ali ta tvrtka može zadržati ono što pošalješ. Pretplata na Claude ili ChatGPT ne uključuje ključ pa za njih odaberi aplikaciju Claude ili web-stranicu ChatGPT.
+
+Saved
+Spremljeno
+
+Flipside never shows it again.
+Flipside ga više nikad neće prikazati.
+
+Remove
+Ukloni
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+To ne izgleda kao ključ. Kopiraj ga ponovno i zalijepi cijeli.
+
+Windows couldn't save that key.
+Windows nije mogao spremiti ključ.
+
+Paste your key
+Zalijepi svoj ključ
+
+Google gives you a key for free
+Google ti daje ključ besplatno
+
+Make a key
+Izradi ključ
+
+Free use has a daily limit.
+Besplatna uporaba ima dnevno ograničenje.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Izrada je besplatna. Plaćaš svako pitanje, obično vrlo malo.
+
+See them big
+Pogledaj ih velike
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Pregledaj sve preko cijelog zaslona, i one iz aplikacije Wallpaper Engine.
+
+Browse everything on the whole screen.
+Pregledaj sve preko cijelog zaslona.
+
+How a new one arrives
+Kako se pojavi nova
+
+Between Flipside's own wallpapers.
+Između vlastitih pozadina Flipsidea.
+
+Circle
+Krug
+
+Wipe
+Brisanje
+
+Slide
+Klizanje
+
+Fade
+Pretapanje
+
+Motion
+Kretanje
+
+Turn it off to keep the picture still. That also saves power.
+Isključi da slika miruje. Štedi i energiju.
+
+Rest when you're away
+Miruj dok me nema
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Nakon pet minuta bez miša i tipkovnice sve što se miče stane dok se ne vratiš. Ne dok svira glazba ili ide video.
+
+Flowing colours
+Tekuće boje
+
+Handmade
+Ručno rađene
+
+Space
+Svemir
+
+Moves to your music
+Miču se uz tvoju glazbu
+
+Colour of the music ones
+Boja glazbenih pozadina
+
+It can follow the cover of the song that's playing.
+Može pratiti omot pjesme koja svira.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Ove slušaju zvuk koji računalo svira, nikad mikrofon. Ništa se ne snima, ne sprema i ne šalje.
+
+Add a video
+Dodaj video
+
+Choose a video
+Odaberi video
+
+Your videos
+Tvoji videozapisi
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Pozadine idu bez zvuka i pauziraju kad prozor ili igra prekrije zaslon.
+
+From your Wallpaper Engine
+Iz tvojeg Wallpaper Engine
+
+Your Steam wallpapers
+Tvoje pozadine sa Steama
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Prikazane velike, s nazivima. Pokreće ih Wallpaper Engine pa prekidač Kretanje ne djeluje na njih. Sve označeno za odrasle izostavljeno je.
+
+From the cover
+Prema omotu
+
+White
+Bijela
+
+Blue
+Plava
+
+Green
+Zelena
+
+Amber
+Jantarna
+
+Coral
+Koraljna
+
+Pink
+Ružičasta
+
+Violet
+Ljubičasta
+
+Remove from this list
+Ukloni s popisa
+
+Move them around
+Premještaj ih
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Zaključani su na mjestu dok ovo ne uključiš. Povuci ih kamo želiš, a zatim klikni plavu kvačicu.
+
+1 line
+1 redak
+
+Change
+Promijeni
+
+Make your own
+Napravi svoj
+
+Pick what it shows, how big and in which colours.
+Odaberi što prikazuje, koliko je velik i u kojim bojama.
+
+New widget
+Novi widget
+
+My widget
+Moj widget
+
+Day
+Dan
+
+Medium
+Srednji
+
+Time
+Vrijeme
+
+Huge
+Golemi
+
+Date
+Datum
+
+Small
+Mali
+
+Yours
+Tvoji
+
+Ready-made
+Gotovi
+
+Colours
+Boje
+
+Photo
+Fotografija
+
+No photo yet
+Još nema fotografije
+
+Choose
+Odaberi
+
+Focus timer
+Mjerač fokusa
+
+Minutes
+Minute
+
+World clocks
+Svjetski satovi
+
+Middle
+Sredina
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widgeti stoje na pozadini, iza prozora, na glavnom zaslonu. Klikni desnom tipkom za više.
+
+Text
+Tekst
+
+Six letters and digits, like FF8800
+Šest slova i brojki, poput FF8800
+
+Tall
+Visok
+
+Big
+Velik
+
+Name
+Naziv
+
+Shape
+Oblik
+
+In the middle
+U sredini
+
+Or against the left side.
+Ili uz lijevi rub.
+
+Your own words
+Tvoje riječi
+
+Hello
+Bok
+
+Turn lyrics on under Island to see the words.
+Uključi tekstove pjesama pod Otok da vidiš riječi.
+
+Line
+Redak
+
+Up
+Gore
+
+Down
+Dolje
+
+Add a line
+Dodaj redak
+
+Add
+Dodaj
+
+What it shows
+Što prikazuje
+
+Pick a pair
+Odaberi par
+
+Or type your own.
+Ili upiši svoje.
+
+Finished?
+Gotovo?
+
+It's already on your desktop.
+Već je na tvojoj radnoj površini.
+
+Delete
+Izbriši
+
+Done
+Gotovo
+
+Changed your mind?
+Predomislio/la si se?
+
+Puts everything back to how it was before the last setup.
+Vraća sve kako je bilo prije zadnjeg postava.
+
+Go back
+Vrati natrag
+
+Right-click one of yours to remove it.
+Svoj postav uklanjaš desnim klikom.
+
+Keep the way it looks now
+Zadrži sadašnji izgled
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Sprema pozadinu, boje, ikone, dock i widgete.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Postav mijenja pozadinu, svijetli ili tamni način, ikone, dock i widgete. Tvoje aplikacije i sve ostalo ostaju kakvi jesu.
+
+Clear
+Prozirna
+
+Outline
+Obris
+
+Default
+Zadano
+
+Tinted
+Tonirano
+
+Bold
+Podebljano
+
+Pixel
+Piksel
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Krugovi
+
+Dotted
+Točkasto
+
+Squares
+Kvadrati
+
+Hexagons
+Šesterokuti
+
+Flowers
+Cvijeće
+
+After hours
+Nakon radnog vremena
+
+Ink
+Tinta
+
+Sunday paper
+Nedjeljne novine
+
+Glass tiles
+Staklene pločice
+
+Paper
+Papir
+
+Red
+Crvena
+
+Sherbet
+Šerbet
+
+Butter
+Maslac
+
+Mint
+Menta
+
+Rose
+Ruža
+
+Lilac
+Jorgovan
+
+Deep end
+Duboka voda
+
+Navy
+Mornarska
+
+Record shop
+Trgovina ploča
+
+Greenhouse
+Staklenik
+
+Forest
+Šuma
+
+Arcade
+Igraonica
+
+Far out
+Jako daleko
+
+Bare
+Golo
+
+No tile
+Bez pločice
+
+Late shift
+Noćna smjena
+
+Glow
+Sjaj
+
+Rings
+Prstenovi
+
+Black
+Crna
+
+Cartridge
+Kazeta
+
+Lines
+Crte
+
+Typewriter
+Pisaći stroj
+
+Soft play
+Mekana igra
+
+Minimal
+Minimalno
+
+Friendly
+Prijateljsko
+
+Cover
+Omot
+
+Dots
+Točke
+
+Before
+Prije
+
+Go back to how it was
+Vrati kako je bilo
+
+Save this one…
+Spremi ovaj…
+
+Drops
+Kapi
+
+Leaves
+Listovi
+
+Frame
+Okvir
+
+Roman
+Rimsko
+
+Digital
+Digitalno
+
+Clean
+Čisto
+
+Bookish
+Knjiško
+
+Handwritten
+Rukopis
+
+Comic
+Strip
+
+Style
+Stil
+
+Colour
+Boja
+
+No colour
+Bez boje
+
+Corners
+Kutovi
+
+Square to round.
+Od četvrtastih do okruglih.
+
+Surprise me
+Iznenadi me
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Složi novi izgled. Pozadina i widgeti ostaju gdje jesu.
+
+Back to normal
+Natrag na normalno
+
+Every style on this page, the way Flipside comes.
+Svi stilovi na ovoj stranici, onako kako Flipside dolazi.
+
+Reset
+Vrati na početno
+
+Icons
+Ikone
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Točkasto, Obris i Mono pokazuju boje kad je miš na njima.
+
+Rounded
+Zaobljeno
+
+For the Tinted style.
+Za stil Tonirano.
+
+Stretch across the screen
+Rastegni preko cijelog zaslona
+
+From one side to the other, like a taskbar.
+Od jednog do drugog ruba, kao programska traka.
+
+Open apps
+Otvorene aplikacije
+
+Mark
+Oznaka
+
+Turned off right now. Picking one turns them back on.
+Sada isključeno. Ako odabereš jednu, opet se uključi.
+
+Black or white, whichever shows best
+Crna ili bijela, ovisno što se bolje vidi
+
+Top bar
+Gornja traka
+
+Not for Shade or None.
+Ne za Sjenu ili Ništa.
+
+Cover takes its colour from the song that's playing.
+Omot uzima boju iz pjesme koja svira.
+
+Always dark enough to read.
+Uvijek dovoljno tamno za čitanje.
+
+Widgets you've given their own colours keep them.
+Widgeti kojima su zadane vlastite boje zadržavaju ih.
+
+Clock
+Sat
+
+Menus, search and control centre
+Izbornici, pretraživanje i kontrolni centar
+
+Letters
+Slova
+
+Font
+Font
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Svijetli i tamni način te prozirnost stakla nalaze se u Izgledu. Cijeli izgled spremi u Postavima.
+
+The time on a glass dial.
+Vrijeme na staklenom brojčaniku.
+
+PC stats
+Stanje računala
+
+Processor, memory and storage.
+Procesor, memorija i pohrana.
+
+Calendar
+Kalendar
+
+Today and the month around it.
+Danas i mjesec oko njega.
+
+Now playing
+Sada svira
+
+The song, its cover and buttons, with bars that follow the sound.
+Pjesma, omot i gumbi, sa stupcima koji prate zvuk.
+
+The words, in time with the song.
+Riječi, u ritmu pjesme.
+
+Visualizer
+Vizualizator
+
+Just the bars, moving to your music.
+Samo stupci koji se miču uz tvoju glazbu.
+
+Click to start. Scroll on it to change the minutes.
+Klikni za početak. Kotačićem na njemu mijenjaš minute.
+
+The time in three places.
+Vrijeme na tri mjesta.
+
+One of your pictures, on your desktop.
+Jedna od tvojih slika na radnoj površini.
+
+Processor
+Procesor
+
+Memory
+Memorija
+
+Storage
+Pohrana
+
+Done editing
+Završi uređivanje
+
+Edit widgets
+Uredi widgete
+
+Hide this widget
+Sakrij ovaj widget
+
+Put widgets back in the corner
+Vrati widgete u kut
+
+Widget Settings…
+Postavke widgeta…
+
+Sky
+Nebo
+
+Your own
+Vlastito
+
+Square
+Kvadrat
+
+Wide
+Širok
+
+Music bars
+Glazbeni stupci
+
+Nothing playing
+Ništa ne svira
+
+Play something in any app
+Pusti nešto u bilo kojoj aplikaciji
+
+Lyrics are off
+Tekstovi pjesama su isključeni
+
+This player doesn't say where it is
+Ovaj svirač ne javlja gdje je
+
+Asks lrclib.net for the words of each song
+Od lrclib.net traži riječi svake pjesme
+
+Turn on
+Uključi
+
+Click to stop
+Klikni za zaustavljanje
+
+min focus
+min fokusa
+
+Tomorrow
+Sutra
+
+Yesterday
+Jučer
+
+Today
+Danas
+
+Click to choose a photo
+Klikni za odabir fotografije
+
+That photo isn't there any more
+Te fotografije više nema
+
+Choose a photo
+Odaberi fotografiju
+
+Time with seconds
+Vrijeme sa sekundama
+
+Greeting
+Pozdrav
+
+Battery
+Baterija
+
+Song
+Pjesma
+
+Artist
+Izvođač
+
+Large
+Veliko
+
+Good night
+Laku noć
+
+Good morning
+Dobro jutro
+
+Good afternoon
+Dobar dan
+
+Good evening
+Dobra večer
+
+Plugged in
+Na punjaču
+
+No timer
+Nema mjerača
+
+Empty
+Prazno
+
+Choose a photo…
+Odaberi fotografiju…
+
+Change this widget…
+Promijeni ovaj widget…
+
+Colour…
+Boja…
+
+Your own…
+Vlastito…
+
+Bluetooth
+Bluetooth
+
+Network
+Mreža
+
+Now Playing
+Sada svira
+
+Dark Mode
+Tamni način
+
+Night Light
+Noćno svjetlo
+
+Second Screen
+Drugi zaslon
+
+Screenshot
+Snimka zaslona
+
+Screen Recording
+Snimanje zaslona
+
+Keep Awake
+Ostani budan
+
+Focus
+Fokus
+
+Display
+Zaslon
+
+Sound
+Zvuk
+
+Not available
+Nije dostupno
+
+On
+Uključeno
+
+This screen can't be dimmed from Windows
+Ovaj zaslon ne može se zatamniti iz sustava Windows
+
+Edit Controls
+Uredi kontrole
+
+Not Playing
+Ne svira
+
+No paired devices
+Nema uparenih uređaja
+
+Bluetooth is off
+Bluetooth je isključen
+
+Bluetooth Settings…
+Postavke Bluetootha…
+
+Output
+Izlaz
+
+Looking for speakers…
+Traže se zvučnici…
+
+Play something and it shows up here
+Pusti nešto i pojavit će se ovdje
+
+Time's up
+Vrijeme je isteklo
+
+Again
+Ponovno
+
+Stop
+Zaustavi
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Ovaj svirač ne javlja gdje je u pjesmi
+
+Stop the timer
+Zaustavi mjerač
+
+Music wallpapers…
+Glazbene pozadine…
+
+Hide the Island
+Sakrij Otok
+
+Island Settings…
+Postavke Otoka…
+
+Connected
+Povezano
+
+Case
+Kutija
+
+Empty Recycle Bin…
+Isprazni koš za smeće…
+
+Rename…
+Preimenuj…
+
+Take it apart
+Rastavi mapu
+
+Remove from Dock
+Ukloni iz docka
+
+Keep in Dock
+Zadrži u docku
+
+Put in a folder…
+Stavi u mapu…
+
+New folder
+Nova mapa
+
+Show in File Explorer
+Prikaži u Eksploreru za datoteke
+
+Dock Settings…
+Postavke docka…
+
+Take out of the folder
+Izvadi iz mape
+
+Name this folder
+Imenuj ovu mapu
+
+Cancel
+Odustani
+
+Settings
+Postavke
+
+Files
+Datoteke
+
+Actions
+Radnje
+
+Default apps
+Zadane aplikacije
+
+Browser, music, player
+Preglednik, glazba, svirač
+
+Resolution, scale, HDR
+Razlučivost, skaliranje, HDR
+
+Sound settings
+Postavke zvuka
+
+Speakers, microphone
+Zvučnici, mikrofon
+
+Wi-Fi settings
+Postavke Wi-Fi mreže
+
+Networks
+Mreže
+
+Bluetooth & devices
+Bluetooth i uređaji
+
+Headphones, mice, phones
+Slušalice, miševi, telefoni
+
+Background
+Pozadinska slika
+
+Dark mode, accent
+Tamni način, boja isticanja
+
+Themes
+Teme
+
+Windows themes
+Teme sustava Windows
+
+Lock screen
+Zaključani zaslon
+
+Picture, status
+Slika, status
+
+Taskbar
+Programska traka
+
+Icons, behaviour
+Ikone, ponašanje
+
+Start menu
+Izbornik Start
+
+Layout, folders
+Raspored, mape
+
+Installed apps
+Instalirane aplikacije
+
+Uninstall, change
+Deinstaliraj, promijeni
+
+Startup apps
+Aplikacije pri pokretanju
+
+What opens at sign-in
+Što se otvara pri prijavi
+
+Windows Update
+Windows Update
+
+Get updates
+Preuzmi ažuriranja
+
+Free up space
+Oslobodi prostor
+
+Notifications
+Obavijesti
+
+Alerts, do not disturb
+Upozorenja, ne ometaj
+
+Power
+Napajanje
+
+Screen and sleep times
+Vrijeme zaslona i mirovanja
+
+Mouse
+Miš
+
+Speed, buttons
+Brzina, tipke
+
+Keyboard
+Tipkovnica
+
+Typing, shortcuts
+Tipkanje, prečaci
+
+Date & time
+Datum i vrijeme
+
+Time zone, clock
+Vremenska zona, sat
+
+Region, keyboards
+Regija, tipkovnice
+
+Accounts
+Računi
+
+Your info
+Tvoji podaci
+
+Privacy
+Privatnost
+
+Permissions
+Dozvole
+
+Gaming
+Igranje
+
+Game mode, captures
+Način igre, snimke
+
+Night light settings
+Postavke noćnog svjetla
+
+Warmer colours
+Toplije boje
+
+Multitasking
+Višezadaćnost
+
+Snap, desktops
+Prianjanje, radne površine
+
+About this PC
+O ovom računalu
+
+Specs, name
+Specifikacije, naziv
+
+Troubleshoot
+Rješavanje problema
+
+Fix problems
+Popravi probleme
+
+Fonts
+Fontovi
+
+Add and view fonts
+Dodaj i pogledaj fontove
+
+Accessibility
+Pristupačnost
+
+Text size, contrast
+Veličina teksta, kontrast
+
+Printers & scanners
+Pisači i skeneri
+
+Add a printer
+Dodaj pisač
+
+Private networks
+Privatne mreže
+
+Switch light and dark
+Prebaci između svijetlog i tamnog
+
+Warmer screen colours
+Toplije boje zaslona
+
+Lock this PC
+Zaključaj ovo računalo
+
+Put this PC to sleep
+Stavi računalo u mirovanje
+
+Stop this PC sleeping, or let it sleep again
+Ne daj računalu da zaspi, ili mu opet dopusti
+
+Restart
+Ponovno pokreni
+
+Asks first
+Prvo pita
+
+Shut Down
+Isključi
+
+Empty Recycle Bin
+Isprazni koš za smeće
+
+Capture part of the screen
+Snimi dio zaslona
+
+Record Screen
+Snimi zaslon
+
+Record a video
+Snimi video
+
+Hide every window
+Sakrij sve prozore
+
+See everything that's open
+Pogledaj sve što je otvoreno
+
+Mute
+Isključi zvuk
+
+Turn sound on or off
+Uključi ili isključi zvuk
+
+Play or Pause
+Pokreni ili pauziraj
+
+Control your music
+Upravljaj glazbom
+
+Next Track
+Sljedeća pjesma
+
+Skip this song
+Preskoči ovu pjesmu
+
+5 Minute Timer
+Mjerač od 5 minuta
+
+Counts down at the top
+Odbrojava na vrhu
+
+10 Minute Timer
+Mjerač od 10 minuta
+
+25 Minute Timer
+Mjerač od 25 minuta
+
+Stop Timer
+Zaustavi mjerač
+
+Ends the countdown
+Završava odbrojavanje
+
+Wallpapers
+Pozadine
+
+Browse them on the whole screen
+Pregledaj ih preko cijelog zaslona
+
+Change the whole look with one click
+Promijeni cijeli izgled jednim klikom
+
+Undo Setup
+Poništi postav
+
+Go back to how your desktop was
+Vrati radnu površinu kakva je bila
+
+Put things on your desktop, or make your own
+Stavi stvari na radnu površinu ili napravi svoje
+
+Show or hide the words of songs
+Prikaži ili sakrij riječi pjesama
+
+Focus Timer
+Mjerač fokusa
+
+Starts the minutes you picked for the focus widget
+Pokreće minute odabrane za widget fokusa
+
+Look, dock and bar
+Izgled, dock i traka
+
+Bring back the normal taskbar
+Vrati uobičajenu programsku traku
+
+Setup, changes the whole look
+Postav, mijenja cijeli izgled
+
+Calculator · Press Enter to copy
+Kalkulator · Enter za kopiranje
+
+Timer · Press Enter to start
+Mjerač · Enter za početak
+
+Web · Your browser
+Web · Tvoj preglednik
+
+App
+Aplikacija
+
+Search apps
+Traži aplikacije
+
+Run
+Pokreni
+
+Moving
+Pokretne
+
+Your Windows wallpaper
+Tvoja Windows pozadina
+
+Picture
+Slika
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Pitamo Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Pojavljuje se postupno jer je prikazuje sam Wallpaper Engine
+
+Next kind
+Sljedeća vrsta
+
+Use it
+Koristi
+
+Close
+Zatvori
+
+Silk
+Svila
+
+Tide
+Plima
+
+Dunes
+Dine
+
+Fern
+Paprat
+
+Petals
+Latice
+
+Graphite
+Grafit
+
+Cut paper
+Izrezani papir
+
+Marbled ink
+Mramorirana tinta
+
+Retro print
+Retro tisak
+
+Black hole
+Crna rupa
+
+Galaxy
+Galaksija
+
+Eclipse
+Pomrčina
+
+Bars
+Stupci
+
+Dot matrix
+Točkasta matrica
+
+Ring
+Prsten
+
+Wave
+Val
+
+Ridges
+Grebeni
+
+Record
+Ploča
+
+Ripples
+Mreškanje
+
+Skyline
+Obris grada
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine je nije htio prikazati. Otvori Wallpaper Engine i odaberi je ondje.
+
+This wallpaper couldn't be shown.
+Ova se pozadina nije mogla prikazati.
+
+That video isn't there any more.
+Tog videozapisa više nema.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows ne može reproducirati ovaj video. Probaj MP4 (H.264).
+
+There's no picture in this video.
+U ovom videozapisu nema slike.
+
+Top left
+Gore lijevo
+
+Top right
+Gore desno
+
+Bottom left
+Dolje lijevo
+
+Bottom right
+Dolje desno
+
+All apps
+Sve aplikacije
+
+Show the desktop
+Prikaži radnu površinu
+
+All open windows
+Svi otvoreni prozori
+
+Lock the PC
+Zaključaj računalo
+
+Push your mouse into the glowing corner
+Gurni miš u kut koji svijetli
+
+Skip
+Preskoči
+
+That's a hot corner!
+To je aktivni kut!
+
+You're all set
+Sve je spremno
+
+Set more corners
+Postavi još kutova
+
+Looking for the lyrics…
+Traži se tekst pjesme…
+
+No timed lyrics for this one
+Za ovu nema vremenski usklađenog teksta
+
+Looking…
+Traži se…
+
+You have the newest version.
+Imaš najnoviju verziju.
+
+Restarting…
+Ponovno se pokreće…
+
+See if there's a newer Flipside.
+Provjeri postoji li noviji Flipside.
+
+Update
+Ažuriraj
+
+Check
+Provjeri
+
+A new version
+Nova verzija
+
+Couldn't reach GitHub. Try again later.
+GitHub nije dostupan. Pokušaj kasnije.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside ne može mijenjati datoteke u svojoj mapi. Preuzmi novu verziju s GitHuba.
+
+The download came through damaged, so nothing was changed. Try again.
+Preuzimanje je stiglo oštećeno pa ništa nije promijenjeno. Pokušaj ponovno.
+
+The download stopped, so nothing was changed. Try again.
+Preuzimanje je stalo pa ništa nije promijenjeno. Pokušaj ponovno.
+
+Flipside will be back in a moment.
+Flipside se vraća za trenutak.
+
+The update didn't work
+Ažuriranje nije uspjelo
+
+Would you like to update?
+Želiš li ažurirati?
+
+All your settings are just how you left them.
+Sve su postavke točno kako su bile.
+
+Not now
+Ne sada
+
+Yes, update
+Da, ažuriraj
+
+Open GitHub
+Otvori GitHub
+
+Nice
+Super
+
+What's new in Flipside
+Što je novo u Flipsideu
+
+Welcome to Flipside
+Dobro došli u Flipside
+
+Continue
+Nastavi
+
+Start using Flipside
+Počni koristiti Flipside
+
+How do you want it laid out?
+Kako želiš da bude posloženo?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Odaberi jedno i gledaj kako se zaslon mijenja. Kasnije možeš promijeniti u Postavkama.
+
+Dock and top bar
+Dock i gornja traka
+
+The full Flipside look
+Potpuni izgled Flipsidea
+
+Just the dock
+Samo dock
+
+Nothing at the top
+Ništa na vrhu
+
+Just the top bar
+Samo gornja traka
+
+Keeps the Windows taskbar
+Zadržava programsku traku sustava Windows
+
+Show it on
+Prikaži na
+
+Every monitor
+Svim monitorima
+
+My main monitor only
+Samo na glavnom monitoru
+
+It comes straight back if you quit Flipside.
+Vraća se odmah ako zatvoriš Flipside.
+
+Your dock
+Tvoj dock
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Odabran je raspored bez docka pa ovdje nema što namjestiti.
+
+Show the dock after all
+Ipak prikaži dock
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Sada je na dnu zaslona. Pomiči ovo i gledaj ga, a zatim prijeđi mišem preko njega.
+
+How much icons grow
+Koliko ikone narastu
+
+When your mouse is over them.
+Kad je miš iznad njih.
+
+Show open windows
+Prikaži otvorene prozore
+
+Small live pictures when you hover over an app.
+Male slike uživo kad prijeđeš preko aplikacije.
+
+The Island and widgets
+Otok i widgeti
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widgeti stoje na pozadini, iza prozora, pa ćeš ih vidjeti kad ovdje završiš.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Pilula na vrhu koja se pojavi za glazbu, glasnoću i mjerače. Zadrži miš na njoj da se otvori. Za mjerač otvori pretraživanje i napiši „timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Zaključani su na mjestu. Uključi ovo da ih možeš povlačiti kad ovdje završiš, a zatim klikni plavu kvačicu da ih opet zaključaš.
+
+Pick your look
+Odaberi svoj izgled
+
+This changes the dock, the menus and every panel.
+Ovo mijenja dock, izbornike i svaku ploču.
+
+Changes Windows and your apps too.
+Mijenja i Windows i tvoje aplikacije.
+
+Icon colour
+Boja ikona
+
+Sound and everyday things
+Zvuk i svakodnevne stvari
+
+The volume changes as you move it.
+Glasnoća se mijenja dok povlačiš.
+
+Volume
+Glasnoća
+
+Shortcuts like Win+E still work.
+Prečaci poput Win+E i dalje rade.
+
+Red closes, yellow minimises, green fills the screen.
+Crveni zatvara, žuti minimizira, zeleni ispunjava zaslon.
+
+Windows pour into the dock
+Prozori se slijevaju u dock
+
+When you open, close or minimise them.
+Kad ih otvoriš, zatvoriš ili minimiziraš.
+
+How to use it
+Kako se koristi
+
+Try them now if you like. Click anywhere else to close what opens.
+Isprobaj odmah ako želiš. Klikni bilo gdje drugdje za zatvaranje onoga što se otvori.
+
+Tap the Windows key
+Dodirni tipku Windows
+
+Click the magnifying glass at the top
+Klikni povećalo na vrhu
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Klikni aplikaciju za otvaranje, ponovno za minimiziranje. Povuci za preslagivanje, desni klik za više.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Izbornici lijevo pripadaju aplikaciji koju koristiš. Glazba, glasnoća i sat su desno.
+
+Control centre
+Kontrolni centar
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Dva mala prekidača pokraj sata. Zvuk, svjetlina, tamni način i snimke zaslona.
+
+Window buttons
+Gumbi prozora
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Desno na svakom prozoru. Crveni ga zatvara, žuti minimizira, zeleni ispunjava zaslon.
+
+Ask an AI
+Pitaj AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Odaberi Claude, ChatGPT, Gemini, Muse ili onaj koji radi na tvojem računalu. Ništa se ne šalje dok ne pitaš.
+
+Settings and quitting
+Postavke i zatvaranje
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Potraži "Flipside" za Postavke ili "Zatvori Flipside" da vratiš uobičajeni Windows.
+
+This is what it looks like once you've picked one.
+Ovako izgleda kad odabereš jedan.
+
+Easiest
+Najlakše
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Aplikacija Claude ili web-stranica ChatGPT. Pitanje se ondje otvori, spremno za slanje.
+
+Free, right in the bar
+Besplatno, odmah u traci
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini s besplatnim ključem od Googlea ili Ollama, koja radi na tvojem računalu.
+
+With your own API key
+S vlastitim API ključem
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT ili Muse u traci. Njima plaćaš ono što potrošiš.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Klikni Dodaj AI u gornjoj traci za odabir. Možeš i preskočiti.
+
+Ask your AI
+Pitaj svoj AI
+
+Allow user tracking?
+Dopustiti praćenje korisnika?
+
+It shows the person who makes Flipside how many people are using it.
+Pokazuje autoru Flipsidea koliko ga ljudi koristi.
+
+What it sends
+Što šalje
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Da je Flipside uključen, jednom u deset minuta, s verzijom i nasumičnim kodom koji se mijenja pri svakom pokretanju.
+
+What it never sends
+Što nikad ne šalje
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Tvoje ime, datoteke ili bilo što što radiš na računalu. Tvoja internetska adresa ne sprema se.
+
+Yes, allow
+Da, dopusti
+
+No thanks
+Ne, hvala
+
+You can change this any time in Settings, under About.
+To uvijek možeš promijeniti u Postavkama, pod O aplikaciji.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Klikni ikonu Flipside gore lijevo za Postavke ili za zatvaranje i povratak na uobičajeni Windows.\nOvo opet možeš vidjeti u Postavkama, pod O aplikaciji.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Potraži "Flipside" za otvaranje Postavki ili "Zatvori Flipside" za povratak na uobičajeni Windows.\nOvo opet možeš vidjeti u Postavkama, pod O aplikaciji.
+
+It didn't send. Check your internet and try again.
+Nije poslano. Provjeri internet i pokušaj ponovno.
+
+Your complaint
+Tvoja pritužba
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Šalje ono što napišeš, verziju Flipsidea i verziju sustava Windows. Ne upisuj imena, lozinke ni išta privatno.
+
+Send
+Pošalji
+
+Write a few words first.
+Prvo napiši nekoliko riječi.
+
+Sending…
+Šalje se…
+
+Something wrong?
+Nešto nije u redu?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Reci autoru Flipsidea. Sve se pročita, ali odavde se ne može odgovoriti.
+
+Complaints
+Pritužbe
+
+Test
+Test
+
+Server and Clients
+Poslužitelj i klijenti
+
+Find in All Scripts
+Pronađi u svim skriptama
+
+Recent places
+Nedavna mjesta
+
+Play
+Pokreni
+
+Play or Stop
+Pokreni ili zaustavi
+
+Pause
+Pauza
+
+Next Frame
+Sljedeća sličica
+
+Build Settings…
+Postavke izrade…
+
+Build and Run
+Izradi i pokreni
+
+Recent projects
+Nedavni projekti
+
+Start Debugging
+Pokreni ispravljanje pogrešaka
+
+Run Without Debugging
+Pokreni bez ispravljanja pogrešaka
+
+Command Palette…
+Paleta naredbi…
+
+Go to File…
+Idi na datoteku…
+
+Find in All Files
+Pronađi u svim datotekama
+
+Render
+Render
+
+Render Image
+Renderiraj sliku
+
+Render Animation
+Renderiraj animaciju
+
+Play Animation
+Pokreni animaciju
+
+Recent files
+Nedavne datoteke
+
+Speakers
+Zvučnici
+
+Not connected
+Nije povezano
+
+Data
+Podaci
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Trajno izbrisati sve iz koša za smeće? To se ne može poništiti.
+
+Restart your PC now? Save your work first.
+Ponovno pokrenuti računalo? Prvo spremi svoj rad.
+
+Shut down your PC now? Save your work first.
+Isključiti računalo? Prvo spremi svoj rad.
+
+Stopped.
+Zaustavljeno.
+
+Choose your AI
+Odaberi svoj AI
+
+Switch AI
+Promijeni AI
+
+Try again
+Pokušaj ponovno
+
+Settings, AI
+Postavke, AI
+
+AI settings
+Postavke AI-ja
+
+Google gives you one free.
+Google ti daje jedan besplatno.
+
+Making one is free, then you pay for what you use.
+Izrada je besplatna, zatim plaćaš ono što potrošiš.
+
+Add key
+Dodaj ključ
+
+Ask, and it opens in Claude
+Pitaj i otvorit će se u Claudeu
+
+Ask, and it opens in ChatGPT
+Pitaj i otvorit će se u ChatGPT-u
+
+Claude app
+Aplikacija Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Besplatno, bez ključa. Otvara tvoje pitanje u aplikaciji ili na web-stranici Claude.
+
+ChatGPT website
+Web-stranica ChatGPT
+
+Free, no key. Opens your question in your browser.
+Besplatno, bez ključa. Otvara tvoje pitanje u pregledniku.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Besplatno, bez ključa. Radi na tvojem računalu pa ništa ne odlazi s njega.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Treba ključ. Google ima besplatnu razinu i ono što ondje upišeš može koristiti za poboljšanje svojih proizvoda.
+
+Get a key
+Nabavi ključ
+
+Needs an API key. You pay Anthropic for what you use.
+Treba API ključ. Tvrtki Anthropic plaćaš ono što potrošiš.
+
+Needs an API key. You pay OpenAI for what you use.
+Treba API ključ. Tvrtki OpenAI plaćaš ono što potrošiš.
+
+Needs an API key. You pay Meta for what you use.
+Treba API ključ. Tvrtki Meta plaćaš ono što potrošiš.
+
+Counting
+Brojanje
+
+Count me
+Ubroji i mene
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Pokazuje autoru Flipsidea da je uključen još jedan primjerak i koja verzija. Nikad ne govori tko si.
+
+left
+lijevi
+
+right
+desni
+
+bottom
+donji
+
+top left
+gornji lijevi
+
+top right
+gornji desni
+
+bottom left
+donji lijevi
+
+bottom right
+donji desni
+
+Folder
+Mapa
+
+Speaks your language
+Govori tvoj jezik
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Odaberi ga u Postavkama, pod Općenito. A jednom dnevno mala poruka pokaže nešto što još ne koristiš.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Postavi odjednom mijenjaju pozadinu, boje, ikone, dock i widgete. Nalaze se u Postavkama, pod Postavi, a natrag se možeš vratiti kad god želiš.
+
+Make every part your own
+Svaki dio napravi svojim
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Jedanaest stilova ikona, osam oblika i zasebni stilovi za dock, gornju traku, Otok, widgete, sat i font. Postavke, zatim Stilovi.
+
+See your wallpapers big
+Pogledaj svoje pozadine velike
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Klikni logotip Flipside, zatim Pozadine. Ondje su i one iz aplikacije Wallpaper Engine, ako je imaš.
+
+Says hello to your AirPods
+Pozdravlja tvoje AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Kad se povežu AirPods, iPhone ili bilo što upareno, Otok to pokaže, s baterijom ako je poznata. Postavke, zatim Otok.
+
+Lyrics, and wallpapers that hear music
+Tekstovi pjesama i pozadine koje čuju glazbu
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Zadrži miš na Otoku za cijeli svirač. Tekstovi su isključeni dok ih ne uključiš. Osam novih pozadina miče se uz tvoju glazbu.
+
+Make your own widgets
+Napravi vlastite widgete
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Odaberi što prikazuju i svakome daj njegove boje. Tu su i Sada svira, mjerač fokusa, svjetski satovi i fotografija.
+
+Dotted icons and folders
+Točkaste ikone i mape
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Točkaste ikone pod mišem zasvijetle u punim bojama. Povuci jednu aplikaciju na drugu u docku za mapu.
+
+For people who make things
+Za one koji nešto stvaraju
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender i VS Code dobivaju svoj izbornik u gornjoj traci. Klikni ih desnom tipkom u docku za zadnje projekte.
+
+AI
+AI
+
+Search languages
+Traži jezike
+
+No language with that name.
+Nema jezika s tim nazivom.
+
+Choose your language
+Odaberi svoj jezik
+
+You can change it later in Settings, under General.
+Kasnije ga možeš promijeniti u Postavkama, pod Općenito.
+
+Write a script that says hello
+Napiši skriptu koja kaže bok
+
+Here's one in Python:
+Evo jedne u Pythonu:
+
+Save it as *hello.py*, then run it.
+Spremi je kao *hello.py*, a zatim pokreni.
+
+Save it as hello.py, then run it.
+Spremi je kao hello.py, a zatim pokreni.
+
+Example, not a real answer
+Primjer, nije pravi odgovor
+
+Got an idea for dinner tonight?
+Imaš li ideju za večeru?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Što kažeš na *tjesteninu s maslacem i češnjakom*? Traje oko 15 minuta, a većinu sastojaka vjerojatno već imaš.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Što kažeš na tjesteninu s maslacem i češnjakom? Traje oko 15 minuta, a većinu sastojaka vjerojatno već imaš.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Gurni miš u {0} kut kad god želiš za „{1}”. Promijeni u Postavkama, zatim Radna površina i dock.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Sada je uz {0} rub zaslona. Pomiči ovo i gledaj ga, a zatim prijeđi mišem preko njega.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Idi do kraja na {0} rub zaslona i zadrži miš trenutak.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} je spremna. To je beta pa može imati poneku pogrešku.
+
+Push your mouse to the {0} edge to bring it back.
+Gurni miš na {0} rub da ga vratiš.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} prvo treba ključ. Dodaj ga u Postavkama, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} je spremna. Tvoje postavke ostaju kakve jesu.
+
+{0}, then type an app, a file or a setting.
+{0}, zatim upiši aplikaciju, datoteku ili postavku.
+
+{0} needs a key before it can answer here. 
+{0} treba ključ prije nego što može ovdje odgovarati. 
+
+Tap the Windows key or press {0}
+Dodirni tipku Windows ili {0}
+
+What should the {0} corner do?
+Što neka radi {0} kut?
+
+Search “{0}” on the web
+Traži „{0}” na webu
+
+Windows Settings · {0}
+Postavke sustava Windows · {0}
+
+Clipboard · Copied {0}
+Međuspremnik · Kopirano {0}
+
+Updated to version {0}
+Ažurirano na verziju {0}
+
+You have {0} monitors.
+Broj tvojih monitora: {0}.
+
+Start a timer for {0}
+Pokreni mjerač na {0}
+
+You've tried {0} of {1}
+Isprobano {0} od {1}
+
+Downloading {0}… {1}%
+Preuzima se {0}… {1} %
+
+Folder · {0} items
+Mapa · stavki: {0}
+
+Ready, {0} models
+Spremno, modela: {0}
+
+Close {0} Windows
+Zatvori prozore ({0})
+
+Downloading {0}
+Preuzima se {0}
+
+Processor {0}%
+Procesor {0} %
+
+{0} is out now
+Izašla je verzija {0}
+
+You're on {0}
+Imaš verziju {0}
+
+Storage {0}%
+Pohrana {0} %
+
+Battery {0}%
+Baterija {0} %
+
+Action · {0}
+Radnja · {0}
+
+Starting {0}
+Pokreće se {0}
+
+Version {0}
+Verzija {0}
+
+Memory {0}%
+Memorija {0} %
+
+{0} minutes
+{0} min
+
+{0} widget
+Widget {0}
+
+{0} lines
+Redaka: {0}
+
+Press {0}
+Pritisni {0}
+
+Hide {0}
+Sakrij {0}
+
+Quit {0}
+Zatvori {0}
+
+Line {0}
+Redak {0}
+
+{0} key
+Ključ {0}
+
+{0} of {1}
+{0} od {1}
+
+Ask {0}
+Pitaj {0}
+
+—  {0}
+—  {0}

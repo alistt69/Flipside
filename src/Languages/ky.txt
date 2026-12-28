@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Айнек
+
+Frosted
+Күңүрт
+
+Pills
+Капсула
+
+Shade
+Көлөкө
+
+None
+Эч бири
+
+Solid
+Туташ
+
+Desktop
+Иш столу
+
+File
+Файл
+
+Edit
+Оңдоо
+
+View
+Көрүнүш
+
+Go
+Өтүү
+
+Window
+Терезе
+
+Add AI
+ЖИ кошуу
+
+Update Flipside…
+Flipside’ды жаңыртуу…
+
+About Flipside
+Flipside жөнүндө
+
+About
+Маалымат
+
+Wallpapers…
+Тушкагаздар…
+
+Setups…
+Топтомдор…
+
+Settings…
+Жөндөөлөр…
+
+Appearance
+Сырткы көрүнүш
+
+Report a problem…
+Көйгөй тууралуу кабарлоо…
+
+Windows Settings…
+Windows жөндөөлөрү…
+
+Task Manager
+Тапшырма башкаргыч
+
+Sleep
+Уйку
+
+Restart…
+Кайра жүргүзүү…
+
+Shut Down…
+Өчүрүү…
+
+Lock Screen
+Экранды кулпулоо
+
+Quit Flipside
+Flipside’дан чыгуу
+
+New Window
+Жаңы терезе
+
+Show Desktop
+Иш столун көрсөтүү
+
+New
+Жаңы
+
+New Tab
+Жаңы өтмөк
+
+Open…
+Ачуу…
+
+Save
+Сактоо
+
+Print…
+Басып чыгаруу…
+
+Close Window
+Терезени жабуу
+
+Undo
+Артка кайтаруу
+
+Redo
+Кайталоо
+
+Cut
+Кесүү
+
+Copy
+Көчүрүү
+
+Paste
+Чаптоо
+
+Select All
+Баарын тандоо
+
+Find…
+Табуу…
+
+Emoji & Symbols
+Эмодзи жана белгилер
+
+Zoom In
+Чоңойтуу
+
+Zoom Out
+Кичирейтүү
+
+Actual Size
+Чыныгы өлчөм
+
+Reload
+Кайра жүктөө
+
+Full Screen
+Толук экран
+
+All Windows
+Бардык терезелер
+
+Back
+Артка
+
+Forward
+Алдыга
+
+Home
+Башкы бет
+
+Documents
+Документтер
+
+Downloads
+Жүктөлгөндөр
+
+Pictures
+Сүрөттөр
+
+This PC
+Бул компьютер
+
+Recycle Bin
+Себет
+
+Minimise
+Түрүү
+
+Restore Size
+Өлчөмүн калыбына келтирүү
+
+Fill Screen
+Экранды толтуруу
+
+Left Half
+Сол жарымы
+
+Right Half
+Оң жарымы
+
+Try it
+Байкап көр
+
+Wallpapers that move
+Кыймылдаган тушкагаздар
+
+Twenty of them, and some dance to your music.
+Жыйырмасы бар, айрымдары музыкаңа бийлейт.
+
+Pick one
+Бирин танда
+
+Search everything
+Каалаганыңды изде
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Windows баскычын басып, жаза башта. Колдонмолор, файлдар, жөндөөлөр баары чыгат.
+
+Peek at open windows
+Ачык терезелерге көз сал
+
+Rest your mouse on an app in the dock to see its windows live.
+Чычканды доктогу колдонмонун үстүндө кармасаң, терезелери түз көрүнөт.
+
+Wi-Fi, sound and brightness
+Wi-Fi, үн жана жарыктык
+
+They're all behind this button, with dark mode and screenshots.
+Баары ушул баскычтын артында, караңгы режим жана скриншоттор менен.
+
+Open it
+Ачуу
+
+A whole new look in one click
+Бир чыкылдатуу менен таптакыр жаңы көрүнүш
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Топтом тушкагазды, сүрөтчөлөрдү, докту жана виджеттерди чогуу өзгөртөт.
+
+See them
+Көрүү
+
+Setups
+Топтомдор
+
+Set a timer by typing
+Жазып таймер кой
+
+Open search and type “timer 10” for ten minutes.
+Издөөнү ачып, он мүнөткө “timer 10” деп жаз.
+
+Put a clock on your desktop
+Иш столуна саат кой
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Же календарь, сүрөт, компьютердин абалы, же өзүң жасаганды.
+
+Choose widgets
+Виджет тандоо
+
+Widgets
+Виджеттер
+
+Make a folder in the dock
+Докто папка жаса
+
+Drag one app onto another and hold it there for a moment.
+Бир колдонмону экинчисинин үстүнө сүйрөп, бир азга карма.
+
+Change every part
+Ар бир бөлүгүн өзгөрт
+
+Icons, dock, top bar, clock and font each have their own styles.
+Сүрөтчөлөрдүн, доктун, жогорку тилкенин, сааттын жана шрифттин өз стилдери бар.
+
+Open Styles
+Стилдерди ачуу
+
+Styles
+Стилдер
+
+Transparent
+Тунук
+
+Normal
+Кадимки
+
+Classic
+Классикалык
+
+Scroll to change the volume
+Үндү өзгөртүү үчүн айлант
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Чычканды динамикке коюп, дөңгөлөктү айлант. Оң баскыч үндү өчүрөт.
+
+Hot corners
+Активдүү бурчтар
+
+Push your mouse into a corner of the screen to make something happen.
+Чычканды экрандын бурчуна түртсөң, бир нерсе болот.
+
+Set one up
+Бирин орнотуу
+
+Nothing
+Эч нерсе
+
+Find what you copied earlier
+Мурда көчүргөнүңдү тап
+
+Search looks through the things you've copied too.
+Издөө көчүргөн нерселериңди да карайт.
+
+Clipboard
+Алмашуу буфери
+
+Keep your PC awake
+Компьютерди ойгоо карма
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Узак жүктөө үчүн «Ойгоо турууну» күйгүз, ал уктабайт.
+
+Show me
+Мага көрсөт
+
+The dock can go on the side
+Док капталда турса болот
+
+Left or right leaves more room for tall windows.
+Солдо же оңдо турса, бийик терезелерге көбүрөөк орун калат.
+
+Move it
+Жылдыруу
+
+Desktop & Dock
+Иш столу жана док
+
+Bottom
+Ылдыйда
+
+Do sums in search
+Издөөдө эсепте
+
+Type something like 18*24 and press Enter to copy the answer.
+18*24 сыяктуу бир нерсе жазып, жоопту көчүрүү үчүн Enter бас.
+
+Sing along
+Кошулуп ырда
+
+The Island at the top can show the words in time with your music.
+Жогорудагы Арал сөздөрдү музыка менен бир убакта көрсөтө алат.
+
+Turn on lyrics
+Ырдын сөзүн күйгүзүү
+
+Island
+Арал
+
+Right-click for more
+Дагы көбүрөөк үчүн оң баскыч
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Доктогу каалаган нерсени оң баскыч менен чыкылдатып, бекит, жап же жаңы терезе ач.
+
+Ask an AI from the top bar
+Жогорку тилкеден ЖИден сура
+
+Connect the one you already use. Nothing is sent until you ask something.
+Мурунтан колдонгонуңду туташтыр. Сурамайынча эч нерсе жөнөтүлбөйт.
+
+Choose one
+Бирин танда
+
+Another tip
+Дагы бир кеңеш
+
+Got it
+Түшүндүм
+
+Light
+Жарык
+
+Auto
+Автоматтык
+
+General
+Жалпы
+
+Wallpaper
+Тушкагаз
+
+Menu Bar
+Меню тилкеси
+
+Control Centre
+Башкаруу борбору
+
+Spotlight
+Spotlight
+
+Tips
+Кеңештер
+
+Search
+Издөө
+
+Same as Windows
+Windows’тогудай
+
+Language
+Тил
+
+Flipside's own words. Apps and Windows keep theirs.
+Flipside’дын өз сөздөрү гана. Колдонмолор жана Windows өз тилинде калат.
+
+Open Flipside when you sign in
+Киргенде Flipside ачылсын
+
+Starts with Windows.
+Windows менен кошо башталат.
+
+Hide the Windows taskbar
+Windows тапшырма тилкесин жашыруу
+
+It comes straight back when you quit Flipside.
+Flipside’дан чыксаң эле кайтып келет.
+
+Show Flipside on every screen
+Flipside’ды бардык экранда көрсөтүү
+
+The dock and the bar at the top appear on all your monitors.
+Док жана жогорку тилке бардык мониторлоруңда чыгат.
+
+Hide the Windows taskbar on my other screens too
+Windows тилкесин башка экрандарда да жашыруу
+
+Screenshots
+Скриншоттор
+
+Show Flipside in screenshots and recordings
+Flipside’ды скриншотто жана жазууда көрсөтүү
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Бул күйүп турганда айнек артындагынын кыймылсыз сүрөтүн сактайт жана терезе алмашканда жаңырат.
+
+Puts your normal taskbar back.
+Кадимки тапшырма тилкеңди кайтарат.
+
+Quit
+Чыгуу
+
+Dark
+Караңгы
+
+Clear to frosted.
+Тунуктан күңүрткө чейин.
+
+Glass opacity
+Айнектин калыңдыгы
+
+Everything else
+Калганынын баары
+
+Icons, dock, top bar, Island, widgets, clock and font
+Сүрөтчөлөр, док, жогорку тилке, Арал, виджеттер, саат жана шрифт
+
+Each one has its own styles, shapes and colours.
+Ар биринин өз стилдери, формалары жана түстөрү бар.
+
+Dock
+Док
+
+Show the dock
+Докту көрсөтүү
+
+Size
+Өлчөмү
+
+Where it sits
+Кайда турат
+
+Left
+Сол
+
+Right
+Оң
+
+Magnification
+Чоңоюу
+
+Hide the dock
+Докту жашыруу
+
+Never
+Эч качан
+
+When a window covers it
+Терезе жапканда
+
+Always
+Дайыма
+
+Covered
+Жабылган
+
+Coloured window buttons
+Түстүү терезе баскычтары
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Кызыл жабат, сары түрөт, жашыл чоңойтот. Баскычтарын башка программалардан жашырган колдонмолор өздөрүнүкүн калтырат.
+
+Open and close animations
+Ачуу жана жабуу анимациялары
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Терезелер доктон өсүп чыгып, кайра ага агып кирет. Негизги экраныңда.
+
+Never used them?
+Эч качан колдонгон жоксуңбу?
+
+Try one out, it takes ten seconds.
+Бирин байкап көр, он секунд кетет.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Чычканды экрандын бурчуна түртүп, бир азга карма. Оюн же видео экранды толтурганда алар эс алат.
+
+Apps
+Колдонмолор
+
+Show window previews
+Терезелерди алдын ала көрсөтүү
+
+Rest the mouse on an app that's open.
+Чычканды ачык колдонмонун үстүндө карма.
+
+Mark the apps that are open
+Ачык колдонмолорду белгилөө
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Чекиттер, сызыктар, жаркыроо же алкак. Стилдерден танда.
+
+Show open apps that aren't kept in the dock
+Докто сакталбаган ачык колдонмолорду көрсөтүү
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Иретин өзгөртүү үчүн сүрөтчөлөрдү сүйрө. Папка үчүн бирин экинчисинин үстүндө карма. Алып салуу үчүн доктон сүйрөп чыгар, сактоо үчүн оң баскычты бас.
+
+Show the menu bar
+Меню тилкесин көрсөтүү
+
+24-hour clock
+24 сааттык формат
+
+Show seconds
+Секунддарды көрсөтүү
+
+Other apps' tray icons
+Башка колдонмолордун белгилери
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Аларды көрсөтүү же жашыруу үчүн тилкедеги « белгисин бас. Муну өчүрүү Flipside кийинки жолу башталганда иштейт.
+
+The Island
+Арал
+
+Show the Island
+Аралды көрсөтүү
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Негизги экрандын жогору жагындагы кичинекей капсула. Музыка жана үн үчүн чыгат. Ачуу үчүн чычканды үстүндө карма.
+
+Lyrics
+Ырдын сөзү
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Сөздөрдү ыр менен бир убакта көрсөтөт. Ал үчүн ырдын атын, аткаруучуну жана узундугун lrclib.net акысыз сөздөр китепканасына жөнөтөт. Башында өчүк.
+
+When a device connects
+Түзмөк туташканда
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad же бул компьютерге жупташкан каалаган нерсе. Атын, белгилүү болсо батареясын көрсөтөт.
+
+Any device
+Каалаган түзмөк
+
+Apple only
+Apple гана
+
+Off
+Өчүк
+
+Timer
+Таймер
+
+Or open search and type “timer 10”.
+Же издөөнү ачып, “timer 10” деп жаз.
+
+Start a timer
+Таймерди баштоо
+
+1 minute
+1 мүнөт
+
+5 minutes
+5 мүнөт
+
+10 minutes
+10 мүнөт
+
+25 minutes
+25 мүнөт
+
+1 hour
+1 саат
+
+Music
+Музыка
+
+Music wallpapers
+Музыкалык тушкагаздар
+
+Eight that move to whatever your PC is playing.
+Компьютериң ойноткон нерсеге кыймылдаган сегиз тушкагаз.
+
+Browse
+Карап чыгуу
+
+Bars and wallpapers in
+Мамычалардын жана тушкагаздардын түсү
+
+The colour of everything that moves to music.
+Музыкага кыймылдаган бардык нерсенин түсү.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Алар компьютериң ойноткон үндү угат, микрофонду эч качан. Эч нерсе жазылбайт, сакталбайт, жөнөтүлбөйт.
+
+Tiles
+Плиткалар
+
+Shortcut
+Ыкчам баскыч
+
+Opens search from anywhere.
+Издөөнү каалаган жерден ачат.
+
+Another program is using this shortcut. Try a different one.
+Башка программа бул ыкчам баскычты колдонуп жатат. Башкасын байкап көр.
+
+Windows key opens search
+Windows баскычы издөөнү ачат
+
+Tap it on its own. Shortcuts like Win+E still work.
+Аны өзүнчө бас. Win+E сыяктуу баскычтар баары бир иштейт.
+
+Search files
+Файлдарды издөө
+
+Uses Windows' own index of your user folder.
+Колдонуучу папкаң үчүн Windows’тун өз индексин колдонот.
+
+Search clipboard history
+Буфер тарыхынан издөө
+
+Only if clipboard history is on in Windows (Win+V).
+Windows’то буфер тарыхы күйүп турса гана (Win+V).
+
+Web
+Веб
+
+Search with
+Эмне менен издөө
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Windows 10 жана 11 үчүн айнек док, меню тилкеси, башкаруу борбору жана издөө.
+
+Welcome screen
+Тосуп алуу экраны
+
+Set everything up again, and see how it all works.
+Баарын кайра орнотуп, кантип иштээрин көр.
+
+Open
+Ачуу
+
+What's new
+Эмне жаңылык
+
+The newest things in Flipside, in moving pictures.
+Flipside’дагы эң жаңы нерселер, кыймылдуу сүрөттөрдө.
+
+Show
+Көрсөтүү
+
+Get help, hear about new versions and show off your desktop.
+Жардам ал, жаңы версиялар тууралуу бил жана иш столуңду көрсөт.
+
+Join
+Кошулуу
+
+Its files
+Анын файлдары
+
+Your settings and a log. They stay on this PC.
+Жөндөөлөрүң жана журнал. Алар ушул компьютерде калат.
+
+Updates
+Жаңыртуулар
+
+Newer versions
+Жаңыраак версиялар
+
+Look for new versions
+Жаңы версияларды издөө
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Кайсы версия эң жаңы экенин GitHub’дан күнүнө бир жолу сурайт. «Жаңыртууну» баспайынча эч нерсе орнотулбайт.
+
+Everything Flipside can do that's easy to miss.
+Flipside жасай алган, бирок оңой байкалбай калган нерселердин баары.
+
+Point things out
+Мага нерселерди көрсөтүп тур
+
+A small note about something you haven't used yet. One a day at most.
+Али колдоно элек нерсең тууралуу кичинекей эскертүү. Күнүнө эң көп бир жолу.
+
+Not tried yet
+Али байкала элек
+
+You've used these
+Буларды колдонгонсуң
+
+Not chosen yet
+Али тандала элек
+
+Show the AI button
+ЖИ баскычын көрсөтүү
+
+In the bar at the top of the screen.
+Экрандын жогору жагындагы тилкеде.
+
+Your AI
+Сенин ЖИң
+
+Pick who answers your questions.
+Суроолоруңа ким жооп берерин танда.
+
+Model
+Модель
+
+Bigger models answer better and use up more.
+Чоңураак моделдер жакшыраак жооп берет жана көбүрөөк сарптайт.
+
+Checking…
+Текшерилүүдө…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Өзүнчө акысыз колдонмо. Чатта атын чыкылдатып моделин танда.
+
+Don't have it?
+Сенде жокпу?
+
+Get Ollama
+Ollama алуу
+
+Not running
+Иштебей турат
+
+Running, no models yet
+Иштеп турат, моделдер али жок
+
+Ready, 1 model
+Даяр, 1 модель
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Ачкычтар Windows’тун өз шифрлөөсү менен кулпуланат, ошондуктан аларды ушул компьютердеги Windows аккаунтуң гана ача алат. Ачкыч ээси болгон компанияга гана жөнөтүлөт.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Сен бир нерсе сурамайынча Flipside эч нерсе жөнөтпөйт, анда да сен тандаган ЖИге гана. Ал чаттарыңды сактабайт, бирок ал компания жөнөткөнүңдү сактап калышы мүмкүн. Claude же ChatGPT жазылуусунда ачкыч жок, андыктан алар үчүн Claude колдонмосун же ChatGPT сайтын танда.
+
+Saved
+Сакталды
+
+Flipside never shows it again.
+Flipside аны эч качан кайра көрсөтпөйт.
+
+Remove
+Алып салуу
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Бул ачкычка окшобойт. Кайра көчүрүп, толугу менен чапта.
+
+Windows couldn't save that key.
+Windows ал ачкычты сактай алган жок.
+
+Paste your key
+Ачкычыңды чапта
+
+Google gives you a key for free
+Google сага акысыз ачкыч берет
+
+Make a key
+Ачкыч түзүү
+
+Free use has a daily limit.
+Акысыз колдонуунун күндүк чеги бар.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Түзүү акысыз. Ар бир суроо үчүн төлөйсүң, адатта өтө аз.
+
+See them big
+Чоң кылып көр
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Баарын толук экранда карап чык, Wallpaper Engine’дегилерди да.
+
+Browse everything on the whole screen.
+Баарын толук экранда карап чык.
+
+How a new one arrives
+Жаңысы кантип кирет
+
+Between Flipside's own wallpapers.
+Flipside’дын өз тушкагаздарынын ортосунда.
+
+Circle
+Тегерек
+
+Wipe
+Сүртүү
+
+Slide
+Жылышуу
+
+Fade
+Өчүп кирүү
+
+Motion
+Кыймыл
+
+Turn it off to keep the picture still. That also saves power.
+Сүрөт кыймылдабасын десең өчүр. Бул кубатты да үнөмдөйт.
+
+Rest when you're away
+Сен жокто эс алуу
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Чычкансыз жана баскычтопсуз беш мүнөттөн кийин кыймылдаган нерселер сен келгенче токтойт. Музыка же видео ойноп жатканда эмес.
+
+Flowing colours
+Агып турган түстөр
+
+Handmade
+Кол менен жасалган
+
+Space
+Космос
+
+Moves to your music
+Музыкаңа кыймылдайт
+
+Colour of the music ones
+Музыкалык тушкагаздардын түсү
+
+It can follow the cover of the song that's playing.
+Ойноп жаткан ырдын мукабасына ылайыкташа алат.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Булар компьютериң ойноткон үндү угат, микрофонду эч качан. Эч нерсе жазылбайт, сакталбайт, жөнөтүлбөйт.
+
+Add a video
+Видео кошуу
+
+Choose a video
+Видео тандоо
+
+Your videos
+Видеолоруң
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Тушкагаздар үнсүз ойнойт жана терезе же оюн экранды жапканда токтойт.
+
+From your Wallpaper Engine
+Wallpaper Engine’иңден
+
+Your Steam wallpapers
+Steam тушкагаздарың
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Аттары менен чоң көрсөтүлгөн. Аларды Wallpaper Engine ойнотот, ошондуктан Кыймыл которгучу аларды өзгөртпөйт. Чоңдор үчүн деп белгиленгендин баары алынып салынган.
+
+From the cover
+Мукабадан
+
+White
+Ак
+
+Blue
+Көк
+
+Green
+Жашыл
+
+Amber
+Янтарь
+
+Coral
+Маржан
+
+Pink
+Кызгылт
+
+Violet
+Сыя көк
+
+Remove from this list
+Бул тизмеден алып салуу
+
+Move them around
+Аларды жылдыруу
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Муну күйгүзмөйүнчө алар ордунда кулпуланган. Каалаган жериңе сүйрөп, анан көк белгини бас.
+
+1 line
+1 сап
+
+Change
+Өзгөртүү
+
+Make your own
+Өзүңдүкүн жаса
+
+Pick what it shows, how big and in which colours.
+Эмнени көрсөтөрүн, канчалык чоң экенин жана түстөрүн танда.
+
+New widget
+Жаңы виджет
+
+My widget
+Менин виджетим
+
+Day
+Күн
+
+Medium
+Орточо
+
+Time
+Убакыт
+
+Huge
+Абдан чоң
+
+Date
+Дата
+
+Small
+Кичине
+
+Yours
+Сеники
+
+Ready-made
+Даяр
+
+Colours
+Түстөр
+
+Photo
+Сүрөт
+
+No photo yet
+Сүрөт али жок
+
+Choose
+Тандоо
+
+Focus timer
+Фокус таймери
+
+Minutes
+Мүнөттөр
+
+World clocks
+Дүйнө сааттары
+
+Middle
+Орто
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Виджеттер негизги экранда тушкагаздын үстүндө, терезелердин артында турат. Көбүрөөк үчүн оң баскычты бас.
+
+Text
+Текст
+
+Six letters and digits, like FF8800
+Алты тамга жана сан, мисалы FF8800
+
+Tall
+Бийик
+
+Big
+Чоң
+
+Name
+Аты
+
+Shape
+Формасы
+
+In the middle
+Ортодо
+
+Or against the left side.
+Же сол капталда.
+
+Your own words
+Өз сөздөрүң
+
+Hello
+Салам
+
+Turn lyrics on under Island to see the words.
+Сөздөрдү көрүү үчүн Арал бөлүмүндө ырдын сөзүн күйгүз.
+
+Line
+Сап
+
+Up
+Өйдө
+
+Down
+Ылдый
+
+Add a line
+Сап кошуу
+
+Add
+Кошуу
+
+What it shows
+Эмнени көрсөтөт
+
+Pick a pair
+Жуп танда
+
+Or type your own.
+Же өзүңдүкүн жаз.
+
+Finished?
+Бүттүңбү?
+
+It's already on your desktop.
+Ал мурунтан эле иш столуңда.
+
+Delete
+Жок кылуу
+
+Done
+Даяр болду
+
+Changed your mind?
+Оюң өзгөрдүбү?
+
+Puts everything back to how it was before the last setup.
+Баарын акыркы топтомго чейинкидей кылат.
+
+Go back
+Артка кайтуу
+
+Right-click one of yours to remove it.
+Өзүңдүкүн алып салуу үчүн оң баскыч менен бас.
+
+Keep the way it looks now
+Азыркы көрүнүштү сактоо
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Тушкагазды, түстөрдү, сүрөтчөлөрдү, докту жана виджеттерди сактайт.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Топтом тушкагазды, жарык же караңгы режимди, сүрөтчөлөрдү, докту жана виджеттерди өзгөртөт. Колдонмолоруң жана калганы ошол бойдон калат.
+
+Clear
+Таза
+
+Outline
+Контур
+
+Default
+Демейки
+
+Tinted
+Түстөлгөн
+
+Bold
+Калың
+
+Pixel
+Пиксель
+
+Pastel
+Пастель
+
+Neon
+Неон
+
+Mono
+Моно
+
+Circles
+Тегеректер
+
+Dotted
+Чекиттүү
+
+Squares
+Чарчылар
+
+Hexagons
+Алты бурчтуктар
+
+Flowers
+Гүлдөр
+
+After hours
+Жабылгандан кийин
+
+Ink
+Сыя
+
+Sunday paper
+Жекшембилик гезит
+
+Glass tiles
+Айнек плиткалар
+
+Paper
+Кагаз
+
+Red
+Кызыл
+
+Sherbet
+Шербет
+
+Butter
+Сары май
+
+Mint
+Жалбыз
+
+Rose
+Роза
+
+Lilac
+Сирень
+
+Deep end
+Терең суу
+
+Navy
+Кочкул көк
+
+Record shop
+Пластинка дүкөнү
+
+Greenhouse
+Күнөскана
+
+Forest
+Токой
+
+Arcade
+Оюн залы
+
+Far out
+Абдан алыс
+
+Bare
+Жөнөкөй
+
+No tile
+Плиткасыз
+
+Late shift
+Түнкү смена
+
+Glow
+Жаркыроо
+
+Rings
+Шакекчелер
+
+Black
+Кара
+
+Cartridge
+Картридж
+
+Lines
+Сызыктар
+
+Typewriter
+Жазуу машинкасы
+
+Soft play
+Жумшак оюн
+
+Minimal
+Минималдуу
+
+Friendly
+Жылуу
+
+Cover
+Мукаба
+
+Dots
+Чекиттер
+
+Before
+Мурда
+
+Go back to how it was
+Мурункудай кылуу
+
+Save this one…
+Муну сактоо…
+
+Drops
+Тамчылар
+
+Leaves
+Жалбырактар
+
+Frame
+Алкак
+
+Roman
+Рим
+
+Digital
+Санариптик
+
+Clean
+Тыкан
+
+Bookish
+Китептик
+
+Handwritten
+Кол жазма
+
+Comic
+Комикс
+
+Style
+Стиль
+
+Colour
+Түс
+
+No colour
+Түссүз
+
+Corners
+Бурчтар
+
+Square to round.
+Чарчыдан тегерекке чейин.
+
+Surprise me
+Мени таң калтыр
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Жаңы көрүнүш аралаштырат. Тушкагаз жана виджеттер ордунда калат.
+
+Back to normal
+Кадимкиге кайтуу
+
+Every style on this page, the way Flipside comes.
+Бул беттеги бардык стилдер, Flipside кандай келсе, ошондой.
+
+Reset
+Баштапкыга келтирүү
+
+Icons
+Сүрөтчөлөр
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Чекиттүү, Контур жана Моно чычкан үстүндө турганда түстөрүн көрсөтөт.
+
+Rounded
+Жумуру
+
+For the Tinted style.
+Түстөлгөн стили үчүн.
+
+Stretch across the screen
+Экранга толук созуу
+
+From one side to the other, like a taskbar.
+Тапшырма тилкесиндей бир четтен экинчисине.
+
+Open apps
+Ачык колдонмолор
+
+Mark
+Белги
+
+Turned off right now. Picking one turns them back on.
+Азыр өчүк. Бирин тандаса кайра күйөт.
+
+Black or white, whichever shows best
+Кара же ак, кайсынысы жакшы көрүнсө
+
+Top bar
+Жогорку тилке
+
+Not for Shade or None.
+Көлөкө же Эч бири үчүн эмес.
+
+Cover takes its colour from the song that's playing.
+Мукаба түсүн ойноп жаткан ырдан алат.
+
+Always dark enough to read.
+Дайыма окууга жетиштүү караңгы.
+
+Widgets you've given their own colours keep them.
+Өз түстөрүн берген виджеттериң аларды сактап калат.
+
+Clock
+Саат
+
+Menus, search and control centre
+Менюлар, издөө жана башкаруу борбору
+
+Letters
+Тамгалар
+
+Font
+Шрифт
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Жарык жана караңгы режим, айнектин тунуктугу Сырткы көрүнүш бөлүмүндө. Бүт көрүнүштү Топтомдордо сакта.
+
+The time on a glass dial.
+Айнек циферблаттагы убакыт.
+
+PC stats
+Компьютердин абалы
+
+Processor, memory and storage.
+Процессор, эс жана диск.
+
+Calendar
+Календарь
+
+Today and the month around it.
+Бүгүн жана анын айы.
+
+Now playing
+Азыр ойноп жатат
+
+The song, its cover and buttons, with bars that follow the sound.
+Ыр, мукабасы жана баскычтары, үндү ээрчиген мамычалар менен.
+
+The words, in time with the song.
+Сөздөр, ыр менен бир убакта.
+
+Visualizer
+Визуализатор
+
+Just the bars, moving to your music.
+Мамычалар гана, музыкаңа кыймылдайт.
+
+Click to start. Scroll on it to change the minutes.
+Баштоо үчүн бас. Мүнөттөрдү өзгөртүү үчүн үстүндө айлант.
+
+The time in three places.
+Үч жердеги убакыт.
+
+One of your pictures, on your desktop.
+Иш столундагы бир сүрөтүң.
+
+Processor
+Процессор
+
+Memory
+Эс
+
+Storage
+Диск
+
+Done editing
+Оңдоону бүтүрүү
+
+Edit widgets
+Виджеттерди оңдоо
+
+Hide this widget
+Бул виджетти жашыруу
+
+Put widgets back in the corner
+Виджеттерди бурчка кайтаруу
+
+Widget Settings…
+Виджет жөндөөлөрү…
+
+Sky
+Асман
+
+Your own
+Өзүңдүн тандооң
+
+Square
+Чарчы
+
+Wide
+Кең
+
+Music bars
+Музыка мамычалары
+
+Nothing playing
+Эч нерсе ойнобойт
+
+Play something in any app
+Каалаган колдонмодо бир нерсе ойнот
+
+Lyrics are off
+Ырдын сөзү өчүк
+
+This player doesn't say where it is
+Бул ойноткуч кайсы жерде экенин айтпайт
+
+Asks lrclib.net for the words of each song
+Ар бир ырдын сөзүн lrclib.net’тен сурайт
+
+Turn on
+Күйгүзүү
+
+Click to stop
+Токтотуу үчүн бас
+
+min focus
+мүн фокус
+
+Tomorrow
+Эртең
+
+Yesterday
+Кечээ
+
+Today
+Бүгүн
+
+Click to choose a photo
+Сүрөт тандоо үчүн бас
+
+That photo isn't there any more
+Ал сүрөт эми жок
+
+Choose a photo
+Сүрөт тандоо
+
+Time with seconds
+Секунддуу убакыт
+
+Greeting
+Салам айтуу
+
+Battery
+Батарея
+
+Song
+Ыр
+
+Artist
+Аткаруучу
+
+Large
+Ири
+
+Good night
+Түнүң бейпил
+
+Good morning
+Кутман таң
+
+Good afternoon
+Кутман күн
+
+Good evening
+Кутман кеч
+
+Plugged in
+Кубатталууда
+
+No timer
+Таймер жок
+
+Empty
+Бош
+
+Choose a photo…
+Сүрөт тандоо…
+
+Change this widget…
+Бул виджетти өзгөртүү…
+
+Colour…
+Түс…
+
+Your own…
+Өзүңдүн тандооң…
+
+Bluetooth
+Bluetooth
+
+Network
+Тармак
+
+Now Playing
+Азыр ойноп жатат
+
+Dark Mode
+Караңгы режим
+
+Night Light
+Түнкү жарык
+
+Second Screen
+Экинчи экран
+
+Screenshot
+Скриншот
+
+Screen Recording
+Экранды жаздыруу
+
+Keep Awake
+Ойгоо туруу
+
+Focus
+Фокус
+
+Display
+Экран
+
+Sound
+Үн
+
+Not available
+Жеткиликсиз
+
+On
+Күйүк
+
+This screen can't be dimmed from Windows
+Бул экранды Windows’тон күңүрттөтүүгө болбойт
+
+Edit Controls
+Башкарууну оңдоо
+
+Not Playing
+Ойнобой турат
+
+No paired devices
+Жупташкан түзмөктөр жок
+
+Bluetooth is off
+Bluetooth өчүк
+
+Bluetooth Settings…
+Bluetooth жөндөөлөрү…
+
+Output
+Чыгыш
+
+Looking for speakers…
+Динамиктер изделүүдө…
+
+Play something and it shows up here
+Бир нерсе ойнот, ушул жерде чыгат
+
+Time's up
+Убакыт бүттү
+
+Again
+Кайра
+
+Stop
+Токтотуу
+
++1 min
++1 мүн
+
+This player doesn't say where it is in the song
+Бул ойноткуч ырдын кайсы жеринде экенин айтпайт
+
+Stop the timer
+Таймерди токтотуу
+
+Music wallpapers…
+Музыкалык тушкагаздар…
+
+Hide the Island
+Аралды жашыруу
+
+Island Settings…
+Арал жөндөөлөрү…
+
+Connected
+Туташты
+
+Case
+Кутуча
+
+Empty Recycle Bin…
+Себетти бошотуу…
+
+Rename…
+Атын өзгөртүү…
+
+Take it apart
+Папканы таратуу
+
+Remove from Dock
+Доктон алып салуу
+
+Keep in Dock
+Докто сактоо
+
+Put in a folder…
+Папкага салуу…
+
+New folder
+Жаңы папка
+
+Show in File Explorer
+File Explorer’де көрсөтүү
+
+Dock Settings…
+Док жөндөөлөрү…
+
+Take out of the folder
+Папкадан чыгаруу
+
+Name this folder
+Бул папкага ат кой
+
+Cancel
+Жокко чыгаруу
+
+Settings
+Жөндөөлөр
+
+Files
+Файлдар
+
+Actions
+Аракеттер
+
+Default apps
+Демейки колдонмолор
+
+Browser, music, player
+Браузер, музыка, ойноткуч
+
+Resolution, scale, HDR
+Чечилиш, масштаб, HDR
+
+Sound settings
+Үн жөндөөлөрү
+
+Speakers, microphone
+Динамиктер, микрофон
+
+Wi-Fi settings
+Wi-Fi жөндөөлөрү
+
+Networks
+Тармактар
+
+Bluetooth & devices
+Bluetooth жана түзмөктөр
+
+Headphones, mice, phones
+Кулакчын, чычкан, телефон
+
+Background
+Фон
+
+Dark mode, accent
+Караңгы режим, басым түсү
+
+Themes
+Темалар
+
+Windows themes
+Windows темалары
+
+Lock screen
+Кулпу экраны
+
+Picture, status
+Сүрөт, абал
+
+Taskbar
+Тапшырма тилкеси
+
+Icons, behaviour
+Сүрөтчөлөр, жүрүм-турум
+
+Start menu
+Баштоо менюсу
+
+Layout, folders
+Жайгашуу, папкалар
+
+Installed apps
+Орнотулган колдонмолор
+
+Uninstall, change
+Өчүрүү, өзгөртүү
+
+Startup apps
+Башталганда ачылуучу колдонмолор
+
+What opens at sign-in
+Киргенде эмне ачылат
+
+Windows Update
+Windows Update
+
+Get updates
+Жаңыртууларды алуу
+
+Free up space
+Орун бошотуу
+
+Notifications
+Билдирмелер
+
+Alerts, do not disturb
+Эскертүүлөр, тынчымды алба
+
+Power
+Кубат
+
+Screen and sleep times
+Экран жана уйку убакыты
+
+Mouse
+Чычкан
+
+Speed, buttons
+Ылдамдык, баскычтар
+
+Keyboard
+Баскычтоп
+
+Typing, shortcuts
+Терүү, ыкчам баскычтар
+
+Date & time
+Дата жана убакыт
+
+Time zone, clock
+Убакыт алкагы, саат
+
+Region, keyboards
+Аймак, баскычтоптор
+
+Accounts
+Аккаунттар
+
+Your info
+Маалыматың
+
+Privacy
+Купуялык
+
+Permissions
+Уруксаттар
+
+Gaming
+Оюндар
+
+Game mode, captures
+Оюн режими, жазуулар
+
+Night light settings
+Түнкү жарык жөндөөлөрү
+
+Warmer colours
+Жылуураак түстөр
+
+Multitasking
+Көп тапшырма
+
+Snap, desktops
+Терезелерди жабыштыруу, столдор
+
+About this PC
+Бул компьютер жөнүндө
+
+Specs, name
+Мүнөздөмө, аты
+
+Troubleshoot
+Көйгөйлөрдү табуу
+
+Fix problems
+Көйгөйлөрдү оңдоо
+
+Fonts
+Шрифттер
+
+Add and view fonts
+Шрифт кошуу жана көрүү
+
+Accessibility
+Атайын мүмкүнчүлүктөр
+
+Text size, contrast
+Текст өлчөмү, контраст
+
+Printers & scanners
+Принтерлер жана сканерлер
+
+Add a printer
+Принтер кошуу
+
+Private networks
+Жеке тармактар
+
+Switch light and dark
+Жарык жана караңгыны алмаштыруу
+
+Warmer screen colours
+Экрандын жылуураак түстөрү
+
+Lock this PC
+Бул компьютерди кулпулоо
+
+Put this PC to sleep
+Бул компьютерди уктатуу
+
+Stop this PC sleeping, or let it sleep again
+Компьютерге уктатпоо же кайра уруксат берүү
+
+Restart
+Кайра жүргүзүү
+
+Asks first
+Адегенде сурайт
+
+Shut Down
+Өчүрүү
+
+Empty Recycle Bin
+Себетти бошотуу
+
+Capture part of the screen
+Экрандын бир бөлүгүн тартуу
+
+Record Screen
+Экранды жазып алуу
+
+Record a video
+Видео жаздыруу
+
+Hide every window
+Бардык терезени жашыруу
+
+See everything that's open
+Ачык нерсенин баарын көрүү
+
+Mute
+Үнүн өчүрүү
+
+Turn sound on or off
+Үндү күйгүзүү же өчүрүү
+
+Play or Pause
+Ойнотуу же тындыруу
+
+Control your music
+Музыкаңды башкар
+
+Next Track
+Кийинки ыр
+
+Skip this song
+Бул ырды өткөрүү
+
+5 Minute Timer
+5 мүнөттүк таймер
+
+Counts down at the top
+Жогоруда артка санайт
+
+10 Minute Timer
+10 мүнөттүк таймер
+
+25 Minute Timer
+25 мүнөттүк таймер
+
+Stop Timer
+Таймерди токтотуу
+
+Ends the countdown
+Артка саноону бүтүрөт
+
+Wallpapers
+Тушкагаздар
+
+Browse them on the whole screen
+Толук экранда карап чык
+
+Change the whole look with one click
+Бүт көрүнүштү бир чыкылдатуу менен өзгөрт
+
+Undo Setup
+Топтомду кайтаруу
+
+Go back to how your desktop was
+Иш столун мурункудай кылуу
+
+Put things on your desktop, or make your own
+Иш столуна нерселерди кой же өзүң жаса
+
+Show or hide the words of songs
+Ырлардын сөзүн көрсөтүү же жашыруу
+
+Focus Timer
+Фокус таймери
+
+Starts the minutes you picked for the focus widget
+Фокус виджети үчүн тандаган мүнөттөрдү баштайт
+
+Look, dock and bar
+Көрүнүш, док жана тилке
+
+Bring back the normal taskbar
+Кадимки тапшырма тилкесин кайтаруу
+
+Setup, changes the whole look
+Топтом, бүт көрүнүштү өзгөртөт
+
+Calculator · Press Enter to copy
+Калькулятор · Көчүрүү үчүн Enter бас
+
+Timer · Press Enter to start
+Таймер · Баштоо үчүн Enter бас
+
+Web · Your browser
+Веб · Браузериң
+
+App
+Колдонмо
+
+Search apps
+Колдонмолорду издөө
+
+Run
+Жүргүзүү
+
+Moving
+Кыймылдуу
+
+Your Windows wallpaper
+Windows тушкагазың
+
+Picture
+Сүрөт файлы
+
+Video
+Видео
+
+Asking Wallpaper Engine…
+Wallpaper Engine’ден суралууда…
+
+Fades in, as Wallpaper Engine shows this one itself
+Жай чыгат, анткени аны Wallpaper Engine өзү көрсөтөт
+
+Next kind
+Кийинки түрү
+
+Use it
+Колдонуу
+
+Close
+Жабуу
+
+Silk
+Жибек
+
+Tide
+Ташкын
+
+Dunes
+Кум дөбөлөр
+
+Fern
+Папоротник
+
+Petals
+Желекчелер
+
+Graphite
+Графит
+
+Cut paper
+Кесилген кагаз
+
+Marbled ink
+Мрамор сыя
+
+Retro print
+Ретро басма
+
+Black hole
+Кара тешик
+
+Galaxy
+Галактика
+
+Eclipse
+Тутулуу
+
+Bars
+Мамычалар
+
+Dot matrix
+Чекит матрица
+
+Ring
+Шакек
+
+Wave
+Толкун
+
+Ridges
+Кырлар
+
+Record
+Пластинка
+
+Ripples
+Майда толкундар
+
+Skyline
+Шаар силуэти
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine муну көрсөткүсү келген жок. Wallpaper Engine’ди ачып, ошол жерден танда.
+
+This wallpaper couldn't be shown.
+Бул тушкагазды көрсөтүү мүмкүн болгон жок.
+
+That video isn't there any more.
+Ал видео эми жок.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows бул видеону ойното албайт. MP4 (H.264) байкап көр.
+
+There's no picture in this video.
+Бул видеодо сүрөт жок.
+
+Top left
+Жогорку сол
+
+Top right
+Жогорку оң
+
+Bottom left
+Төмөнкү сол
+
+Bottom right
+Төмөнкү оң
+
+All apps
+Бардык колдонмолор
+
+Show the desktop
+Иш столун көрсөтүү
+
+All open windows
+Бардык ачык терезелер
+
+Lock the PC
+Компьютерди кулпулоо
+
+Push your mouse into the glowing corner
+Чычканды жаркыраган бурчка түрт
+
+Skip
+Өткөрүү
+
+That's a hot corner!
+Бул активдүү бурч!
+
+You're all set
+Баары даяр
+
+Set more corners
+Дагы бурчтарды орнотуу
+
+Looking for the lyrics…
+Ырдын сөзү изделүүдө…
+
+No timed lyrics for this one
+Буга убакыт менен берилген сөз жок
+
+Looking…
+Изделүүдө…
+
+You have the newest version.
+Сенде эң жаңы версия.
+
+Restarting…
+Кайра башталууда…
+
+See if there's a newer Flipside.
+Жаңыраак Flipside бар-жогун көр.
+
+Update
+Жаңыртуу
+
+Check
+Текшерүү
+
+A new version
+Жаңы версия
+
+Couldn't reach GitHub. Try again later.
+GitHub’га туташуу мүмкүн болгон жок. Кийинчерээк аракет кыл.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside өз папкасындагы файлдарды өзгөртө албайт. Жаңы версияны GitHub’дан ал.
+
+The download came through damaged, so nothing was changed. Try again.
+Жүктөлгөн файл бузук келди, ошондуктан эч нерсе өзгөргөн жок. Кайра аракет кыл.
+
+The download stopped, so nothing was changed. Try again.
+Жүктөө токтоду, ошондуктан эч нерсе өзгөргөн жок. Кайра аракет кыл.
+
+Flipside will be back in a moment.
+Flipside бир азда кайтып келет.
+
+The update didn't work
+Жаңыртуу ишке ашкан жок
+
+Would you like to update?
+Жаңырткың келеби?
+
+All your settings are just how you left them.
+Бардык жөндөөлөрүң сен калтыргандай.
+
+Not now
+Азыр эмес
+
+Yes, update
+Ооба, жаңырт
+
+Open GitHub
+GitHub’ду ачуу
+
+Nice
+Сонун
+
+What's new in Flipside
+Flipside’дагы жаңылыктар
+
+Welcome to Flipside
+Flipside’га кош кел
+
+Continue
+Улантуу
+
+Start using Flipside
+Flipside’ды колдоно баштоо
+
+How do you want it laid out?
+Кандай жайгаштыргың келет?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Бирин тандап, экрандын өзгөргөнүн көр. Кийин Жөндөөлөрдөн өзгөртсөң болот.
+
+Dock and top bar
+Док жана жогорку тилке
+
+The full Flipside look
+Flipside’дын толук көрүнүшү
+
+Just the dock
+Док гана
+
+Nothing at the top
+Жогоруда эч нерсе жок
+
+Just the top bar
+Жогорку тилке гана
+
+Keeps the Windows taskbar
+Windows тилкеси калат
+
+Show it on
+Кайда көрсөтүү
+
+Every monitor
+Бардык монитор
+
+My main monitor only
+Негизги мониторум гана
+
+It comes straight back if you quit Flipside.
+Flipside’дан чыксаң, дароо кайтып келет.
+
+Your dock
+Сенин догуң
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Доксуз жайгашууну тандадың, ошондуктан бул жерде орнотчу эч нерсе жок.
+
+Show the dock after all
+Баары бир докту көрсөтүү
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Ал азыр экрандын ылдый жагында. Буларды жылдырып, аны көр, анан чычканды үстүнөн жүргүз.
+
+How much icons grow
+Сүрөтчөлөр канчалык чоңоёт
+
+When your mouse is over them.
+Чычкан үстүндө турганда.
+
+Show open windows
+Ачык терезелерди көрсөтүү
+
+Small live pictures when you hover over an app.
+Колдонмону көрсөткөндө кичинекей түз сүрөттөр.
+
+The Island and widgets
+Арал жана виджеттер
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Виджеттер тушкагаздын үстүндө, терезелердин артында, ошондуктан бул жерди бүткөндө көрөсүң.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Жогорудагы капсула музыка, үн жана таймерлер үчүн чыгат. Ачуу үчүн чычканды үстүндө карма. Таймер үчүн издөөнү ачып, “timer 10” деп жаз.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Алар ордунда кулпуланган. Бул жерди бүткөндөн кийин сүйрөө үчүн муну күйгүз, анан кайра кулпулоо үчүн көк белгини бас.
+
+Pick your look
+Көрүнүшүңдү танда
+
+This changes the dock, the menus and every panel.
+Бул докту, менюларды жана бардык панелдерди өзгөртөт.
+
+Changes Windows and your apps too.
+Windows’ту жана колдонмолоруңду да өзгөртөт.
+
+Icon colour
+Сүрөтчөлөрдүн түсү
+
+Sound and everyday things
+Үн жана күнүмдүк нерселер
+
+The volume changes as you move it.
+Жылдырган сайын үн өзгөрөт.
+
+Volume
+Үн деңгээли
+
+Shortcuts like Win+E still work.
+Win+E сыяктуу баскычтар баары бир иштейт.
+
+Red closes, yellow minimises, green fills the screen.
+Кызыл жабат, сары түрөт, жашыл экранды толтурат.
+
+Windows pour into the dock
+Терезелер докко агып кирет
+
+When you open, close or minimise them.
+Аларды ачканда, жапканда же түргөндө.
+
+How to use it
+Кантип колдонуу керек
+
+Try them now if you like. Click anywhere else to close what opens.
+Кааласаң азыр байкап көр. Ачылганды жабуу үчүн башка жерди бас.
+
+Tap the Windows key
+Windows баскычын бас
+
+Click the magnifying glass at the top
+Жогорудагы лупаны бас
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Колдонмону ачуу үчүн бас, түрүү үчүн дагы бас. Иреттөө үчүн сүйрө, көбүрөөк үчүн оң баскыч.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Сол жактагы менюлар сен колдонуп жаткан колдонмого таандык. Музыка, үн жана саат оң жакта.
+
+Control centre
+Башкаруу борбору
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Сааттын жанындагы эки кичинекей которгуч. Үн, жарыктык, караңгы режим жана скриншоттор.
+
+Window buttons
+Терезе баскычтары
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Ар бир терезенин оң жагында. Кызыл жабат, сары түрөт, жашыл экранды толтурат.
+
+Ask an AI
+ЖИден сура
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Claude, ChatGPT, Gemini, Muse же компьютериңде иштегенин танда. Сурамайынча эч нерсе жөнөтүлбөйт.
+
+Settings and quitting
+Жөндөөлөр жана чыгуу
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Жөндөөлөр үчүн "Flipside", кадимки Windows’ту кайтаруу үчүн "Flipside’дан чыгуу" деп изде.
+
+This is what it looks like once you've picked one.
+Бирин тандагандан кийин ушундай көрүнөт.
+
+Easiest
+Эң оңойу
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude колдонмосу же ChatGPT сайты. Сурооң ошол жерде ачылат, жөнөтүүгө даяр.
+
+Free, right in the bar
+Акысыз, түз тилкеде
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Google’дун акысыз ачкычы менен Gemini, же өз компьютериңде иштеген Ollama.
+
+With your own API key
+Өз API ачкычың менен
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Тилкедеги Claude, ChatGPT же Muse. Колдонгонуңа жараша төлөйсүң.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Тандоо үчүн жогорку тилкедеги «ЖИ кошууну» бас. Муну өткөрүп жиберсең да болот.
+
+Ask your AI
+ЖИңден сура
+
+Allow user tracking?
+Колдонуучуну көзөмөлдөөгө уруксат бересиңби?
+
+It shows the person who makes Flipside how many people are using it.
+Бул Flipside’ды жасаганга аны канча адам колдонуп жатканын көрсөтөт.
+
+What it sends
+Эмнени жөнөтөт
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Flipside күйүп турганын, он мүнөттө бир жолу, версиясы жана ар башталганда өзгөргөн кокус код менен.
+
+What it never sends
+Эмнени эч качан жөнөтпөйт
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Атыңды, файлдарыңды же компьютерде кылган нерсеңди. Интернет дарегиң сакталбайт.
+
+Yes, allow
+Ооба, уруксат берем
+
+No thanks
+Жок, рахмат
+
+You can change this any time in Settings, under About.
+Муну каалаган убакта Жөндөөлөрдөн, Маалымат бөлүмүнөн өзгөртсөң болот.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Жөндөөлөр үчүн, же чыгып, кадимки Windows’ту кайтаруу үчүн жогорку сол бурчтагы Flipside белгисин бас.\nМуну кайра Жөндөөлөрдөн, Маалымат бөлүмүнөн көрсөң болот.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Жөндөөлөрдү ачуу үчүн "Flipside", кадимки Windows’ту кайтаруу үчүн "Flipside’дан чыгуу" деп изде.\nМуну кайра Жөндөөлөрдөн, Маалымат бөлүмүнөн көрсөң болот.
+
+It didn't send. Check your internet and try again.
+Жөнөтүлгөн жок. Интернетти текшерип, кайра аракет кыл.
+
+Your complaint
+Арызың
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Жазганыңды, Flipside версияңды жана Windows версияңды жөнөтөт. Аттарды, сырсөздөрдү жана жеке нерселерди жазба.
+
+Send
+Жөнөтүү
+
+Write a few words first.
+Адегенде бир нече сөз жаз.
+
+Sending…
+Жөнөтүлүүдө…
+
+Something wrong?
+Бир нерсе туура эмеспи?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Flipside’ды жасаганга айт. Ар бири окулат, бирок бул жерден жооп берүүгө болбойт.
+
+Complaints
+Арыздар
+
+Test
+Сыноо
+
+Server and Clients
+Сервер жана клиенттер
+
+Find in All Scripts
+Бардык скрипттерден табуу
+
+Recent places
+Акыркы жерлер
+
+Play
+Ойнотуу
+
+Play or Stop
+Ойнотуу же токтотуу
+
+Pause
+Тындыруу
+
+Next Frame
+Кийинки кадр
+
+Build Settings…
+Куруу жөндөөлөрү…
+
+Build and Run
+Куруп жүргүзүү
+
+Recent projects
+Акыркы долбоорлор
+
+Start Debugging
+Мүчүлүштүк издөөнү баштоо
+
+Run Without Debugging
+Мүчүлүштүк издөөсүз жүргүзүү
+
+Command Palette…
+Буйруктар палитрасы…
+
+Go to File…
+Файлга өтүү…
+
+Find in All Files
+Бардык файлдардан табуу
+
+Render
+Рендер
+
+Render Image
+Сүрөттү рендерлөө
+
+Render Animation
+Анимацияны рендерлөө
+
+Play Animation
+Анимацияны ойнотуу
+
+Recent files
+Акыркы файлдар
+
+Speakers
+Динамиктер
+
+Not connected
+Туташкан эмес
+
+Data
+Маалыматтар
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Себеттегинин баарын биротоло өчүрөсүңбү? Муну кайтарууга болбойт.
+
+Restart your PC now? Save your work first.
+Компьютерди азыр кайра жүргүзөсүңбү? Адегенде ишиңди сакта.
+
+Shut down your PC now? Save your work first.
+Компьютерди азыр өчүрөсүңбү? Адегенде ишиңди сакта.
+
+Stopped.
+Токтоду.
+
+Choose your AI
+ЖИңди танда
+
+Switch AI
+ЖИни алмаштыруу
+
+Try again
+Кайра аракет кылуу
+
+Settings, AI
+Жөндөөлөр, ЖИ
+
+AI settings
+ЖИ жөндөөлөрү
+
+Google gives you one free.
+Google сага бирөөнү акысыз берет.
+
+Making one is free, then you pay for what you use.
+Түзүү акысыз, кийин колдонгонуңа төлөйсүң.
+
+Add key
+Ачкыч кошуу
+
+Ask, and it opens in Claude
+Сура, Claude’да ачылат
+
+Ask, and it opens in ChatGPT
+Сура, ChatGPT’де ачылат
+
+Claude app
+Claude колдонмосу
+
+Free, no key. Opens your question in the Claude app or website.
+Акысыз, ачкычсыз. Сурооңду Claude колдонмосунда же сайтында ачат.
+
+ChatGPT website
+ChatGPT сайты
+
+Free, no key. Opens your question in your browser.
+Акысыз, ачкычсыз. Сурооңду браузерде ачат.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Акысыз, ачкычсыз. Өз компьютериңде иштейт, ошондуктан эч нерсе сыртка чыкпайт.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Ачкыч керек. Google’дун акысыз деңгээли бар жана ал жерге жазганыңды өнүмдөрүн жакшыртуу үчүн колдонушу мүмкүн.
+
+Get a key
+Ачкыч алуу
+
+Needs an API key. You pay Anthropic for what you use.
+API ачкычы керек. Anthropic’ке колдонгонуңа төлөйсүң.
+
+Needs an API key. You pay OpenAI for what you use.
+API ачкычы керек. OpenAI’га колдонгонуңа төлөйсүң.
+
+Needs an API key. You pay Meta for what you use.
+API ачкычы керек. Meta’га колдонгонуңа төлөйсүң.
+
+Counting
+Эсептөө
+
+Count me
+Мени эсепте
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Flipside’ды жасаганга дагы бир көчүрмө күйүп турганын жана кайсы версия экенин көрсөтөт. Ким экениңди эч качан айтпайт.
+
+left
+сол
+
+right
+оң
+
+bottom
+төмөнкү
+
+top left
+жогорку сол
+
+top right
+жогорку оң
+
+bottom left
+төмөнкү сол
+
+bottom right
+төмөнкү оң
+
+Folder
+Папка
+
+Speaks your language
+Сенин тилиңде сүйлөйт
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Аны Жөндөөлөрдөн, Жалпы бөлүмүнөн танда. Күнүнө бир жолу кичинекей эскертүү али байкап көрө элек нерсеңди көрсөтөт.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Топтомдор тушкагазды, түстөрдү, сүрөтчөлөрдү, докту жана виджеттерди чогуу өзгөртөт. Алар Жөндөөлөрдө, Топтомдор бөлүмүндө, каалаган убакта кайтсаң болот.
+
+Make every part your own
+Ар бир бөлүгүн өзүңдүкү кыл
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Сүрөтчөлөрдүн он бир стили, сегиз форма жана док, жогорку тилке, Арал, виджеттер, саат жана шрифт үчүн өзүнчө стилдер. Жөндөөлөр, анан Стилдер.
+
+See your wallpapers big
+Тушкагаздарыңды чоң көр
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Flipside логотибин, анан Тушкагаздарды бас. Wallpaper Engine’иң болсо, андагылар да ошол жерде.
+
+Says hello to your AirPods
+AirPods’уңа салам айтат
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+AirPods, iPhone же жупташкан нерсе туташканда Арал аны көрсөтөт, белгилүү болсо батареясы менен. Жөндөөлөр, анан Арал.
+
+Lyrics, and wallpapers that hear music
+Ырдын сөзү жана музыканы уккан тушкагаздар
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Толук ойноткуч үчүн чычканды Аралдын үстүндө карма. Сөздөр сен күйгүзгөнчө өчүк. Сегиз жаңы тушкагаз музыкаңа кыймылдайт.
+
+Make your own widgets
+Өз виджеттериңди жаса
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Эмнени көрсөтөрүн танда жана ар бирине өз түстөрүн бер. Азыр ойноп жатат, фокус таймери, дүйнө сааттары жана сүрөт да бар.
+
+Dotted icons and folders
+Чекиттүү сүрөтчөлөр жана папкалар
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Чекиттүү сүрөтчөлөр чычкандын астында толук түстө күйөт. Папка жасоо үчүн докто бир колдонмону экинчисинин үстүнө сүйрө.
+
+For people who make things
+Бир нерсе жараткандар үчүн
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender жана VS Code жогорку тилкеде өз менюсун алат. Акыркы долбоорлоруң үчүн докто аларды оң баскыч менен бас.
+
+AI
+ЖИ
+
+Search languages
+Тилдерди издөө
+
+No language with that name.
+Мындай аттагы тил жок.
+
+Choose your language
+Тилиңди танда
+
+You can change it later in Settings, under General.
+Кийин Жөндөөлөрдөн, Жалпы бөлүмүнөн өзгөртсөң болот.
+
+Write a script that says hello
+Салам айткан скрипт жаз
+
+Here's one in Python:
+Python’до бирөө мына:
+
+Save it as *hello.py*, then run it.
+Аны *hello.py* деп сактап, анан жүргүз.
+
+Save it as hello.py, then run it.
+Аны hello.py деп сактап, анан жүргүз.
+
+Example, not a real answer
+Мисал, чыныгы жооп эмес
+
+Got an idea for dinner tonight?
+Бүгүн кечки тамакка кандай ой бар?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*Сарымсак кошулган майлуу паста* кандай? 15 мүнөттөй кетет, көбү үйүңдө бар болсо керек.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Сарымсак кошулган майлуу паста кандай? 15 мүнөттөй кетет, көбү үйүңдө бар болсо керек.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+«{1}» үчүн каалаган убакта чычканды {0} бурчка түрт. Өзгөртүү үчүн Жөндөөлөр, анан Иш столу жана док бөлүмүнө өт.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Ал азыр экрандын {0} жагында. Буларды жылдырып, аны көр, анан чычканды үстүнөн жүргүз.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Экрандын {0} четине чейин барып, чычканды ошол жерде бир азга карма.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} даяр. Бул бета, ошондуктан бир нече ката болушу мүмкүн.
+
+Push your mouse to the {0} edge to bring it back.
+Кайтаруу үчүн чычканды {0} четке түрт.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} үчүн адегенде ачкыч керек. Жөндөөлөр, ЖИ бөлүмүнөн кош.
+
+{0} is ready. Your settings stay as they are.
+{0} даяр. Жөндөөлөрүң ошол бойдон калат.
+
+{0}, then type an app, a file or a setting.
+{0}, анан колдонмо, файл же жөндөө жаз.
+
+{0} needs a key before it can answer here. 
+{0} бул жерде жооп бериши үчүн ачкыч керек. 
+
+Tap the Windows key or press {0}
+Windows баскычын же {0} бас
+
+What should the {0} corner do?
+{0} бурч эмне кылсын?
+
+Search “{0}” on the web
+Вебден «{0}» издөө
+
+Windows Settings · {0}
+Windows жөндөөлөрү · {0}
+
+Clipboard · Copied {0}
+Алмашуу буфери · Көчүрүлдү {0}
+
+Updated to version {0}
+{0} версиясына жаңыртылды
+
+You have {0} monitors.
+Сенде {0} монитор бар.
+
+Start a timer for {0}
+{0} таймерин баштоо
+
+You've tried {0} of {1}
+{1} ичинен {0} байкап көрдүң
+
+Downloading {0}… {1}%
+{0} жүктөлүүдө… {1}%
+
+Folder · {0} items
+Папка · {0} нерсе
+
+Ready, {0} models
+Даяр, {0} модель
+
+Close {0} Windows
+{0} терезени жабуу
+
+Downloading {0}
+{0} жүктөлүүдө
+
+Processor {0}%
+Процессор {0}%
+
+{0} is out now
+{0} чыкты
+
+You're on {0}
+Сенде {0}
+
+Storage {0}%
+Диск {0}%
+
+Battery {0}%
+Батарея {0}%
+
+Action · {0}
+Аракет · {0}
+
+Starting {0}
+{0} башталууда
+
+Version {0}
+Версия {0}
+
+Memory {0}%
+Эс {0}%
+
+{0} minutes
+{0} мүнөт
+
+{0} widget
+{0} виджети
+
+{0} lines
+{0} сап
+
+Press {0}
+{0} бас
+
+Hide {0}
+Жашыруу: {0}
+
+Quit {0}
+Чыгуу: {0}
+
+Line {0}
+{0}-сап
+
+{0} key
+{0} ачкычы
+
+{0} of {1}
+{1} ичинен {0}
+
+Ask {0}
+Суроо: {0}
+
+—  {0}
+—  {0}

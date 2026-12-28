@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Stikls
+
+Frosted
+Matēts
+
+Pills
+Kapsulas
+
+Shade
+Ēna
+
+None
+Nekas
+
+Solid
+Viengabala
+
+Desktop
+Darbvirsma
+
+File
+Fails
+
+Edit
+Rediģēt
+
+View
+Skats
+
+Go
+Doties
+
+Window
+Logs
+
+Add AI
+Pievienot MI
+
+Update Flipside…
+Atjaunināt Flipside…
+
+About Flipside
+Par Flipside
+
+About
+Par
+
+Wallpapers…
+Fona attēli…
+
+Setups…
+Komplekti…
+
+Settings…
+Iestatījumi…
+
+Appearance
+Izskats
+
+Report a problem…
+Ziņot par problēmu…
+
+Windows Settings…
+Windows iestatījumi…
+
+Task Manager
+Uzdevumu pārvaldnieks
+
+Sleep
+Miega režīms
+
+Restart…
+Restartēt…
+
+Shut Down…
+Izslēgt…
+
+Lock Screen
+Bloķēt ekrānu
+
+Quit Flipside
+Aizvērt Flipside
+
+New Window
+Jauns logs
+
+Show Desktop
+Rādīt darbvirsmu
+
+New
+Jauns
+
+New Tab
+Jauna cilne
+
+Open…
+Atvērt…
+
+Save
+Saglabāt
+
+Print…
+Drukāt…
+
+Close Window
+Aizvērt logu
+
+Undo
+Atsaukt
+
+Redo
+Atcelt atsaukšanu
+
+Cut
+Izgriezt
+
+Copy
+Kopēt
+
+Paste
+Ielīmēt
+
+Select All
+Atlasīt visu
+
+Find…
+Atrast…
+
+Emoji & Symbols
+Emocijzīmes un simboli
+
+Zoom In
+Tuvināt
+
+Zoom Out
+Tālināt
+
+Actual Size
+Faktiskais lielums
+
+Reload
+Pārlādēt
+
+Full Screen
+Pilnekrāns
+
+All Windows
+Visi logi
+
+Back
+Atpakaļ
+
+Forward
+Uz priekšu
+
+Home
+Sākums
+
+Documents
+Dokumenti
+
+Downloads
+Lejupielādes
+
+Pictures
+Attēli
+
+This PC
+Šis dators
+
+Recycle Bin
+Atkritne
+
+Minimise
+Minimizēt
+
+Restore Size
+Atjaunot lielumu
+
+Fill Screen
+Aizpildīt ekrānu
+
+Left Half
+Kreisā puse
+
+Right Half
+Labā puse
+
+Try it
+Izmēģināt
+
+Wallpapers that move
+Fona attēli, kas kustas
+
+Twenty of them, and some dance to your music.
+Pavisam divdesmit, un daži dejo tavas mūzikas ritmā.
+
+Pick one
+Izvēlēties
+
+Search everything
+Meklē jebko
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Nospied Windows taustiņu un sāc rakstīt. Parādās lietotnes, faili un iestatījumi.
+
+Peek at open windows
+Ielūkojies atvērtajos logos
+
+Rest your mouse on an app in the dock to see its windows live.
+Paturi peli uz lietotnes dokā, lai redzētu tās logus tiešraidē.
+
+Wi-Fi, sound and brightness
+Wi-Fi, skaņa un spilgtums
+
+They're all behind this button, with dark mode and screenshots.
+Viss ir aiz šīs pogas, kopā ar tumšo režīmu un ekrānuzņēmumiem.
+
+Open it
+Atvērt
+
+A whole new look in one click
+Pilnīgi jauns izskats ar vienu klikšķi
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Komplekts uzreiz nomaina fonu, ikonas, doku un logrīkus.
+
+See them
+Apskatīt
+
+Setups
+Komplekti
+
+Set a timer by typing
+Uzstādi taimeri rakstot
+
+Open search and type “timer 10” for ten minutes.
+Atver meklēšanu un ieraksti “timer 10” desmit minūtēm.
+
+Put a clock on your desktop
+Uzliec pulksteni uz darbvirsmas
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Vai kalendāru, fotoattēlu, datora stāvokli vai paša veidotu.
+
+Choose widgets
+Izvēlēties logrīkus
+
+Widgets
+Logrīki
+
+Make a folder in the dock
+Izveido mapi dokā
+
+Drag one app onto another and hold it there for a moment.
+Uzvelc vienu lietotni uz citas un mirkli paturi.
+
+Change every part
+Maini katru daļu
+
+Icons, dock, top bar, clock and font each have their own styles.
+Ikonām, dokam, augšējai joslai, pulkstenim un fontam ir savi stili.
+
+Open Styles
+Atvērt Stilus
+
+Styles
+Stili
+
+Transparent
+Caurspīdīgs
+
+Normal
+Parasts
+
+Classic
+Klasisks
+
+Scroll to change the volume
+Ritini, lai mainītu skaļumu
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Uzved peli uz skaļruņa un griez ritenīti. Labais klikšķis izslēdz skaņu.
+
+Hot corners
+Aktīvie stūri
+
+Push your mouse into a corner of the screen to make something happen.
+Iestum peli ekrāna stūrī, un kaut kas notiks.
+
+Set one up
+Iestatīt vienu
+
+Nothing
+Nekas
+
+Find what you copied earlier
+Atrodi iepriekš nokopēto
+
+Search looks through the things you've copied too.
+Meklēšana skatās arī lietās, ko esi kopējis/-usi.
+
+Clipboard
+Starpliktuve
+
+Keep your PC awake
+Neļauj datoram aizmigt
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Ilgai lejupielādei ieslēdz “Palikt nomodā”, un dators neaizmigs.
+
+Show me
+Parādi man
+
+The dock can go on the side
+Doks var būt sānos
+
+Left or right leaves more room for tall windows.
+Pa kreisi vai pa labi paliek vairāk vietas augstiem logiem.
+
+Move it
+Pārvietot
+
+Desktop & Dock
+Darbvirsma un doks
+
+Bottom
+Apakšā
+
+Do sums in search
+Rēķini meklēšanā
+
+Type something like 18*24 and press Enter to copy the answer.
+Ieraksti, piemēram, 18*24 un nospied Enter, lai nokopētu atbildi.
+
+Sing along
+Dziedi līdzi
+
+The Island at the top can show the words in time with your music.
+Sala augšā var rādīt vārdus mūzikas ritmā.
+
+Turn on lyrics
+Ieslēgt dziesmu vārdus
+
+Island
+Sala
+
+Right-click for more
+Labais klikšķis, lai redzētu vairāk
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Noklikšķini ar labo pogu uz jebkā dokā, lai to piespraustu, aizvērtu vai atvērtu jaunu logu.
+
+Ask an AI from the top bar
+Jautā MI no augšējās joslas
+
+Connect the one you already use. Nothing is sent until you ask something.
+Pievieno to, ko jau lieto. Nekas netiek sūtīts, līdz pajautā.
+
+Choose one
+Izvēlēties vienu
+
+Another tip
+Vēl viens padoms
+
+Got it
+Sapratu
+
+Light
+Gaišs
+
+Auto
+Automātiski
+
+General
+Vispārīgi
+
+Wallpaper
+Fona attēls
+
+Menu Bar
+Izvēlņu josla
+
+Control Centre
+Vadības centrs
+
+Spotlight
+Spotlight
+
+Tips
+Padomi
+
+Search
+Meklēšana
+
+Same as Windows
+Kā Windows
+
+Language
+Valoda
+
+Flipside's own words. Apps and Windows keep theirs.
+Tikai Flipside vārdi. Lietotnes un Windows patur savus.
+
+Open Flipside when you sign in
+Atvērt Flipside, kad pierakstos
+
+Starts with Windows.
+Startē kopā ar Windows.
+
+Hide the Windows taskbar
+Paslēpt Windows uzdevumjoslu
+
+It comes straight back when you quit Flipside.
+Tā atgriežas uzreiz, kad aizver Flipside.
+
+Show Flipside on every screen
+Rādīt Flipside visos ekrānos
+
+The dock and the bar at the top appear on all your monitors.
+Doks un augšējā josla parādās visos tavos monitoros.
+
+Hide the Windows taskbar on my other screens too
+Paslēpt Windows uzdevumjoslu arī citos ekrānos
+
+Screenshots
+Ekrānuzņēmumi
+
+Show Flipside in screenshots and recordings
+Rādīt Flipside ekrānuzņēmumos un ierakstos
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Kamēr tas ir ieslēgts, stikls rāda nekustīgu attēlu ar to, kas aiz tā, un atjaunojas, kad maini logu.
+
+Puts your normal taskbar back.
+Atgriež parasto uzdevumjoslu.
+
+Quit
+Aizvērt
+
+Dark
+Tumšs
+
+Clear to frosted.
+No dzidra līdz matētam.
+
+Glass opacity
+Stikla necaurredzamība
+
+Everything else
+Viss pārējais
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ikonas, doks, augšējā josla, Sala, logrīki, pulkstenis un fonts
+
+Each one has its own styles, shapes and colours.
+Katram ir savi stili, formas un krāsas.
+
+Dock
+Doks
+
+Show the dock
+Rādīt doku
+
+Size
+Lielums
+
+Where it sits
+Kur tas atrodas
+
+Left
+Pa kreisi
+
+Right
+Pa labi
+
+Magnification
+Palielinājums
+
+Hide the dock
+Slēpt doku
+
+Never
+Nekad
+
+When a window covers it
+Kad to aizsedz logs
+
+Always
+Vienmēr
+
+Covered
+Aizsegts
+
+Coloured window buttons
+Krāsainas logu pogas
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Sarkanā aizver, dzeltenā minimizē, zaļā maksimizē. Lietotnes, kas slēpj savas pogas no citām programmām, patur savas.
+
+Open and close animations
+Atvēršanas un aizvēršanas animācijas
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Logi izaug no doka un ieplūst tajā atpakaļ. Galvenajā ekrānā.
+
+Never used them?
+Vēl neesi lietojis/-usi?
+
+Try one out, it takes ten seconds.
+Izmēģini vienu, tas aizņem desmit sekundes.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Iestum peli ekrāna stūrī un mirkli paturi. Stūri atpūšas, kamēr spēle vai video aizpilda ekrānu.
+
+Apps
+Lietotnes
+
+Show window previews
+Rādīt logu priekšskatījumus
+
+Rest the mouse on an app that's open.
+Paturi peli uz atvērtas lietotnes.
+
+Mark the apps that are open
+Atzīmēt atvērtās lietotnes
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Punkti, svītras, mirdzums vai rāmis. Izvēlies Stilos.
+
+Show open apps that aren't kept in the dock
+Rādīt atvērtās lietotnes, kas nav saglabātas dokā
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Velc ikonas, lai mainītu secību. Paturi vienu virs otras, lai izveidotu mapi. Aizvelc tālu no doka, lai noņemtu, vai noklikšķini ar labo pogu, lai paturētu.
+
+Show the menu bar
+Rādīt izvēlņu joslu
+
+24-hour clock
+24 stundu pulkstenis
+
+Show seconds
+Rādīt sekundes
+
+Other apps' tray icons
+Citu lietotņu paneļa ikonas
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Noklikšķini uz « joslā, lai tās parādītu vai paslēptu. Izslēgšana stājas spēkā, kad nākamreiz startē Flipside.
+
+The Island
+Sala
+
+Show the Island
+Rādīt Salu
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Maza kapsula galvenā ekrāna augšā. Tā parādās, skanot mūzikai vai mainot skaļumu. Paturi uz tās peli, lai atvērtu.
+
+Lyrics
+Dziesmu vārdi
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Rāda vārdus dziesmas ritmā. Šim nolūkam dziesmas nosaukumu, izpildītāju un garumu nosūta uz lrclib.net, bezmaksas vārdu bibliotēku. Sākumā izslēgts.
+
+When a device connects
+Kad pievienojas ierīce
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad vai jebkas, kas savienots pārī ar šo datoru. Rāda nosaukumu un akumulatoru, ja tas zināms.
+
+Any device
+Jebkura ierīce
+
+Apple only
+Tikai Apple
+
+Off
+Izslēgts
+
+Timer
+Taimeris
+
+Or open search and type “timer 10”.
+Vai atver meklēšanu un ieraksti “timer 10”.
+
+Start a timer
+Palaist taimeri
+
+1 minute
+1 minūte
+
+5 minutes
+5 minūtes
+
+10 minutes
+10 minūtes
+
+25 minutes
+25 minūtes
+
+1 hour
+1 stunda
+
+Music
+Mūzika
+
+Music wallpapers
+Mūzikas foni
+
+Eight that move to whatever your PC is playing.
+Astoņi, kas kustas līdzi tam, ko atskaņo dators.
+
+Browse
+Pārlūkot
+
+Bars and wallpapers in
+Stabiņu un fonu krāsa
+
+The colour of everything that moves to music.
+Krāsa visam, kas kustas mūzikas ritmā.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Tie klausās skaņu, ko atskaņo dators, nekad mikrofonu. Nekas netiek ierakstīts, saglabāts vai sūtīts.
+
+Tiles
+Flīzes
+
+Shortcut
+Saīsne
+
+Opens search from anywhere.
+Atver meklēšanu no jebkuras vietas.
+
+Another program is using this shortcut. Try a different one.
+Šo saīsni izmanto cita programma. Izmēģini citu.
+
+Windows key opens search
+Windows taustiņš atver meklēšanu
+
+Tap it on its own. Shortcuts like Win+E still work.
+Nospied tikai to. Tādas saīsnes kā Win+E joprojām darbojas.
+
+Search files
+Meklēt failus
+
+Uses Windows' own index of your user folder.
+Izmanto Windows indeksu tavai lietotāja mapei.
+
+Search clipboard history
+Meklēt starpliktuves vēsturē
+
+Only if clipboard history is on in Windows (Win+V).
+Tikai tad, ja sistēmā Windows ir ieslēgta starpliktuves vēsture (Win+V).
+
+Web
+Tīmeklis
+
+Search with
+Meklēt ar
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Stikla doks, izvēlņu josla, vadības centrs un meklēšana sistēmām Windows 10 un 11.
+
+Welcome screen
+Sveiciena ekrāns
+
+Set everything up again, and see how it all works.
+Iestati visu no jauna un apskati, kā tas darbojas.
+
+Open
+Atvērt
+
+What's new
+Kas jauns
+
+The newest things in Flipside, in moving pictures.
+Jaunākais programmā Flipside, kustīgos attēlos.
+
+Show
+Rādīt
+
+Get help, hear about new versions and show off your desktop.
+Saņem palīdzību, uzzini par jaunām versijām un parādi savu darbvirsmu.
+
+Join
+Pievienoties
+
+Its files
+Tās faili
+
+Your settings and a log. They stay on this PC.
+Tavi iestatījumi un žurnāls. Tie paliek šajā datorā.
+
+Updates
+Atjauninājumi
+
+Newer versions
+Jaunākas versijas
+
+Look for new versions
+Meklēt jaunas versijas
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Reizi dienā pajautā GitHub, kura versija ir jaunākā. Nekas netiek instalēts, līdz nospied “Atjaunināt”.
+
+Everything Flipside can do that's easy to miss.
+Viss, ko Flipside prot un ko viegli palaist garām.
+
+Point things out
+Rādīt man padomus
+
+A small note about something you haven't used yet. One a day at most.
+Maza zīmīte par to, ko vēl neesi lietojis/-usi. Ne vairāk kā viena dienā.
+
+Not tried yet
+Vēl nav izmēģināts
+
+You've used these
+Šos jau esi lietojis/-usi
+
+Not chosen yet
+Vēl nav izvēlēts
+
+Show the AI button
+Rādīt MI pogu
+
+In the bar at the top of the screen.
+Joslā ekrāna augšā.
+
+Your AI
+Tavs MI
+
+Pick who answers your questions.
+Izvēlies, kas atbild uz taviem jautājumiem.
+
+Model
+Modelis
+
+Bigger models answer better and use up more.
+Lielāki modeļi atbild labāk un tērē vairāk.
+
+Checking…
+Pārbauda…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Atsevišķa bezmaksas lietotne. Modeli izvēlies, noklikšķinot uz nosaukuma tērzēšanā.
+
+Don't have it?
+Tev tās nav?
+
+Get Ollama
+Iegūt Ollama
+
+Not running
+Nedarbojas
+
+Running, no models yet
+Darbojas, modeļu vēl nav
+
+Ready, 1 model
+Gatavs, 1 modelis
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Atslēgas ir aizslēgtas ar Windows šifrēšanu, tāpēc tās var atvērt tikai tavs Windows konts šajā datorā. Atslēga tiek sūtīta tikai uzņēmumam, kuram tā pieder.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside neko nesūta, līdz pajautā, un arī tad tikai izvēlētajam MI. Tā nesaglabā tērzēšanas, bet uzņēmums var paturēt nosūtīto. Claude vai ChatGPT abonementā atslēga nav iekļauta, tāpēc tiem izvēlies Claude lietotni vai ChatGPT vietni.
+
+Saved
+Saglabāts
+
+Flipside never shows it again.
+Flipside to vairs nekad nerādīs.
+
+Remove
+Noņemt
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Tas neizskatās pēc atslēgas. Nokopē to vēlreiz un ielīmē visu.
+
+Windows couldn't save that key.
+Windows nevarēja saglabāt atslēgu.
+
+Paste your key
+Ielīmē savu atslēgu
+
+Google gives you a key for free
+Google dod atslēgu bez maksas
+
+Make a key
+Izveidot atslēgu
+
+Free use has a daily limit.
+Bezmaksas lietošanai ir dienas limits.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Izveide ir bez maksas. Maksā par katru jautājumu, parasti ļoti maz.
+
+See them big
+Apskati tos lielus
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Pārlūko visu pa visu ekrānu, arī savus no Wallpaper Engine.
+
+Browse everything on the whole screen.
+Pārlūko visu pa visu ekrānu.
+
+How a new one arrives
+Kā parādās jauns
+
+Between Flipside's own wallpapers.
+Starp paša Flipside foniem.
+
+Circle
+Aplis
+
+Wipe
+Noslaucīšana
+
+Slide
+Slīdēšana
+
+Fade
+Izgaišana
+
+Motion
+Kustība
+
+Turn it off to keep the picture still. That also saves power.
+Izslēdz, lai attēls stāvētu uz vietas. Tas arī taupa enerģiju.
+
+Rest when you're away
+Atpūsties, kad manis nav
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Pēc piecām minūtēm bez peles un tastatūras viss kustīgais apstājas, līdz atgriezies. Ne tad, kad skan mūzika vai iet video.
+
+Flowing colours
+Plūstošas krāsas
+
+Handmade
+Ar rokām darināti
+
+Space
+Kosmoss
+
+Moves to your music
+Kustas tavas mūzikas ritmā
+
+Colour of the music ones
+Mūzikas fonu krāsa
+
+It can follow the cover of the song that's playing.
+Tā var sekot skanošās dziesmas vākam.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Tie klausās skaņu, ko atskaņo dators, nekad mikrofonu. Nekas netiek ierakstīts, saglabāts vai sūtīts.
+
+Add a video
+Pievienot video
+
+Choose a video
+Izvēlēties video
+
+Your videos
+Tavi video
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Foni darbojas bez skaņas un apstājas, kad ekrānu aizsedz logs vai spēle.
+
+From your Wallpaper Engine
+No tavas Wallpaper Engine
+
+Your Steam wallpapers
+Tavi Steam foni
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Parādīti lieli, ar nosaukumiem. Tos atskaņo Wallpaper Engine, tāpēc slēdzis “Kustība” tos neietekmē. Viss, kas atzīmēts pieaugušajiem, ir izlaists.
+
+From the cover
+No vāka
+
+White
+Balta
+
+Blue
+Zila
+
+Green
+Zaļa
+
+Amber
+Dzintara
+
+Coral
+Koraļļu
+
+Pink
+Rozā
+
+Violet
+Violeta
+
+Remove from this list
+Noņemt no saraksta
+
+Move them around
+Pārvietot tos
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Tie ir nofiksēti vietā, līdz ieslēdz šo. Aizvelc tos, kur vēlies, tad noklikšķini uz zilā ķeksīša.
+
+1 line
+1 rinda
+
+Change
+Mainīt
+
+Make your own
+Izveido savu
+
+Pick what it shows, how big and in which colours.
+Izvēlies, ko tas rāda, cik liels tas ir un kādās krāsās.
+
+New widget
+Jauns logrīks
+
+My widget
+Mans logrīks
+
+Day
+Diena
+
+Medium
+Vidējs
+
+Time
+Laiks
+
+Huge
+Milzīgs
+
+Date
+Datums
+
+Small
+Mazs
+
+Yours
+Tavi
+
+Ready-made
+Gatavi
+
+Colours
+Krāsas
+
+Photo
+Fotoattēls
+
+No photo yet
+Vēl nav fotoattēla
+
+Choose
+Izvēlēties
+
+Focus timer
+Fokusa taimeris
+
+Minutes
+Minūtes
+
+World clocks
+Pasaules pulksteņi
+
+Middle
+Vidus
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Logrīki atrodas uz fona, aiz logiem, galvenajā ekrānā. Noklikšķini ar labo pogu, lai redzētu vairāk.
+
+Text
+Teksts
+
+Six letters and digits, like FF8800
+Seši burti un cipari, piemēram, FF8800
+
+Tall
+Augsts
+
+Big
+Liels
+
+Name
+Nosaukums
+
+Shape
+Forma
+
+In the middle
+Vidū
+
+Or against the left side.
+Vai pie kreisās malas.
+
+Your own words
+Tavi vārdi
+
+Hello
+Sveiki
+
+Turn lyrics on under Island to see the words.
+Ieslēdz dziesmu vārdus sadaļā “Sala”, lai tos redzētu.
+
+Line
+Rinda
+
+Up
+Augšup
+
+Down
+Lejup
+
+Add a line
+Pievienot rindu
+
+Add
+Pievienot
+
+What it shows
+Ko tas rāda
+
+Pick a pair
+Izvēlies pāri
+
+Or type your own.
+Vai ieraksti savas.
+
+Finished?
+Gatavs?
+
+It's already on your desktop.
+Tas jau ir uz tavas darbvirsmas.
+
+Delete
+Dzēst
+
+Done
+Gatavs
+
+Changed your mind?
+Pārdomāji?
+
+Puts everything back to how it was before the last setup.
+Atgriež visu, kā bija pirms pēdējā komplekta.
+
+Go back
+Atgriezties
+
+Right-click one of yours to remove it.
+Lai noņemtu savu, noklikšķini uz tā ar labo pogu.
+
+Keep the way it looks now
+Paturēt pašreizējo izskatu
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Saglabā fonu, krāsas, ikonas, doku un logrīkus.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Komplekts nomaina fonu, gaišo vai tumšo režīmu, ikonas, doku un logrīkus. Tavas lietotnes un viss pārējais paliek kā bijis.
+
+Clear
+Dzidrs
+
+Outline
+Kontūra
+
+Default
+Noklusējums
+
+Tinted
+Tonēts
+
+Bold
+Treknraksts
+
+Pixel
+Pikseļi
+
+Pastel
+Pasteļi
+
+Neon
+Neons
+
+Mono
+Mono
+
+Circles
+Apļi
+
+Dotted
+Punktēts
+
+Squares
+Kvadrāti
+
+Hexagons
+Sešstūri
+
+Flowers
+Ziedi
+
+After hours
+Pēc darba
+
+Ink
+Tinte
+
+Sunday paper
+Svētdienas avīze
+
+Glass tiles
+Stikla flīzes
+
+Paper
+Papīrs
+
+Red
+Sarkana
+
+Sherbet
+Šerbets
+
+Butter
+Sviests
+
+Mint
+Piparmētra
+
+Rose
+Roze
+
+Lilac
+Ceriņi
+
+Deep end
+Dziļie ūdeņi
+
+Navy
+Tumšzila
+
+Record shop
+Plašu veikals
+
+Greenhouse
+Siltumnīca
+
+Forest
+Mežs
+
+Arcade
+Spēļu zāle
+
+Far out
+Ļoti tālu
+
+Bare
+Kails
+
+No tile
+Bez flīzes
+
+Late shift
+Nakts maiņa
+
+Glow
+Mirdzums
+
+Rings
+Gredzeni
+
+Black
+Melna
+
+Cartridge
+Kasete
+
+Lines
+Līnijas
+
+Typewriter
+Rakstāmmašīna
+
+Soft play
+Mīkstā spēle
+
+Minimal
+Minimāls
+
+Friendly
+Draudzīgs
+
+Cover
+Vāks
+
+Dots
+Punkti
+
+Before
+Iepriekš
+
+Go back to how it was
+Atgriezt, kā bija
+
+Save this one…
+Saglabāt šo…
+
+Drops
+Lāses
+
+Leaves
+Lapas
+
+Frame
+Rāmis
+
+Roman
+Romiešu
+
+Digital
+Digitāls
+
+Clean
+Tīrs
+
+Bookish
+Grāmatas
+
+Handwritten
+Rokraksts
+
+Comic
+Komikss
+
+Style
+Stils
+
+Colour
+Krāsa
+
+No colour
+Bez krāsas
+
+Corners
+Stūri
+
+Square to round.
+No kantainiem līdz apaļiem.
+
+Surprise me
+Pārsteidz mani
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Sajauc jaunu izskatu. Fons un logrīki paliek savās vietās.
+
+Back to normal
+Atpakaļ uz parasto
+
+Every style on this page, the way Flipside comes.
+Visi šīs lapas stili, kā Flipside tos piegādā.
+
+Reset
+Atiestatīt
+
+Icons
+Ikonas
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Punktēts, Kontūra un Mono parāda krāsas, kad pele ir uz tām.
+
+Rounded
+Noapaļots
+
+For the Tinted style.
+Stilam “Tonēts”.
+
+Stretch across the screen
+Izstiept pa visu ekrānu
+
+From one side to the other, like a taskbar.
+No vienas malas līdz otrai kā uzdevumjosla.
+
+Open apps
+Atvērtās lietotnes
+
+Mark
+Atzīme
+
+Turned off right now. Picking one turns them back on.
+Tagad izslēgts. Izvēloties vienu, tas atkal ieslēdzas.
+
+Black or white, whichever shows best
+Melns vai balts, kurš labāk redzams
+
+Top bar
+Augšējā josla
+
+Not for Shade or None.
+Ne stiliem “Ēna” vai “Nekas”.
+
+Cover takes its colour from the song that's playing.
+“Vāks” ņem krāsu no skanošās dziesmas.
+
+Always dark enough to read.
+Vienmēr pietiekami tumšs lasīšanai.
+
+Widgets you've given their own colours keep them.
+Logrīki, kuriem iedevi savas krāsas, tās patur.
+
+Clock
+Pulkstenis
+
+Menus, search and control centre
+Izvēlnes, meklēšana un vadības centrs
+
+Letters
+Burti
+
+Font
+Fonts
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Gaišais un tumšais režīms un stikla dzidrums ir sadaļā “Izskats”. Visu izskatu saglabā sadaļā “Komplekti”.
+
+The time on a glass dial.
+Laiks uz stikla ciparnīcas.
+
+PC stats
+Datora stāvoklis
+
+Processor, memory and storage.
+Procesors, atmiņa un krātuve.
+
+Calendar
+Kalendārs
+
+Today and the month around it.
+Šodiena un mēnesis ap to.
+
+Now playing
+Tagad skan
+
+The song, its cover and buttons, with bars that follow the sound.
+Dziesma, vāks un pogas ar stabiņiem, kas seko skaņai.
+
+The words, in time with the song.
+Vārdi dziesmas ritmā.
+
+Visualizer
+Vizualizators
+
+Just the bars, moving to your music.
+Tikai stabiņi, kas kustas tavas mūzikas ritmā.
+
+Click to start. Scroll on it to change the minutes.
+Noklikšķini, lai sāktu. Ritini uz tā, lai mainītu minūtes.
+
+The time in three places.
+Laiks trijās vietās.
+
+One of your pictures, on your desktop.
+Viens no taviem attēliem uz darbvirsmas.
+
+Processor
+Procesors
+
+Memory
+Atmiņa
+
+Storage
+Krātuve
+
+Done editing
+Pabeigt rediģēšanu
+
+Edit widgets
+Rediģēt logrīkus
+
+Hide this widget
+Paslēpt šo logrīku
+
+Put widgets back in the corner
+Atlikt logrīkus stūrī
+
+Widget Settings…
+Logrīku iestatījumi…
+
+Sky
+Debesis
+
+Your own
+Pielāgots
+
+Square
+Kvadrāts
+
+Wide
+Plats
+
+Music bars
+Mūzikas stabiņi
+
+Nothing playing
+Nekas neskan
+
+Play something in any app
+Atskaņo kaut ko jebkurā lietotnē
+
+Lyrics are off
+Dziesmu vārdi ir izslēgti
+
+This player doesn't say where it is
+Šis atskaņotājs nepasaka, kur tas ir
+
+Asks lrclib.net for the words of each song
+Prasa lrclib.net katras dziesmas vārdus
+
+Turn on
+Ieslēgt
+
+Click to stop
+Noklikšķini, lai apturētu
+
+min focus
+min fokusa
+
+Tomorrow
+Rīt
+
+Yesterday
+Vakar
+
+Today
+Šodien
+
+Click to choose a photo
+Noklikšķini, lai izvēlētos fotoattēlu
+
+That photo isn't there any more
+Tā fotoattēla vairs nav
+
+Choose a photo
+Izvēlēties fotoattēlu
+
+Time with seconds
+Laiks ar sekundēm
+
+Greeting
+Sveiciens
+
+Battery
+Akumulators
+
+Song
+Dziesma
+
+Artist
+Izpildītājs
+
+Large
+Liels
+
+Good night
+Ar labu nakti
+
+Good morning
+Labrīt
+
+Good afternoon
+Labdien
+
+Good evening
+Labvakar
+
+Plugged in
+Pievienots strāvai
+
+No timer
+Nav taimera
+
+Empty
+Tukšs
+
+Choose a photo…
+Izvēlēties fotoattēlu…
+
+Change this widget…
+Mainīt šo logrīku…
+
+Colour…
+Krāsa…
+
+Your own…
+Pielāgots…
+
+Bluetooth
+Bluetooth
+
+Network
+Tīkls
+
+Now Playing
+Tagad skan
+
+Dark Mode
+Tumšais režīms
+
+Night Light
+Nakts gaisma
+
+Second Screen
+Otrs ekrāns
+
+Screenshot
+Ekrānuzņēmums
+
+Screen Recording
+Ekrāna ieraksts
+
+Keep Awake
+Palikt nomodā
+
+Focus
+Fokuss
+
+Display
+Displejs
+
+Sound
+Skaņa
+
+Not available
+Nav pieejams
+
+On
+Ieslēgts
+
+This screen can't be dimmed from Windows
+Šo ekrānu nevar aptumšot no Windows
+
+Edit Controls
+Rediģēt vadīklas
+
+Not Playing
+Neskan
+
+No paired devices
+Nav savienotu ierīču
+
+Bluetooth is off
+Bluetooth ir izslēgts
+
+Bluetooth Settings…
+Bluetooth iestatījumi…
+
+Output
+Izvade
+
+Looking for speakers…
+Meklē skaļruņus…
+
+Play something and it shows up here
+Atskaņo kaut ko, un tas parādīsies šeit
+
+Time's up
+Laiks beidzies
+
+Again
+Vēlreiz
+
+Stop
+Apturēt
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Šis atskaņotājs nepasaka, kurā dziesmas vietā tas ir
+
+Stop the timer
+Apturēt taimeri
+
+Music wallpapers…
+Mūzikas foni…
+
+Hide the Island
+Paslēpt Salu
+
+Island Settings…
+Salas iestatījumi…
+
+Connected
+Savienots
+
+Case
+Ietvars
+
+Empty Recycle Bin…
+Iztukšot atkritni…
+
+Rename…
+Pārdēvēt…
+
+Take it apart
+Izjaukt mapi
+
+Remove from Dock
+Noņemt no doka
+
+Keep in Dock
+Paturēt dokā
+
+Put in a folder…
+Ielikt mapē…
+
+New folder
+Jauna mape
+
+Show in File Explorer
+Rādīt failu pārlūkā
+
+Dock Settings…
+Doka iestatījumi…
+
+Take out of the folder
+Izņemt no mapes
+
+Name this folder
+Nosauc šo mapi
+
+Cancel
+Atcelt
+
+Settings
+Iestatījumi
+
+Files
+Faili
+
+Actions
+Darbības
+
+Default apps
+Noklusējuma lietotnes
+
+Browser, music, player
+Pārlūks, mūzika, atskaņotājs
+
+Resolution, scale, HDR
+Izšķirtspēja, mērogs, HDR
+
+Sound settings
+Skaņas iestatījumi
+
+Speakers, microphone
+Skaļruņi, mikrofons
+
+Wi-Fi settings
+Wi-Fi iestatījumi
+
+Networks
+Tīkli
+
+Bluetooth & devices
+Bluetooth un ierīces
+
+Headphones, mice, phones
+Austiņas, peles, tālruņi
+
+Background
+Fons
+
+Dark mode, accent
+Tumšais režīms, izcēluma krāsa
+
+Themes
+Dizaini
+
+Windows themes
+Windows dizaini
+
+Lock screen
+Bloķēšanas ekrāns
+
+Picture, status
+Attēls, statuss
+
+Taskbar
+Uzdevumjosla
+
+Icons, behaviour
+Ikonas, darbība
+
+Start menu
+Sākuma izvēlne
+
+Layout, folders
+Izkārtojums, mapes
+
+Installed apps
+Instalētās lietotnes
+
+Uninstall, change
+Atinstalēt, mainīt
+
+Startup apps
+Startēšanas lietotnes
+
+What opens at sign-in
+Kas atveras pierakstoties
+
+Windows Update
+Windows Update
+
+Get updates
+Iegūt atjauninājumus
+
+Free up space
+Atbrīvot vietu
+
+Notifications
+Paziņojumi
+
+Alerts, do not disturb
+Brīdinājumi, netraucēt
+
+Power
+Enerģija
+
+Screen and sleep times
+Ekrāna un miega laiki
+
+Mouse
+Pele
+
+Speed, buttons
+Ātrums, pogas
+
+Keyboard
+Tastatūra
+
+Typing, shortcuts
+Rakstīšana, saīsnes
+
+Date & time
+Datums un laiks
+
+Time zone, clock
+Laika josla, pulkstenis
+
+Region, keyboards
+Reģions, tastatūras
+
+Accounts
+Konti
+
+Your info
+Tava informācija
+
+Privacy
+Konfidencialitāte
+
+Permissions
+Atļaujas
+
+Gaming
+Spēles
+
+Game mode, captures
+Spēles režīms, ieraksti
+
+Night light settings
+Nakts gaismas iestatījumi
+
+Warmer colours
+Siltākas krāsas
+
+Multitasking
+Vairākuzdevumu režīms
+
+Snap, desktops
+Logu pieāķēšana, darbvirsmas
+
+About this PC
+Par šo datoru
+
+Specs, name
+Specifikācijas, nosaukums
+
+Troubleshoot
+Problēmu novēršana
+
+Fix problems
+Labot problēmas
+
+Fonts
+Fonti
+
+Add and view fonts
+Pievienot un skatīt fontus
+
+Accessibility
+Pieejamība
+
+Text size, contrast
+Teksta lielums, kontrasts
+
+Printers & scanners
+Printeri un skeneri
+
+Add a printer
+Pievienot printeri
+
+Private networks
+Privātie tīkli
+
+Switch light and dark
+Pārslēgt gaišo un tumšo
+
+Warmer screen colours
+Siltākas ekrāna krāsas
+
+Lock this PC
+Bloķēt šo datoru
+
+Put this PC to sleep
+Iemidzināt šo datoru
+
+Stop this PC sleeping, or let it sleep again
+Neļaut datoram aizmigt vai atkal atļaut
+
+Restart
+Restartēt
+
+Asks first
+Vispirms pajautā
+
+Shut Down
+Izslēgt
+
+Empty Recycle Bin
+Iztukšot atkritni
+
+Capture part of the screen
+Uzņemt daļu ekrāna
+
+Record Screen
+Ierakstīt ekrānu
+
+Record a video
+Ierakstīt video
+
+Hide every window
+Paslēpt visus logus
+
+See everything that's open
+Redzēt visu, kas atvērts
+
+Mute
+Izslēgt skaņu
+
+Turn sound on or off
+Ieslēgt vai izslēgt skaņu
+
+Play or Pause
+Atskaņot vai pauzēt
+
+Control your music
+Vadīt mūziku
+
+Next Track
+Nākamais ieraksts
+
+Skip this song
+Izlaist šo dziesmu
+
+5 Minute Timer
+5 minūšu taimeris
+
+Counts down at the top
+Skaita atpakaļ augšā
+
+10 Minute Timer
+10 minūšu taimeris
+
+25 Minute Timer
+25 minūšu taimeris
+
+Stop Timer
+Apturēt taimeri
+
+Ends the countdown
+Beidz atskaiti
+
+Wallpapers
+Fona attēli
+
+Browse them on the whole screen
+Pārlūkot pa visu ekrānu
+
+Change the whole look with one click
+Nomainīt visu izskatu ar vienu klikšķi
+
+Undo Setup
+Atsaukt komplektu
+
+Go back to how your desktop was
+Atgriezt darbvirsmu, kāda tā bija
+
+Put things on your desktop, or make your own
+Liec lietas uz darbvirsmas vai veido savas
+
+Show or hide the words of songs
+Rādīt vai slēpt dziesmu vārdus
+
+Focus Timer
+Fokusa taimeris
+
+Starts the minutes you picked for the focus widget
+Palaiž minūtes, kas izvēlētas fokusa logrīkam
+
+Look, dock and bar
+Izskats, doks un josla
+
+Bring back the normal taskbar
+Atgriezt parasto uzdevumjoslu
+
+Setup, changes the whole look
+Komplekts, nomaina visu izskatu
+
+Calculator · Press Enter to copy
+Kalkulators · Enter, lai kopētu
+
+Timer · Press Enter to start
+Taimeris · Enter, lai sāktu
+
+Web · Your browser
+Tīmeklis · Tavs pārlūks
+
+App
+Lietotne
+
+Search apps
+Meklēt lietotnes
+
+Run
+Palaist
+
+Moving
+Kustīgie
+
+Your Windows wallpaper
+Tavs Windows fons
+
+Picture
+Attēls
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Jautā Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Parādās pakāpeniski, jo to rāda pati Wallpaper Engine
+
+Next kind
+Nākamais veids
+
+Use it
+Lietot
+
+Close
+Aizvērt
+
+Silk
+Zīds
+
+Tide
+Paisums
+
+Dunes
+Kāpas
+
+Fern
+Paparde
+
+Petals
+Ziedlapas
+
+Graphite
+Grafīts
+
+Cut paper
+Izgriezts papīrs
+
+Marbled ink
+Marmora tinte
+
+Retro print
+Retro druka
+
+Black hole
+Melnais caurums
+
+Galaxy
+Galaktika
+
+Eclipse
+Aptumsums
+
+Bars
+Stabiņi
+
+Dot matrix
+Punktu matrica
+
+Ring
+Gredzens
+
+Wave
+Vilnis
+
+Ridges
+Kores
+
+Record
+Plate
+
+Ripples
+Ņirboņa
+
+Skyline
+Pilsētas siluets
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine to negribēja rādīt. Atver Wallpaper Engine un izvēlies to tur.
+
+This wallpaper couldn't be shown.
+Šo fonu nevarēja parādīt.
+
+That video isn't there any more.
+Tā video vairs nav.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows nevar atskaņot šo video. Izmēģini MP4 (H.264).
+
+There's no picture in this video.
+Šajā video nav attēla.
+
+Top left
+Augšā pa kreisi
+
+Top right
+Augšā pa labi
+
+Bottom left
+Apakšā pa kreisi
+
+Bottom right
+Apakšā pa labi
+
+All apps
+Visas lietotnes
+
+Show the desktop
+Rādīt darbvirsmu
+
+All open windows
+Visi atvērtie logi
+
+Lock the PC
+Bloķēt datoru
+
+Push your mouse into the glowing corner
+Iestum peli mirdzošajā stūrī
+
+Skip
+Izlaist
+
+That's a hot corner!
+Tas ir aktīvais stūris!
+
+You're all set
+Viss gatavs
+
+Set more corners
+Iestatīt vēl stūrus
+
+Looking for the lyrics…
+Meklē vārdus…
+
+No timed lyrics for this one
+Šai nav sinhronizētu vārdu
+
+Looking…
+Meklē…
+
+You have the newest version.
+Tev ir jaunākā versija.
+
+Restarting…
+Restartē…
+
+See if there's a newer Flipside.
+Pārbaudi, vai ir jaunāka Flipside.
+
+Update
+Atjaunināt
+
+Check
+Pārbaudīt
+
+A new version
+Jauna versija
+
+Couldn't reach GitHub. Try again later.
+Nevarēja sasniegt GitHub. Mēģini vēlāk.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside nevar mainīt failus savā mapē. Jauno versiju iegūsti no GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Lejupielāde ir bojāta, tāpēc nekas nav mainīts. Mēģini vēlreiz.
+
+The download stopped, so nothing was changed. Try again.
+Lejupielāde apstājās, tāpēc nekas nav mainīts. Mēģini vēlreiz.
+
+Flipside will be back in a moment.
+Flipside pēc mirkļa būs atpakaļ.
+
+The update didn't work
+Atjaunināt neizdevās
+
+Would you like to update?
+Vai vēlies atjaunināt?
+
+All your settings are just how you left them.
+Visi iestatījumi ir tieši tādi, kādus atstāji.
+
+Not now
+Ne tagad
+
+Yes, update
+Jā, atjaunināt
+
+Open GitHub
+Atvērt GitHub
+
+Nice
+Lieliski
+
+What's new in Flipside
+Kas jauns programmā Flipside
+
+Welcome to Flipside
+Laipni lūdzam Flipside
+
+Continue
+Turpināt
+
+Start using Flipside
+Sākt lietot Flipside
+
+How do you want it laid out?
+Kā vēlies visu izkārtot?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Izvēlies vienu un skaties, kā mainās ekrāns. Vēlāk to var mainīt Iestatījumos.
+
+Dock and top bar
+Doks un augšējā josla
+
+The full Flipside look
+Pilnais Flipside izskats
+
+Just the dock
+Tikai doks
+
+Nothing at the top
+Augšā nekā
+
+Just the top bar
+Tikai augšējā josla
+
+Keeps the Windows taskbar
+Patur Windows uzdevumjoslu
+
+Show it on
+Rādīt
+
+Every monitor
+Visos monitoros
+
+My main monitor only
+Tikai galvenajā monitorā
+
+It comes straight back if you quit Flipside.
+Tā uzreiz atgriežas, ja aizver Flipside.
+
+Your dock
+Tavs doks
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Izvēlējies izkārtojumu bez doka, tāpēc šeit nav ko iestatīt.
+
+Show the dock after all
+Tomēr rādīt doku
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Tagad tas ir ekrāna apakšā. Kustini šos un vēro to, tad pārbrauc tam pāri ar peli.
+
+How much icons grow
+Cik daudz ikonas izaug
+
+When your mouse is over them.
+Kad pele ir virs tām.
+
+Show open windows
+Rādīt atvērtos logus
+
+Small live pictures when you hover over an app.
+Mazi tiešraides attēli, kad uzved peli uz lietotnes.
+
+The Island and widgets
+Sala un logrīki
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Logrīki atrodas uz fona, aiz logiem, tāpēc tos redzēsi, kad šeit pabeigsi.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Kapsula augšā, kas parādās mūzikai, skaļumam un taimeriem. Paturi uz tās peli, lai atvērtu. Taimerim atver meklēšanu un ieraksti “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Tie ir nofiksēti vietā. Ieslēdz šo, lai tos varētu vilkt, kad šeit pabeigsi, tad noklikšķini uz zilā ķeksīša, lai tos atkal nofiksētu.
+
+Pick your look
+Izvēlies savu izskatu
+
+This changes the dock, the menus and every panel.
+Tas maina doku, izvēlnes un katru paneli.
+
+Changes Windows and your apps too.
+Maina arī Windows un tavas lietotnes.
+
+Icon colour
+Ikonu krāsa
+
+Sound and everyday things
+Skaņa un ikdienas lietas
+
+The volume changes as you move it.
+Skaļums mainās, kamēr velc.
+
+Volume
+Skaļums
+
+Shortcuts like Win+E still work.
+Tādas saīsnes kā Win+E joprojām darbojas.
+
+Red closes, yellow minimises, green fills the screen.
+Sarkanā aizver, dzeltenā minimizē, zaļā aizpilda ekrānu.
+
+Windows pour into the dock
+Logi ieplūst dokā
+
+When you open, close or minimise them.
+Kad tos atver, aizver vai minimizē.
+
+How to use it
+Kā to lietot
+
+Try them now if you like. Click anywhere else to close what opens.
+Ja vēlies, izmēģini tūlīt. Noklikšķini jebkur citur, lai aizvērtu, kas atveras.
+
+Tap the Windows key
+Nospied Windows taustiņu
+
+Click the magnifying glass at the top
+Noklikšķini uz lupas augšā
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Noklikšķini uz lietotnes, lai atvērtu, vēlreiz, lai minimizētu. Velc, lai pārkārtotu, labais klikšķis, lai redzētu vairāk.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Izvēlnes pa kreisi pieder lietotnei, ko lieto. Mūzika, skaļums un pulkstenis ir pa labi.
+
+Control centre
+Vadības centrs
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Divi mazie slēdži pie pulksteņa. Skaņa, spilgtums, tumšais režīms un ekrānuzņēmumi.
+
+Window buttons
+Logu pogas
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Katra loga labajā pusē. Sarkanā to aizver, dzeltenā minimizē, zaļā aizpilda ekrānu.
+
+Ask an AI
+Jautā MI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Izvēlies Claude, ChatGPT, Gemini, Muse vai tādu, kas darbojas tavā datorā. Nekas netiek sūtīts, līdz pajautā.
+
+Settings and quitting
+Iestatījumi un aizvēršana
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Meklē "Flipside", lai atrastu Iestatījumus, vai "Aizvērt Flipside", lai atgrieztu parasto Windows.
+
+This is what it looks like once you've picked one.
+Tā tas izskatās, kad esi izvēlējies.
+
+Easiest
+Vieglākais
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude lietotne vai ChatGPT vietne. Jautājums atveras tur, gatavs sūtīšanai.
+
+Free, right in the bar
+Bez maksas, tieši joslā
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini ar bezmaksas atslēgu no Google vai Ollama, kas darbojas tavā datorā.
+
+With your own API key
+Ar savu API atslēgu
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT vai Muse joslā. Tu maksā viņiem par izlietoto.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Augšējā joslā noklikšķini uz “Pievienot MI”, lai izvēlētos. To var arī izlaist.
+
+Ask your AI
+Jautā savam MI
+
+Allow user tracking?
+Atļaut lietotāju izsekošanu?
+
+It shows the person who makes Flipside how many people are using it.
+Tas parāda Flipside veidotājam, cik cilvēku to lieto.
+
+What it sends
+Ko tas sūta
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Ka Flipside ir ieslēgta, reizi desmit minūtēs, ar versiju un nejaušu kodu, kas mainās katrā startēšanas reizē.
+
+What it never sends
+Ko tas nekad nesūta
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Tavu vārdu, failus vai jebko, ko dari datorā. Tava interneta adrese netiek saglabāta.
+
+Yes, allow
+Jā, atļaut
+
+No thanks
+Nē, paldies
+
+You can change this any time in Settings, under About.
+To vienmēr var mainīt Iestatījumos, sadaļā “Par”.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Noklikšķini uz Flipside ikonas augšā pa kreisi, lai atvērtu Iestatījumus vai aizvērtu un atgrieztu parasto Windows.\nTo vēlreiz var redzēt Iestatījumos, sadaļā “Par”.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Meklē "Flipside", lai atvērtu Iestatījumus, vai "Aizvērt Flipside", lai atgrieztu parasto Windows.\nTo vēlreiz var redzēt Iestatījumos, sadaļā “Par”.
+
+It didn't send. Check your internet and try again.
+Netika nosūtīts. Pārbaudi internetu un mēģini vēlreiz.
+
+Your complaint
+Tava sūdzība
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Nosūta to, ko uzraksti, Flipside versiju un Windows versiju. Lūdzu, neraksti vārdus, paroles vai ko privātu.
+
+Send
+Sūtīt
+
+Write a few words first.
+Vispirms uzraksti dažus vārdus.
+
+Sending…
+Sūta…
+
+Something wrong?
+Kaut kas nav kārtībā?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Pasaki Flipside veidotājam. Viss tiek izlasīts, bet no šejienes atbildēt nevar.
+
+Complaints
+Sūdzības
+
+Test
+Tests
+
+Server and Clients
+Serveris un klienti
+
+Find in All Scripts
+Atrast visos skriptos
+
+Recent places
+Nesenās vietas
+
+Play
+Atskaņot
+
+Play or Stop
+Atskaņot vai apturēt
+
+Pause
+Pauzēt
+
+Next Frame
+Nākamais kadrs
+
+Build Settings…
+Būvējuma iestatījumi…
+
+Build and Run
+Būvēt un palaist
+
+Recent projects
+Nesenie projekti
+
+Start Debugging
+Sākt atkļūdošanu
+
+Run Without Debugging
+Palaist bez atkļūdošanas
+
+Command Palette…
+Komandu palete…
+
+Go to File…
+Doties uz failu…
+
+Find in All Files
+Atrast visos failos
+
+Render
+Renderēt
+
+Render Image
+Renderēt attēlu
+
+Render Animation
+Renderēt animāciju
+
+Play Animation
+Atskaņot animāciju
+
+Recent files
+Nesenie faili
+
+Speakers
+Skaļruņi
+
+Not connected
+Nav savienots
+
+Data
+Dati
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Neatgriezeniski dzēst visu atkritnē? To nevar atsaukt.
+
+Restart your PC now? Save your work first.
+Restartēt datoru? Vispirms saglabā savu darbu.
+
+Shut down your PC now? Save your work first.
+Izslēgt datoru? Vispirms saglabā savu darbu.
+
+Stopped.
+Apturēts.
+
+Choose your AI
+Izvēlies savu MI
+
+Switch AI
+Mainīt MI
+
+Try again
+Mēģināt vēlreiz
+
+Settings, AI
+Iestatījumi, MI
+
+AI settings
+MI iestatījumi
+
+Google gives you one free.
+Google vienu dod bez maksas.
+
+Making one is free, then you pay for what you use.
+Izveide ir bez maksas, tad maksā par izlietoto.
+
+Add key
+Pievienot atslēgu
+
+Ask, and it opens in Claude
+Pajautā, un tas atvērsies Claude
+
+Ask, and it opens in ChatGPT
+Pajautā, un tas atvērsies ChatGPT
+
+Claude app
+Claude lietotne
+
+Free, no key. Opens your question in the Claude app or website.
+Bez maksas, bez atslēgas. Atver tavu jautājumu Claude lietotnē vai vietnē.
+
+ChatGPT website
+ChatGPT vietne
+
+Free, no key. Opens your question in your browser.
+Bez maksas, bez atslēgas. Atver tavu jautājumu pārlūkā.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Bez maksas, bez atslēgas. Darbojas tavā datorā, tāpēc nekas to neatstāj.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Vajadzīga atslēga. Google ir bezmaksas līmenis, un tur rakstīto tas var izmantot savu produktu uzlabošanai.
+
+Get a key
+Iegūt atslēgu
+
+Needs an API key. You pay Anthropic for what you use.
+Vajadzīga API atslēga. Tu maksā Anthropic par izlietoto.
+
+Needs an API key. You pay OpenAI for what you use.
+Vajadzīga API atslēga. Tu maksā OpenAI par izlietoto.
+
+Needs an API key. You pay Meta for what you use.
+Vajadzīga API atslēga. Tu maksā Meta par izlietoto.
+
+Counting
+Skaitīšana
+
+Count me
+Ieskaitīt mani
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Parāda Flipside veidotājam, ka ieslēgta vēl viena kopija un kura versija. Tas nekad nepasaka, kas tu esi.
+
+left
+pa kreisi
+
+right
+pa labi
+
+bottom
+apakšā
+
+top left
+augšā pa kreisi
+
+top right
+augšā pa labi
+
+bottom left
+apakšā pa kreisi
+
+bottom right
+apakšā pa labi
+
+Folder
+Mape
+
+Speaks your language
+Runā tavā valodā
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Izvēlies to Iestatījumos, sadaļā “Vispārīgi”. Un reizi dienā maza zīmīte parāda ko tādu, ko vēl neesi izmēģinājis/-usi.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Komplekti uzreiz nomaina fonu, krāsas, ikonas, doku un logrīkus. Tie ir Iestatījumos, sadaļā “Komplekti”, un jebkurā brīdī var atgriezties.
+
+Make every part your own
+Padari katru daļu par savu
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Vienpadsmit ikonu stili, astoņas formas un atsevišķi stili dokam, augšējai joslai, Salai, logrīkiem, pulkstenim un fontam. Iestatījumi, tad Stili.
+
+See your wallpapers big
+Apskati savus fonus lielus
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Noklikšķini uz Flipside logotipa, tad “Fona attēli”. Tur ir arī Wallpaper Engine foni, ja tev tā ir.
+
+Says hello to your AirPods
+Sasveicinās ar taviem AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Kad pievienojas AirPods, iPhone vai kas cits savienots pārī, Sala to parāda, ar akumulatoru, ja tas zināms. Iestatījumi, tad Sala.
+
+Lyrics, and wallpapers that hear music
+Dziesmu vārdi un foni, kas dzird mūziku
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Paturi peli uz Salas, lai redzētu pilnu atskaņotāju. Vārdi ir izslēgti, līdz tos ieslēdz. Astoņi jauni foni kustas tavas mūzikas ritmā.
+
+Make your own widgets
+Veido savus logrīkus
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Izvēlies, ko tie rāda, un katram dod savas krāsas. Ir arī “Tagad skan”, fokusa taimeris, pasaules pulksteņi un fotoattēls.
+
+Dotted icons and folders
+Punktētas ikonas un mapes
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Punktētās ikonas zem peles iemirdzas pilnās krāsās. Dokā uzvelc vienu lietotni uz citas, lai izveidotu mapi.
+
+For people who make things
+Tiem, kas kaut ko veido
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender un VS Code augšējā joslā iegūst savu izvēlni. Noklikšķini uz tām dokā ar labo pogu, lai redzētu pēdējos projektus.
+
+AI
+MI
+
+Search languages
+Meklēt valodas
+
+No language with that name.
+Nav valodas ar šādu nosaukumu.
+
+Choose your language
+Izvēlies savu valodu
+
+You can change it later in Settings, under General.
+Vēlāk to var mainīt Iestatījumos, sadaļā “Vispārīgi”.
+
+Write a script that says hello
+Uzraksti skriptu, kas pasaka sveiki
+
+Here's one in Python:
+Lūk, viens valodā Python:
+
+Save it as *hello.py*, then run it.
+Saglabā to kā *hello.py*, tad palaid.
+
+Save it as hello.py, then run it.
+Saglabā to kā hello.py, tad palaid.
+
+Example, not a real answer
+Piemērs, nevis īsta atbilde
+
+Got an idea for dinner tonight?
+Vai ir kāda ideja vakariņām?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Varbūt *makaroni ar ķiploku sviestu*? Tas aizņem apmēram 15 minūtes, un lielākā daļa sastāvdaļu tev droši vien jau ir.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Varbūt makaroni ar ķiploku sviestu? Tas aizņem apmēram 15 minūtes, un lielākā daļa sastāvdaļu tev droši vien jau ir.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Jebkurā brīdī iestum peli stūrī {0}, lai notiktu “{1}”. To var mainīt Iestatījumos, sadaļā “Darbvirsma un doks”.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Tagad tas ekrānā ir {0}. Kustini šos un vēro to, tad pārbrauc tam pāri ar peli.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Dodies līdz pašai ekrāna malai {0} un mirkli paturi peli.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} ir gatava. Tā ir beta, tāpēc var būt dažas kļūdas.
+
+Push your mouse to the {0} edge to bring it back.
+Pastum peli uz malu {0}, lai to atgrieztu.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} vispirms vajadzīga atslēga. Pievieno to Iestatījumos, MI.
+
+{0} is ready. Your settings stay as they are.
+{0} ir gatava. Tavi iestatījumi paliek tādi paši.
+
+{0}, then type an app, a file or a setting.
+{0}, tad ieraksti lietotni, failu vai iestatījumu.
+
+{0} needs a key before it can answer here. 
+{0} vajadzīga atslēga, lai varētu šeit atbildēt. 
+
+Tap the Windows key or press {0}
+Nospied Windows taustiņu vai {0}
+
+What should the {0} corner do?
+Ko lai dara stūris {0}?
+
+Search “{0}” on the web
+Meklēt “{0}” tīmeklī
+
+Windows Settings · {0}
+Windows iestatījumi · {0}
+
+Clipboard · Copied {0}
+Starpliktuve · Nokopēts {0}
+
+Updated to version {0}
+Atjaunināts uz versiju {0}
+
+You have {0} monitors.
+Tavu monitoru skaits: {0}.
+
+Start a timer for {0}
+Palaist taimeri: {0}
+
+You've tried {0} of {1}
+Izmēģināts {0} no {1}
+
+Downloading {0}… {1}%
+Lejupielādē {0}… {1}%
+
+Folder · {0} items
+Mape · vienumi: {0}
+
+Ready, {0} models
+Gatavs, modeļi: {0}
+
+Close {0} Windows
+Aizvērt logus ({0})
+
+Downloading {0}
+Lejupielādē {0}
+
+Processor {0}%
+Procesors {0}%
+
+{0} is out now
+Iznākusi {0}
+
+You're on {0}
+Tev ir {0}
+
+Storage {0}%
+Krātuve {0}%
+
+Battery {0}%
+Akumulators {0}%
+
+Action · {0}
+Darbība · {0}
+
+Starting {0}
+Startē {0}
+
+Version {0}
+Versija {0}
+
+Memory {0}%
+Atmiņa {0}%
+
+{0} minutes
+{0} min
+
+{0} widget
+Logrīks {0}
+
+{0} lines
+Rindas: {0}
+
+Press {0}
+Nospied {0}
+
+Hide {0}
+Paslēpt {0}
+
+Quit {0}
+Aizvērt {0}
+
+Line {0}
+{0}. rinda
+
+{0} key
+{0} atslēga
+
+{0} of {1}
+{0} no {1}
+
+Ask {0}
+Jautāt {0}
+
+—  {0}
+—  {0}

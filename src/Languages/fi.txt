@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Lasi
+
+Frosted
+Himmeä
+
+Pills
+Pillerit
+
+Shade
+Varjo
+
+None
+Ei mitään
+
+Solid
+Yksivärinen
+
+Desktop
+Työpöytä
+
+File
+Tiedosto
+
+Edit
+Muokkaa
+
+View
+Näytä
+
+Go
+Siirry
+
+Window
+Ikkuna
+
+Add AI
+Lisää tekoäly
+
+Update Flipside…
+Päivitä Flipside…
+
+About Flipside
+Tietoja Flipsidesta
+
+About
+Tietoja
+
+Wallpapers…
+Taustakuvat…
+
+Setups…
+Kokoonpanot…
+
+Settings…
+Asetukset…
+
+Appearance
+Ulkoasu
+
+Report a problem…
+Ilmoita ongelmasta…
+
+Windows Settings…
+Windowsin asetukset…
+
+Task Manager
+Tehtävienhallinta
+
+Sleep
+Lepotila
+
+Restart…
+Käynnistä uudelleen…
+
+Shut Down…
+Sammuta…
+
+Lock Screen
+Lukitse näyttö
+
+Quit Flipside
+Lopeta Flipside
+
+New Window
+Uusi ikkuna
+
+Show Desktop
+Näytä työpöytä
+
+New
+Uusi
+
+New Tab
+Uusi välilehti
+
+Open…
+Avaa…
+
+Save
+Tallenna
+
+Print…
+Tulosta…
+
+Close Window
+Sulje ikkuna
+
+Undo
+Kumoa
+
+Redo
+Tee uudelleen
+
+Cut
+Leikkaa
+
+Copy
+Kopioi
+
+Paste
+Liitä
+
+Select All
+Valitse kaikki
+
+Find…
+Etsi…
+
+Emoji & Symbols
+Emojit ja symbolit
+
+Zoom In
+Lähennä
+
+Zoom Out
+Loitonna
+
+Actual Size
+Todellinen koko
+
+Reload
+Lataa uudelleen
+
+Full Screen
+Koko näyttö
+
+All Windows
+Kaikki ikkunat
+
+Back
+Takaisin
+
+Forward
+Eteenpäin
+
+Home
+Aloitus
+
+Documents
+Asiakirjat
+
+Downloads
+Ladatut tiedostot
+
+Pictures
+Kuvat
+
+This PC
+Tämä tietokone
+
+Recycle Bin
+Roskakori
+
+Minimise
+Pienennä
+
+Restore Size
+Palauta koko
+
+Fill Screen
+Täytä näyttö
+
+Left Half
+Vasen puolisko
+
+Right Half
+Oikea puolisko
+
+Try it
+Kokeile
+
+Wallpapers that move
+Liikkuvat taustakuvat
+
+Twenty of them, and some dance to your music.
+Niitä on kaksikymmentä, ja osa tanssii musiikkisi tahtiin.
+
+Pick one
+Valitse yksi
+
+Search everything
+Hae mitä vain
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Napauta Windows-näppäintä ja ala kirjoittaa. Sovellukset, tiedostot ja asetukset löytyvät.
+
+Peek at open windows
+Kurkista avoimiin ikkunoihin
+
+Rest your mouse on an app in the dock to see its windows live.
+Pidä hiirtä dockin sovelluksen päällä, niin näet sen ikkunat livenä.
+
+Wi-Fi, sound and brightness
+Wi-Fi, ääni ja kirkkaus
+
+They're all behind this button, with dark mode and screenshots.
+Kaikki löytyvät tämän painikkeen takaa, samoin tumma tila ja kuvakaappaukset.
+
+Open it
+Avaa se
+
+A whole new look in one click
+Kokonaan uusi ilme yhdellä napsautuksella
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Kokoonpano vaihtaa taustakuvan, kuvakkeet, dockin ja widgetit kerralla.
+
+See them
+Katso ne
+
+Setups
+Kokoonpanot
+
+Set a timer by typing
+Aseta ajastin kirjoittamalla
+
+Open search and type “timer 10” for ten minutes.
+Avaa haku ja kirjoita ”timer 10”, niin saat kymmenen minuuttia.
+
+Put a clock on your desktop
+Laita kello työpöydälle
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Tai kalenteri, valokuva, tietokoneen tila tai itse tekemäsi.
+
+Choose widgets
+Valitse widgetit
+
+Widgets
+Widgetit
+
+Make a folder in the dock
+Tee kansio dockiin
+
+Drag one app onto another and hold it there for a moment.
+Vedä sovellus toisen päälle ja pidä sitä siinä hetki.
+
+Change every part
+Muuta joka osaa
+
+Icons, dock, top bar, clock and font each have their own styles.
+Kuvakkeilla, dockilla, yläpalkilla, kellolla ja fontilla on omat tyylinsä.
+
+Open Styles
+Avaa Tyylit
+
+Styles
+Tyylit
+
+Transparent
+Läpinäkyvä
+
+Normal
+Normaali
+
+Classic
+Klassinen
+
+Scroll to change the volume
+Muuta äänenvoimakkuutta rullalla
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Vie hiiri kaiuttimen päälle ja pyöritä rullaa. Oikea painike mykistää.
+
+Hot corners
+Aktiiviset kulmat
+
+Push your mouse into a corner of the screen to make something happen.
+Työnnä hiiri näytön kulmaan, niin jotain tapahtuu.
+
+Set one up
+Määritä kulma
+
+Nothing
+Ei mitään
+
+Find what you copied earlier
+Löydä aiemmin kopioimasi
+
+Search looks through the things you've copied too.
+Haku käy läpi myös kopioimasi asiat.
+
+Clipboard
+Leikepöytä
+
+Keep your PC awake
+Pidä tietokone hereillä
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Laita Pidä hereillä päälle pitkän latauksen ajaksi, niin kone ei nukahda.
+
+Show me
+Näytä minulle
+
+The dock can go on the side
+Dock voi olla myös sivulla
+
+Left or right leaves more room for tall windows.
+Vasemmalla tai oikealla korkeille ikkunoille jää enemmän tilaa.
+
+Move it
+Siirrä se
+
+Desktop & Dock
+Työpöytä ja dock
+
+Bottom
+Alhaalla
+
+Do sums in search
+Laske haussa
+
+Type something like 18*24 and press Enter to copy the answer.
+Kirjoita vaikka 18*24 ja paina Enter, niin vastaus kopioituu.
+
+Sing along
+Laula mukana
+
+The Island at the top can show the words in time with your music.
+Yläreunan Saari voi näyttää sanat musiikkisi tahdissa.
+
+Turn on lyrics
+Ota sanoitukset käyttöön
+
+Island
+Saari
+
+Right-click for more
+Lisää oikealla painikkeella
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Napsauta dockissa mitä tahansa oikealla, niin voit kiinnittää, sulkea tai avata uuden ikkunan.
+
+Ask an AI from the top bar
+Kysy tekoälyltä yläpalkista
+
+Connect the one you already use. Nothing is sent until you ask something.
+Yhdistä se, jota jo käytät. Mitään ei lähetetä, ennen kuin kysyt jotain.
+
+Choose one
+Valitse yksi
+
+Another tip
+Toinen vinkki
+
+Got it
+Selvä
+
+Light
+Vaalea
+
+Auto
+Automaattinen
+
+General
+Yleiset
+
+Wallpaper
+Taustakuva
+
+Menu Bar
+Valikkorivi
+
+Control Centre
+Ohjauskeskus
+
+Spotlight
+Spotlight
+
+Tips
+Vinkit
+
+Search
+Haku
+
+Same as Windows
+Sama kuin Windowsissa
+
+Language
+Kieli
+
+Flipside's own words. Apps and Windows keep theirs.
+Vain Flipsiden omat sanat. Sovellukset ja Windows pysyvät ennallaan.
+
+Open Flipside when you sign in
+Avaa Flipside kirjautuessa
+
+Starts with Windows.
+Käynnistyy Windowsin mukana.
+
+Hide the Windows taskbar
+Piilota Windowsin tehtäväpalkki
+
+It comes straight back when you quit Flipside.
+Se palaa heti, kun lopetat Flipsiden.
+
+Show Flipside on every screen
+Näytä Flipside kaikilla näytöillä
+
+The dock and the bar at the top appear on all your monitors.
+Dock ja yläreunan palkki näkyvät kaikilla näytöilläsi.
+
+Hide the Windows taskbar on my other screens too
+Piilota Windowsin tehtäväpalkki muiltakin näytöiltä
+
+Screenshots
+Kuvakaappaukset
+
+Show Flipside in screenshots and recordings
+Näytä Flipside kuvakaappauksissa ja tallenteissa
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Kun tämä on päällä, lasi näyttää pysäytyskuvan takanaan olevasta ja päivittyy, kun vaihdat ikkunaa.
+
+Puts your normal taskbar back.
+Palauttaa tavallisen tehtäväpalkin.
+
+Quit
+Lopeta
+
+Dark
+Tumma
+
+Clear to frosted.
+Kirkkaasta himmeään.
+
+Glass opacity
+Lasin peittävyys
+
+Everything else
+Kaikki muu
+
+Icons, dock, top bar, Island, widgets, clock and font
+Kuvakkeet, dock, yläpalkki, Saari, widgetit, kello ja fontti
+
+Each one has its own styles, shapes and colours.
+Jokaisella on omat tyylinsä, muotonsa ja värinsä.
+
+Dock
+Dock
+
+Show the dock
+Näytä dock
+
+Size
+Koko
+
+Where it sits
+Sijainti
+
+Left
+Vasen
+
+Right
+Oikea
+
+Magnification
+Suurennus
+
+Hide the dock
+Piilota dock
+
+Never
+Ei koskaan
+
+When a window covers it
+Kun ikkuna peittää sen
+
+Always
+Aina
+
+Covered
+Peitettynä
+
+Coloured window buttons
+Värilliset ikkunapainikkeet
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Punainen sulkee, keltainen pienentää, vihreä suurentaa. Sovellukset, jotka piilottavat painikkeensa muilta ohjelmilta, pitävät omansa.
+
+Open and close animations
+Avaus- ja sulkemisanimaatiot
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Ikkunat kasvavat dockista ja valuvat takaisin siihen. Päänäytöllä.
+
+Never used them?
+Etkö ole kokeillut?
+
+Try one out, it takes ten seconds.
+Kokeile yhtä, se vie kymmenen sekuntia.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Työnnä hiiri näytön kulmaan ja pidä sitä siinä hetki. Kulmat lepäävät, kun peli tai video täyttää näytön.
+
+Apps
+Sovellukset
+
+Show window previews
+Näytä ikkunoiden esikatselut
+
+Rest the mouse on an app that's open.
+Pidä hiirtä avoimen sovelluksen päällä.
+
+Mark the apps that are open
+Merkitse avoimet sovellukset
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Pisteet, viivat, hehku tai kehys. Valitse Tyylit-kohdassa.
+
+Show open apps that aren't kept in the dock
+Näytä avoimet sovellukset, joita ei ole kiinnitetty dockiin
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Järjestä kuvakkeita vetämällä. Pidä yhtä toisen päällä, niin syntyy kansio. Poista vetämällä kauas dockista tai pidä napsauttamalla oikealla.
+
+Show the menu bar
+Näytä valikkorivi
+
+24-hour clock
+24 tunnin kello
+
+Show seconds
+Näytä sekunnit
+
+Other apps' tray icons
+Muiden sovellusten ilmaisinalueen kuvakkeet
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Näytä tai piilota ne napsauttamalla palkin «-merkkiä. Poiskytkentä tulee voimaan, kun Flipside käynnistyy seuraavan kerran.
+
+The Island
+Saari
+
+Show the Island
+Näytä Saari
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Pieni pilleri päänäytön yläreunassa. Se tulee esiin musiikin ja äänenvoimakkuuden mukaan. Avaa se pitämällä hiirtä sen päällä.
+
+Lyrics
+Sanoitukset
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Näyttää sanat laulun tahdissa. Sitä varten laulun nimi, esittäjä ja pituus lähetetään ilmaiseen sanoituskirjastoon lrclib.net. Oletuksena pois.
+
+When a device connects
+Kun laite yhdistyy
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPodit, iPhone, iPad tai mikä tahansa tämän koneen pariksi liitetty. Näyttää nimen ja akun, jos se kerrotaan.
+
+Any device
+Mikä tahansa laite
+
+Apple only
+Vain Apple
+
+Off
+Pois
+
+Timer
+Ajastin
+
+Or open search and type “timer 10”.
+Tai avaa haku ja kirjoita ”timer 10”.
+
+Start a timer
+Käynnistä ajastin
+
+1 minute
+1 minuutti
+
+5 minutes
+5 minuuttia
+
+10 minutes
+10 minuuttia
+
+25 minutes
+25 minuuttia
+
+1 hour
+1 tunti
+
+Music
+Musiikki
+
+Music wallpapers
+Musiikkitaustat
+
+Eight that move to whatever your PC is playing.
+Kahdeksan, jotka liikkuvat koneesi soittaman mukaan.
+
+Browse
+Selaa
+
+Bars and wallpapers in
+Palkkien ja taustojen väri
+
+The colour of everything that moves to music.
+Kaiken musiikin tahtiin liikkuvan väri.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Ne kuuntelevat koneen soittamaa ääntä, eivät koskaan mikrofoniasi. Mitään ei nauhoiteta, tallenneta tai lähetetä.
+
+Tiles
+Laatat
+
+Shortcut
+Pikanäppäin
+
+Opens search from anywhere.
+Avaa haun mistä tahansa.
+
+Another program is using this shortcut. Try a different one.
+Toinen ohjelma käyttää tätä pikanäppäintä. Kokeile toista.
+
+Windows key opens search
+Windows-näppäin avaa haun
+
+Tap it on its own. Shortcuts like Win+E still work.
+Napauta sitä yksinään. Pikanäppäimet kuten Win+E toimivat edelleen.
+
+Search files
+Hae tiedostoja
+
+Uses Windows' own index of your user folder.
+Käyttää Windowsin omaa hakemistoa käyttäjäkansiostasi.
+
+Search clipboard history
+Hae leikepöydän historiasta
+
+Only if clipboard history is on in Windows (Win+V).
+Vain jos leikepöydän historia on päällä Windowsissa (Win+V).
+
+Web
+Verkko
+
+Search with
+Hakupalvelu
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Lasinen dock, valikkorivi, ohjauskeskus ja haku Windows 10:lle ja 11:lle.
+
+Welcome screen
+Tervetulonäyttö
+
+Set everything up again, and see how it all works.
+Määritä kaikki uudelleen ja katso, miten se toimii.
+
+Open
+Avaa
+
+What's new
+Uutta
+
+The newest things in Flipside, in moving pictures.
+Flipsiden uusimmat asiat liikkuvina kuvina.
+
+Show
+Näytä
+
+Get help, hear about new versions and show off your desktop.
+Saat apua, kuulet uusista versioista ja voit esitellä työpöytääsi.
+
+Join
+Liity
+
+Its files
+Sen tiedostot
+
+Your settings and a log. They stay on this PC.
+Asetuksesi ja loki. Ne pysyvät tällä koneella.
+
+Updates
+Päivitykset
+
+Newer versions
+Uudemmat versiot
+
+Look for new versions
+Etsi uusia versioita
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Kysyy GitHubilta kerran päivässä, mikä versio on uusin. Mitään ei asenneta, ennen kuin painat Päivitä.
+
+Everything Flipside can do that's easy to miss.
+Kaikki, mitä Flipside osaa ja mikä jää helposti huomaamatta.
+
+Point things out
+Vinkkaa minulle
+
+A small note about something you haven't used yet. One a day at most.
+Pieni lappu jostain, mitä et ole vielä käyttänyt. Korkeintaan yksi päivässä.
+
+Not tried yet
+Vielä kokeilematta
+
+You've used these
+Näitä olet käyttänyt
+
+Not chosen yet
+Ei vielä valittu
+
+Show the AI button
+Näytä tekoälypainike
+
+In the bar at the top of the screen.
+Näytön yläreunan palkissa.
+
+Your AI
+Tekoälysi
+
+Pick who answers your questions.
+Valitse, kuka vastaa kysymyksiisi.
+
+Model
+Malli
+
+Bigger models answer better and use up more.
+Isommat mallit vastaavat paremmin ja kuluttavat enemmän.
+
+Checking…
+Tarkistetaan…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Erillinen ilmainen sovellus. Valitse malli napsauttamalla nimeä keskustelussa.
+
+Don't have it?
+Puuttuuko se?
+
+Get Ollama
+Hanki Ollama
+
+Not running
+Ei käynnissä
+
+Running, no models yet
+Käynnissä, ei vielä malleja
+
+Ready, 1 model
+Valmis, 1 malli
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Avaimet lukitaan Windowsin omalla salauksella, joten vain Windows-tilisi tällä koneella voi avata ne. Avain lähetetään vain yritykselle, jolle se kuuluu.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside ei lähetä mitään ennen kuin kysyt, ja silloinkin vain valitsemallesi tekoälylle. Se ei tallenna keskustelujasi, mutta yritys voi säilyttää lähettämäsi. Claude- tai ChatGPT-tilaukseen ei kuulu avainta, joten valitse niille Claude-sovellus tai ChatGPT-sivusto.
+
+Saved
+Tallennettu
+
+Flipside never shows it again.
+Flipside ei näytä sitä enää koskaan.
+
+Remove
+Poista
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Tuo ei näytä avaimelta. Kopioi se uudelleen ja liitä koko avain.
+
+Windows couldn't save that key.
+Windows ei voinut tallentaa avainta.
+
+Paste your key
+Liitä avaimesi
+
+Google gives you a key for free
+Google antaa avaimen ilmaiseksi
+
+Make a key
+Luo avain
+
+Free use has a daily limit.
+Ilmaiskäytöllä on päiväraja.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Luominen on ilmaista. Maksat jokaisesta kysymyksestä, yleensä hyvin vähän.
+
+See them big
+Katso ne isoina
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Selaa kaikkea koko näytöllä, myös Wallpaper Enginen taustoja.
+
+Browse everything on the whole screen.
+Selaa kaikkea koko näytöllä.
+
+How a new one arrives
+Miten uusi ilmestyy
+
+Between Flipside's own wallpapers.
+Flipsiden omien taustakuvien välillä.
+
+Circle
+Ympyrä
+
+Wipe
+Pyyhkäisy
+
+Slide
+Liuku
+
+Fade
+Häivytys
+
+Motion
+Liike
+
+Turn it off to keep the picture still. That also saves power.
+Sammuta, niin kuva pysyy paikallaan. Säästää myös virtaa.
+
+Rest when you're away
+Lepää, kun olet poissa
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Viiden minuutin jälkeen ilman hiirtä tai näppäimistöä liike pysähtyy, kunnes palaat. Ei musiikin tai videon soidessa.
+
+Flowing colours
+Virtaavat värit
+
+Handmade
+Käsintehdyt
+
+Space
+Avaruus
+
+Moves to your music
+Liikkuvat musiikkisi tahtiin
+
+Colour of the music ones
+Musiikkitaustojen väri
+
+It can follow the cover of the song that's playing.
+Se voi seurata soivan laulun kansikuvaa.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Nämä kuuntelevat koneen soittamaa ääntä, eivät koskaan mikrofoniasi. Mitään ei nauhoiteta, tallenneta tai lähetetä.
+
+Add a video
+Lisää video
+
+Choose a video
+Valitse video
+
+Your videos
+Videosi
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Taustakuvat toistetaan äänettä ja pysähtyvät, kun ikkuna tai peli peittää näytön.
+
+From your Wallpaper Engine
+Wallpaper Enginestäsi
+
+Your Steam wallpapers
+Steam-taustakuvasi
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Näytetään isoina nimineen. Wallpaper Engine toistaa ne, joten Liike-kytkin ei vaikuta niihin. Aikuisille merkityt on jätetty pois.
+
+From the cover
+Kansikuvasta
+
+White
+Valkoinen
+
+Blue
+Sininen
+
+Green
+Vihreä
+
+Amber
+Meripihka
+
+Coral
+Koralli
+
+Pink
+Pinkki
+
+Violet
+Violetti
+
+Remove from this list
+Poista luettelosta
+
+Move them around
+Siirrä niitä
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Ne pysyvät lukittuina, kunnes laitat tämän päälle. Vedä ne haluamaasi paikkaan ja napsauta sinistä oikein-merkkiä.
+
+1 line
+1 rivi
+
+Change
+Vaihda
+
+Make your own
+Tee oma
+
+Pick what it shows, how big and in which colours.
+Valitse, mitä se näyttää, minkä kokoisena ja missä väreissä.
+
+New widget
+Uusi widget
+
+My widget
+Oma widget
+
+Day
+Päivä
+
+Medium
+Keskikoko
+
+Time
+Aika
+
+Huge
+Valtava
+
+Date
+Päivämäärä
+
+Small
+Pieni
+
+Yours
+Omat
+
+Ready-made
+Valmiit
+
+Colours
+Värit
+
+Photo
+Valokuva
+
+No photo yet
+Ei vielä kuvaa
+
+Choose
+Valitse
+
+Focus timer
+Keskittymisajastin
+
+Minutes
+Minuutit
+
+World clocks
+Maailmankellot
+
+Middle
+Keskellä
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widgetit ovat taustakuvan päällä ikkunoiden takana päänäytöllä. Napsauta yhtä oikealla, niin näet lisää.
+
+Text
+Teksti
+
+Six letters and digits, like FF8800
+Kuusi kirjainta ja numeroa, kuten FF8800
+
+Tall
+Korkea
+
+Big
+Iso
+
+Name
+Nimi
+
+Shape
+Muoto
+
+In the middle
+Keskellä
+
+Or against the left side.
+Tai vasemmassa reunassa.
+
+Your own words
+Omat sanasi
+
+Hello
+Hei
+
+Turn lyrics on under Island to see the words.
+Näet sanat, kun otat sanoitukset käyttöön Saari-kohdassa.
+
+Line
+Rivi
+
+Up
+Ylös
+
+Down
+Alas
+
+Add a line
+Lisää rivi
+
+Add
+Lisää
+
+What it shows
+Mitä se näyttää
+
+Pick a pair
+Valitse pari
+
+Or type your own.
+Tai kirjoita omasi.
+
+Finished?
+Valmista?
+
+It's already on your desktop.
+Se on jo työpöydälläsi.
+
+Delete
+Poista
+
+Done
+Valmis
+
+Changed your mind?
+Muutitko mielesi?
+
+Puts everything back to how it was before the last setup.
+Palauttaa kaiken ennalleen ennen viimeisintä kokoonpanoa.
+
+Go back
+Palaa takaisin
+
+Right-click one of yours to remove it.
+Poista omasi napsauttamalla sitä oikealla.
+
+Keep the way it looks now
+Säilytä nykyinen ilme
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Tallentaa taustakuvan, värit, kuvakkeet, dockin ja widgetit.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Kokoonpano vaihtaa taustakuvan, vaalean tai tumman tilan, kuvakkeet, dockin ja widgetit. Sovelluksesi ja kaikki muu pysyvät ennallaan.
+
+Clear
+Kirkas
+
+Outline
+Ääriviiva
+
+Default
+Oletus
+
+Tinted
+Sävytetty
+
+Bold
+Lihavoitu
+
+Pixel
+Pikseli
+
+Pastel
+Pastelli
+
+Neon
+Neon
+
+Mono
+Mono
+
+Circles
+Ympyrät
+
+Dotted
+Pilkullinen
+
+Squares
+Neliöt
+
+Hexagons
+Kuusikulmiot
+
+Flowers
+Kukat
+
+After hours
+Sulkemisajan jälkeen
+
+Ink
+Muste
+
+Sunday paper
+Sunnuntailehti
+
+Glass tiles
+Lasilaatat
+
+Paper
+Paperi
+
+Red
+Punainen
+
+Sherbet
+Sorbetti
+
+Butter
+Voi
+
+Mint
+Minttu
+
+Rose
+Ruusu
+
+Lilac
+Sireeni
+
+Deep end
+Syvä pää
+
+Navy
+Laivastonsininen
+
+Record shop
+Levykauppa
+
+Greenhouse
+Kasvihuone
+
+Forest
+Metsä
+
+Arcade
+Pelihalli
+
+Far out
+Kaukana poissa
+
+Bare
+Paljas
+
+No tile
+Ei laattaa
+
+Late shift
+Yövuoro
+
+Glow
+Hehku
+
+Rings
+Renkaat
+
+Black
+Musta
+
+Cartridge
+Pelikasetti
+
+Lines
+Viivat
+
+Typewriter
+Kirjoituskone
+
+Soft play
+Pehmeä leikki
+
+Minimal
+Minimaalinen
+
+Friendly
+Ystävällinen
+
+Cover
+Kansi
+
+Dots
+Pisteet
+
+Before
+Ennen
+
+Go back to how it was
+Palaa entiseen
+
+Save this one…
+Tallenna tämä…
+
+Drops
+Pisarat
+
+Leaves
+Lehdet
+
+Frame
+Kehys
+
+Roman
+Roomalainen
+
+Digital
+Digitaalinen
+
+Clean
+Siisti
+
+Bookish
+Kirjamainen
+
+Handwritten
+Käsinkirjoitettu
+
+Comic
+Sarjakuva
+
+Style
+Tyyli
+
+Colour
+Väri
+
+No colour
+Ei väriä
+
+Corners
+Kulmat
+
+Square to round.
+Kantikkaasta pyöreään.
+
+Surprise me
+Yllätä minut
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Sekoittaa uuden ilmeen. Taustakuva ja widgetit pysyvät paikoillaan.
+
+Back to normal
+Takaisin normaaliin
+
+Every style on this page, the way Flipside comes.
+Kaikki tämän sivun tyylit sellaisina kuin Flipside ne tuo.
+
+Reset
+Palauta
+
+Icons
+Kuvakkeet
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Pilkullinen, Ääriviiva ja Mono näyttävät värinsä, kun hiiri on niiden päällä.
+
+Rounded
+Pyöristetty
+
+For the Tinted style.
+Sävytetty-tyylille.
+
+Stretch across the screen
+Venytä koko näytön leveydelle
+
+From one side to the other, like a taskbar.
+Laidasta laitaan kuin tehtäväpalkki.
+
+Open apps
+Avoimet sovellukset
+
+Mark
+Merkki
+
+Turned off right now. Picking one turns them back on.
+Nyt pois päältä. Valitsemalla yhden saat sen takaisin.
+
+Black or white, whichever shows best
+Musta tai valkoinen, kumpi näkyy paremmin
+
+Top bar
+Yläpalkki
+
+Not for Shade or None.
+Ei tyyleille Varjo tai Ei mitään.
+
+Cover takes its colour from the song that's playing.
+Kansi ottaa värinsä soivasta laulusta.
+
+Always dark enough to read.
+Aina tarpeeksi tumma luettavaksi.
+
+Widgets you've given their own colours keep them.
+Widgetit, joille olet antanut omat värit, pitävät ne.
+
+Clock
+Kello
+
+Menus, search and control centre
+Valikot, haku ja ohjauskeskus
+
+Letters
+Kirjaimet
+
+Font
+Fontti
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Vaalea ja tumma tila sekä lasin kirkkaus löytyvät Ulkoasusta. Tallenna koko ilme Kokoonpanoihin.
+
+The time on a glass dial.
+Aika lasisella kellotaululla.
+
+PC stats
+Koneen tila
+
+Processor, memory and storage.
+Suoritin, muisti ja tallennustila.
+
+Calendar
+Kalenteri
+
+Today and the month around it.
+Tämä päivä ja koko kuukausi.
+
+Now playing
+Nyt soi
+
+The song, its cover and buttons, with bars that follow the sound.
+Laulu, sen kansi ja painikkeet sekä ääntä seuraavat palkit.
+
+The words, in time with the song.
+Sanat laulun tahdissa.
+
+Visualizer
+Visualisointi
+
+Just the bars, moving to your music.
+Pelkät palkit, jotka liikkuvat musiikkisi tahtiin.
+
+Click to start. Scroll on it to change the minutes.
+Käynnistä napsauttamalla. Muuta minuutteja rullalla.
+
+The time in three places.
+Aika kolmessa paikassa.
+
+One of your pictures, on your desktop.
+Yksi kuvistasi työpöydällä.
+
+Processor
+Suoritin
+
+Memory
+Muisti
+
+Storage
+Tallennustila
+
+Done editing
+Muokkaus valmis
+
+Edit widgets
+Muokkaa widgettejä
+
+Hide this widget
+Piilota tämä widget
+
+Put widgets back in the corner
+Palauta widgetit kulmaan
+
+Widget Settings…
+Widget-asetukset…
+
+Sky
+Taivas
+
+Your own
+Oma
+
+Square
+Neliö
+
+Wide
+Leveä
+
+Music bars
+Musiikkipalkit
+
+Nothing playing
+Mikään ei soi
+
+Play something in any app
+Soita jotain missä tahansa sovelluksessa
+
+Lyrics are off
+Sanoitukset ovat pois päältä
+
+This player doesn't say where it is
+Tämä soitin ei kerro kohtaansa
+
+Asks lrclib.net for the words of each song
+Kysyy lrclib.net-palvelusta jokaisen laulun sanat
+
+Turn on
+Ota käyttöön
+
+Click to stop
+Pysäytä napsauttamalla
+
+min focus
+min keskittymistä
+
+Tomorrow
+Huomenna
+
+Yesterday
+Eilen
+
+Today
+Tänään
+
+Click to choose a photo
+Valitse valokuva napsauttamalla
+
+That photo isn't there any more
+Kuva ei ole enää siellä
+
+Choose a photo
+Valitse valokuva
+
+Time with seconds
+Aika sekunneilla
+
+Greeting
+Tervehdys
+
+Battery
+Akku
+
+Song
+Laulu
+
+Artist
+Esittäjä
+
+Large
+Suuri
+
+Good night
+Hyvää yötä
+
+Good morning
+Hyvää huomenta
+
+Good afternoon
+Hyvää päivää
+
+Good evening
+Hyvää iltaa
+
+Plugged in
+Latauksessa
+
+No timer
+Ei ajastinta
+
+Empty
+Tyhjä
+
+Choose a photo…
+Valitse valokuva…
+
+Change this widget…
+Muuta tätä widgetiä…
+
+Colour…
+Väri…
+
+Your own…
+Oma…
+
+Bluetooth
+Bluetooth
+
+Network
+Verkko
+
+Now Playing
+Nyt soi
+
+Dark Mode
+Tumma tila
+
+Night Light
+Yövalo
+
+Second Screen
+Toinen näyttö
+
+Screenshot
+Kuvakaappaus
+
+Screen Recording
+Näytön tallennus
+
+Keep Awake
+Pidä hereillä
+
+Focus
+Keskittyminen
+
+Display
+Näyttö
+
+Sound
+Ääni
+
+Not available
+Ei saatavilla
+
+On
+Päällä
+
+This screen can't be dimmed from Windows
+Tätä näyttöä ei voi himmentää Windowsista
+
+Edit Controls
+Muokkaa säätimiä
+
+Not Playing
+Ei soi
+
+No paired devices
+Ei pariksi liitettyjä laitteita
+
+Bluetooth is off
+Bluetooth on pois päältä
+
+Bluetooth Settings…
+Bluetooth-asetukset…
+
+Output
+Ulostulo
+
+Looking for speakers…
+Etsitään kaiuttimia…
+
+Play something and it shows up here
+Soita jotain, niin se näkyy tässä
+
+Time's up
+Aika loppui
+
+Again
+Uudelleen
+
+Stop
+Pysäytä
+
++1 min
++1 min
+
+This player doesn't say where it is in the song
+Tämä soitin ei kerro, missä kohtaa laulua se on
+
+Stop the timer
+Pysäytä ajastin
+
+Music wallpapers…
+Musiikkitaustat…
+
+Hide the Island
+Piilota Saari
+
+Island Settings…
+Saaren asetukset…
+
+Connected
+Yhdistetty
+
+Case
+Kotelo
+
+Empty Recycle Bin…
+Tyhjennä roskakori…
+
+Rename…
+Nimeä uudelleen…
+
+Take it apart
+Pura kansio
+
+Remove from Dock
+Poista dockista
+
+Keep in Dock
+Pidä dockissa
+
+Put in a folder…
+Siirrä kansioon…
+
+New folder
+Uusi kansio
+
+Show in File Explorer
+Näytä Resurssienhallinnassa
+
+Dock Settings…
+Dockin asetukset…
+
+Take out of the folder
+Ota pois kansiosta
+
+Name this folder
+Nimeä kansio
+
+Cancel
+Peruuta
+
+Settings
+Asetukset
+
+Files
+Tiedostot
+
+Actions
+Toiminnot
+
+Default apps
+Oletussovellukset
+
+Browser, music, player
+Selain, musiikki, soitin
+
+Resolution, scale, HDR
+Tarkkuus, skaalaus, HDR
+
+Sound settings
+Ääniasetukset
+
+Speakers, microphone
+Kaiuttimet, mikrofoni
+
+Wi-Fi settings
+Wi-Fi-asetukset
+
+Networks
+Verkot
+
+Bluetooth & devices
+Bluetooth ja laitteet
+
+Headphones, mice, phones
+Kuulokkeet, hiiret, puhelimet
+
+Background
+Tausta
+
+Dark mode, accent
+Tumma tila, korostusväri
+
+Themes
+Teemat
+
+Windows themes
+Windows-teemat
+
+Lock screen
+Lukitusnäyttö
+
+Picture, status
+Kuva, tila
+
+Taskbar
+Tehtäväpalkki
+
+Icons, behaviour
+Kuvakkeet, toiminta
+
+Start menu
+Käynnistä-valikko
+
+Layout, folders
+Asettelu, kansiot
+
+Installed apps
+Asennetut sovellukset
+
+Uninstall, change
+Poista, muuta
+
+Startup apps
+Käynnistyssovellukset
+
+What opens at sign-in
+Mitä kirjautuessa avautuu
+
+Windows Update
+Windows Update
+
+Get updates
+Hae päivitykset
+
+Free up space
+Vapauta tilaa
+
+Notifications
+Ilmoitukset
+
+Alerts, do not disturb
+Hälytykset, älä häiritse
+
+Power
+Virta
+
+Screen and sleep times
+Näytön ja lepotilan ajat
+
+Mouse
+Hiiri
+
+Speed, buttons
+Nopeus, painikkeet
+
+Keyboard
+Näppäimistö
+
+Typing, shortcuts
+Kirjoittaminen, pikanäppäimet
+
+Date & time
+Päivämäärä ja aika
+
+Time zone, clock
+Aikavyöhyke, kello
+
+Region, keyboards
+Alue, näppäimistöt
+
+Accounts
+Tilit
+
+Your info
+Omat tiedot
+
+Privacy
+Tietosuoja
+
+Permissions
+Käyttöoikeudet
+
+Gaming
+Pelaaminen
+
+Game mode, captures
+Pelitila, tallenteet
+
+Night light settings
+Yövalon asetukset
+
+Warmer colours
+Lämpimämmät värit
+
+Multitasking
+Moniajo
+
+Snap, desktops
+Kohdistus, työpöydät
+
+About this PC
+Tietoja tästä koneesta
+
+Specs, name
+Tekniset tiedot, nimi
+
+Troubleshoot
+Vianmääritys
+
+Fix problems
+Korjaa ongelmia
+
+Fonts
+Fontit
+
+Add and view fonts
+Lisää ja katso fontteja
+
+Accessibility
+Helppokäyttöisyys
+
+Text size, contrast
+Tekstin koko, kontrasti
+
+Printers & scanners
+Tulostimet ja skannerit
+
+Add a printer
+Lisää tulostin
+
+Private networks
+Yksityisverkot
+
+Switch light and dark
+Vaihda vaalean ja tumman välillä
+
+Warmer screen colours
+Lämpimämmät näytön värit
+
+Lock this PC
+Lukitse tämä kone
+
+Put this PC to sleep
+Siirrä kone lepotilaan
+
+Stop this PC sleeping, or let it sleep again
+Estä konetta nukahtamasta tai anna sen taas nukahtaa
+
+Restart
+Käynnistä uudelleen
+
+Asks first
+Kysyy ensin
+
+Shut Down
+Sammuta
+
+Empty Recycle Bin
+Tyhjennä roskakori
+
+Capture part of the screen
+Kaappaa osa näytöstä
+
+Record Screen
+Tallenna näyttö
+
+Record a video
+Tallenna video
+
+Hide every window
+Piilota kaikki ikkunat
+
+See everything that's open
+Näe kaikki avoinna oleva
+
+Mute
+Mykistä
+
+Turn sound on or off
+Ääni päälle tai pois
+
+Play or Pause
+Toista tai keskeytä
+
+Control your music
+Ohjaa musiikkiasi
+
+Next Track
+Seuraava kappale
+
+Skip this song
+Ohita tämä laulu
+
+5 Minute Timer
+5 minuutin ajastin
+
+Counts down at the top
+Laskee ylhäällä
+
+10 Minute Timer
+10 minuutin ajastin
+
+25 Minute Timer
+25 minuutin ajastin
+
+Stop Timer
+Pysäytä ajastin
+
+Ends the countdown
+Lopettaa laskennan
+
+Wallpapers
+Taustakuvat
+
+Browse them on the whole screen
+Selaa niitä koko näytöllä
+
+Change the whole look with one click
+Vaihda koko ilme yhdellä napsautuksella
+
+Undo Setup
+Kumoa kokoonpano
+
+Go back to how your desktop was
+Palaa aiempaan työpöytään
+
+Put things on your desktop, or make your own
+Laita asioita työpöydälle tai tee omia
+
+Show or hide the words of songs
+Näytä tai piilota laulujen sanat
+
+Focus Timer
+Keskittymisajastin
+
+Starts the minutes you picked for the focus widget
+Käynnistää keskittymiswidgetiin valitsemasi minuutit
+
+Look, dock and bar
+Ilme, dock ja palkki
+
+Bring back the normal taskbar
+Palauta tavallinen tehtäväpalkki
+
+Setup, changes the whole look
+Kokoonpano, vaihtaa koko ilmeen
+
+Calculator · Press Enter to copy
+Laskin · Kopioi painamalla Enter
+
+Timer · Press Enter to start
+Ajastin · Käynnistä painamalla Enter
+
+Web · Your browser
+Verkko · Selaimesi
+
+App
+Sovellus
+
+Search apps
+Hae sovelluksia
+
+Run
+Suorita
+
+Moving
+Liikkuvat
+
+Your Windows wallpaper
+Windows-taustakuvasi
+
+Picture
+Kuva
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Kysytään Wallpaper Engineltä…
+
+Fades in, as Wallpaper Engine shows this one itself
+Häivytetään näkyviin, koska Wallpaper Engine näyttää sen itse
+
+Next kind
+Seuraava laji
+
+Use it
+Käytä
+
+Close
+Sulje
+
+Silk
+Silkki
+
+Tide
+Vuorovesi
+
+Dunes
+Dyynit
+
+Fern
+Saniainen
+
+Petals
+Terälehdet
+
+Graphite
+Grafiitti
+
+Cut paper
+Leikattu paperi
+
+Marbled ink
+Marmoroitu muste
+
+Retro print
+Retropaino
+
+Black hole
+Musta aukko
+
+Galaxy
+Galaksi
+
+Eclipse
+Pimennys
+
+Bars
+Palkit
+
+Dot matrix
+Pistematriisi
+
+Ring
+Rengas
+
+Wave
+Aalto
+
+Ridges
+Harjanteet
+
+Record
+Levy
+
+Ripples
+Väreet
+
+Skyline
+Kaupungin siluetti
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine ei suostunut näyttämään sitä. Avaa Wallpaper Engine ja valitse se siellä.
+
+This wallpaper couldn't be shown.
+Tätä taustakuvaa ei voitu näyttää.
+
+That video isn't there any more.
+Video ei ole enää siellä.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows ei voi toistaa tätä videota. Kokeile MP4 (H.264) -tiedostoa.
+
+There's no picture in this video.
+Tässä videossa ei ole kuvaa.
+
+Top left
+Ylhäällä vasemmalla
+
+Top right
+Ylhäällä oikealla
+
+Bottom left
+Alhaalla vasemmalla
+
+Bottom right
+Alhaalla oikealla
+
+All apps
+Kaikki sovellukset
+
+Show the desktop
+Näytä työpöytä
+
+All open windows
+Kaikki avoimet ikkunat
+
+Lock the PC
+Lukitse kone
+
+Push your mouse into the glowing corner
+Työnnä hiiri hehkuvaan kulmaan
+
+Skip
+Ohita
+
+That's a hot corner!
+Siinä on aktiivinen kulma!
+
+You're all set
+Kaikki valmista
+
+Set more corners
+Määritä lisää kulmia
+
+Looking for the lyrics…
+Etsitään sanoja…
+
+No timed lyrics for this one
+Tälle ei ole ajastettuja sanoja
+
+Looking…
+Etsitään…
+
+You have the newest version.
+Sinulla on uusin versio.
+
+Restarting…
+Käynnistetään uudelleen…
+
+See if there's a newer Flipside.
+Katso, onko uudempaa Flipsidea.
+
+Update
+Päivitä
+
+Check
+Tarkista
+
+A new version
+Uusi versio
+
+Couldn't reach GitHub. Try again later.
+GitHubiin ei saatu yhteyttä. Yritä myöhemmin uudelleen.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside ei voi muuttaa kansionsa tiedostoja. Hae uusi versio GitHubista.
+
+The download came through damaged, so nothing was changed. Try again.
+Lataus vioittui, joten mitään ei muutettu. Yritä uudelleen.
+
+The download stopped, so nothing was changed. Try again.
+Lataus keskeytyi, joten mitään ei muutettu. Yritä uudelleen.
+
+Flipside will be back in a moment.
+Flipside palaa hetken kuluttua.
+
+The update didn't work
+Päivitys ei onnistunut
+
+Would you like to update?
+Haluatko päivittää?
+
+All your settings are just how you left them.
+Kaikki asetuksesi ovat juuri niin kuin jätit ne.
+
+Not now
+Ei nyt
+
+Yes, update
+Kyllä, päivitä
+
+Open GitHub
+Avaa GitHub
+
+Nice
+Kiva
+
+What's new in Flipside
+Mitä uutta Flipsidessa
+
+Welcome to Flipside
+Tervetuloa Flipsideen
+
+Continue
+Jatka
+
+Start using Flipside
+Ala käyttää Flipsidea
+
+How do you want it laid out?
+Miten haluat sen asetella?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Valitse yksi ja katso, kun näyttösi muuttuu. Voit vaihtaa myöhemmin Asetuksissa.
+
+Dock and top bar
+Dock ja yläpalkki
+
+The full Flipside look
+Flipsiden koko ilme
+
+Just the dock
+Pelkkä dock
+
+Nothing at the top
+Ylhäällä ei mitään
+
+Just the top bar
+Pelkkä yläpalkki
+
+Keeps the Windows taskbar
+Säilyttää Windowsin tehtäväpalkin
+
+Show it on
+Näytä
+
+Every monitor
+Kaikilla näytöillä
+
+My main monitor only
+Vain päänäytölläni
+
+It comes straight back if you quit Flipside.
+Se palaa heti, jos lopetat Flipsiden.
+
+Your dock
+Sinun dockisi
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Valitsit asettelun ilman dockia, joten täällä ei ole mitään säädettävää.
+
+Show the dock after all
+Näytä dock sittenkin
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Se on nyt näytön alareunassa. Liikuta näitä ja katso sitä, vie sitten hiiri sen yli.
+
+How much icons grow
+Paljonko kuvakkeet kasvavat
+
+When your mouse is over them.
+Kun hiiri on niiden päällä.
+
+Show open windows
+Näytä avoimet ikkunat
+
+Small live pictures when you hover over an app.
+Pieniä livekuvia, kun viet hiiren sovelluksen päälle.
+
+The Island and widgets
+Saari ja widgetit
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widgetit ovat taustakuvan päällä ikkunoiden takana, joten näet ne, kun olet valmis täällä.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Yläreunan pilleri, joka tulee esiin musiikille, äänenvoimakkuudelle ja ajastimille. Avaa se pitämällä hiirtä sen päällä. Ajastinta varten avaa haku ja kirjoita ”timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Ne pysyvät lukittuina. Laita tämä päälle, niin voit vetää niitä, kun olet valmis täällä. Lukitse ne taas napsauttamalla sinistä oikein-merkkiä.
+
+Pick your look
+Valitse ilmeesi
+
+This changes the dock, the menus and every panel.
+Tämä muuttaa dockin, valikot ja kaikki paneelit.
+
+Changes Windows and your apps too.
+Muuttaa myös Windowsin ja sovelluksesi.
+
+Icon colour
+Kuvakkeiden väri
+
+Sound and everyday things
+Ääni ja arkiset asiat
+
+The volume changes as you move it.
+Äänenvoimakkuus muuttuu, kun liikutat sitä.
+
+Volume
+Äänenvoimakkuus
+
+Shortcuts like Win+E still work.
+Pikanäppäimet kuten Win+E toimivat edelleen.
+
+Red closes, yellow minimises, green fills the screen.
+Punainen sulkee, keltainen pienentää, vihreä täyttää näytön.
+
+Windows pour into the dock
+Ikkunat valuvat dockiin
+
+When you open, close or minimise them.
+Kun avaat, suljet tai pienennät niitä.
+
+How to use it
+Miten sitä käytetään
+
+Try them now if you like. Click anywhere else to close what opens.
+Kokeile heti, jos haluat. Sulje avautunut napsauttamalla muualla.
+
+Tap the Windows key
+Napauta Windows-näppäintä
+
+Click the magnifying glass at the top
+Napsauta yläreunan suurennuslasia
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Avaa sovellus napsauttamalla, pienennä napsauttamalla uudelleen. Järjestä vetämällä, lisää oikealla painikkeella.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Vasemmalla olevat valikot kuuluvat käyttämällesi sovellukselle. Musiikki, äänenvoimakkuus ja kello ovat oikealla.
+
+Control centre
+Ohjauskeskus
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Kaksi pientä kytkintä kellon vieressä. Ääni, kirkkaus, tumma tila ja kuvakaappaukset.
+
+Window buttons
+Ikkunapainikkeet
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Jokaisen ikkunan oikeassa reunassa. Punainen sulkee, keltainen pienentää, vihreä täyttää näytön.
+
+Ask an AI
+Kysy tekoälyltä
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Valitse Claude, ChatGPT, Gemini, Muse tai koneellasi toimiva. Mitään ei lähetetä, ennen kuin kysyt.
+
+Settings and quitting
+Asetukset ja lopettaminen
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Löydät asetukset haulla "Flipside". Haku "Lopeta Flipside" palauttaa tavallisen Windowsin.
+
+This is what it looks like once you've picked one.
+Tältä se näyttää, kun olet valinnut.
+
+Easiest
+Helpoin
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Claude-sovellus tai ChatGPT:n sivusto. Kysymyksesi avautuu siellä valmiina lähetettäväksi.
+
+Free, right in the bar
+Ilmainen, suoraan palkissa
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini Googlen ilmaisella avaimella tai Ollama, joka toimii omalla koneellasi.
+
+With your own API key
+Omalla API-avaimella
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT tai Muse palkissa. Maksat heille käytöstäsi.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Valitse napsauttamalla yläpalkin Lisää tekoäly. Tämän voi myös ohittaa.
+
+Ask your AI
+Kysy tekoälyltäsi
+
+Allow user tracking?
+Sallitaanko käyttäjien seuranta?
+
+It shows the person who makes Flipside how many people are using it.
+Se näyttää Flipsiden tekijälle, kuinka moni käyttää sitä.
+
+What it sends
+Mitä se lähettää
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Että Flipside on päällä, kymmenen minuutin välein, sekä version ja satunnaisen koodin, joka vaihtuu joka käynnistyksellä.
+
+What it never sends
+Mitä se ei koskaan lähetä
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Nimeäsi, tiedostojasi tai mitään, mitä teet koneellasi. Internet-osoitettasi ei tallenneta.
+
+Yes, allow
+Kyllä, salli
+
+No thanks
+Ei kiitos
+
+You can change this any time in Settings, under About.
+Voit muuttaa tätä milloin tahansa Asetuksissa, kohdassa Tietoja.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Avaa asetukset tai lopeta ja palauta tavallinen Windows napsauttamalla Flipside-kuvaketta vasemmassa yläkulmassa.\nNäet tämän uudelleen Asetuksista, kohdasta Tietoja.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Avaa asetukset haulla "Flipside" tai palauta tavallinen Windows haulla "Lopeta Flipside".\nNäet tämän uudelleen Asetuksista, kohdasta Tietoja.
+
+It didn't send. Check your internet and try again.
+Lähetys ei onnistunut. Tarkista nettiyhteys ja yritä uudelleen.
+
+Your complaint
+Valituksesi
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Lähettää kirjoittamasi, Flipside-versiosi ja Windows-versiosi. Älä kirjoita nimiä, salasanoja tai mitään yksityistä.
+
+Send
+Lähetä
+
+Write a few words first.
+Kirjoita ensin muutama sana.
+
+Sending…
+Lähetetään…
+
+Something wrong?
+Onko jokin vialla?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Kerro Flipsiden tekijälle. Kaikki luetaan, mutta täältä ei voi vastata.
+
+Complaints
+Valitukset
+
+Test
+Testaa
+
+Server and Clients
+Palvelin ja asiakkaat
+
+Find in All Scripts
+Etsi kaikista skripteistä
+
+Recent places
+Viimeisimmät paikat
+
+Play
+Toista
+
+Play or Stop
+Toista tai pysäytä
+
+Pause
+Keskeytä
+
+Next Frame
+Seuraava kuva
+
+Build Settings…
+Koontiasetukset…
+
+Build and Run
+Koosta ja suorita
+
+Recent projects
+Viimeisimmät projektit
+
+Start Debugging
+Aloita virheenkorjaus
+
+Run Without Debugging
+Suorita ilman virheenkorjausta
+
+Command Palette…
+Komentopaletti…
+
+Go to File…
+Siirry tiedostoon…
+
+Find in All Files
+Etsi kaikista tiedostoista
+
+Render
+Renderöi
+
+Render Image
+Renderöi kuva
+
+Render Animation
+Renderöi animaatio
+
+Play Animation
+Toista animaatio
+
+Recent files
+Viimeisimmät tiedostot
+
+Speakers
+Kaiuttimet
+
+Not connected
+Ei yhdistetty
+
+Data
+Data
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Poistetaanko kaikki roskakorista pysyvästi? Tätä ei voi kumota.
+
+Restart your PC now? Save your work first.
+Käynnistetäänkö kone uudelleen nyt? Tallenna työsi ensin.
+
+Shut down your PC now? Save your work first.
+Sammutetaanko kone nyt? Tallenna työsi ensin.
+
+Stopped.
+Pysäytetty.
+
+Choose your AI
+Valitse tekoälysi
+
+Switch AI
+Vaihda tekoälyä
+
+Try again
+Yritä uudelleen
+
+Settings, AI
+Asetukset, tekoäly
+
+AI settings
+Tekoälyasetukset
+
+Google gives you one free.
+Google antaa yhden ilmaiseksi.
+
+Making one is free, then you pay for what you use.
+Luominen on ilmaista, sitten maksat käytöstäsi.
+
+Add key
+Lisää avain
+
+Ask, and it opens in Claude
+Kysy, niin se avautuu Claudessa
+
+Ask, and it opens in ChatGPT
+Kysy, niin se avautuu ChatGPT:ssä
+
+Claude app
+Claude-sovellus
+
+Free, no key. Opens your question in the Claude app or website.
+Ilmainen, ei avainta. Avaa kysymyksesi Clauden sovelluksessa tai sivustolla.
+
+ChatGPT website
+ChatGPT:n sivusto
+
+Free, no key. Opens your question in your browser.
+Ilmainen, ei avainta. Avaa kysymyksesi selaimessa.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Ilmainen, ei avainta. Toimii omalla koneellasi, joten mitään ei lähde sieltä.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Tarvitsee avaimen. Googlella on ilmaistaso, ja se voi käyttää sinne kirjoittamaasi tuotteidensa parantamiseen.
+
+Get a key
+Hanki avain
+
+Needs an API key. You pay Anthropic for what you use.
+Tarvitsee API-avaimen. Maksat Anthropicille käytöstäsi.
+
+Needs an API key. You pay OpenAI for what you use.
+Tarvitsee API-avaimen. Maksat OpenAI:lle käytöstäsi.
+
+Needs an API key. You pay Meta for what you use.
+Tarvitsee API-avaimen. Maksat Metalle käytöstäsi.
+
+Counting
+Laskenta
+
+Count me
+Laske minut mukaan
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Näyttää Flipsiden tekijälle, että yksi kopio lisää on päällä ja mikä versio. Se ei koskaan kerro, kuka olet.
+
+left
+vasen
+
+right
+oikea
+
+bottom
+ala
+
+top left
+vasen ylä
+
+top right
+oikea ylä
+
+bottom left
+vasen ala
+
+bottom right
+oikea ala
+
+Folder
+Kansio
+
+Speaks your language
+Puhuu kieltäsi
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Valitse se Asetuksissa, kohdassa Yleiset. Ja kerran päivässä pieni lappu näyttää jotain, mitä et ole vielä kokeillut.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Kokoonpanot vaihtavat taustakuvan, värit, kuvakkeet, dockin ja widgetit kerralla. Löydät ne Asetuksista, kohdasta Kokoonpanot, ja voit palata milloin vain.
+
+Make every part your own
+Tee joka osasta omasi
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Yksitoista kuvaketyyliä, kahdeksan muotoa ja omat tyylit dockille, yläpalkille, Saarelle, widgeteille, kellolle ja fontille. Asetukset, sitten Tyylit.
+
+See your wallpapers big
+Katso taustakuvasi isoina
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Napsauta Flipside-logoa ja sitten Taustakuvat. Myös Wallpaper Enginen taustat ovat siellä, jos sinulla on se.
+
+Says hello to your AirPods
+Tervehtii AirPodejasi
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Kun AirPodit, iPhone tai muu pariksi liittämäsi yhdistyy, Saari näyttää sen ja akun, jos se kerrotaan. Asetukset, sitten Saari.
+
+Lyrics, and wallpapers that hear music
+Sanoitukset ja musiikkia kuulevat taustat
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Pidä hiirtä Saaren päällä, niin saat koko soittimen. Sanoitukset ovat pois, kunnes otat ne käyttöön. Kahdeksan uutta taustaa liikkuu musiikkisi tahtiin.
+
+Make your own widgets
+Tee omia widgettejä
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Valitse, mitä ne näyttävät, ja anna jokaiselle omat värit. Mukana ovat myös Nyt soi, keskittymisajastin, maailmankellot ja valokuva.
+
+Dotted icons and folders
+Pilkulliset kuvakkeet ja kansiot
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Pilkulliset kuvakkeet syttyvät täysiin väreihin hiiren alla. Tee kansio vetämällä sovellus toisen päälle dockissa.
+
+For people who make things
+Niille, jotka tekevät asioita
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender ja VS Code saavat oman valikon yläpalkkiin. Näet viimeisimmät projektisi napsauttamalla niitä dockissa oikealla.
+
+AI
+Tekoäly
+
+Search languages
+Hae kieliä
+
+No language with that name.
+Sen nimistä kieltä ei ole.
+
+Choose your language
+Valitse kielesi
+
+You can change it later in Settings, under General.
+Voit vaihtaa sen myöhemmin Asetuksissa, kohdassa Yleiset.
+
+Write a script that says hello
+Kirjoita skripti, joka sanoo hei
+
+Here's one in Python:
+Tässä on yksi Pythonilla:
+
+Save it as *hello.py*, then run it.
+Tallenna se nimellä *hello.py* ja suorita se.
+
+Save it as hello.py, then run it.
+Tallenna se nimellä hello.py ja suorita se.
+
+Example, not a real answer
+Esimerkki, ei oikea vastaus
+
+Got an idea for dinner tonight?
+Onko ideaa illalliseksi?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Miten olisi *valkosipulivoipasta*? Siihen menee noin 15 minuuttia, ja sinulla on varmaan jo useimmat ainekset.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Miten olisi valkosipulivoipasta? Siihen menee noin 15 minuuttia, ja sinulla on varmaan jo useimmat ainekset.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Työnnä hiiri kulmaan ({0}) milloin vain, niin tapahtuu ”{1}”. Vaihda se Asetuksissa, kohdassa Työpöytä ja dock.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Se on nyt näytön reunassa ({0}). Liikuta näitä ja katso sitä, vie sitten hiiri sen yli.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Mene näytön reunaan ({0}) asti ja pidä hiirtä siinä hetki.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} on valmis. Se on beta, joten siinä voi olla muutama virhe.
+
+Push your mouse to the {0} edge to bring it back.
+Tuo se takaisin työntämällä hiiri reunaan ({0}).
+
+{0} needs a key first. Add one in Settings, AI.
+{0} tarvitsee ensin avaimen. Lisää se kohdassa Asetukset, tekoäly.
+
+{0} is ready. Your settings stay as they are.
+{0} on valmis. Asetuksesi pysyvät ennallaan.
+
+{0}, then type an app, a file or a setting.
+{0}, kirjoita sitten sovellus, tiedosto tai asetus.
+
+{0} needs a key before it can answer here. 
+{0} tarvitsee avaimen, ennen kuin se voi vastata täällä. 
+
+Tap the Windows key or press {0}
+Napauta Windows-näppäintä tai paina {0}
+
+What should the {0} corner do?
+Mitä tämä kulma tekee: {0}?
+
+Search “{0}” on the web
+Hae ”{0}” verkosta
+
+Windows Settings · {0}
+Windowsin asetukset · {0}
+
+Clipboard · Copied {0}
+Leikepöytä · Kopioitu {0}
+
+Updated to version {0}
+Päivitetty versioon {0}
+
+You have {0} monitors.
+Sinulla on {0} näyttöä.
+
+Start a timer for {0}
+Käynnistä ajastin: {0}
+
+You've tried {0} of {1}
+Olet kokeillut {0}/{1}
+
+Downloading {0}… {1}%
+Ladataan {0}… {1} %
+
+Folder · {0} items
+Kansio · {0} kohdetta
+
+Ready, {0} models
+Valmis, {0} mallia
+
+Close {0} Windows
+Sulje {0} ikkunaa
+
+Downloading {0}
+Ladataan {0}
+
+Processor {0}%
+Suoritin {0} %
+
+{0} is out now
+{0} on julkaistu
+
+You're on {0}
+Sinulla on {0}
+
+Storage {0}%
+Tallennustila {0} %
+
+Battery {0}%
+Akku {0} %
+
+Action · {0}
+Toiminto · {0}
+
+Starting {0}
+Käynnistetään {0}
+
+Version {0}
+Versio {0}
+
+Memory {0}%
+Muisti {0} %
+
+{0} minutes
+{0} minuuttia
+
+{0} widget
+Widget: {0}
+
+{0} lines
+{0} riviä
+
+Press {0}
+Paina {0}
+
+Hide {0}
+Piilota {0}
+
+Quit {0}
+Lopeta {0}
+
+Line {0}
+Rivi {0}
+
+{0} key
+Avain: {0}
+
+{0} of {1}
+{0}/{1}
+
+Ask {0}
+Kysy: {0}
+
+—  {0}
+—  {0}

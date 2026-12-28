@@ -28,13 +28,16 @@ public static class Live
         ("silk", "Silk", 6), ("tide", "Tide", 9), ("dunes", "Dunes", 9), ("fern", "Fern", 12), ("petals", "Petals", 14), ("graphite", "Graphite", 6),
         ("paper", "Cut paper", 8), ("marble", "Marbled ink", 20), ("retro", "Retro print", 10),
         ("blackhole", "Black hole", 40), ("galaxy", "Galaxy", 12), ("eclipse", "Eclipse", 25),
+        ("vbars", "Bars", 3), ("vdots", "Dot matrix", 3), ("vring", "Ring", 3), ("vwave", "Wave", 3), ("vridge", "Ridges", 6), ("vrecord", "Record", 3), ("vpulse", "Ripples", 3), ("vblocks", "Skyline", 3),
     };
+    /// <summary>These move to whatever the PC is playing.</summary>
+    public static readonly HashSet<string> Music = new() { "vbars", "vdots", "vring", "vwave", "vridge", "vrecord", "vpulse", "vblocks" };
     /// <summary>The scenes from 1.0 were replaced, so anyone still using one gets the new one that suits it best.</summary>
     public static string Renamed(string w) => w switch { "own:snow" => "own:dunes", "own:aurora" => "own:fern", "own:space" => "own:galaxy", "own:sea" or "own:halo" or "own:prism" => "own:retro", "own:ribbon" => "own:marble", "own:warp" => "own:eclipse", "own:rain" => "own:graphite", _ => w };
     /// <summary>These get a row of their own in the picker.</summary>
     public static readonly HashSet<string> Space = new() { "blackhole", "galaxy", "eclipse" }; public static readonly HashSet<string> Handmade = new() { "paper", "marble", "retro" };
     /// <summary>Why the last choice didn't play, or null.</summary>
-    public static volatile string Problem; public static volatile bool Playing;
+    public static volatile string Problem; /* goes up each time Wallpaper Engine has said yes or no */ public static volatile int Answers; public static volatile bool Playing;
 
     static Thread thread; static volatile int version; static volatile bool stop; static readonly AutoResetEvent kick = new(false); static bool quietedWE;
 
@@ -42,22 +45,24 @@ public static class Live
     public static void Apply()
     {
         if (Film.On) return; Problem = null; version++; kick.Set();
+        if (ByEngine) { quietedWE = false; Order(() => { if (SteamRunning) Ask("play"); }); return; } // Wallpaper Engine remembers by itself which one it was showing
         if (string.IsNullOrEmpty(Config.I.Wallpaper)) { if (quietedWE) { quietedWE = false; Steam("play"); } return; }
         if (!quietedWE && SteamRunning) { quietedWE = true; Steam("stop"); }   // two moving wallpapers at once would only waste power
         if (thread == null) { stop = false; thread = new Thread(Loop) { IsBackground = true, Name = "wallpaper", Priority = ThreadPriority.BelowNormal }; thread.SetApartmentState(ApartmentState.MTA); thread.Start(); }
     }
     public static void Stop()
     {
-        stop = true; kick.Set(); try { thread?.Join(1500); } catch { } thread = null; if (quietedWE) { quietedWE = false; Steam("play"); }
+        stop = true; kick.Set(); try { thread?.Join(1500); } catch { } thread = null; if (quietedWE) { quietedWE = false; Steam("play"); } try { orders.Wait(3000); } catch { }
     }
     /// <summary>For the guard process: wakes Wallpaper Engine again if Flipside died while standing in for it.</summary>
-    public static void GiveBack() { if (!string.IsNullOrEmpty(Config.I.Wallpaper) && SteamRunning) Steam("play"); }
+    public static void GiveBack() { if (!string.IsNullOrEmpty(Config.I.Wallpaper) && SteamRunning) Ask("play"); }
+    static bool ByEngine => Config.I.Wallpaper?.StartsWith("steam:") == true;
     public static string Stats() => string.Join(" | ", screens.Select(s => $"{s.R.W}x{s.R.H} at {s.R.L}: {s.Drawn} pictures{(s.Hidden ? ", paused" : "")}"));
     public static void Choose(string w) { Config.I.Wallpaper = w; Config.Save(); Apply(); }
 
     // ---------- the wallpapers people already have in Wallpaper Engine ----------
 
-    public record SteamItem(string Title, string Project, string Preview);
+    public record SteamItem(string Title, string Project, string Preview, string Type, string Film);
     static string enginePath; static bool looked;
     static string Engine
     {
@@ -70,16 +75,43 @@ public static class Live
     }
     public static bool HasSteam => Engine != null;
     static bool SteamRunning { get { foreach (var n in new[] { "wallpaper64", "wallpaper32" }) { var p = Process.GetProcessesByName(n); foreach (var x in p) x.Dispose(); if (p.Length > 0) return true; } return false; } }
-    static void Steam(string cmd, params string[] more)
+    // orders go out one at a time and off the main thread, as Wallpaper Engine needs a moment for each
+    static Task orders = Task.CompletedTask; static readonly object line = new();
+    static void Order(Action a) { lock (line) orders = orders.ContinueWith(_ => { try { a(); } catch (Exception e) { Log.Write("wallpaper engine: " + e.Message); } }, TaskScheduler.Default); }
+    static void Steam(string cmd) => Order(() => Ask(cmd));
+    /// <summary>Gives Wallpaper Engine one order and says whether it took it. It drops orders while Windows is busy moving things around, and only mentions that in its log, so those are given again.</summary>
+    static bool Ask(string cmd, params string[] more)
     {
-        try { var i = new ProcessStartInfo(Engine) { UseShellExecute = false, CreateNoWindow = true }; i.ArgumentList.Add("-control"); i.ArgumentList.Add(cmd); foreach (var m in more) i.ArgumentList.Add(m); if (Engine != null) Process.Start(i)?.Dispose(); }
-        catch (Exception e) { Log.Write("wallpaper engine: " + e.Message); }
+        if (Engine == null) return false; var log = Path.Combine(Path.GetDirectoryName(Engine), "log.txt");
+        for (int go = 0; go < 6; go++)
+        {
+            long was = Size(); int code = -1; var i = new ProcessStartInfo(Engine) { UseShellExecute = false, CreateNoWindow = true }; i.ArgumentList.Add("-control"); i.ArgumentList.Add(cmd); foreach (var m in more) i.ArgumentList.Add(m);
+            using (var p = Process.Start(i)) { if (p != null && p.WaitForExit(4000)) code = p.ExitCode; } Thread.Sleep(60);
+            if (!Dropped(was)) return code == 0; Thread.Sleep(250 + go * 150);
+        }
+        Log.Write("wallpaper engine didn't take: " + cmd); return false;
+        long Size() { try { return new FileInfo(log).Length; } catch { return 0; } }
+        bool Dropped(long from) { try { using var f = new FileStream(log, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete); if (f.Length <= from) return false; f.Position = from; return new StreamReader(f).ReadToEnd().Contains("Command ignored"); } catch { return false; } }
+    }
+    /// <summary>Screens that Wallpaper Engine treats as one, mirrored or stretched. Those have to be named: just saying "screen 1" is refused.</summary>
+    static List<(string name, int screens)> Groups()
+    {
+        var l = new List<(string, int)>();
+        try
+        {
+            using var j = JsonDocument.Parse(File.ReadAllText(Path.Combine(Path.GetDirectoryName(Engine), "config.json")));
+            var users = j.RootElement.EnumerateObject().Where(u => u.Value.ValueKind == JsonValueKind.Object && u.Value.TryGetProperty("general", out _)).ToList(); var mine = users.Where(u => u.Name.Equals(Environment.UserName, StringComparison.OrdinalIgnoreCase)).ToList();
+            foreach (var u in mine.Count > 0 ? mine : users)
+                if (u.Value.GetProperty("general").TryGetProperty("wallpaperconfig", out var w) && w.ValueKind == JsonValueKind.Object && w.TryGetProperty("profile", out var p) && p.ValueKind == JsonValueKind.Object && p.TryGetProperty("groups", out var g) && g.ValueKind == JsonValueKind.Object) foreach (var x in g.EnumerateObject()) l.Add((x.Name, x.Value.ValueKind == JsonValueKind.Object && x.Value.TryGetProperty("monitors", out var m) && m.ValueKind == JsonValueKind.Array ? m.GetArrayLength() : 1));
+        }
+        catch (Exception e) { Log.Write("wallpaper engine screens: " + e.Message); }
+        return l;
     }
     /// <summary>Everything in the user's own Wallpaper Engine library, without anything marked as adult.</summary>
     public static List<SteamItem> SteamItems()
     {
         var l = new List<SteamItem>(); if (Engine == null) return l; var home = Path.GetDirectoryName(Engine); var apps = Path.GetFullPath(Path.Combine(home, "..", ".."));
-        foreach (var root in new[] { Path.Combine(home, "projects", "myprojects"), Path.Combine(apps, "workshop", "content", "431960") })
+        foreach (var root in Environment.GetEnvironmentVariable("FLIPSIDE_STEAM_TEST") is { Length: > 0 } pretend ? new[] { pretend } : new[] { Path.Combine(home, "projects", "myprojects"), Path.Combine(apps, "workshop", "content", "431960") })
         {
             if (!Directory.Exists(root)) continue;
             foreach (var d in Directory.GetDirectories(root)) try
@@ -88,7 +120,7 @@ public static class Live
                     string S(string k) => r.TryGetProperty(k, out var v) && v.ValueKind == JsonValueKind.String ? v.GetString() : null;
                     if (S("file") == null || S("contentrating") is string c && !c.Equals("Everyone", StringComparison.OrdinalIgnoreCase)) continue;
                     if (r.TryGetProperty("tags", out var t) && t.ValueKind == JsonValueKind.Array && t.EnumerateArray().Any(x => x.ToString() is "Mature" or "Questionable" or "NSFW")) continue;
-                    var pic = S("preview") is string pv ? Path.Combine(d, pv) : null; l.Add(new SteamItem(S("title") ?? Path.GetFileName(d), f, pic != null && File.Exists(pic) ? pic : null));
+                    var pic = S("preview") is string pv ? Path.Combine(d, pv) : null; var kind = S("type")?.ToLowerInvariant() ?? "scene"; var film = kind == "video" ? Path.Combine(d, S("file")) : null; l.Add(new SteamItem((S("title") ?? Path.GetFileName(d)).Trim(), f, pic != null && File.Exists(pic) ? pic : null, kind == "video" ? "Video" : kind == "web" ? "Web" : "Scene", film != null && File.Exists(film) ? film : null));
                 }
                 catch (Exception e) { Log.Write("wallpaper " + d + ": " + e.Message); }
         }
@@ -97,17 +129,27 @@ public static class Live
     /// <summary>Asks Wallpaper Engine itself to show one of its wallpapers.</summary>
     public static void OpenSteam(SteamItem s)
     {
-        quietedWE = false; Config.I.Wallpaper = ""; Config.Save(); Apply();
-        Task.Run(() =>
+        Problem = null; Order(() =>
         {
             if (!SteamRunning) { N.Open(Engine); for (int i = 0; i < 40 && !SteamRunning; i++) Thread.Sleep(150); Thread.Sleep(2500); }
-            Steam("play"); Thread.Sleep(250); Steam("openWallpaper", "-file", s.Project);
+            Ask("play"); bool ok = false; for (int go = 0; go < 4 && !ok; go++)
+            {
+                if (go > 0) Thread.Sleep(900); int done = 0; foreach (var g in Groups()) if (Ask("openWallpaper", "-file", s.Project, "-location", g.name)) { ok = true; done += g.screens; }
+                if (done < Gpu.Displays.Count) for (int i = 0; i < Gpu.Displays.Count; i++) ok |= Ask("openWallpaper", "-file", s.Project, "-monitor", i.ToString());
+            }
+            Log.Write($"wallpaper engine {(ok ? "took" : "refused")} {Path.GetFileName(Path.GetDirectoryName(s.Project))}");
+            if (!ok) { if (quietedWE) Ask("stop"); Problem = "Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there."; Answers++; return; }
+            if (!string.IsNullOrEmpty(Config.I.Wallpaper) && !ByEngine) Thread.Sleep(700); // time to get its first picture ready, before Flipside's own fades away on top of it
+            quietedWE = false; Config.I.Wallpaper = "steam:" + s.Project; Config.Save(); version++; kick.Set(); Answers++;
         });
     }
 
     // ---------- windows behind the icons ----------
 
-    sealed class Screen { public IntPtr H; public RECT R; public IDXGISwapChain1 Sc; public ID3D11RenderTargetView Rtv; public int W, Hh, Drawn; public bool Hidden; }
+    public static bool Always; // for testing: keep drawing behind windows
+    sealed class Screen { public IntPtr H; public RECT R; public IDXGISwapChain1 Sc; public ID3D11RenderTargetView Rtv; public int W, Hh, Drawn; public bool Hidden; public Page Old, New; }
+    /// <summary>A picture that can be drawn to and then used in another, for changing from one wallpaper to the next.</summary>
+    sealed class Page : IDisposable { public ID3D11Texture2D T; public ID3D11RenderTargetView R; public ID3D11ShaderResourceView V; public Page(int w, int h) { T = dev.CreateTexture2D(new Texture2DDescription(Format.B8G8R8A8_UNorm, (uint)w, (uint)h, 1, 1, BindFlags.ShaderResource | BindFlags.RenderTarget)); R = dev.CreateRenderTargetView(T); V = dev.CreateShaderResourceView(T); } public void Dispose() { V.Dispose(); R.Dispose(); T.Dispose(); } }
     static readonly List<Screen> screens = new(); static ID3D11Device dev; static ID3D11DeviceContext ctx; static IDXGIFactory2 fac; static ID3D11VertexShader vs; static ID3D11Buffer cb; static ID3D11SamplerState samp;
     const string Cls = "FlipsideWallpaper"; static readonly N.WndProc proc = (h, m, w, l) => m == 0x84 ? -1 : m == 0x14 ? 1 : N.DefWindowProc(h, m, w, l);
     [DllImport("user32")] static extern bool SetLayeredWindowAttributes(IntPtr h, uint key, byte alpha, uint flags);
@@ -141,7 +183,8 @@ public static class Live
     {
         foreach (var s in screens) N.SetWindowPos(s.H, icons, 0, 0, 0, 0, N.SWP_NOSIZE | N.SWP_NOMOVE | N.SWP_NOACTIVATE | N.SWP_SHOW | (icons == 0 ? N.SWP_NOZORDER : 0));
     }
-    static void DropWindows() { foreach (var s in screens) { s.Rtv?.Dispose(); s.Sc?.Dispose(); if (s.H != 0) N.DestroyWindow(s.H); } screens.Clear(); ctx?.ClearState(); ctx?.Flush(); }
+    static void DropPages() { foreach (var s in screens) { s.Old?.Dispose(); s.New?.Dispose(); s.Old = s.New = null; } }
+    static void DropWindows() { DropPages(); foreach (var s in screens) { s.Rtv?.Dispose(); s.Sc?.Dispose(); if (s.H != 0) N.DestroyWindow(s.H); } screens.Clear(); ctx?.ClearState(); ctx?.Flush(); }
 
     /// <summary>True when a maximised or full-screen window hides this whole screen, so there is nothing to draw for.</summary>
     static bool Buried(RECT m)
@@ -157,11 +200,16 @@ public static class Live
 
     // ---------- the thread ----------
 
-    [StructLayout(LayoutKind.Sequential)] struct CB { public Vector4 A, B; } // seconds, shape of the screen, width, height | fade, video width, video height, -
+    [StructLayout(LayoutKind.Sequential)] unsafe struct CB { public Vector4 A, B, C, D; public fixed float F[32]; } // seconds, shape of the screen, width, height | fade, video width, video height, how to change over | loudness, bass, middle, treble | colour, travel | 32 bands of sound
+    static unsafe CB Fill(float t, float shape, int w, int h, Movie f, bool music, bool still = false)
+    {
+        var k = new CB { A = new(t, shape, w, h), B = new(1, f?.W ?? 1, f?.H ?? 1, 0) }; if (!music) return k; int c = Config.I.MusicColour >= 0 ? Config.I.MusicColour : Media.Tone; k.D = new(((c >> 16) & 255) / 255f, ((c >> 8) & 255) / 255f, (c & 255) / 255f, still ? 3 : Beat.Travel);
+        for (int i = 0; i < 32; i++) k.F[i] = still ? .18f + .62f * MathF.Exp(-i * .055f) * (.55f + .45f * MathF.Sin(i * 1.7f + 1) * MathF.Sin(i * .6f + 2)) : Beat.Bands[i]; k.C = still ? new(.55f, .6f, .5f, .4f) : new(Beat.Level, Beat.Bass, Beat.Middle, Beat.Treble); return k;
+    }
     static void Loop()
     {
-        int seen = -1; ID3D11PixelShader ps = null; Movie film = null; double clock = 0, shown = 0, speed = 1; bool woke = false; long last = Stopwatch.GetTimestamp(), look = 0; string now = null; var wc = new WNDCLASSEX { cbSize = Marshal.SizeOf<WNDCLASSEX>(), lpfnWndProc = Marshal.GetFunctionPointerForDelegate(proc), hInstance = N.GetModuleHandle(null), lpszClassName = Cls }; N.RegisterClassEx(ref wc);
-        void Clear() { film?.Dispose(); film = null; ps?.Dispose(); ps = null; DropWindows(); now = null; Playing = false; }
+        int seen = -1; ID3D11PixelShader ps = null; Movie film = null; double clock = 0, shown = 0, speed = 1; bool woke = false, music = false; ID3D11PixelShader mix = null; double turn = -1; int how = 1; long last = Stopwatch.GetTimestamp(), look = 0; string now = null; var wc = new WNDCLASSEX { cbSize = Marshal.SizeOf<WNDCLASSEX>(), lpfnWndProc = Marshal.GetFunctionPointerForDelegate(proc), hInstance = N.GetModuleHandle(null), lpszClassName = Cls }; N.RegisterClassEx(ref wc);
+        void Clear() { turn = -1; mix?.Dispose(); mix = null; film?.Dispose(); film = null; ps?.Dispose(); ps = null; DropWindows(); now = null; Playing = false; }
         while (!stop)
         {
             try
@@ -169,34 +217,47 @@ public static class Live
                 while (N.PeekMessage(out var m, 0, 0, 0, 1)) { N.TranslateMessage(ref m); N.DispatchMessage(ref m); }
                 if (seen != version)
                 {
-                    seen = version; look = 0; var want = Config.I.Wallpaper ?? "";
+                    seen = version; look = 0; var want = Config.I.Wallpaper ?? ""; if (want.StartsWith("steam:")) want = "";
                     if (want != now)
                     {
-                        Clear(); if (want.Length == 0) continue; if (dev == null) Device();
+                        how = Array.IndexOf(Changes, Config.I.Transition); bool swap = how > 0 && now != null && film == null && !want.StartsWith("video:") && want.Length > 0 && screens.Count > 0 && !first && screens.Any(s => !s.Hidden);
+                        if (swap)
+                        {
+                            // keep the last picture of the old one, so the new one can come in over it
+                            foreach (var s in screens) { s.Old ??= new Page(s.W, s.Hh); s.New ??= new Page(s.W, s.Hh); Paint(ctx, s.Old.R, s.W, s.Hh, vs, ps, cb, samp, null, Fill((float)clock, s.W / (float)s.Hh, s.W, s.Hh, null, music)); }
+                            mix ??= dev.CreatePixelShader(Gpu.Shader("blend_", "ps_5_0", Art)); ps.Dispose(); ps = null; now = null; turn = 0;
+                        }
+                        else { if (how > 0 && now != null && want.Length == 0) FadeAway(); Clear(); if (want.Length == 0) continue; if (dev == null) Device(); }
                         if (want.StartsWith("video:")) { film = new Movie(want[6..]); ps = dev.CreatePixelShader(Gpu.Shader("play", "ps_5_0", Art)); }
                         else { var id = want.Replace("own:", ""); if (!Own.Any(x => x.id == id)) throw new Exception("no wallpaper called " + id); ps = dev.CreatePixelShader(Gpu.Shader(id, "ps_5_0", Art)); }
-                        MakeWindows(film != null); now = want; shown = 0; clock = 5; foreach (var o in Own) if ("own:" + o.id == want) clock = o.look; speed = Config.I.WallpaperMotion ? 1 : 0; bool open = false; Log.Write("wallpaper " + (film != null ? "video" : want) + $" on {screens.Count} screens"); _ = open; first = true;
+                        music = film == null && Music.Contains(want.Replace("own:", "")); if (!swap) MakeWindows(film != null); now = want; shown = 0; clock = 5; foreach (var o in Own) if ("own:" + o.id == want) clock = o.look; speed = Config.I.WallpaperMotion ? 1 : 0; bool open = false; Log.Write("wallpaper " + (film != null ? "video" : want) + $" on {screens.Count} screens"); _ = open; if (!swap) first = true;
                     }
                 }
+                if (lighten) { lighten = false; if (dev != null) { ctx.Flush(); using var d3 = dev.QueryInterface<IDXGIDevice3>(); d3.Trim(); } }
                 if (now == null) { kick.WaitOne(1000); continue; }
                 long t = Environment.TickCount64;
                 if (t > look)
                 {
                     look = t + 500; if (!N.IsWindow(parent) || screens.Any(s => !N.IsWindow(s.H))) { Log.Write("desktop restarted, putting the wallpaper back"); DropWindows(); Thread.Sleep(1500); MakeWindows(film != null); first = true; }
-                    bool save = Saving(); foreach (var s in screens) { bool was = s.Hidden; s.Hidden = save || Buried(s.R); woke |= was && !s.Hidden; } bool any = screens.Any(s => !s.Hidden); film?.Run(any && (Config.I.WallpaperMotion || shown < 1)); Playing = any;
+                    bool save = Saving(); foreach (var s in screens) { bool was = s.Hidden; s.Hidden = save || !Always && Buried(s.R); woke |= was && !s.Hidden; } bool any = screens.Any(s => !s.Hidden); if (music && any && Config.I.WallpaperMotion) Beat.Want(); film?.Run(any && (Config.I.WallpaperMotion && !Lean.Away || shown < 1)); Playing = any;
                 }
                 if (film?.Failed != null) { Problem = film.Failed; Log.Write("wallpaper video: " + film.Failed); Clear(); if (quietedWE) { quietedWE = false; Steam("play"); } continue; }
                 long n0 = Stopwatch.GetTimestamp(); double dt = Math.Min(.1, (n0 - last) / (double)Stopwatch.Frequency); last = n0;
                 if (!first && screens.All(s => s.Hidden)) { kick.WaitOne(250); continue; }
                 // motion switched off: it glides to a stop, and after that nothing is drawn at all. A video shows its first second, so it doesn't stop on a black picture
-                bool move = Config.I.WallpaperMotion; speed = move ? Math.Min(1, speed + dt) : Math.Max(0, speed - dt); if (!move && !first && !woke && (film != null ? shown >= 1 : speed <= 0)) { kick.WaitOne(500); continue; }
+                bool move = Config.I.WallpaperMotion && !Lean.Away; speed = move ? Math.Min(1, speed + dt) : Math.Max(0, speed - dt); if (!move && !first && !woke && turn < 0 && (film != null ? shown >= 1 : speed <= 0)) { kick.WaitOne(500); continue; }
                 clock += dt * speed * speed * (3 - 2 * speed); bool fresh = film == null || film.Next(); if (film != null && !film.Ready) { kick.WaitOne(15); continue; }
                 if (fresh || first || woke)
                 {
-                    shown += dt; foreach (var s in screens) if (!s.Hidden || first) Draw(s, ps, film, (float)clock, 1);
+                    shown += dt; foreach (var s in screens) if (!s.Hidden || first || turn >= 0)
+                        {
+                            if (turn < 0) { Draw(s, ps, film, (float)clock, music, s.Rtv); continue; }
+                            Draw(s, ps, film, (float)clock, music, s.New.R); ctx.PSSetShaderResource(1, s.New.V); double p = Math.Min(1, turn / .85); var k = Fill((float)(p < .5 ? 4 * p * p * p : 1 - Math.Pow(-2 * p + 2, 3) / 2), s.W / (float)s.Hh, s.W, s.Hh, null, false); k.B.W = how; Paint(ctx, s.Rtv, s.W, s.Hh, vs, mix, cb, samp, s.Old.V, k); ctx.PSSetShaderResource(1, null); Flip(s);
+                        }
+                    if (turn >= 0 && (turn += dt) > .86) { turn = -1; DropPages(); woke = true; continue; }
                     woke = false; if (first) { first = false; ShowWindows(); }
                 }
-                int left = (film == null ? 33 : 12) - (int)((Stopwatch.GetTimestamp() - n0) * 1000 / Stopwatch.Frequency); if (left > 0) kick.WaitOne(left);
+                int left = (turn >= 0 ? 8 : music && Beat.Level > .004f ? 16 : film == null ? 40 : 12) - (int)((Stopwatch.GetTimestamp() - n0) * 1000 / Stopwatch.Frequency); if (left > 0) kick.WaitOne(left);
             }
             catch (Exception e)
             {
@@ -205,10 +266,12 @@ public static class Live
         }
         try { Clear(); DropDevice(); } catch { }
     }
-    static bool first;
+    static bool first; static volatile bool lighten;
+    /// <summary>Has the wallpaper's own graphics hand back what it doesn't need, the next time round.</summary>
+    public static void Lighten() { if (thread == null) return; lighten = true; kick.Set(); }
     static void Device()
     {
-        D3D11.D3D11CreateDevice(null, DriverType.Hardware, DeviceCreationFlags.BgraSupport | DeviceCreationFlags.VideoSupport, new[] { FeatureLevel.Level_11_0 }, out dev, out ctx).CheckError(); using (var mt = ctx.QueryInterface<ID3D11Multithread>()) mt.SetMultithreadProtected(true);
+        D3D11.D3D11CreateDevice(null, DriverType.Hardware, DeviceCreationFlags.BgraSupport | DeviceCreationFlags.VideoSupport | DeviceCreationFlags.PreventInternalThreadingOptimizations, new[] { FeatureLevel.Level_11_0 }, out dev, out ctx).CheckError(); using (var mt = ctx.QueryInterface<ID3D11Multithread>()) mt.SetMultithreadProtected(true);
         using (var d = dev.QueryInterface<IDXGIDevice1>()) { d.SetMaximumFrameLatency(1); using var a = d.GetAdapter(); fac = a.GetParent<IDXGIFactory2>(); }
         vs = dev.CreateVertexShader(Gpu.Shader("wallVs", "vs_5_0", Art)); cb = dev.CreateBuffer((uint)Marshal.SizeOf<CB>(), BindFlags.ConstantBuffer);
         samp = dev.CreateSamplerState(new SamplerDescription { Filter = Filter.MinMagMipLinear, AddressU = TextureAddressMode.Clamp, AddressV = TextureAddressMode.Clamp, AddressW = TextureAddressMode.Clamp, MaxLOD = float.MaxValue, MaxAnisotropy = 1 });
@@ -220,11 +283,29 @@ public static class Live
         fixed (CB* q = &k) c.UpdateSubresource(b, 0, null, (IntPtr)q, 0, 0); c.OMSetRenderTargets(rtv); c.OMSetBlendState(null); c.RSSetViewport(0, 0, w, h); c.IASetPrimitiveTopology(PrimitiveTopology.TriangleStrip); c.IASetInputLayout(null);
         c.VSSetShader(v); c.PSSetShader(p); c.PSSetConstantBuffer(1, b); if (tex != null) { c.PSSetSampler(0, sm); c.PSSetShaderResource(0, tex); } c.Draw(4, 0); if (tex != null) c.PSSetShaderResource(0, null);
     }
-    static void Draw(Screen s, ID3D11PixelShader ps, Movie f, float t, float fade)
+    /// <summary>Ways to change from one wallpaper to the next, in the order the shader knows them.</summary>
+    public static readonly string[] Changes = { "None", "Fade", "Circle", "Wipe", "Slide" };
+    /// <summary>Thins the windows out, so the wallpaper behind them comes through softly.</summary>
+    static void FadeAway() { for (int i = 1; i <= 24; i++) { float p = i / 24f; foreach (var s in screens) SetLayeredWindowAttributes(s.H, 0, (byte)(255 * (1 - p * p * (3 - 2 * p))), 2); Thread.Sleep(16); } }
+    static void Draw(Screen s, ID3D11PixelShader ps, Movie f, float t, bool music, ID3D11RenderTargetView to)
     {
-        s.Drawn++;
-        Paint(ctx, s.Rtv, s.W, s.Hh, vs, ps, cb, samp, f?.Srv, new CB { A = new(t, s.W / (float)s.Hh, s.W, s.Hh), B = new(fade, f?.W ?? 1, f?.H ?? 1, 0) });
+        s.Drawn++; Paint(ctx, to, s.W, s.Hh, vs, ps, cb, samp, f?.Srv, Fill(t, s.W / (float)s.Hh, s.W, s.Hh, f, music)); if (to == s.Rtv) Flip(s);
+    }
+    static void Flip(Screen s)
+    {
         if ((uint)s.Sc.Present(0, PresentFlags.None).Code == 0x087A0001) s.Hidden = true; // the screen is off or locked; looked at again in half a second
+    }
+
+    // ---------- for the test bench: the same pictures, drawn where they're asked for ----------
+    static readonly Dictionary<string, ID3D11PixelShader> scenes = new(); static ID3D11VertexShader sVs; static ID3D11Buffer sCb; static ID3D11SamplerState sSm; static (ID3D11Texture2D t, ID3D11RenderTargetView r, ID3D11ShaderResourceView v)[] sPages;
+    public static void Scene(ID3D11RenderTargetView to, int w, int h, string now, string was, float p, float t)
+    {
+        ID3D11PixelShader Ps(string id) { id = id.Replace("own:", ""); if (id == "" || id.Contains(':')) id = "graphite"; if (!scenes.TryGetValue(id, out var s)) scenes[id] = s = Gpu.Dev.CreatePixelShader(Gpu.Shader(id, "ps_5_0", Art)); return s; } float At(string id) => t + Own.FirstOrDefault(o => "own:" + o.id == id).look;
+        if (sVs == null) { sVs = Gpu.Dev.CreateVertexShader(Gpu.Shader("wallVs", "vs_5_0", Art)); sCb = Gpu.Dev.CreateBuffer((uint)Marshal.SizeOf<CB>(), BindFlags.ConstantBuffer); sSm = Gpu.Dev.CreateSamplerState(new SamplerDescription { Filter = Filter.MinMagMipLinear, AddressU = TextureAddressMode.Clamp, AddressV = TextureAddressMode.Clamp, AddressW = TextureAddressMode.Clamp, MaxLOD = float.MaxValue, MaxAnisotropy = 1 }); }
+        bool M(string id) => Music.Contains(id.Replace("own:", "")); int how = Array.IndexOf(Changes, Config.I.Transition); if (was == null || how <= 0) { Paint(Gpu.Ctx, to, w, h, sVs, Ps(now), sCb, null, null, Fill(At(now), w / (float)h, w, h, null, M(now))); return; }
+        if (sPages == null) sPages = Enumerable.Range(0, 2).Select(_ => { var x = Gpu.Dev.CreateTexture2D(new Texture2DDescription(Format.B8G8R8A8_UNorm, (uint)w, (uint)h, 1, 1, BindFlags.ShaderResource | BindFlags.RenderTarget)); return (x, Gpu.Dev.CreateRenderTargetView(x), Gpu.Dev.CreateShaderResourceView(x)); }).ToArray();
+        Paint(Gpu.Ctx, sPages[0].r, w, h, sVs, Ps(was), sCb, null, null, Fill(At(was), w / (float)h, w, h, null, M(was))); Paint(Gpu.Ctx, sPages[1].r, w, h, sVs, Ps(now), sCb, null, null, Fill(At(now), w / (float)h, w, h, null, M(now)));
+        var k = Fill(p < .5f ? 4 * p * p * p : 1 - MathF.Pow(-2 * p + 2, 3) / 2, w / (float)h, w, h, null, false); k.B.W = how; Gpu.Ctx.OMSetRenderTargets(to); Gpu.Ctx.PSSetShaderResource(1, sPages[1].v); Paint(Gpu.Ctx, to, w, h, sVs, Ps("blend_"), sCb, sSm, sPages[0].v, k); Gpu.Ctx.PSSetShaderResource(1, null);
     }
 
     /// <summary>A still of one of the built-in wallpapers, for the picker.</summary>
@@ -234,7 +315,7 @@ public static class Live
         {
             using var v = Gpu.Dev.CreateVertexShader(Gpu.Shader("wallVs", "vs_5_0", Art)); using var p = Gpu.Dev.CreatePixelShader(Gpu.Shader(id, "ps_5_0", Art)); using var b = Gpu.Dev.CreateBuffer((uint)Marshal.SizeOf<CB>(), BindFlags.ConstantBuffer);
             using var t = Gpu.Dev.CreateTexture2D(new Texture2DDescription(Format.B8G8R8A8_UNorm, (uint)w, (uint)h, 1, 1, BindFlags.RenderTarget)); using var r = Gpu.Dev.CreateRenderTargetView(t);
-            Paint(Gpu.Ctx, r, w, h, v, p, b, null, null, new CB { A = new(Own.First(x => x.id == id).look + later, w / (float)h, w, h), B = new(1, 1, 1, 0) }); var px = Gpu.ReadBack(t, w, h); for (int i = 3; i < px.Length; i += 4) px[i] = 255;
+            Paint(Gpu.Ctx, r, w, h, v, p, b, null, null, Fill(Own.First(x => x.id == id).look + later, w / (float)h, w, h, null, Music.Contains(id), true)); var px = Gpu.ReadBack(t, w, h); for (int i = 3; i < px.Length; i += 4) px[i] = 255;
             var s = BitmapSource.Create(w, h, 96, 96, System.Windows.Media.PixelFormats.Bgra32, null, px, w * 4); s.Freeze(); return s;
         }
     }
@@ -270,8 +351,8 @@ public static class Live
 
     // ---------- the pictures themselves, all drawn from scratch ----------
 
-    const string Art = @"
-cbuffer W:register(b1){ float4 wa,wb; };
+    internal const string Art = @"
+cbuffer W:register(b1){ float4 wa,wb,wc,wd,wf[8]; }; Texture2D T2:register(t1);
 struct Q{ float4 pos:SV_Position; float2 uv:TEXCOORD0; };
 Q wallVs(uint id:SV_VertexID){ Q o; o.uv=float2(id&1,id>>1); o.pos=float4(o.uv.x*2-1,1-o.uv.y*2,0,1); return o; }
 float h1(float n){ return frac(sin(n*127.1)*43758.5453); }
@@ -438,6 +519,62 @@ float4 eclipse(Q i):SV_Target{
   float cor=.62*exp(-max(x,0)*5.2)+.46*pow(saturate(ray*1.75-.38),1.7)*exp(-max(x,0)*(2.5-1.25*pole))*pole*1.7; cor*=smoothstep(-.012,.022,x); c+=float3(.93,.95,1)*cor; c+=float3(.96,.42,.36)*exp(-abs(x-.012)*85)*.50*smoothstep(.50,.72,vn(a*7+3)); 
   float3 moon=float3(.017,.018,.022)+.020*(fbm(p*15+4)-.35)*smoothstep(R,R*.5,r); c=lerp(c,moon,smoothstep(.004,-.004,r-R)); float b=length(p-R*normalize(float2(.62,-.78))); c+=float3(1,.97,.92)*(exp(-b*b*5200)*1.5+exp(-b*30)*.50*(.8+.2*sin(t*.4)));
   c+=stars(p+5,24,t*.3)*.30*smoothstep(.3,.8,r); c=1-exp(-c*1.5); c*=1-.30*dot(p,p); return mat(c,i.pos.xy,.040);
+}
+
+// ---- moving to the music. wc: loudness, bass, middle, treble. wd: colour, and how far the music has carried things along ----
+float band(int i){ i=clamp(i,0,31); return wf[i>>2][i&3]; }
+float bandAt(float x){ x=saturate(x)*31; int i=(int)x; float f=x-i; f=f*f*(3-2*f); return lerp(band(i),band(i+1),f); }
+float3 deep(){ return lerp(float3(.026,.028,.034),wd.rgb*.12,.55); }
+float3 tone(float t){ float3 c=wd.rgb; float l=dot(c,float3(.3,.59,.11)); c=max(0,lerp(l,c,1.18)); return lerp(c*.55+.015,lerp(c,1,.50),saturate(t)); }
+float4 night(float3 c,float2 px){ return mat(c,px,.018); }
+float slab(float2 p,float2 b,float r){ float2 q=abs(p)-b+r; return length(max(q,0))+min(max(q.x,q.y),0)-r; }
+
+float4 vbars(Q i):SV_Target{
+  float2 p=mid(i); float3 c=deep()*(1.3-length(p)*.6); float n=48,w=1.24*min(wa.y,2.2)/2.2*1.18/n; float k=p.x/w+n*.5; float id=floor(k); if(id>=0&&id<n){ float u=abs(id+.5-n*.5)/(n*.5); float a=bandAt(u*.92); float h=.010+.30*a*(1-.25*u);
+    float2 q=float2((frac(k)-.5)*w,p.y-.02); float d=slab(q,float2(w*.31,h),w*.31); float e=saturate(.5-d*wa.w*.9); c=lerp(c,tone(.15+.85*saturate(1-abs(q.y)/max(h,.01))*a+.12),e); }
+  c+=wd.rgb*.10*exp(-abs(p.y-.02)*9)*wc.x; return night(c,i.pos.xy);
+}
+float4 vdots(Q i):SV_Target{
+  float2 p=mid(i); float n=46; float2 g=p*n,id=floor(g)+.5,f=frac(g)-.5; float2 q=id/n; float r=length(q),a=atan2(q.y,q.x); float v=bandAt(r*1.05); float sw=.5+.5*sin(r*26-wd.w*2.2+sin(a*3+wd.w*.25)*.7); float s=.05+v*(.34+.66*sw)*smoothstep(1.05,.1,r); s*=.62+.75*wc.x; float R=min(.46,.07+s*.42);
+  float e=smoothstep(R+.05,R-.03,length(f)); return night(deep()*.8+lerp(wd.rgb*.22+.03,tone(s*1.25),saturate(s*1.5))*e,i.pos.xy);
+}
+float4 vring(Q i):SV_Target{
+  float2 p=mid(i); float r=length(p),a=atan2(p.x,-p.y)/3.14159265; float3 c=deep()*(1.35-r*.7); float n=60; float k=abs(a)*n,id=floor(k); float v=bandAt((id+.5)/n*.94); float R=.225+.022*wc.y; float an=(id+.5)/n*3.14159265*(a<0?-1:1); float2 dir=float2(sin(an),-cos(an)); float along=dot(p,dir),side=dot(p,float2(-dir.y,dir.x));
+  float len=.006+.118*v; float d=slab(float2(side,along-R-len),float2(.0036,len),.0036); c=lerp(c,tone(.2+.9*(along-R)/.34+v*.3),saturate(.5-d*wa.w*.9)); float ln=abs(r-(R-.022))-.0011; c=lerp(c,tone(.55),saturate(.5-ln*wa.w*.9)*.75); c+=wd.rgb*(exp(-max(r-R+.03,0)*8)*.16*wc.x+smoothstep(R-.02,0,r)*.10*wc.y); return night(c,i.pos.xy);
+}
+float4 vwave(Q i):SV_Target{
+  float2 p=mid(i); float3 c=deep()*(1.2-abs(p.y)*.8); float x=p.x/(wa.y*.5); float env=pow(saturate(1-x*x),1.4);
+  [loop] for(int k=0;k<14;k++){ float u=k/13.; float am=(bandAt(.02+u*.55)*.17+.010)*env; float y=am*(sin(x*(4.2+u*5.5)+wd.w*(1.1+u*.5)+u*2.1)+.45*sin(x*(9+u*7)-wd.w*.9+u*5)); float yy=y+(u-.5)*.060*env; float e=.0015; float dy=0; float d=abs(p.y-yy)/(1+4*am*(4+u*5)/(wa.y*.5)*.35); float w=.0011+.0010*wc.x; c+=tone(u*1.05)*(saturate(1-(d-w)*wa.w*.8)*(.24+.55*u*(.4+wc.x))+exp(-d*70)*.030*wc.x); }
+  return night(c,i.pos.xy);
+}
+float4 vridge(Q i):SV_Target{
+  float2 p=mid(i); float3 c=deep()*.55; float sc=wd.w*.55; float fr=frac(sc),b0=floor(sc);
+  [loop] for(int k=0;k<34;k++){ float z=(k+fr)/34.; float base=-.20+z*.60; float x=p.x/(wa.y*.5)*1.25; float id=k-b0; float env=exp(-x*x*3.1); float h=env*(.030+.21*bandAt(abs(x)*.75+.02)*(.35+.65*(1-abs(z-.62))))*(.35+1.3*vn(float2(x*7.5+id*3.7,id*1.9)))*(.55+.9*vn(float2(x*21+id*7,id*2.3)));
+    float y=base-h; float d=p.y-y; float aa=edge(d); float edgeX=smoothstep(1.06,.98,abs(x)); if(abs(x)<1.06){ c=lerp(c,deep()*.55,aa); float l=abs(d)/(1+h*7); c=lerp(c,tone(.25+h*4.2),saturate(1-(l-.0010)*wa.w*.85)*(.25+.75*z)*edgeX*smoothstep(0,.06,z)*smoothstep(1,.95,z)); } }
+  return night(c,i.pos.xy);
+}
+float4 vrecord(Q i):SV_Target{
+  float2 p=mid(i)-float2(0,.0); float r=length(p),a=atan2(p.y,p.x)+wd.w*.32; float3 c=deep()*(1.3-r*.7); float R=.375; float e=edge(R-r); float3 v=float3(.030,.031,.036); float gr=.5+.5*sin(r*760); float sh=pow(abs(cos(a-wd.w*.32+.55)),18)+.6*pow(abs(cos(a-wd.w*.32-1.0)),26); v+=(.020+.13*sh)*(.55+.45*gr); float u=saturate((r-.135)/(R-.135)); float b=bandAt(u*.9); v+=tone(.35+b*.5)*b*b*.85*smoothstep(.25,1,.5+.5*sin(r*420+b*3))*step(.140,r)*smoothstep(R,R-.02,r);
+  float lab=edge(.128-r); float3 L=wd.rgb*(.72+.10*vn(p*300))+.03; float2 q=turn(p,-wd.w*.32); L=lerp(L,lerp(wd.rgb,1,.82),edge(.0032-abs(q.y+.034))*edge(.062-abs(q.x))+edge(.0022-abs(q.y+.048))*edge(.036-abs(q.x))); L=lerp(L,wd.rgb*.4,edge(.0014-abs(r-.112))); v=lerp(v,L,lab); v=lerp(v,deep(),edge(.0085-r));
+  c*=1-.55*exp(-max(length(p-float2(.012,.030))-R,0)*16)*(1-e); c=lerp(c,v,e); c+=wd.rgb*exp(-abs(r-R)*(26-14*wc.y))*.30*wc.y; return night(c,i.pos.xy);
+}
+float4 vpulse(Q i):SV_Target{
+  float2 p=mid(i); float r=length(p),a=atan2(p.y,p.x); float3 c=deep(); 
+  [loop] for(int k=0;k<20;k++){ float u=(k+.5)/20.; float v=bandAt(u*.9); float R=.045+u*.62+v*.030; R+=(.004+v*.022)*sin(a*(3+k%4)+wd.w*(.5+.04*k)*((k&1)?1:-1)+k); float d=abs(r-R); float w=.0010+v*.0065; float e=saturate(.5-(d-w)*wa.w*.85); c=lerp(c,tone(.12+v*1.1),e*(.22+.78*saturate(v*1.6))); }
+  c+=wd.rgb*exp(-r*11)*.55*wc.y; return night(c,i.pos.xy);
+}
+float4 vblocks(Q i):SV_Target{
+  float2 p=mid(i); float n=40,w=wa.y/n; float k=(p.x+wa.y*.5)/w,id=floor(k); float v=bandAt(abs(id+.5-n*.5)/(n*.5)*.92); float3 c=deep()*(1.1-p.y*.7); float base=.16; bool up=p.y<base; float y=up?base-p.y:(p.y-base)*1.35; float cell=w*.62; float row=floor(y/cell); float rows=1+floor(v*.52/cell); float2 q=float2((frac(k)-.5)*w,(frac(y/cell)-.5)*cell); float d=slab(q,float2(w*.40,cell*.34),cell*.12); float e=saturate(.5-d*wa.w*.9);
+  float on=step(row,rows-.5); float3 col=lerp(wd.rgb*.10+.012,tone(row/14.),on); col=lerp(col,1,on*step(rows-1.5,row)*.45); c=lerp(c,col,e*(up?1:.20*exp(-y*4))*(row<16?1:0)*(on>0?1:.55)); return night(c,i.pos.xy);
+}
+
+// from one wallpaper to the next. wa.x runs from 0 to 1, wb.w says which way
+float4 blend_(Q i):SV_Target{
+  float t=wa.x; float3 a=T.SampleLevel(S,i.uv,0).rgb,b=T2.SampleLevel(S,i.uv,0).rgb; float2 p=mid(i);
+  if(wb.w<1.5) return float4(lerp(a,b,t),1);
+  if(wb.w<2.5){ float R=t*(length(float2(wa.y,1))*.5+.12); float d=R-length(p); a*=1-.45*exp(-max(-d,0)*14)*step(.001,t)*(1-t); return float4(lerp(a,b,smoothstep(-.004,.004,d)),1); }
+  if(wb.w<3.5){ float d=t*(wa.y+.6)-(p.x+wa.y*.5+p.y*.28+.14); a*=1-.40*exp(-max(-d,0)*12)*(1-t); return float4(lerp(a,b,smoothstep(-.003,.003,d)),1); }
+  float x=i.uv.x+t; if(x<1){ float3 o=T.SampleLevel(S,float2(i.uv.x+t*.35,i.uv.y),0).rgb; return float4(o*(1-.5*t),1); } return float4(T2.SampleLevel(S,float2(x-1,i.uv.y),0).rgb,1);
 }
 
 // a video, filling the screen without stretching it

@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Kaca
+
+Frosted
+Burem
+
+Pills
+Kapsul
+
+Shade
+Wewayangan
+
+None
+Ora ana
+
+Solid
+Padhet
+
+Desktop
+Desktop
+
+File
+Berkas
+
+Edit
+Sunting
+
+View
+Tampilan
+
+Go
+Menyang
+
+Window
+Jendhela
+
+Add AI
+Tambah AI
+
+Update Flipside…
+Anyari Flipside…
+
+About Flipside
+Babagan Flipside
+
+About
+Babagan
+
+Wallpapers…
+Wallpaper…
+
+Setups…
+Tatanan komplit…
+
+Settings…
+Setelan…
+
+Appearance
+Wujud
+
+Report a problem…
+Laporake masalah…
+
+Windows Settings…
+Setelan Windows…
+
+Task Manager
+Manajer Tugas
+
+Sleep
+Turu
+
+Restart…
+Wiwiti maneh…
+
+Shut Down…
+Pateni…
+
+Lock Screen
+Kunci layar
+
+Quit Flipside
+Metu saka Flipside
+
+New Window
+Jendhela anyar
+
+Show Desktop
+Tuduhake desktop
+
+New
+Anyar
+
+New Tab
+Tab anyar
+
+Open…
+Bukak…
+
+Save
+Simpen
+
+Print…
+Cithak…
+
+Close Window
+Tutup jendhela
+
+Undo
+Batalake
+
+Redo
+Baleni
+
+Cut
+Potong
+
+Copy
+Salin
+
+Paste
+Tempel
+
+Select All
+Pilih kabeh
+
+Find…
+Golek…
+
+Emoji & Symbols
+Emoji lan simbol
+
+Zoom In
+Gedhekake
+
+Zoom Out
+Cilikake
+
+Actual Size
+Ukuran asline
+
+Reload
+Muat maneh
+
+Full Screen
+Layar kebak
+
+All Windows
+Kabeh jendhela
+
+Back
+Mbalik
+
+Forward
+Maju
+
+Home
+Ngarep
+
+Documents
+Dokumen
+
+Downloads
+Undhuhan
+
+Pictures
+Gambar
+
+This PC
+PC iki
+
+Recycle Bin
+Kranjang uwuh
+
+Minimise
+Ciutake
+
+Restore Size
+Balekake ukuran
+
+Fill Screen
+Kebaki layar
+
+Left Half
+Separo kiwa
+
+Right Half
+Separo tengen
+
+Try it
+Jajal
+
+Wallpapers that move
+Wallpaper sing obah
+
+Twenty of them, and some dance to your music.
+Ana rong puluh, lan sawetara njoged melu musikmu.
+
+Pick one
+Pilih siji
+
+Search everything
+Goleki apa wae
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Pencet tombol Windows terus ngetik. Aplikasi, berkas lan setelan kabeh metu.
+
+Peek at open windows
+Inguk jendhela sing kabukak
+
+Rest your mouse on an app in the dock to see its windows live.
+Selehake mouse ing aplikasi ing dok, jendhelane katon langsung.
+
+Wi-Fi, sound and brightness
+Wi-Fi, swara lan padhang
+
+They're all behind this button, with dark mode and screenshots.
+Kabeh ana ing mburi tombol iki, bebarengan karo mode peteng lan tangkapan layar.
+
+Open it
+Bukak
+
+A whole new look in one click
+Wujud anyar gres nganggo siji klik
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Tatanan komplit ngganti wallpaper, ikon, dok lan widget bebarengan.
+
+See them
+Delok
+
+Setups
+Tatanan komplit
+
+Set a timer by typing
+Setel timer kanthi ngetik
+
+Open search and type “timer 10” for ten minutes.
+Bukak panggolekan banjur ketik “timer 10” kanggo sepuluh menit.
+
+Put a clock on your desktop
+Pasang jam ing desktop
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Utawa tanggalan, foto, kahanan PC, utawa gaweyanmu dhewe.
+
+Choose widgets
+Pilih widget
+
+Widgets
+Widget
+
+Make a folder in the dock
+Gawe folder ing dok
+
+Drag one app onto another and hold it there for a moment.
+Seret aplikasi menyang dhuwure liyane banjur tahan sedhela.
+
+Change every part
+Ganti saben perangan
+
+Icons, dock, top bar, clock and font each have their own styles.
+Ikon, dok, bar ndhuwur, jam lan huruf kabeh duwe gaya dhewe.
+
+Open Styles
+Bukak gaya
+
+Styles
+Gaya
+
+Transparent
+Bening
+
+Normal
+Biasa
+
+Classic
+Klasik
+
+Scroll to change the volume
+Gulung kanggo ngganti swara
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Selehake mouse ing speaker banjur puter rodhane. Klik tengen mateni swarane.
+
+Hot corners
+Pojok aktif
+
+Push your mouse into a corner of the screen to make something happen.
+Surung mouse menyang pojok layar, mesthi ana sing kelakon.
+
+Set one up
+Setel siji
+
+Nothing
+Ora ngapa-ngapa
+
+Find what you copied earlier
+Goleki sing wis kok salin
+
+Search looks through the things you've copied too.
+Panggolekan uga ndeleng barang-barang sing wis kok salin.
+
+Clipboard
+Papan klip
+
+Keep your PC awake
+Jaga PC tetep melek
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Uripake “Tetep melek” kanggo undhuhan suwe, PC ora bakal turu.
+
+Show me
+Tuduhna
+
+The dock can go on the side
+Dok bisa ana ing pinggir
+
+Left or right leaves more room for tall windows.
+Ing kiwa utawa tengen, jendhela dhuwur entuk papan luwih jembar.
+
+Move it
+Pindhahen
+
+Desktop & Dock
+Desktop lan dok
+
+Bottom
+Ngisor
+
+Do sums in search
+Etung ing panggolekan
+
+Type something like 18*24 and press Enter to copy the answer.
+Ketik kaya 18*24 banjur pencet Enter kanggo nyalin jawabane.
+
+Sing along
+Melu nyanyi
+
+The Island at the top can show the words in time with your music.
+Pulo ing ndhuwur bisa nuduhake lirik bareng karo musikmu.
+
+Turn on lyrics
+Uripake lirik
+
+Island
+Pulo
+
+Right-click for more
+Klik tengen kanggo liyane
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Klik tengen apa wae ing dok kanggo nyemat, nutup utawa mbukak jendhela anyar.
+
+Ask an AI from the top bar
+Takon AI saka bar ndhuwur
+
+Connect the one you already use. Nothing is sent until you ask something.
+Sambungake sing wis kok enggo. Ora ana sing dikirim sadurunge kowe takon.
+
+Choose one
+Pilih siji
+
+Another tip
+Tips liyane
+
+Got it
+Ngerti
+
+Light
+Padhang
+
+Auto
+Otomatis
+
+General
+Umum
+
+Wallpaper
+Wallpaper
+
+Menu Bar
+Bar menu
+
+Control Centre
+Pusat kontrol
+
+Spotlight
+Spotlight
+
+Tips
+Tips
+
+Search
+Panggolekan
+
+Same as Windows
+Padha karo Windows
+
+Language
+Basa
+
+Flipside's own words. Apps and Windows keep theirs.
+Mung tembunge Flipside dhewe. Aplikasi lan Windows tetep nganggo basane dhewe.
+
+Open Flipside when you sign in
+Bukak Flipside nalika aku mlebu
+
+Starts with Windows.
+Diwiwiti bareng Windows.
+
+Hide the Windows taskbar
+Dhelikake taskbar Windows
+
+It comes straight back when you quit Flipside.
+Bali maneh sanalika kowe metu saka Flipside.
+
+Show Flipside on every screen
+Tuduhake Flipside ing saben layar
+
+The dock and the bar at the top appear on all your monitors.
+Dok lan bar ndhuwur katon ing kabeh monitormu.
+
+Hide the Windows taskbar on my other screens too
+Dhelikake taskbar Windows ing layar liyane uga
+
+Screenshots
+Tangkapan layar
+
+Show Flipside in screenshots and recordings
+Tuduhake Flipside ing tangkapan lan rekaman layar
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Nalika iki urip, kaca nyimpen gambar meneng saka apa sing ana ing mburine lan dianyari nalika kowe ganti jendhela.
+
+Puts your normal taskbar back.
+Mbalekake taskbar biasamu.
+
+Quit
+Metu
+
+Dark
+Peteng
+
+Clear to frosted.
+Saka bening nganti burem.
+
+Glass opacity
+Kandele kaca
+
+Everything else
+Liyane kabeh
+
+Icons, dock, top bar, Island, widgets, clock and font
+Ikon, dok, bar ndhuwur, pulo, widget, jam lan huruf
+
+Each one has its own styles, shapes and colours.
+Saben siji duwe gaya, wujud lan werna dhewe.
+
+Dock
+Dok
+
+Show the dock
+Tuduhake dok
+
+Size
+Ukuran
+
+Where it sits
+Panggonane
+
+Left
+Kiwa
+
+Right
+Tengen
+
+Magnification
+Pembesaran
+
+Hide the dock
+Dhelikake dok
+
+Never
+Ora tau
+
+When a window covers it
+Nalika ketutup jendhela
+
+Always
+Tansah
+
+Covered
+Ketutup
+
+Coloured window buttons
+Tombol jendhela warna-warni
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Abang nutup, kuning ngciutake, ijo nggedhekake. Aplikasi sing ndhelikake tombole saka program liya tetep nganggo tombole dhewe.
+
+Open and close animations
+Animasi mbukak lan nutup
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Jendhela thukul saka dok lan mili bali mrono. Ing layar utamamu.
+
+Never used them?
+Durung tau nganggo?
+
+Try one out, it takes ten seconds.
+Jajal siji, mung sepuluh detik.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Surung mouse menyang pojok layar lan enengake sedhela. Pojok iki ngaso nalika game utawa video ngebaki layar.
+
+Apps
+Aplikasi
+
+Show window previews
+Tuduhake pratinjau jendhela
+
+Rest the mouse on an app that's open.
+Selehake mouse ing aplikasi sing kabukak.
+
+Mark the apps that are open
+Tandhani aplikasi sing kabukak
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Titik, garis, sorot utawa pigura. Pilih ing Gaya.
+
+Show open apps that aren't kept in the dock
+Tuduhake aplikasi kabukak sing ora disimpen ing dok
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Seret ikon kanggo nata. Tahan siji ing dhuwure liyane kanggo gawe folder. Seret metu saka dok kanggo mbusak, klik tengen kanggo nyimpen.
+
+Show the menu bar
+Tuduhake bar menu
+
+24-hour clock
+Jam 24 jam
+
+Show seconds
+Tuduhake detik
+
+Other apps' tray icons
+Ikon tray saka aplikasi liya
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Klik « ing bar kanggo nuduhake utawa ndhelikake. Mateni iki mlaku nalika Flipside diwiwiti maneh.
+
+The Island
+Pulo
+
+Show the Island
+Tuduhake pulo
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Kapsul cilik ing ndhuwur layar utama. Metu kanggo musik lan swara. Selehake mouse ing kono kanggo mbukak.
+
+Lyrics
+Lirik
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Nuduhake tembung bareng karo lagune. Mula judhul lagu, penyanyi lan dawane dikirim menyang lrclib.net, perpustakaan lirik gratis. Wiwitane mati.
+
+When a device connects
+Nalika piranti nyambung
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad utawa apa wae sing dipasangake karo PC iki. Nuduhake jenenge, lan baterene yen dingerteni.
+
+Any device
+Piranti apa wae
+
+Apple only
+Mung Apple
+
+Off
+Mati
+
+Timer
+Timer
+
+Or open search and type “timer 10”.
+Utawa bukak panggolekan banjur ketik “timer 10”.
+
+Start a timer
+Wiwiti timer
+
+1 minute
+1 menit
+
+5 minutes
+5 menit
+
+10 minutes
+10 menit
+
+25 minutes
+25 menit
+
+1 hour
+1 jam
+
+Music
+Musik
+
+Music wallpapers
+Wallpaper musik
+
+Eight that move to whatever your PC is playing.
+Wolu sing obah melu apa sing disetel PC-mu.
+
+Browse
+Delengen kabeh
+
+Bars and wallpapers in
+Werna batang lan wallpaper
+
+The colour of everything that moves to music.
+Werna kabeh sing obah melu musik.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Iki ngrungokake swara sing disetel PC-mu, ora tau mikropon. Ora ana sing direkam, disimpen utawa dikirim.
+
+Tiles
+Ubin
+
+Shortcut
+Trabasan
+
+Opens search from anywhere.
+Mbukak panggolekan saka ngendi wae.
+
+Another program is using this shortcut. Try a different one.
+Program liya lagi nganggo trabasan iki. Jajal liyane.
+
+Windows key opens search
+Tombol Windows mbukak panggolekan
+
+Tap it on its own. Shortcuts like Win+E still work.
+Pencet iku dhewe. Trabasan kaya Win+E isih mlaku.
+
+Search files
+Goleki berkas
+
+Uses Windows' own index of your user folder.
+Nganggo indeks Windows dhewe kanggo folder pangguna.
+
+Search clipboard history
+Goleki riwayat papan klip
+
+Only if clipboard history is on in Windows (Win+V).
+Mung yen riwayat papan klip urip ing Windows (Win+V).
+
+Web
+Web
+
+Search with
+Goleki nganggo
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Dok kaca, bar menu, pusat kontrol lan panggolekan kanggo Windows 10 lan 11.
+
+Welcome screen
+Layar sambutan
+
+Set everything up again, and see how it all works.
+Setel kabeh maneh, lan delengen carane mlaku.
+
+Open
+Bukak
+
+What's new
+Apa sing anyar
+
+The newest things in Flipside, in moving pictures.
+Barang paling anyar ing Flipside, nganggo gambar obah.
+
+Show
+Tuduhake
+
+Get help, hear about new versions and show off your desktop.
+Golek pitulungan, krungu versi anyar lan pamerake desktopmu.
+
+Join
+Melu
+
+Its files
+Berkase
+
+Your settings and a log. They stay on this PC.
+Setelanmu lan log. Kabeh tetep ing PC iki.
+
+Updates
+Anyaran
+
+Newer versions
+Versi luwih anyar
+
+Look for new versions
+Goleki versi anyar
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Takon GitHub sepisan sedina endi sing paling anyar. Ora ana sing dipasang sadurunge kowe mencet Anyari.
+
+Everything Flipside can do that's easy to miss.
+Kabeh sing bisa ditindakake Flipside sing gampang kliwatan.
+
+Point things out
+Terusna nuduhake barang-barang
+
+A small note about something you haven't used yet. One a day at most.
+Cathetan cilik babagan sing durung tau kok enggo. Paling akeh sepisan sedina.
+
+Not tried yet
+Durung dijajal
+
+You've used these
+Iki wis tau kok enggo
+
+Not chosen yet
+Durung dipilih
+
+Show the AI button
+Tuduhake tombol AI
+
+In the bar at the top of the screen.
+Ing bar ing ndhuwur layar.
+
+Your AI
+AI-mu
+
+Pick who answers your questions.
+Pilih sapa sing njawab pitakonmu.
+
+Model
+Model
+
+Bigger models answer better and use up more.
+Model gedhe njawab luwih apik lan ngentekake luwih akeh.
+
+Checking…
+Lagi mriksa…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Aplikasi gratis kapisah. Pilih modelmu kanthi ngeklik jenenge ing obrolan.
+
+Don't have it?
+Durung duwe?
+
+Get Ollama
+Golek Ollama
+
+Not running
+Ora mlaku
+
+Running, no models yet
+Mlaku, durung ana model
+
+Ready, 1 model
+Siap, 1 model
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Kunci digembok nganggo enkripsi Windows dhewe, dadi mung akun Windows-mu ing PC iki sing bisa mbukak. Kunci mung dikirim menyang perusahaane dhewe.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside ora ngirim apa-apa sadurunge kowe takon, lan mung menyang AI sing kok pilih. Obrolanmu ora disimpen, nanging perusahaan kuwi bisa nyimpen kirimanmu. Langganan Claude utawa ChatGPT ora ana kuncine, mula kanggo kuwi pilih aplikasi Claude utawa situs ChatGPT.
+
+Saved
+Kasimpen
+
+Flipside never shows it again.
+Flipside ora bakal nuduhake maneh.
+
+Remove
+Busak
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Kuwi ora katon kaya kunci. Salin maneh lan tempel kabeh.
+
+Windows couldn't save that key.
+Windows ora bisa nyimpen kunci kuwi.
+
+Paste your key
+Tempel kuncimu
+
+Google gives you a key for free
+Google menehi kunci gratis
+
+Make a key
+Gawe kunci
+
+Free use has a daily limit.
+Panganggo gratis ana watese saben dina.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Gratis digawe. Kowe mbayar saben pitakon, biasane murah banget.
+
+See them big
+Deleng gedhe
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Deleng kabeh ing layar kebak, kalebu saka Wallpaper Engine-mu.
+
+Browse everything on the whole screen.
+Deleng kabeh ing layar kebak.
+
+How a new one arrives
+Carane sing anyar mlebu
+
+Between Flipside's own wallpapers.
+Antarane wallpaper Flipside dhewe.
+
+Circle
+Bunder
+
+Wipe
+Usap
+
+Slide
+Nggeser
+
+Fade
+Mblereng
+
+Motion
+Obah
+
+Turn it off to keep the picture still. That also saves power.
+Pateni supaya gambare meneng. Iki uga ngirit listrik.
+
+Rest when you're away
+Ngaso nalika aku lunga
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Sawise limang menit tanpa mouse utawa keyboard, sing obah mandheg nganti kowe bali. Ora yen musik utawa video lagi mlaku.
+
+Flowing colours
+Werna mili
+
+Handmade
+Gaweyan tangan
+
+Space
+Angkasa
+
+Moves to your music
+Obah melu musikmu
+
+Colour of the music ones
+Werna sing musik
+
+It can follow the cover of the song that's playing.
+Bisa melu sampul lagu sing lagi muni.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Iki ngrungokake swara sing disetel PC-mu, ora tau mikropon. Ora ana sing direkam, disimpen utawa dikirim.
+
+Add a video
+Tambah video
+
+Choose a video
+Pilih video
+
+Your videos
+Videomu
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Wallpaper mlaku tanpa swara lan mandheg nalika jendhela utawa game nutupi layar.
+
+From your Wallpaper Engine
+Saka Wallpaper Engine-mu
+
+Your Steam wallpapers
+Wallpaper Steam-mu
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Dituduhake gedhe karo jenenge. Wallpaper Engine sing nyetel, dadi saklar obah ora ngowahi. Kabeh sing ditandhani kanggo wong diwasa ora dilebokake.
+
+From the cover
+Saka sampul
+
+White
+Putih
+
+Blue
+Biru
+
+Green
+Ijo
+
+Amber
+Kuning sawo
+
+Coral
+Koral
+
+Pink
+Jambon
+
+Violet
+Wungu
+
+Remove from this list
+Busak saka dhaptar iki
+
+Move them around
+Pindhah-pindhahake
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Kabeh kakunci ing panggonane nganti kowe nguripake iki. Seret menyang ngendi wae, banjur klik centhang biru.
+
+1 line
+1 baris
+
+Change
+Ganti
+
+Make your own
+Gawe dhewe
+
+Pick what it shows, how big and in which colours.
+Pilih apa sing dituduhake, sepira gedhene lan wernane.
+
+New widget
+Widget anyar
+
+My widget
+Widgetku
+
+Day
+Dina
+
+Medium
+Sedheng
+
+Time
+Wektu
+
+Huge
+Gedhe banget
+
+Date
+Tanggal
+
+Small
+Cilik
+
+Yours
+Duwekmu
+
+Ready-made
+Wis dadi
+
+Colours
+Werna
+
+Photo
+Foto
+
+No photo yet
+Durung ana foto
+
+Choose
+Pilih
+
+Focus timer
+Timer fokus
+
+Minutes
+Menit
+
+World clocks
+Jam donya
+
+Middle
+Tengah
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widget ana ing wallpaper ing layar utama, ing mburi jendhela. Klik tengen kanggo liyane.
+
+Text
+Teks
+
+Six letters and digits, like FF8800
+Enem huruf lan angka, kaya FF8800
+
+Tall
+Dhuwur
+
+Big
+Gedhe
+
+Name
+Jeneng
+
+Shape
+Wujud
+
+In the middle
+Ing tengah
+
+Or against the left side.
+Utawa ing sisih kiwa.
+
+Your own words
+Tembungmu dhewe
+
+Hello
+Halo
+
+Turn lyrics on under Island to see the words.
+Uripake lirik ing Pulo kanggo ndeleng tembunge.
+
+Line
+Baris
+
+Up
+Munggah
+
+Down
+Mudhun
+
+Add a line
+Tambah baris
+
+Add
+Tambah
+
+What it shows
+Sing dituduhake
+
+Pick a pair
+Pilih pasangan
+
+Or type your own.
+Utawa ketik dhewe.
+
+Finished?
+Wis rampung?
+
+It's already on your desktop.
+Wis ana ing desktopmu.
+
+Delete
+Busak langgeng
+
+Done
+Rampung
+
+Changed your mind?
+Malih pikiran?
+
+Puts everything back to how it was before the last setup.
+Mbalekake kabeh kaya sadurunge tatanan pungkasan.
+
+Go back
+Bali maneh
+
+Right-click one of yours to remove it.
+Klik tengen duwekmu kanggo mbusak.
+
+Keep the way it looks now
+Simpen wujud saiki
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Nyimpen wallpaper, werna, ikon, dok lan widget.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Tatanan komplit ngganti wallpaper, mode padhang utawa peteng, ikon, dok lan widget. Aplikasi lan liyane tetep kaya biasane.
+
+Clear
+Cetha
+
+Outline
+Garis njaba
+
+Default
+Gawan
+
+Tinted
+Diwernani
+
+Bold
+Kandel
+
+Pixel
+Piksel
+
+Pastel
+Pastel
+
+Neon
+Neon
+
+Mono
+Siji werna
+
+Circles
+Bunderan
+
+Dotted
+Titik-titik
+
+Squares
+Kothak
+
+Hexagons
+Segi enem
+
+Flowers
+Kembang
+
+After hours
+Sawise tutup
+
+Ink
+Mangsi
+
+Sunday paper
+Koran Minggu
+
+Glass tiles
+Ubin kaca
+
+Paper
+Kertas
+
+Red
+Abang
+
+Sherbet
+Sorbet
+
+Butter
+Mertega
+
+Mint
+Mint
+
+Rose
+Mawar
+
+Lilac
+Lilak
+
+Deep end
+Banyu jero
+
+Navy
+Biru dongker
+
+Record shop
+Toko piringan
+
+Greenhouse
+Omah kaca
+
+Forest
+Alas
+
+Arcade
+Arkade
+
+Far out
+Adoh banget
+
+Bare
+Prasaja
+
+No tile
+Tanpa ubin
+
+Late shift
+Shift wengi
+
+Glow
+Sorot
+
+Rings
+Ali-ali
+
+Black
+Ireng
+
+Cartridge
+Kartrid
+
+Lines
+Garis-garis
+
+Typewriter
+Mesin ketik
+
+Soft play
+Dolanan alus
+
+Minimal
+Minimal
+
+Friendly
+Grapyak
+
+Cover
+Sampul
+
+Dots
+Titik
+
+Before
+Sadurunge
+
+Go back to how it was
+Balekake kaya biyen
+
+Save this one…
+Simpen iki…
+
+Drops
+Tetes
+
+Leaves
+Godhong
+
+Frame
+Pigura
+
+Roman
+Romawi
+
+Digital
+Digital
+
+Clean
+Rapi
+
+Bookish
+Kaya buku
+
+Handwritten
+Tulisan tangan
+
+Comic
+Komik
+
+Style
+Gaya wujud
+
+Colour
+Werna siji
+
+No colour
+Tanpa werna
+
+Corners
+Pojok
+
+Square to round.
+Saka kothak nganti bunder.
+
+Surprise me
+Gawe aku kaget
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Nyampur wujud anyar. Wallpaper lan widget tetep ing panggonane.
+
+Back to normal
+Bali menyang biasa
+
+Every style on this page, the way Flipside comes.
+Kabeh gaya ing kaca iki, kaya nalika Flipside teka.
+
+Reset
+Setel ulang
+
+Icons
+Ikon
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Titik-titik, Garis njaba lan Siji werna nuduhake wernane nalika mouse ana ing dhuwure.
+
+Rounded
+Bunderan pojok
+
+For the Tinted style.
+Kanggo gaya Diwernani.
+
+Stretch across the screen
+Ulurake sak layar
+
+From one side to the other, like a taskbar.
+Saka pinggir menyang pinggir, kaya taskbar.
+
+Open apps
+Aplikasi kabukak
+
+Mark
+Tandha
+
+Turned off right now. Picking one turns them back on.
+Saiki mati. Yen milih siji, bakal urip maneh.
+
+Black or white, whichever shows best
+Ireng utawa putih, endi sing luwih cetha
+
+Top bar
+Bar ndhuwur
+
+Not for Shade or None.
+Ora kanggo Wewayangan utawa Ora ana.
+
+Cover takes its colour from the song that's playing.
+Sampul njupuk werna saka lagu sing lagi muni.
+
+Always dark enough to read.
+Tansah cukup peteng supaya bisa diwaca.
+
+Widgets you've given their own colours keep them.
+Widget sing kok wenehi werna dhewe tetep nganggo kuwi.
+
+Clock
+Jam
+
+Menus, search and control centre
+Menu, panggolekan lan pusat kontrol
+
+Letters
+Huruf
+
+Font
+Jinis huruf
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Mode padhang lan peteng lan sepira beninge kaca ana ing Wujud. Simpen wujud wutuh ing Tatanan komplit.
+
+The time on a glass dial.
+Wektu ing jam kaca.
+
+PC stats
+Kahanan PC
+
+Processor, memory and storage.
+Prosesor, memori lan panyimpenan.
+
+Calendar
+Tanggalan
+
+Today and the month around it.
+Dina iki, lan sasine.
+
+Now playing
+Lagi muni
+
+The song, its cover and buttons, with bars that follow the sound.
+Lagune, sampul lan tombole, karo batang sing melu swarane.
+
+The words, in time with the song.
+Tembung, bareng karo lagune.
+
+Visualizer
+Visualisator
+
+Just the bars, moving to your music.
+Mung batang, obah melu musikmu.
+
+Click to start. Scroll on it to change the minutes.
+Klik kanggo miwiti. Gulung ing dhuwure kanggo ngganti menit.
+
+The time in three places.
+Wektu ing telung panggonan.
+
+One of your pictures, on your desktop.
+Salah siji gambarmu ing desktop.
+
+Processor
+Prosesor
+
+Memory
+Memori
+
+Storage
+Panyimpenan
+
+Done editing
+Rampungake nyunting
+
+Edit widgets
+Sunting widget
+
+Hide this widget
+Dhelikake widget iki
+
+Put widgets back in the corner
+Balekake widget menyang pojok
+
+Widget Settings…
+Setelan widget…
+
+Sky
+Langit
+
+Your own
+Pilihan dhewe
+
+Square
+Kothak persegi
+
+Wide
+Amba
+
+Music bars
+Batang musik
+
+Nothing playing
+Ora ana sing muni
+
+Play something in any app
+Setel apa wae ing aplikasi endi wae
+
+Lyrics are off
+Lirik mati
+
+This player doesn't say where it is
+Pamuter iki ora ngandhani tekan ngendi
+
+Asks lrclib.net for the words of each song
+Njaluk tembung saben lagu saka lrclib.net
+
+Turn on
+Uripake
+
+Click to stop
+Klik kanggo mandheg
+
+min focus
+menit fokus
+
+Tomorrow
+Sesuk
+
+Yesterday
+Wingi
+
+Today
+Dina iki
+
+Click to choose a photo
+Klik kanggo milih foto
+
+That photo isn't there any more
+Foto kuwi wis ora ana ing kono
+
+Choose a photo
+Pilih foto
+
+Time with seconds
+Wektu karo detik
+
+Greeting
+Salam
+
+Battery
+Baterei
+
+Song
+Lagu
+
+Artist
+Penyanyi
+
+Large
+Ekstra gedhe
+
+Good night
+Sugeng dalu
+
+Good morning
+Sugeng enjing
+
+Good afternoon
+Sugeng siang
+
+Good evening
+Sugeng sonten
+
+Plugged in
+Lagi ngecas
+
+No timer
+Ora ana timer
+
+Empty
+Kosong
+
+Choose a photo…
+Pilih foto…
+
+Change this widget…
+Ganti widget iki…
+
+Colour…
+Werna…
+
+Your own…
+Pilihan dhewe…
+
+Bluetooth
+Bluetooth
+
+Network
+Jaringan
+
+Now Playing
+Lagi muni
+
+Dark Mode
+Mode peteng
+
+Night Light
+Cahya wengi
+
+Second Screen
+Layar kapindho
+
+Screenshot
+Tangkapan layar
+
+Screen Recording
+Rekaman layar
+
+Keep Awake
+Tetep melek
+
+Focus
+Fokus
+
+Display
+Layar
+
+Sound
+Swara
+
+Not available
+Ora kasedhiya
+
+On
+Urip
+
+This screen can't be dimmed from Windows
+Layar iki ora bisa disuremake saka Windows
+
+Edit Controls
+Sunting kontrol
+
+Not Playing
+Ora muni
+
+No paired devices
+Ora ana piranti sing dipasangake
+
+Bluetooth is off
+Bluetooth mati
+
+Bluetooth Settings…
+Setelan Bluetooth…
+
+Output
+Metune swara
+
+Looking for speakers…
+Nggoleki speaker…
+
+Play something and it shows up here
+Setel apa wae, bakal katon ing kene
+
+Time's up
+Wektune entek
+
+Again
+Maneh
+
+Stop
+Mandheg
+
++1 min
++1 menit
+
+This player doesn't say where it is in the song
+Pamuter iki ora ngandhani tekan ngendi lagune
+
+Stop the timer
+Mandhegake timer
+
+Music wallpapers…
+Wallpaper musik…
+
+Hide the Island
+Dhelikake pulo
+
+Island Settings…
+Setelan pulo…
+
+Connected
+Kasambung
+
+Case
+Wadhah
+
+Empty Recycle Bin…
+Kosongake kranjang uwuh…
+
+Rename…
+Ganti jeneng…
+
+Take it apart
+Bubarake folder
+
+Remove from Dock
+Busak saka dok
+
+Keep in Dock
+Simpen ing dok
+
+Put in a folder…
+Lebokake folder…
+
+New folder
+Folder anyar
+
+Show in File Explorer
+Tuduhake ing File Explorer
+
+Dock Settings…
+Setelan dok…
+
+Take out of the folder
+Wetokake saka folder
+
+Name this folder
+Jenengi folder iki
+
+Cancel
+Batal
+
+Settings
+Setelan
+
+Files
+Berkas-berkas
+
+Actions
+Tumindak
+
+Default apps
+Aplikasi gawan
+
+Browser, music, player
+Browser, musik, pamuter
+
+Resolution, scale, HDR
+Resolusi, skala, HDR
+
+Sound settings
+Setelan swara
+
+Speakers, microphone
+Speaker, mikropon
+
+Wi-Fi settings
+Setelan Wi-Fi
+
+Networks
+Jaringan-jaringan
+
+Bluetooth & devices
+Bluetooth lan piranti
+
+Headphones, mice, phones
+Headphone, mouse, hape
+
+Background
+Latar mburi
+
+Dark mode, accent
+Mode peteng, werna utama
+
+Themes
+Tema
+
+Windows themes
+Tema Windows
+
+Lock screen
+Layar kunci
+
+Picture, status
+Gambar, status
+
+Taskbar
+Taskbar
+
+Icons, behaviour
+Ikon, prilaku
+
+Start menu
+Menu Start
+
+Layout, folders
+Tata letak, folder
+
+Installed apps
+Aplikasi kapasang
+
+Uninstall, change
+Copot, owahi
+
+Startup apps
+Aplikasi wiwitan
+
+What opens at sign-in
+Sing kabukak nalika kowe mlebu
+
+Windows Update
+Windows Update
+
+Get updates
+Golek anyaran
+
+Free up space
+Longgarake papan
+
+Notifications
+Kabar
+
+Alerts, do not disturb
+Pangeling, aja ganggu
+
+Power
+Daya
+
+Screen and sleep times
+Wektu layar lan turu
+
+Mouse
+Mouse
+
+Speed, buttons
+Kacepetan, tombol
+
+Keyboard
+Keyboard
+
+Typing, shortcuts
+Ngetik, trabasan
+
+Date & time
+Tanggal lan wektu
+
+Time zone, clock
+Zona wektu, jam
+
+Region, keyboards
+Wilayah, keyboard
+
+Accounts
+Akun
+
+Your info
+Informasimu
+
+Privacy
+Privasi
+
+Permissions
+Idin
+
+Gaming
+Game
+
+Game mode, captures
+Mode game, tangkapan
+
+Night light settings
+Setelan cahya wengi
+
+Warmer colours
+Werna luwih anget
+
+Multitasking
+Multitugas
+
+Snap, desktops
+Nempel jendhela, desktop
+
+About this PC
+Babagan PC iki
+
+Specs, name
+Spesifikasi, jeneng
+
+Troubleshoot
+Ngatasi masalah
+
+Fix problems
+Dandani masalah
+
+Fonts
+Huruf-huruf
+
+Add and view fonts
+Tambah lan deleng huruf
+
+Accessibility
+Aksesibilitas
+
+Text size, contrast
+Ukuran teks, kontras
+
+Printers & scanners
+Printer lan scanner
+
+Add a printer
+Tambah printer
+
+Private networks
+Jaringan pribadi
+
+Switch light and dark
+Ganti padhang lan peteng
+
+Warmer screen colours
+Werna layar luwih anget
+
+Lock this PC
+Kunci PC iki
+
+Put this PC to sleep
+Turokake PC iki
+
+Stop this PC sleeping, or let it sleep again
+Cegah PC turu, utawa idinake maneh
+
+Restart
+Wiwiti maneh
+
+Asks first
+Takon dhisik
+
+Shut Down
+Pateni
+
+Empty Recycle Bin
+Kosongake kranjang uwuh
+
+Capture part of the screen
+Jupuk perangan layar
+
+Record Screen
+Rekam layar
+
+Record a video
+Rekam video
+
+Hide every window
+Dhelikake kabeh jendhela
+
+See everything that's open
+Deleng kabeh sing kabukak
+
+Mute
+Bisu
+
+Turn sound on or off
+Uripake utawa pateni swara
+
+Play or Pause
+Setel utawa leren
+
+Control your music
+Atur musikmu
+
+Next Track
+Lagu sabanjure
+
+Skip this song
+Liwati lagu iki
+
+5 Minute Timer
+Timer 5 menit
+
+Counts down at the top
+Ngetung mundur ing ndhuwur
+
+10 Minute Timer
+Timer 10 menit
+
+25 Minute Timer
+Timer 25 menit
+
+Stop Timer
+Mandhegake timer
+
+Ends the countdown
+Mungkasi etungan mundur
+
+Wallpapers
+Wallpaper-wallpaper
+
+Browse them on the whole screen
+Delengen ing layar kebak
+
+Change the whole look with one click
+Ganti kabeh wujud nganggo siji klik
+
+Undo Setup
+Batalake tatanan komplit
+
+Go back to how your desktop was
+Balekake desktop kaya biyen
+
+Put things on your desktop, or make your own
+Pasang barang ing desktop, utawa gawe dhewe
+
+Show or hide the words of songs
+Tuduhake utawa dhelikake tembung lagu
+
+Focus Timer
+Timer fokus
+
+Starts the minutes you picked for the focus widget
+Miwiti menit sing kok pilih kanggo widget fokus
+
+Look, dock and bar
+Wujud, dok lan bar
+
+Bring back the normal taskbar
+Balekake taskbar biasa
+
+Setup, changes the whole look
+Tatanan komplit, ngganti kabeh wujud
+
+Calculator · Press Enter to copy
+Kalkulator · Pencet Enter kanggo nyalin
+
+Timer · Press Enter to start
+Timer · Pencet Enter kanggo miwiti
+
+Web · Your browser
+Web · Browsermu
+
+App
+Aplikasi
+
+Search apps
+Goleki aplikasi
+
+Run
+Lakokake
+
+Moving
+Obah
+
+Your Windows wallpaper
+Wallpaper Windows-mu
+
+Picture
+Gambar
+
+Video
+Video
+
+Asking Wallpaper Engine…
+Takon Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Katone alon, amarga Wallpaper Engine dhewe sing nuduhake
+
+Next kind
+Jinis sabanjure
+
+Use it
+Enggo
+
+Close
+Tutup
+
+Silk
+Sutra
+
+Tide
+Pasang segara
+
+Dunes
+Gumuk pasir
+
+Fern
+Pakis
+
+Petals
+Kelopak
+
+Graphite
+Grafit
+
+Cut paper
+Kertas potong
+
+Marbled ink
+Mangsi marmer
+
+Retro print
+Cithakan lawas
+
+Black hole
+Bolongan ireng
+
+Galaxy
+Galaksi
+
+Eclipse
+Grahana
+
+Bars
+Batang
+
+Dot matrix
+Matriks titik
+
+Ring
+Ali-ali siji
+
+Wave
+Ombak
+
+Ridges
+Pegunungan
+
+Record
+Piringan
+
+Ripples
+Riak
+
+Skyline
+Siluet kutha
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine ora gelem nuduhake kuwi. Bukak Wallpaper Engine banjur pilih ing kana.
+
+This wallpaper couldn't be shown.
+Wallpaper iki ora bisa dituduhake.
+
+That video isn't there any more.
+Video kuwi wis ora ana ing kono.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows ora bisa nyetel video iki. Jajal MP4 (H.264).
+
+There's no picture in this video.
+Video iki ora ana gambare.
+
+Top left
+Kiwa ndhuwur
+
+Top right
+Tengen ndhuwur
+
+Bottom left
+Kiwa ngisor
+
+Bottom right
+Tengen ngisor
+
+All apps
+Kabeh aplikasi
+
+Show the desktop
+Tuduhake desktop
+
+All open windows
+Kabeh jendhela kabukak
+
+Lock the PC
+Kunci PC
+
+Push your mouse into the glowing corner
+Surung mouse menyang pojok sing sumunar
+
+Skip
+Liwati
+
+That's a hot corner!
+Kuwi pojok aktif!
+
+You're all set
+Wis siap
+
+Set more corners
+Setel pojok liyane
+
+Looking for the lyrics…
+Nggoleki lirik…
+
+No timed lyrics for this one
+Ora ana lirik sing ana wektune kanggo iki
+
+Looking…
+Nggoleki…
+
+You have the newest version.
+Kowe wis duwe versi paling anyar.
+
+Restarting…
+Miwiti maneh…
+
+See if there's a newer Flipside.
+Delengen apa ana Flipside sing luwih anyar.
+
+Update
+Anyari
+
+Check
+Priksa
+
+A new version
+Versi anyar
+
+Couldn't reach GitHub. Try again later.
+GitHub ora bisa digayuh. Jajal mengko.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside ora bisa ngganti berkas ing foldere. Jupuken versi anyar saka GitHub wae.
+
+The download came through damaged, so nothing was changed. Try again.
+Undhuhane rusak, dadi ora ana sing diganti. Jajal maneh.
+
+The download stopped, so nothing was changed. Try again.
+Undhuhane mandheg, dadi ora ana sing diganti. Jajal maneh.
+
+Flipside will be back in a moment.
+Flipside bakal bali sedhela maneh.
+
+The update didn't work
+Anyarane ora kasil
+
+Would you like to update?
+Gelem nganyari?
+
+All your settings are just how you left them.
+Kabeh setelanmu tetep kaya sing kok tinggal.
+
+Not now
+Ora saiki
+
+Yes, update
+Ya, anyari
+
+Open GitHub
+Bukak GitHub
+
+Nice
+Apik
+
+What's new in Flipside
+Apa sing anyar ing Flipside
+
+Welcome to Flipside
+Sugeng rawuh ing Flipside
+
+Continue
+Terusna
+
+Start using Flipside
+Wiwit nganggo Flipside
+
+How do you want it laid out?
+Kepengin ditata kepriye?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Pilih siji lan delengen layarmu owah. Mengko bisa diganti ing Setelan.
+
+Dock and top bar
+Dok lan bar ndhuwur
+
+The full Flipside look
+Wujud Flipside sing wutuh
+
+Just the dock
+Mung dok
+
+Nothing at the top
+Ora ana apa-apa ing ndhuwur
+
+Just the top bar
+Mung bar ndhuwur
+
+Keeps the Windows taskbar
+Taskbar Windows tetep ana
+
+Show it on
+Ngendi dituduhake
+
+Every monitor
+Saben monitor
+
+My main monitor only
+Mung monitor utamaku
+
+It comes straight back if you quit Flipside.
+Metu saka Flipside, langsung bali maneh.
+
+Your dock
+Dokmu
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Kowe milih tata letak tanpa dok, dadi ora ana sing perlu disetel ing kene.
+
+Show the dock after all
+Tetep tuduhake dok
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Saiki ana ing ngisor layar. Geser iki lan delengen, banjur lewatake mouse ing dhuwure.
+
+How much icons grow
+Sepira ikon mundhak gedhe
+
+When your mouse is over them.
+Nalika mouse ana ing dhuwure.
+
+Show open windows
+Tuduhake jendhela kabukak
+
+Small live pictures when you hover over an app.
+Gambar cilik langsung nalika kowe nuding aplikasi.
+
+The Island and widgets
+Pulo lan widget
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widget ana ing wallpaper, ing mburi jendhela, dadi bakal katon yen kowe rampung ing kene.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Kapsul ndhuwur sing metu kanggo musik, swara lan timer. Selehake mouse ing kono kanggo mbukak. Kanggo timer, bukak panggolekan banjur ketik “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Kabeh kakunci ing panggonane. Uripake iki kanggo nyeret yen wis rampung ing kene, banjur klik centhang biru kanggo ngunci maneh.
+
+Pick your look
+Pilih wujudmu
+
+This changes the dock, the menus and every panel.
+Iki ngganti dok, menu lan kabeh panel.
+
+Changes Windows and your apps too.
+Uga ngganti Windows lan aplikasimu.
+
+Icon colour
+Werna ikon
+
+Sound and everyday things
+Swara lan barang saben dina
+
+The volume changes as you move it.
+Swarane owah nalika kowe nggeser.
+
+Volume
+Tingkat swara
+
+Shortcuts like Win+E still work.
+Trabasan kaya Win+E isih mlaku.
+
+Red closes, yellow minimises, green fills the screen.
+Abang nutup, kuning ngciutake, ijo ngebaki layar.
+
+Windows pour into the dock
+Jendhela mili menyang dok
+
+When you open, close or minimise them.
+Nalika kowe mbukak, nutup utawa ngciutake.
+
+How to use it
+Carane nganggo
+
+Try them now if you like. Click anywhere else to close what opens.
+Jajal saiki yen gelem. Klik panggonan liya kanggo nutup sing kabukak.
+
+Tap the Windows key
+Pencet tombol Windows
+
+Click the magnifying glass at the top
+Klik kaca pembesar ing ndhuwur
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Klik aplikasi kanggo mbukak, klik maneh kanggo ngciutake. Seret kanggo nata, klik tengen kanggo liyane.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Menu ing kiwa duweke aplikasi sing lagi kok enggo. Musik, swara lan jam ana ing tengen.
+
+Control centre
+Pusat kontrol
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Loro saklar cilik ing cedhak jam. Swara, padhang, mode peteng lan tangkapan layar.
+
+Window buttons
+Tombol jendhela
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Ing tengen saben jendhela. Abang nutup, kuning ngciutake, ijo ngebaki layar.
+
+Ask an AI
+Takon AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Pilih Claude, ChatGPT, Gemini, Muse utawa sing mlaku ing PC-mu. Ora ana sing dikirim sadurunge kowe takon.
+
+Settings and quitting
+Setelan lan metu
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Goleki "Flipside" kanggo setelan, utawa "Metu saka Flipside" kanggo mbalekake Windows biasa.
+
+This is what it looks like once you've picked one.
+Kaya ngene katone yen wis milih siji.
+
+Easiest
+Paling gampang
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Aplikasi Claude utawa situs ChatGPT. Pitakonmu kabukak ing kana, siap dikirim.
+
+Free, right in the bar
+Gratis, langsung ing bar
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini nganggo kunci gratis saka Google, utawa Ollama sing mlaku ing PC-mu dhewe.
+
+With your own API key
+Nganggo kunci API-mu dhewe
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT utawa Muse ing bar. Kowe mbayar sapanganggomu.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Klik “Tambah AI” ing bar ndhuwur kanggo milih. Diliwati uga ora apa-apa.
+
+Ask your AI
+Takon AI-mu
+
+Allow user tracking?
+Ngidini pelacakan pangguna?
+
+It shows the person who makes Flipside how many people are using it.
+Iki nuduhake marang sing nggawe Flipside pira wong sing nganggo.
+
+What it sends
+Sing dikirim
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Yen Flipside urip, sepisan saben sepuluh menit, karo versine lan kode acak sing ganti saben diwiwiti.
+
+What it never sends
+Sing ora tau dikirim
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Jenengmu, berkasmu utawa apa wae sing kok lakoni ing PC. Alamat internetmu ora disimpen.
+
+Yes, allow
+Ya, idinake
+
+No thanks
+Ora, matur nuwun
+
+You can change this any time in Settings, under About.
+Iki bisa diganti kapan wae ing Setelan, ing Babagan.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Klik ikon Flipside ing pojok kiwa ndhuwur kanggo setelan, utawa kanggo metu lan mbalekake Windows biasa.\nIki bisa dideleng maneh ing Setelan, ing Babagan.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Goleki "Flipside" kanggo mbukak setelan, utawa "Metu saka Flipside" kanggo mbalekake Windows biasa.\nIki bisa dideleng maneh ing Setelan, ing Babagan.
+
+It didn't send. Check your internet and try again.
+Ora kakirim. Priksa internet lan jajal maneh.
+
+Your complaint
+Keluhanmu
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Ngirim tulisanmu, versi Flipside lan versi Windows. Aja nulis jeneng, sandhi utawa sing pribadi.
+
+Send
+Kirim
+
+Write a few words first.
+Tulisen sawetara tembung dhisik.
+
+Sending…
+Lagi ngirim…
+
+Something wrong?
+Ana sing ora beres?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Kandhanana sing nggawe Flipside. Kabeh diwaca, nanging ora bisa dibales saka kene.
+
+Complaints
+Keluhan
+
+Test
+Tes
+
+Server and Clients
+Server lan klien
+
+Find in All Scripts
+Goleki ing kabeh skrip
+
+Recent places
+Panggonan anyar iki
+
+Play
+Mainake
+
+Play or Stop
+Mainake utawa mandheg
+
+Pause
+Leren
+
+Next Frame
+Bingkai sabanjure
+
+Build Settings…
+Setelan build…
+
+Build and Run
+Build lan lakokake
+
+Recent projects
+Proyek anyar iki
+
+Start Debugging
+Wiwiti debugging
+
+Run Without Debugging
+Lakokake tanpa debugging
+
+Command Palette…
+Palet prentah…
+
+Go to File…
+Menyang berkas…
+
+Find in All Files
+Goleki ing kabeh berkas
+
+Render
+Render
+
+Render Image
+Render gambar
+
+Render Animation
+Render animasi
+
+Play Animation
+Mainake animasi
+
+Recent files
+Berkas anyar iki
+
+Speakers
+Speaker
+
+Not connected
+Ora kasambung
+
+Data
+Data
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Busak kabeh isi kranjang uwuh sak lawase? Iki ora bisa dibatalake.
+
+Restart your PC now? Save your work first.
+Wiwiti maneh PC saiki? Simpen gaweyanmu dhisik.
+
+Shut down your PC now? Save your work first.
+Pateni PC saiki? Simpen gaweyanmu dhisik.
+
+Stopped.
+Mandheg.
+
+Choose your AI
+Pilih AI-mu
+
+Switch AI
+Ganti AI
+
+Try again
+Jajal maneh
+
+Settings, AI
+Setelan, AI
+
+AI settings
+Setelan AI
+
+Google gives you one free.
+Google menehi siji gratis.
+
+Making one is free, then you pay for what you use.
+Gratis digawe, banjur mbayar sapanganggomu.
+
+Add key
+Tambah kunci
+
+Ask, and it opens in Claude
+Takon, kabukak ing Claude
+
+Ask, and it opens in ChatGPT
+Takon, kabukak ing ChatGPT
+
+Claude app
+Aplikasi Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Gratis, tanpa kunci. Mbukak pitakonmu ing aplikasi Claude utawa situse.
+
+ChatGPT website
+Situs ChatGPT
+
+Free, no key. Opens your question in your browser.
+Gratis, tanpa kunci. Mbukak pitakonmu ing browser.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Gratis, tanpa kunci. Mlaku ing PC-mu dhewe, dadi ora ana sing metu.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Butuh kunci. Google duwe tingkat gratis, lan bisa nganggo ketikanmu ing kana kanggo ngapikake produke.
+
+Get a key
+Golek kunci
+
+Needs an API key. You pay Anthropic for what you use.
+Butuh kunci API. Kowe mbayar Anthropic sapanganggomu.
+
+Needs an API key. You pay OpenAI for what you use.
+Butuh kunci API. Kowe mbayar OpenAI sapanganggomu.
+
+Needs an API key. You pay Meta for what you use.
+Butuh kunci API. Kowe mbayar Meta sapanganggomu.
+
+Counting
+Etungan
+
+Count me
+Etungen aku
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Nuduhake marang sing nggawe Flipside yen ana siji salinan maneh sing urip, lan versi pira. Ora tau ngandhani kowe sapa.
+
+left
+kiwa
+
+right
+tengen
+
+bottom
+ngisor
+
+top left
+kiwa ndhuwur
+
+top right
+tengen ndhuwur
+
+bottom left
+kiwa ngisor
+
+bottom right
+tengen ngisor
+
+Folder
+Folder
+
+Speaks your language
+Nganggo basamu
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Pilih ing Setelan, ing Umum. Lan sepisan sedina cathetan cilik nuduhake sing durung kok jajal.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Tatanan komplit ngganti wallpaper, werna, ikon, dok lan widget bebarengan. Ana ing Setelan, ing Tatanan komplit, lan bisa bali kapan wae.
+
+Make every part your own
+Dadekake saben perangan duwekmu
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Sewelas gaya ikon, wolung wujud, lan gaya kapisah kanggo dok, bar ndhuwur, pulo, widget, jam lan huruf. Setelan, banjur Gaya.
+
+See your wallpapers big
+Deleng wallpapermu gedhe
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Klik logo Flipside, banjur Wallpaper. Yen kowe duwe Wallpaper Engine, isine uga ana ing kono.
+
+Says hello to your AirPods
+Uluk salam marang AirPods-mu
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Nalika AirPods, iPhone utawa sing dipasangake nyambung, pulo nuduhake, karo baterene yen dingerteni. Setelan, banjur Pulo.
+
+Lyrics, and wallpapers that hear music
+Lirik, lan wallpaper sing ngrungokake musik
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Selehake mouse ing pulo kanggo pamuter wutuh. Lirik mati nganti kok uripake. Wolung wallpaper anyar obah melu musikmu.
+
+Make your own widgets
+Gawe widgetmu dhewe
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Pilih apa sing dituduhake lan wenehana werna dhewe-dhewe. Uga ana lagi muni, timer fokus, jam donya lan foto.
+
+Dotted icons and folders
+Ikon titik-titik lan folder
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Ikon titik-titik murub kanthi werna wutuh ing ngisor mouse. Seret aplikasi menyang dhuwure liyane ing dok kanggo gawe folder.
+
+For people who make things
+Kanggo wong sing seneng gawe-gawe
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender lan VS Code entuk menu dhewe ing bar ndhuwur. Klik tengen ing dok kanggo proyek anyar iki.
+
+AI
+AI
+
+Search languages
+Goleki basa
+
+No language with that name.
+Ora ana basa kanthi jeneng kuwi.
+
+Choose your language
+Pilih basamu
+
+You can change it later in Settings, under General.
+Mengko bisa diganti ing Setelan, ing Umum.
+
+Write a script that says hello
+Tulisen skrip sing ngucap halo
+
+Here's one in Python:
+Iki siji nganggo Python:
+
+Save it as *hello.py*, then run it.
+Simpen dadi *hello.py*, banjur lakokake.
+
+Save it as hello.py, then run it.
+Simpen dadi hello.py, banjur lakokake.
+
+Example, not a real answer
+Conto, dudu jawaban tenan
+
+Got an idea for dinner tonight?
+Ana gagasan kanggo nedha bengi iki?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Piye yen *pasta mertega bawang putih*? Kira-kira 15 menit, lan paling akeh bahane wis kok duwe.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Piye yen pasta mertega bawang putih? Kira-kira 15 menit, lan paling akeh bahane wis kok duwe.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Surung mouse menyang pojok {0} kapan wae kanggo “{1}”. Kanggo ngganti, menyang Setelan, banjur Desktop lan dok.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Saiki ana ing {0} layar. Geser iki lan delengen, banjur lewatake mouse ing dhuwure.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Menyang pinggir {0} layar nganti mentok lan enengake mouse ing kono sedhela.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} wis siap. Iki beta, dadi bisa wae ana sawetara bug.
+
+Push your mouse to the {0} edge to bring it back.
+Surung mouse menyang pinggir {0} kanggo mbalekake.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} butuh kunci dhisik. Tambahake ing Setelan, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} wis siap. Setelanmu tetep kaya biasane.
+
+{0}, then type an app, a file or a setting.
+{0}, banjur ketik aplikasi, berkas utawa setelan.
+
+{0} needs a key before it can answer here. 
+{0} butuh kunci kanggo njawab ing kene. 
+
+Tap the Windows key or press {0}
+Pencet tombol Windows utawa {0}
+
+What should the {0} corner do?
+Pojok {0} kudu ngapa?
+
+Search “{0}” on the web
+Goleki “{0}” ing web
+
+Windows Settings · {0}
+Setelan Windows · {0}
+
+Clipboard · Copied {0}
+Papan klip · Disalin {0}
+
+Updated to version {0}
+Dianyari menyang versi {0}
+
+You have {0} monitors.
+Kowe duwe {0} monitor.
+
+Start a timer for {0}
+Wiwiti timer {0}
+
+You've tried {0} of {1}
+Kowe wis njajal {0} saka {1}
+
+Downloading {0}… {1}%
+Ngundhuh {0}… {1}%
+
+Folder · {0} items
+Folder · {0} barang
+
+Ready, {0} models
+Siap, {0} model
+
+Close {0} Windows
+Tutup {0} jendhela
+
+Downloading {0}
+Ngundhuh {0}
+
+Processor {0}%
+Prosesor {0}%
+
+{0} is out now
+{0} wis metu
+
+You're on {0}
+Kowe duwe {0}
+
+Storage {0}%
+Panyimpenan {0}%
+
+Battery {0}%
+Baterei {0}%
+
+Action · {0}
+Tumindak · {0}
+
+Starting {0}
+Miwiti {0}
+
+Version {0}
+Versi {0}
+
+Memory {0}%
+Memori {0}%
+
+{0} minutes
+{0} menit
+
+{0} widget
+Widget {0}
+
+{0} lines
+{0} baris
+
+Press {0}
+Pencet {0}
+
+Hide {0}
+Dhelikake {0}
+
+Quit {0}
+Metu saka {0}
+
+Line {0}
+Baris {0}
+
+{0} key
+Kunci {0}
+
+{0} of {1}
+{0} saka {1}
+
+Ask {0}
+Takon {0}
+
+—  {0}
+—  {0}

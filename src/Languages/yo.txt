@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Gíláàsì
+
+Frosted
+Onírúkurùku
+
+Pills
+Kápúsù
+
+Shade
+Òjìji
+
+None
+Kò sí
+
+Solid
+Dídì
+
+Desktop
+Ojú tábìlì
+
+File
+Fáìlì
+
+Edit
+Ṣàtúnṣe
+
+View
+Ìwò
+
+Go
+Lọ
+
+Window
+Fèrèsé
+
+Add AI
+Fi AI kún un
+
+Update Flipside…
+Mú Flipside dójú ìwọ̀n…
+
+About Flipside
+Nípa Flipside
+
+About
+Nípa rẹ̀
+
+Wallpapers…
+Àwòrán ẹ̀yìn…
+
+Setups…
+Àwọn ètò pípé…
+
+Settings…
+Ààtò…
+
+Appearance
+Ìrísí
+
+Report a problem…
+Jábọ̀ ìṣòro kan…
+
+Windows Settings…
+Ààtò Windows…
+
+Task Manager
+Alábòójútó iṣẹ́
+
+Sleep
+Sùn
+
+Restart…
+Tún bẹ̀rẹ̀…
+
+Shut Down…
+Pa á…
+
+Lock Screen
+Ti ojú ìbòjú pa
+
+Quit Flipside
+Jáde ní Flipside
+
+New Window
+Fèrèsé tuntun
+
+Show Desktop
+Fi ojú tábìlì hàn
+
+New
+Tuntun
+
+New Tab
+Táàbù tuntun
+
+Open…
+Ṣí…
+
+Save
+Fi pamọ́
+
+Print…
+Tẹ̀ ẹ́ jáde…
+
+Close Window
+Pa fèrèsé dé
+
+Undo
+Dá a padà
+
+Redo
+Tún un ṣe
+
+Cut
+Gé
+
+Copy
+Dà kọ
+
+Paste
+Lẹ̀ mọ́
+
+Select All
+Yan gbogbo rẹ̀
+
+Find…
+Wá…
+
+Emoji & Symbols
+Emoji àti àmì
+
+Zoom In
+Mú tóbi
+
+Zoom Out
+Mú kéré
+
+Actual Size
+Ìwọ̀n gangan
+
+Reload
+Tún kó wọlé
+
+Full Screen
+Ojú ìbòjú kíkún
+
+All Windows
+Gbogbo fèrèsé
+
+Back
+Ẹ̀yìn
+
+Forward
+Iwájú
+
+Home
+Ilé
+
+Documents
+Ìwé
+
+Downloads
+Ohun tí a gbà wálẹ̀
+
+Pictures
+Àwọn àwòrán
+
+This PC
+PC yìí
+
+Recycle Bin
+Àpò ìdọ̀tí
+
+Minimise
+Dín kù
+
+Restore Size
+Dá ìwọ̀n padà
+
+Fill Screen
+Kún ojú ìbòjú
+
+Left Half
+Ìdajì òsì
+
+Right Half
+Ìdajì ọ̀tún
+
+Try it
+Gbìyànjú rẹ̀
+
+Wallpapers that move
+Àwòrán ẹ̀yìn tó ń rìn
+
+Twenty of them, and some dance to your music.
+Ogún ni wọ́n, àwọn kan sì ń jó sí orin rẹ.
+
+Pick one
+Yan ọ̀kan
+
+Search everything
+Wá ohunkóhun
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Tẹ bọ́tìnì Windows kí o sì bẹ̀rẹ̀ sí í tẹ̀wé. Áàpù, fáìlì àti ààtò gbogbo wọn á jáde.
+
+Peek at open windows
+Yọjú wo àwọn fèrèsé tó ṣí
+
+Rest your mouse on an app in the dock to see its windows live.
+Gbé eku lé áàpù kan ní dọ́ọ̀kì, àwọn fèrèsé rẹ̀ á hàn lójú ẹsẹ̀.
+
+Wi-Fi, sound and brightness
+Wi-Fi, ìró àti ìmọ́lẹ̀
+
+They're all behind this button, with dark mode and screenshots.
+Gbogbo rẹ̀ wà lẹ́yìn bọ́tìnì yìí, pẹ̀lú ipò dúdú àti àwòrán ojú ìbòjú.
+
+Open it
+Ṣí i
+
+A whole new look in one click
+Ìrísí tuntun pátápátá pẹ̀lú títẹ̀ kan
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Ètò pípé máa ń yí àwòrán ẹ̀yìn, àmì, dọ́ọ̀kì àti widget padà pa pọ̀.
+
+See them
+Wò ó
+
+Setups
+Àwọn ètò pípé
+
+Set a timer by typing
+Ṣètò aago kíkà nípa títẹ̀wé
+
+Open search and type “timer 10” for ten minutes.
+Ṣí ìwákiri kí o sì tẹ “timer 10” fún ìṣẹ́jú mẹ́wàá.
+
+Put a clock on your desktop
+Fi aago sí ojú tábìlì
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Tàbí kàlẹ́ńdà, fọ́tò, ipò PC, tàbí èyí tí o ṣe fúnra rẹ.
+
+Choose widgets
+Yan widget
+
+Widgets
+Àwọn widget
+
+Make a folder in the dock
+Ṣe àpò kan ní dọ́ọ̀kì
+
+Drag one app onto another and hold it there for a moment.
+Fa áàpù kan lé òmíràn lórí kí o sì dì í mú fún ìṣẹ́jú kan.
+
+Change every part
+Yí gbogbo apá padà
+
+Icons, dock, top bar, clock and font each have their own styles.
+Àmì, dọ́ọ̀kì, ọ̀pá òkè, aago àti lẹ́tà ni wọ́n ní àṣà tiwọn.
+
+Open Styles
+Ṣí àwọn àṣà
+
+Styles
+Àwọn àṣà
+
+Transparent
+Tó hàn gbangba
+
+Normal
+Ti ìgbà gbogbo
+
+Classic
+Ti àtijọ́
+
+Scroll to change the volume
+Yí kẹ̀kẹ́ láti yí ìró padà
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Gbé eku lé agbọ́hùn kí o yí kẹ̀kẹ́ rẹ̀. Títẹ̀ ọ̀tún máa pa ìró rẹ̀.
+
+Hot corners
+Àwọn igun tó ń ṣiṣẹ́
+
+Push your mouse into a corner of the screen to make something happen.
+Ti eku sí igun ojú ìbòjú, nǹkan kan á ṣẹlẹ̀.
+
+Set one up
+Ṣètò ọ̀kan
+
+Nothing
+Kò sí nǹkan kan
+
+Find what you copied earlier
+Wá ohun tí o ti dà kọ tẹ́lẹ̀
+
+Search looks through the things you've copied too.
+Ìwákiri máa ń wo àwọn ohun tí o ti dà kọ náà.
+
+Clipboard
+Pátákó ìdàkọ
+
+Keep your PC awake
+Má jẹ́ kí PC sùn
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Tan “Wà lójúfò” fún ìgbàsílẹ̀ gígùn, kò ní sùn.
+
+Show me
+Fi hàn mí
+
+The dock can go on the side
+Dọ́ọ̀kì lè wà ní ẹ̀gbẹ́
+
+Left or right leaves more room for tall windows.
+Òsì tàbí ọ̀tún máa ń fi àyè púpọ̀ sílẹ̀ fún fèrèsé gíga.
+
+Move it
+Gbé e kúrò
+
+Desktop & Dock
+Ojú tábìlì àti dọ́ọ̀kì
+
+Bottom
+Ìsàlẹ̀
+
+Do sums in search
+Ṣe ìṣirò nínú ìwákiri
+
+Type something like 18*24 and press Enter to copy the answer.
+Tẹ nǹkan bí 18*24 kí o sì tẹ Enter láti da ìdáhùn kọ.
+
+Sing along
+Kọrin tẹ̀lé e
+
+The Island at the top can show the words in time with your music.
+Erékùṣù tó wà lókè lè fi ọ̀rọ̀ orin hàn bí orin rẹ ṣe ń lọ.
+
+Turn on lyrics
+Tan ọ̀rọ̀ orin
+
+Island
+Erékùṣù
+
+Right-click for more
+Tẹ ọ̀tún fún púpọ̀ sí i
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Tẹ ọ̀tún lórí ohunkóhun ní dọ́ọ̀kì láti so ó mọ́, pa á dé tàbí ṣí fèrèsé tuntun.
+
+Ask an AI from the top bar
+Bi AI láti ọ̀pá òkè
+
+Connect the one you already use. Nothing is sent until you ask something.
+So èyí tí o ti ń lò pọ̀. A kì í fi nǹkan kan ránṣẹ́ àfi tí o bá béèrè.
+
+Choose one
+Yan ọ̀kan
+
+Another tip
+Ìmọ̀ràn míì
+
+Got it
+Mo ti gbọ́
+
+Light
+Mímọ́lẹ̀
+
+Auto
+Fúnra rẹ̀
+
+General
+Gbogbogbò
+
+Wallpaper
+Àwòrán ẹ̀yìn
+
+Menu Bar
+Ọ̀pá àkójọ
+
+Control Centre
+Ibùdó ìdarí
+
+Spotlight
+Spotlight
+
+Tips
+Ìmọ̀ràn
+
+Search
+Ìwákiri
+
+Same as Windows
+Bíi ti Windows
+
+Language
+Èdè
+
+Flipside's own words. Apps and Windows keep theirs.
+Ọ̀rọ̀ Flipside nìkan. Áàpù àti Windows á máa lo tiwọn.
+
+Open Flipside when you sign in
+Ṣí Flipside nígbà tí mo bá wọlé
+
+Starts with Windows.
+Ó máa ń bẹ̀rẹ̀ pẹ̀lú Windows.
+
+Hide the Windows taskbar
+Fi ọ̀pá iṣẹ́ Windows pamọ́
+
+It comes straight back when you quit Flipside.
+Ó máa padà wá ní kété tí o bá jáde ní Flipside.
+
+Show Flipside on every screen
+Fi Flipside hàn ní gbogbo ojú ìbòjú
+
+The dock and the bar at the top appear on all your monitors.
+Dọ́ọ̀kì àti ọ̀pá òkè máa hàn ní gbogbo ojú ìbòjú rẹ.
+
+Hide the Windows taskbar on my other screens too
+Fi ọ̀pá Windows pamọ́ ní àwọn ojú ìbòjú yòókù náà
+
+Screenshots
+Àwòrán ojú ìbòjú
+
+Show Flipside in screenshots and recordings
+Fi Flipside hàn nínú àwòrán àti ìgbàsílẹ̀ ojú ìbòjú
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Tí èyí bá wà ní títàn, gíláàsì máa ń mú àwòrán ohun tó wà lẹ́yìn rẹ̀ dúró, ó sì máa ń tuntun nígbà tí o bá yí fèrèsé padà.
+
+Puts your normal taskbar back.
+Ó máa dá ọ̀pá iṣẹ́ rẹ ti ìgbà gbogbo padà.
+
+Quit
+Jáde
+
+Dark
+Dúdú
+
+Clear to frosted.
+Láti kedere sí onírúkurùku.
+
+Glass opacity
+Nínípọn gíláàsì
+
+Everything else
+Gbogbo ohun yòókù
+
+Icons, dock, top bar, Island, widgets, clock and font
+Àmì, dọ́ọ̀kì, ọ̀pá òkè, erékùṣù, widget, aago àti lẹ́tà
+
+Each one has its own styles, shapes and colours.
+Ọ̀kọ̀ọ̀kan ní àṣà, ìrí àti àwọ̀ tirẹ̀.
+
+Dock
+Dọ́ọ̀kì
+
+Show the dock
+Fi dọ́ọ̀kì hàn
+
+Size
+Ìwọ̀n
+
+Where it sits
+Ibi tó wà
+
+Left
+Òsì
+
+Right
+Ọ̀tún
+
+Magnification
+Ìmútóbi
+
+Hide the dock
+Fi dọ́ọ̀kì pamọ́
+
+Never
+Kò sí ìgbà kan
+
+When a window covers it
+Nígbà tí fèrèsé bá bò ó
+
+Always
+Nígbà gbogbo
+
+Covered
+Ó ti bò
+
+Coloured window buttons
+Àwọn bọ́tìnì fèrèsé aláwọ̀
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Pupa máa pa á dé, ìyeyè máa dín in kù, ewé máa mú un tóbi. Àwọn áàpù tó fi bọ́tìnì wọn pamọ́ fún ètò mìíràn á máa lo tiwọn.
+
+Open and close animations
+Ìṣípòpadà ṣíṣí àti pípadé
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Fèrèsé máa ń dàgbà jáde láti dọ́ọ̀kì, wọ́n á sì ṣàn padà sínú rẹ̀. Ní ojú ìbòjú rẹ pàtàkì.
+
+Never used them?
+O kò tíì lò wọ́n rí?
+
+Try one out, it takes ten seconds.
+Gbìyànjú ọ̀kan, ìṣẹ́jú àáyá mẹ́wàá ni.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Ti eku sí igun ojú ìbòjú kí o fi síbẹ̀ fún ìgbà díẹ̀. Wọ́n máa ń sinmi tí eré tàbí fídíò bá kún ojú ìbòjú.
+
+Apps
+Àwọn áàpù
+
+Show window previews
+Fi àyẹ̀wò fèrèsé hàn
+
+Rest the mouse on an app that's open.
+Gbé eku lé áàpù tó ṣí.
+
+Mark the apps that are open
+Sàmì sí áàpù tó ṣí
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Àmì tótó, ìlà, ìtànṣán tàbí férémù. Yan án ní Àwọn àṣà.
+
+Show open apps that aren't kept in the dock
+Fi áàpù tó ṣí tí kò sí ní dọ́ọ̀kì hàn
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Fa àmì láti tò wọ́n. Di ọ̀kan mú lórí òmíràn láti ṣe àpò. Fà á jáde ní dọ́ọ̀kì láti yọ ọ́ kúrò, tẹ ọ̀tún láti tọ́jú rẹ̀.
+
+Show the menu bar
+Fi ọ̀pá àkójọ hàn
+
+24-hour clock
+Aago wákàtí 24
+
+Show seconds
+Fi ìṣẹ́jú àáyá hàn
+
+Other apps' tray icons
+Àmì àwọn áàpù mìíràn
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Tẹ « ní ọ̀pá láti fi wọ́n hàn tàbí fi wọ́n pamọ́. Pípa èyí máa ṣiṣẹ́ nígbà tí Flipside bá tún bẹ̀rẹ̀.
+
+The Island
+Erékùṣù
+
+Show the Island
+Fi erékùṣù hàn
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Kápúsù kékeré ní òkè ojú ìbòjú pàtàkì. Ó máa ń jáde fún orin àti ìró. Gbé eku lé e láti ṣí i.
+
+Lyrics
+Ọ̀rọ̀ orin
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Ó máa fi ọ̀rọ̀ hàn bí orin ṣe ń lọ. Nítorí náà ó máa fi orúkọ orin, olórin àti gígùn rẹ̀ ránṣẹ́ sí lrclib.net, ibi ìkówèésí ọ̀rọ̀ orin ọ̀fẹ́. Ó wà ní pípa ní ìbẹ̀rẹ̀.
+
+When a device connects
+Nígbà tí ẹ̀rọ kan bá so pọ̀
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad tàbí ohunkóhun tí a so pọ̀ mọ́ PC yìí. Ó máa fi orúkọ rẹ̀ hàn, àti bátìrì rẹ̀ tí a bá mọ̀ ọ́n.
+
+Any device
+Ẹ̀rọ èyíkéyìí
+
+Apple only
+Apple nìkan
+
+Off
+Pípa
+
+Timer
+Aago kíkà
+
+Or open search and type “timer 10”.
+Tàbí ṣí ìwákiri kí o sì tẹ “timer 10”.
+
+Start a timer
+Bẹ̀rẹ̀ aago kíkà
+
+1 minute
+Ìṣẹ́jú 1
+
+5 minutes
+Ìṣẹ́jú 5
+
+10 minutes
+Ìṣẹ́jú 10
+
+25 minutes
+Ìṣẹ́jú 25
+
+1 hour
+Wákàtí 1
+
+Music
+Orin
+
+Music wallpapers
+Àwòrán ẹ̀yìn olórin
+
+Eight that move to whatever your PC is playing.
+Mẹ́jọ tó ń rìn pẹ̀lú ohun tí PC rẹ ń lù.
+
+Browse
+Wo gbogbo wọn
+
+Bars and wallpapers in
+Àwọ̀ ọ̀pá àti àwòrán ẹ̀yìn
+
+The colour of everything that moves to music.
+Àwọ̀ gbogbo ohun tó ń rìn pẹ̀lú orin.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Wọ́n ń gbọ́ ìró tí PC rẹ ń lù, kì í ṣe gbohùngbohùn láé. A kì í gba nǹkan kan sílẹ̀, a kì í fi pamọ́, a kì í sì í fi ránṣẹ́.
+
+Tiles
+Àwọn táìlì
+
+Shortcut
+Ọ̀nà àbùjá
+
+Opens search from anywhere.
+Ó máa ṣí ìwákiri láti ibikíbi.
+
+Another program is using this shortcut. Try a different one.
+Ètò mìíràn ń lo ọ̀nà àbùjá yìí. Gbìyànjú òmíràn.
+
+Windows key opens search
+Bọ́tìnì Windows máa ṣí ìwákiri
+
+Tap it on its own. Shortcuts like Win+E still work.
+Tẹ ẹ́ nìkan. Ọ̀nà àbùjá bíi Win+E ṣì ń ṣiṣẹ́.
+
+Search files
+Wá fáìlì
+
+Uses Windows' own index of your user folder.
+Ó ń lo atọ́ka Windows fún àpò oníṣe rẹ.
+
+Search clipboard history
+Wá ìtàn pátákó ìdàkọ
+
+Only if clipboard history is on in Windows (Win+V).
+Àfi tí ìtàn pátákó ìdàkọ bá wà ní títàn ní Windows (Win+V).
+
+Web
+Wẹ́ẹ̀bù
+
+Search with
+Fi wá
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Dọ́ọ̀kì gíláàsì, ọ̀pá àkójọ, ibùdó ìdarí àti ìwákiri fún Windows 10 àti 11.
+
+Welcome screen
+Ojú ìbòjú ìkíni káàbọ̀
+
+Set everything up again, and see how it all works.
+Tún gbogbo rẹ̀ ṣètò, kí o sì wo bó ṣe ń ṣiṣẹ́.
+
+Open
+Ṣí i
+
+What's new
+Kí ló jẹ́ tuntun
+
+The newest things in Flipside, in moving pictures.
+Àwọn ohun tuntun jù lọ ní Flipside, nínú àwòrán tó ń rìn.
+
+Show
+Fi hàn
+
+Get help, hear about new versions and show off your desktop.
+Gba ìrànlọ́wọ́, gbọ́ nípa ẹ̀dà tuntun kí o sì fi ojú tábìlì rẹ hàn.
+
+Join
+Dara pọ̀
+
+Its files
+Àwọn fáìlì rẹ̀
+
+Your settings and a log. They stay on this PC.
+Ààtò rẹ àti àkọsílẹ̀ kan. Wọ́n wà ní PC yìí.
+
+Updates
+Ìmúdójú ìwọ̀n
+
+Newer versions
+Àwọn ẹ̀dà tuntun
+
+Look for new versions
+Wá ẹ̀dà tuntun
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Ó máa ń bi GitHub lẹ́ẹ̀kan lójúmọ́ èwo ló tuntun jù. A kì í fi nǹkan kan sí i àfi tí o bá tẹ Mú dójú ìwọ̀n.
+
+Everything Flipside can do that's easy to miss.
+Gbogbo ohun tí Flipside lè ṣe tó rọrùn láti gbójú fò.
+
+Point things out
+Máa fi nǹkan hàn mí
+
+A small note about something you haven't used yet. One a day at most.
+Ìwé kékeré nípa ohun tí o kò tíì lò. Lẹ́ẹ̀kan lójúmọ́ ó pọ̀ jù.
+
+Not tried yet
+A kò tíì gbìyànjú
+
+You've used these
+O ti lo ìwọ̀nyí
+
+Not chosen yet
+A kò tíì yàn
+
+Show the AI button
+Fi bọ́tìnì AI hàn
+
+In the bar at the top of the screen.
+Ní ọ̀pá tó wà ní òkè ojú ìbòjú.
+
+Your AI
+AI rẹ
+
+Pick who answers your questions.
+Yan ẹni tí yóò dáhùn ìbéèrè rẹ.
+
+Model
+Módẹ́ẹ̀lì
+
+Bigger models answer better and use up more.
+Módẹ́ẹ̀lì ńlá máa ń dáhùn dáadáa jù, wọ́n sì máa ń lo púpọ̀ sí i.
+
+Checking…
+Ó ń yẹ̀ ẹ́ wò…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Áàpù ọ̀fẹ́ mìíràn. Yan módẹ́ẹ̀lì rẹ nípa títẹ orúkọ nínú ìjíròrò.
+
+Don't have it?
+O kò ní i?
+
+Get Ollama
+Gba Ollama
+
+Not running
+Kò ṣiṣẹ́
+
+Running, no models yet
+Ó ń ṣiṣẹ́, kò tíì sí módẹ́ẹ̀lì
+
+Ready, 1 model
+Ó ti ṣetán, módẹ́ẹ̀lì 1
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+A fi ìsọdìkọ́ọ̀dù Windows ti àwọn kọ́kọ́rọ́ pa, nítorí náà àkáǹtì Windows rẹ ní PC yìí nìkan ló lè ṣí wọn. Ilé iṣẹ́ tó ni kọ́kọ́rọ́ nìkan ni a ń fi í ránṣẹ́ sí.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside kì í fi nǹkan kan ránṣẹ́ àfi tí o bá béèrè, sí AI tí o yàn nìkan sì ni. Kì í fi ìjíròrò rẹ pamọ́, ṣùgbọ́n ilé iṣẹ́ náà lè tọ́jú ohun tí o fi ránṣẹ́. Àsansílẹ̀ Claude tàbí ChatGPT kò ní kọ́kọ́rọ́, nítorí náà yan áàpù Claude tàbí ojúlé ChatGPT.
+
+Saved
+A ti fi pamọ́
+
+Flipside never shows it again.
+Flipside kò ní fi hàn mọ́ láé.
+
+Remove
+Yọ kúrò
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Kò jọ kọ́kọ́rọ́. Tún un dà kọ kí o sì lẹ gbogbo rẹ̀ mọ́.
+
+Windows couldn't save that key.
+Windows kò lè fi kọ́kọ́rọ́ náà pamọ́.
+
+Paste your key
+Lẹ kọ́kọ́rọ́ rẹ mọ́
+
+Google gives you a key for free
+Google máa fún ọ ní kọ́kọ́rọ́ ọ̀fẹ́
+
+Make a key
+Ṣe kọ́kọ́rọ́
+
+Free use has a daily limit.
+Lílò ọ̀fẹ́ ní ààlà ojoojúmọ́.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Ọ̀fẹ́ ni láti ṣe. O máa sanwó fún ìbéèrè kọ̀ọ̀kan, ó sábà máa ń kéré gan-an.
+
+See them big
+Wò wọ́n ní títóbi
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Wo gbogbo wọn ní ojú ìbòjú kíkún, pẹ̀lú èyí tó wà ní Wallpaper Engine rẹ.
+
+Browse everything on the whole screen.
+Wo gbogbo wọn ní ojú ìbòjú kíkún.
+
+How a new one arrives
+Bí tuntun ṣe ń wọlé
+
+Between Flipside's own wallpapers.
+Láàárín àwòrán ẹ̀yìn Flipside.
+
+Circle
+Àyíká
+
+Wipe
+Nínù
+
+Slide
+Yíyọ̀
+
+Fade
+Píparẹ́
+
+Motion
+Ìṣípòpadà
+
+Turn it off to keep the picture still. That also saves power.
+Pa á kí àwòrán lè dúró jẹ́ẹ́. Ó tún máa ń fi iná pamọ́.
+
+Rest when you're away
+Sinmi nígbà tí mo bá lọ
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Lẹ́yìn ìṣẹ́jú márùn-ún láìsí eku tàbí kíbọ́ọ̀dù, ohun tó ń rìn á dúró títí o fi padà. Kì í ṣe nígbà tí orin tàbí fídíò bá ń lọ.
+
+Flowing colours
+Àwọ̀ tó ń ṣàn
+
+Handmade
+Iṣẹ́ ọwọ́
+
+Space
+Òfurufú
+
+Moves to your music
+Ó ń rìn pẹ̀lú orin rẹ
+
+Colour of the music ones
+Àwọ̀ ti olórin
+
+It can follow the cover of the song that's playing.
+Ó lè tẹ̀lé èèpo orin tó ń lọ.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Àwọn wọ̀nyí ń gbọ́ ìró tí PC rẹ ń lù, kì í ṣe gbohùngbohùn láé. A kì í gba nǹkan kan sílẹ̀, a kì í fi pamọ́, a kì í sì í fi ránṣẹ́.
+
+Add a video
+Fi fídíò kún un
+
+Choose a video
+Yan fídíò
+
+Your videos
+Àwọn fídíò rẹ
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Àwòrán ẹ̀yìn máa ń lọ láìsí ìró, wọ́n sì máa ń dúró tí fèrèsé tàbí eré bá bo ojú ìbòjú.
+
+From your Wallpaper Engine
+Láti Wallpaper Engine rẹ
+
+Your Steam wallpapers
+Àwòrán ẹ̀yìn Steam rẹ
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+A fi wọ́n hàn ní títóbi pẹ̀lú orúkọ wọn. Wallpaper Engine ló ń lù wọ́n, nítorí náà bọ́tìnì ìṣípòpadà kì í yí wọn padà. A ti yọ ohun tí a sàmì sí fún àgbàlagbà.
+
+From the cover
+Láti èèpo
+
+White
+Funfun
+
+Blue
+Búlúù
+
+Green
+Ewé
+
+Amber
+Ámbà
+
+Coral
+Iyùn
+
+Pink
+Pínkì
+
+Violet
+Àlùkò
+
+Remove from this list
+Yọ kúrò nínú àkójọ yìí
+
+Move them around
+Gbé wọn káàkiri
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Wọ́n wà ní títì ní àyè wọn títí o fi tan èyí. Fà wọ́n síbi tó wù ọ́, lẹ́yìn náà tẹ àmì búlúù.
+
+1 line
+Ìlà 1
+
+Change
+Yí padà
+
+Make your own
+Ṣe tìrẹ
+
+Pick what it shows, how big and in which colours.
+Yan ohun tó máa fi hàn, bó ṣe tóbi tó àti àwọ̀ rẹ̀.
+
+New widget
+Widget tuntun
+
+My widget
+Widget mi
+
+Day
+Ọjọ́
+
+Medium
+Agbede
+
+Time
+Àkókò
+
+Huge
+Tóbi gan-an
+
+Date
+Déètì
+
+Small
+Kékeré
+
+Yours
+Tìrẹ
+
+Ready-made
+Ti ṣetán
+
+Colours
+Àwọn àwọ̀
+
+Photo
+Fọ́tò
+
+No photo yet
+Kò tíì sí fọ́tò
+
+Choose
+Yàn
+
+Focus timer
+Aago ìfojúsùn
+
+Minutes
+Ìṣẹ́jú
+
+World clocks
+Aago àgbáyé
+
+Middle
+Àárín
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Widget wà lórí àwòrán ẹ̀yìn ní ojú ìbòjú pàtàkì, lẹ́yìn fèrèsé. Tẹ ọ̀tún fún púpọ̀ sí i.
+
+Text
+Ọ̀rọ̀
+
+Six letters and digits, like FF8800
+Lẹ́tà àti nọ́ńbà mẹ́fà, bíi FF8800
+
+Tall
+Gíga
+
+Big
+Ńlá
+
+Name
+Orúkọ
+
+Shape
+Ìrí
+
+In the middle
+Ní àárín
+
+Or against the left side.
+Tàbí ní ẹ̀gbẹ́ òsì.
+
+Your own words
+Ọ̀rọ̀ tìrẹ
+
+Hello
+Ẹ n lẹ
+
+Turn lyrics on under Island to see the words.
+Tan ọ̀rọ̀ orin ní abẹ́ Erékùṣù láti rí ọ̀rọ̀ náà.
+
+Line
+Ìlà
+
+Up
+Òkè
+
+Down
+Sísàlẹ̀
+
+Add a line
+Fi ìlà kún un
+
+Add
+Fi kún un
+
+What it shows
+Ohun tó ń fi hàn
+
+Pick a pair
+Yan méjì
+
+Or type your own.
+Tàbí tẹ tìrẹ.
+
+Finished?
+Ṣé o ti parí?
+
+It's already on your desktop.
+Ó ti wà ní ojú tábìlì rẹ tẹ́lẹ̀.
+
+Delete
+Pa rẹ́
+
+Done
+Ó ti parí
+
+Changed your mind?
+Ṣé o yí ọkàn padà?
+
+Puts everything back to how it was before the last setup.
+Ó máa dá gbogbo rẹ̀ padà bó ṣe wà ṣáájú ètò tó kẹ́yìn.
+
+Go back
+Padà sẹ́yìn
+
+Right-click one of yours to remove it.
+Tẹ ọ̀tún lórí ọ̀kan nínú tìrẹ láti yọ ọ́ kúrò.
+
+Keep the way it looks now
+Tọ́jú ìrísí báyìí
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Ó máa fi àwòrán ẹ̀yìn, àwọ̀, àmì, dọ́ọ̀kì àti widget pamọ́.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Ètò pípé máa ń yí àwòrán ẹ̀yìn, ipò mímọ́lẹ̀ tàbí dúdú, àmì, dọ́ọ̀kì àti widget padà. Áàpù rẹ àti gbogbo ohun yòókù á wà bí wọ́n ṣe wà.
+
+Clear
+Kedere
+
+Outline
+Ìlà ìta
+
+Default
+Àkọ́kọ́
+
+Tinted
+Aláwọ̀
+
+Bold
+Nínípọn
+
+Pixel
+Píksẹ́lì
+
+Pastel
+Àwọ̀ rírọ̀
+
+Neon
+Néónì
+
+Mono
+Àwọ̀ kan
+
+Circles
+Àwọn àyíká
+
+Dotted
+Alámì tótó
+
+Squares
+Àwọn onígun mẹ́rin
+
+Hexagons
+Onígun mẹ́fà
+
+Flowers
+Òdòdó
+
+After hours
+Lẹ́yìn tí a ti sé
+
+Ink
+Yíǹkì
+
+Sunday paper
+Ìwé ìròyìn Sunday
+
+Glass tiles
+Táìlì gíláàsì
+
+Paper
+Bébà
+
+Red
+Pupa
+
+Sherbet
+Ṣọ́bẹ́ẹ̀tì
+
+Butter
+Bọ́tà
+
+Mint
+Míntì
+
+Rose
+Rósì
+
+Lilac
+Láílákì
+
+Deep end
+Omi jíjìn
+
+Navy
+Búlúù dúdú
+
+Record shop
+Ilé ìtajà rẹ́kọ́ọ̀dù
+
+Greenhouse
+Ilé ọ̀gbìn
+
+Forest
+Igbó
+
+Arcade
+Ilé eré
+
+Far out
+Jìnnà réré
+
+Bare
+Rírọrùn
+
+No tile
+Kò sí táìlì
+
+Late shift
+Iṣẹ́ alẹ́
+
+Glow
+Ìtànṣán
+
+Rings
+Àwọn òrùka
+
+Black
+Dúdú gan-an
+
+Cartridge
+Kátírííjì
+
+Lines
+Àwọn ìlà
+
+Typewriter
+Ẹ̀rọ ìtẹ̀wé
+
+Soft play
+Eré rírọ̀
+
+Minimal
+Díẹ̀ jù
+
+Friendly
+Ọ̀rẹ́
+
+Cover
+Èèpo
+
+Dots
+Àwọn tótó
+
+Before
+Ṣáájú
+
+Go back to how it was
+Dá a padà bó ṣe wà
+
+Save this one…
+Fi èyí pamọ́…
+
+Drops
+Ẹ̀kán omi
+
+Leaves
+Ewé igi
+
+Frame
+Férémù
+
+Roman
+Ti Róòmù
+
+Digital
+Ti díjítà
+
+Clean
+Mímọ́ tónítóní
+
+Bookish
+Ti ìwé
+
+Handwritten
+Ìkọ̀wé ọwọ́
+
+Comic
+Apanilẹ́rìn-ín
+
+Style
+Àṣà
+
+Colour
+Àwọ̀
+
+No colour
+Kò sí àwọ̀
+
+Corners
+Àwọn igun
+
+Square to round.
+Láti onígun mẹ́rin sí rogodo.
+
+Surprise me
+Yà mí lẹ́nu
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Ó máa po ìrísí tuntun pọ̀. Àwòrán ẹ̀yìn àti widget á dúró sí àyè wọn.
+
+Back to normal
+Padà sí ti ìgbà gbogbo
+
+Every style on this page, the way Flipside comes.
+Gbogbo àṣà ní ojú ewé yìí, bí Flipside ṣe wá.
+
+Reset
+Tún tò
+
+Icons
+Àwọn àmì
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+Alámì tótó, Ìlà ìta àti Àwọ̀ kan máa ń fi àwọ̀ wọn hàn nígbà tí eku bá wà lórí wọn.
+
+Rounded
+Rírí rogodo
+
+For the Tinted style.
+Fún àṣà Aláwọ̀.
+
+Stretch across the screen
+Nà án kọjá ojú ìbòjú
+
+From one side to the other, like a taskbar.
+Láti ẹ̀gbẹ́ dé ẹ̀gbẹ́, bíi ọ̀pá iṣẹ́.
+
+Open apps
+Àwọn áàpù tó ṣí
+
+Mark
+Àmì
+
+Turned off right now. Picking one turns them back on.
+Ó wà ní pípa báyìí. Yíyan ọ̀kan máa tan án padà.
+
+Black or white, whichever shows best
+Dúdú tàbí funfun, èyí tó bá hàn dáadáa
+
+Top bar
+Ọ̀pá òkè
+
+Not for Shade or None.
+Kì í ṣe fún Òjìji tàbí Kò sí.
+
+Cover takes its colour from the song that's playing.
+Èèpo máa ń gba àwọ̀ rẹ̀ láti orin tó ń lọ.
+
+Always dark enough to read.
+Ó máa ń dúdú tó láti kà nígbà gbogbo.
+
+Widgets you've given their own colours keep them.
+Widget tí o fún ní àwọ̀ tirẹ̀ á máa lò ó.
+
+Clock
+Aago
+
+Menus, search and control centre
+Àkójọ, ìwákiri àti ibùdó ìdarí
+
+Letters
+Àwọn lẹ́tà
+
+Font
+Irú lẹ́tà
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Ipò mímọ́lẹ̀ àti dúdú àti bí gíláàsì ṣe mọ́ tó wà ní abẹ́ Ìrísí. Fi odindi ìrísí pamọ́ ní Àwọn ètò pípé.
+
+The time on a glass dial.
+Àkókò lórí aago gíláàsì.
+
+PC stats
+Ipò PC
+
+Processor, memory and storage.
+Prósẹ́sọ̀, ìrántí àti ibi ìpamọ́.
+
+Calendar
+Kàlẹ́ńdà
+
+Today and the month around it.
+Òní, àti oṣù rẹ̀.
+
+Now playing
+Ń lọ báyìí
+
+The song, its cover and buttons, with bars that follow the sound.
+Orin náà, èèpo rẹ̀ àti bọ́tìnì, pẹ̀lú ọ̀pá tó ń tẹ̀lé ìró.
+
+The words, in time with the song.
+Ọ̀rọ̀, bí orin ṣe ń lọ.
+
+Visualizer
+Afihàn ìró
+
+Just the bars, moving to your music.
+Ọ̀pá nìkan, wọ́n ń rìn pẹ̀lú orin rẹ.
+
+Click to start. Scroll on it to change the minutes.
+Tẹ̀ láti bẹ̀rẹ̀. Yí kẹ̀kẹ́ lórí rẹ̀ láti yí ìṣẹ́jú padà.
+
+The time in three places.
+Àkókò ní ibi mẹ́ta.
+
+One of your pictures, on your desktop.
+Ọ̀kan nínú àwòrán rẹ ní ojú tábìlì.
+
+Processor
+Prósẹ́sọ̀
+
+Memory
+Ìrántí
+
+Storage
+Ibi ìpamọ́
+
+Done editing
+Parí àtúnṣe
+
+Edit widgets
+Ṣàtúnṣe widget
+
+Hide this widget
+Fi widget yìí pamọ́
+
+Put widgets back in the corner
+Dá widget padà sí igun
+
+Widget Settings…
+Ààtò widget…
+
+Sky
+Ojú ọ̀run
+
+Your own
+Àṣàyàn tìrẹ
+
+Square
+Onígun mẹ́rin
+
+Wide
+Fífẹ̀
+
+Music bars
+Ọ̀pá orin
+
+Nothing playing
+Kò sí ohun tó ń lọ
+
+Play something in any app
+Lu nǹkan nínú áàpù èyíkéyìí
+
+Lyrics are off
+Ọ̀rọ̀ orin wà ní pípa
+
+This player doesn't say where it is
+Ẹ̀rọ orin yìí kì í sọ ibi tó dé
+
+Asks lrclib.net for the words of each song
+Ó máa ń bi lrclib.net fún ọ̀rọ̀ orin kọ̀ọ̀kan
+
+Turn on
+Tan án
+
+Click to stop
+Tẹ̀ láti dá a dúró
+
+min focus
+ìṣẹ́jú ìfojúsùn
+
+Tomorrow
+Ọ̀la
+
+Yesterday
+Àná
+
+Today
+Òní
+
+Click to choose a photo
+Tẹ̀ láti yan fọ́tò
+
+That photo isn't there any more
+Fọ́tò náà kò sí níbẹ̀ mọ́
+
+Choose a photo
+Yan fọ́tò
+
+Time with seconds
+Àkókò pẹ̀lú ìṣẹ́jú àáyá
+
+Greeting
+Ìkíni
+
+Battery
+Bátìrì
+
+Song
+Orin kan
+
+Artist
+Olórin
+
+Large
+Tóbi sí i
+
+Good night
+Ó dàárọ̀
+
+Good morning
+Ẹ káàárọ̀
+
+Good afternoon
+Ẹ káàsán
+
+Good evening
+Ẹ kú ìrọ̀lẹ́
+
+Plugged in
+Ó ń gba iná
+
+No timer
+Kò sí aago kíkà
+
+Empty
+Òfìfo
+
+Choose a photo…
+Yan fọ́tò…
+
+Change this widget…
+Yí widget yìí padà…
+
+Colour…
+Àwọ̀…
+
+Your own…
+Àṣàyàn tìrẹ…
+
+Bluetooth
+Bluetooth
+
+Network
+Nẹ́tíwọ́ọ̀kì
+
+Now Playing
+Ń lọ báyìí
+
+Dark Mode
+Ipò dúdú
+
+Night Light
+Ìmọ́lẹ̀ alẹ́
+
+Second Screen
+Ojú ìbòjú kejì
+
+Screenshot
+Àwòrán ojú ìbòjú
+
+Screen Recording
+Ìgbàsílẹ̀ ojú ìbòjú
+
+Keep Awake
+Wà lójúfò
+
+Focus
+Ìfojúsùn
+
+Display
+Ojú ìbòjú
+
+Sound
+Ìró
+
+Not available
+Kò sí
+
+On
+Títàn
+
+This screen can't be dimmed from Windows
+A kò lè dín ìmọ́lẹ̀ ojú ìbòjú yìí kù láti Windows
+
+Edit Controls
+Ṣàtúnṣe ìdarí
+
+Not Playing
+Kò lọ
+
+No paired devices
+Kò sí ẹ̀rọ tí a so pọ̀
+
+Bluetooth is off
+Bluetooth wà ní pípa
+
+Bluetooth Settings…
+Ààtò Bluetooth…
+
+Output
+Ìjáde
+
+Looking for speakers…
+Ó ń wá agbọ́hùn…
+
+Play something and it shows up here
+Lu nǹkan, yóò hàn níbí
+
+Time's up
+Àkókò ti tó
+
+Again
+Lẹ́ẹ̀kan sí i
+
+Stop
+Dúró
+
++1 min
++1 ìṣẹ́jú
+
+This player doesn't say where it is in the song
+Ẹ̀rọ orin yìí kì í sọ ibi tí orin dé
+
+Stop the timer
+Dá aago kíkà dúró
+
+Music wallpapers…
+Àwòrán ẹ̀yìn olórin…
+
+Hide the Island
+Fi erékùṣù pamọ́
+
+Island Settings…
+Ààtò erékùṣù…
+
+Connected
+Ó ti so pọ̀
+
+Case
+Àpótí
+
+Empty Recycle Bin…
+Sọ àpò ìdọ̀tí dòfo…
+
+Rename…
+Yí orúkọ padà…
+
+Take it apart
+Tú àpò náà
+
+Remove from Dock
+Yọ kúrò ní dọ́ọ̀kì
+
+Keep in Dock
+Tọ́jú sí dọ́ọ̀kì
+
+Put in a folder…
+Fi sínú àpò…
+
+New folder
+Àpò tuntun
+
+Show in File Explorer
+Fi hàn ní File Explorer
+
+Dock Settings…
+Ààtò dọ́ọ̀kì…
+
+Take out of the folder
+Mú jáde nínú àpò
+
+Name this folder
+Sọ àpò yìí lórúkọ
+
+Cancel
+Fagi lé
+
+Settings
+Ààtò
+
+Files
+Àwọn fáìlì
+
+Actions
+Àwọn ìṣe
+
+Default apps
+Áàpù àkọ́kọ́
+
+Browser, music, player
+Browser, orin, ẹ̀rọ orin
+
+Resolution, scale, HDR
+Ìmọ́kedere, ìwọ̀n, HDR
+
+Sound settings
+Ààtò ìró
+
+Speakers, microphone
+Agbọ́hùn, gbohùngbohùn
+
+Wi-Fi settings
+Ààtò Wi-Fi
+
+Networks
+Àwọn nẹ́tíwọ́ọ̀kì
+
+Bluetooth & devices
+Bluetooth àti ẹ̀rọ
+
+Headphones, mice, phones
+Agbọ́hùn etí, eku, fóònù
+
+Background
+Ẹ̀yìn àwòrán
+
+Dark mode, accent
+Ipò dúdú, àwọ̀ pàtàkì
+
+Themes
+Àwọn àkòrí
+
+Windows themes
+Àkòrí Windows
+
+Lock screen
+Ojú ìbòjú títì
+
+Picture, status
+Àwòrán, ipò
+
+Taskbar
+Ọ̀pá iṣẹ́
+
+Icons, behaviour
+Àmì, ìhùwàsí
+
+Start menu
+Àkójọ ìbẹ̀rẹ̀
+
+Layout, folders
+Ètò, àpò
+
+Installed apps
+Áàpù tí a ti fi sí i
+
+Uninstall, change
+Yọ kúrò, yí padà
+
+Startup apps
+Áàpù ìbẹ̀rẹ̀
+
+What opens at sign-in
+Ohun tó ń ṣí nígbà tí o bá wọlé
+
+Windows Update
+Windows Update
+
+Get updates
+Gba ìmúdójú ìwọ̀n
+
+Free up space
+Ṣe àyè
+
+Notifications
+Ìfitónilétí
+
+Alerts, do not disturb
+Ìkìlọ̀, má yọ mí lẹ́nu
+
+Power
+Iná
+
+Screen and sleep times
+Àkókò ojú ìbòjú àti oorun
+
+Mouse
+Eku
+
+Speed, buttons
+Ìyára, bọ́tìnì
+
+Keyboard
+Kíbọ́ọ̀dù
+
+Typing, shortcuts
+Títẹ̀wé, ọ̀nà àbùjá
+
+Date & time
+Déètì àti àkókò
+
+Time zone, clock
+Agbègbè àkókò, aago
+
+Region, keyboards
+Agbègbè, kíbọ́ọ̀dù
+
+Accounts
+Àkáǹtì
+
+Your info
+Ìwífún rẹ
+
+Privacy
+Àṣírí
+
+Permissions
+Ìyọ̀ǹda
+
+Gaming
+Eré
+
+Game mode, captures
+Ipò eré, ìgbàsílẹ̀
+
+Night light settings
+Ààtò ìmọ́lẹ̀ alẹ́
+
+Warmer colours
+Àwọ̀ tó gbóná sí i
+
+Multitasking
+Iṣẹ́ púpọ̀
+
+Snap, desktops
+Lílẹ̀ fèrèsé, ojú tábìlì
+
+About this PC
+Nípa PC yìí
+
+Specs, name
+Àlàyé, orúkọ
+
+Troubleshoot
+Yanjú ìṣòro
+
+Fix problems
+Tún ìṣòro ṣe
+
+Fonts
+Àwọn irú lẹ́tà
+
+Add and view fonts
+Fi lẹ́tà kún un kí o sì wò wọ́n
+
+Accessibility
+Ìrọ̀rùn lílò
+
+Text size, contrast
+Ìwọ̀n ọ̀rọ̀, ìyàtọ̀
+
+Printers & scanners
+Ẹ̀rọ ìtẹ̀wé àti ayàwòrán
+
+Add a printer
+Fi ẹ̀rọ ìtẹ̀wé kún un
+
+Private networks
+Nẹ́tíwọ́ọ̀kì àdáni
+
+Switch light and dark
+Yí láàárín mímọ́lẹ̀ àti dúdú
+
+Warmer screen colours
+Àwọ̀ ojú ìbòjú tó gbóná sí i
+
+Lock this PC
+Ti PC yìí pa
+
+Put this PC to sleep
+Jẹ́ kí PC yìí sùn
+
+Stop this PC sleeping, or let it sleep again
+Má jẹ́ kí PC sùn, tàbí jẹ́ kó tún sùn
+
+Restart
+Tún bẹ̀rẹ̀
+
+Asks first
+Ó máa kọ́kọ́ béèrè
+
+Shut Down
+Pa á
+
+Empty Recycle Bin
+Sọ àpò ìdọ̀tí dòfo
+
+Capture part of the screen
+Ya apá kan ojú ìbòjú
+
+Record Screen
+Gba ojú ìbòjú sílẹ̀
+
+Record a video
+Gba fídíò sílẹ̀
+
+Hide every window
+Fi gbogbo fèrèsé pamọ́
+
+See everything that's open
+Wo gbogbo ohun tó ṣí
+
+Mute
+Pa ìró
+
+Turn sound on or off
+Tan ìró tàbí pa á
+
+Play or Pause
+Lù ú tàbí dá a dúró díẹ̀
+
+Control your music
+Darí orin rẹ
+
+Next Track
+Orin tó kàn
+
+Skip this song
+Fo orin yìí
+
+5 Minute Timer
+Aago ìṣẹ́jú 5
+
+Counts down at the top
+Ó máa ka sẹ́yìn ní òkè
+
+10 Minute Timer
+Aago ìṣẹ́jú 10
+
+25 Minute Timer
+Aago ìṣẹ́jú 25
+
+Stop Timer
+Dá aago kíkà dúró
+
+Ends the countdown
+Ó máa parí kíkà
+
+Wallpapers
+Àwọn àwòrán ẹ̀yìn
+
+Browse them on the whole screen
+Wò wọ́n ní ojú ìbòjú kíkún
+
+Change the whole look with one click
+Yí odindi ìrísí padà pẹ̀lú títẹ̀ kan
+
+Undo Setup
+Dá ètò pípé padà
+
+Go back to how your desktop was
+Dá ojú tábìlì padà bó ṣe wà
+
+Put things on your desktop, or make your own
+Fi nǹkan sí ojú tábìlì, tàbí ṣe tìrẹ
+
+Show or hide the words of songs
+Fi ọ̀rọ̀ orin hàn tàbí fi pamọ́
+
+Focus Timer
+Aago ìfojúsùn
+
+Starts the minutes you picked for the focus widget
+Ó máa bẹ̀rẹ̀ ìṣẹ́jú tí o yàn fún widget ìfojúsùn
+
+Look, dock and bar
+Ìrísí, dọ́ọ̀kì àti ọ̀pá
+
+Bring back the normal taskbar
+Dá ọ̀pá iṣẹ́ ti ìgbà gbogbo padà
+
+Setup, changes the whole look
+Ètò pípé, ó máa yí odindi ìrísí padà
+
+Calculator · Press Enter to copy
+Ẹ̀rọ ìṣirò · Tẹ Enter láti dà á kọ
+
+Timer · Press Enter to start
+Aago kíkà · Tẹ Enter láti bẹ̀rẹ̀
+
+Web · Your browser
+Wẹ́ẹ̀bù · Browser rẹ
+
+App
+Áàpù
+
+Search apps
+Wá áàpù
+
+Run
+Ṣiṣẹ́ rẹ̀
+
+Moving
+Tó ń rìn
+
+Your Windows wallpaper
+Àwòrán ẹ̀yìn Windows rẹ
+
+Picture
+Àwòrán
+
+Video
+Fídíò
+
+Asking Wallpaper Engine…
+Ó ń bi Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Ó máa ń lọ́ra hàn, nítorí Wallpaper Engine fúnra rẹ̀ ló ń fi hàn
+
+Next kind
+Irú tó kàn
+
+Use it
+Lò ó
+
+Close
+Pa dé
+
+Silk
+Ṣẹ́dà
+
+Tide
+Ìgbì òkun
+
+Dunes
+Òkìtì iyanrìn
+
+Fern
+Ewé fẹ́ẹ̀nì
+
+Petals
+Ewé òdòdó
+
+Graphite
+Gíráfáìtì
+
+Cut paper
+Bébà tí a gé
+
+Marbled ink
+Yíǹkì mábù
+
+Retro print
+Ìtẹ̀wé àtijọ́
+
+Black hole
+Ihò dúdú
+
+Galaxy
+Ìdìpọ̀ ìràwọ̀
+
+Eclipse
+Ọ̀sán dòru
+
+Bars
+Àwọn ọ̀pá
+
+Dot matrix
+Àkójọ tótó
+
+Ring
+Òrùka
+
+Wave
+Ìgbì
+
+Ridges
+Òkè gíga
+
+Record
+Rẹ́kọ́ọ̀dù
+
+Ripples
+Ìgbì kékeré
+
+Skyline
+Ìrísí ìlú
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine kò fẹ́ fi ìyẹn hàn. Ṣí Wallpaper Engine kí o sì yan án níbẹ̀.
+
+This wallpaper couldn't be shown.
+A kò lè fi àwòrán ẹ̀yìn yìí hàn.
+
+That video isn't there any more.
+Fídíò náà kò sí níbẹ̀ mọ́.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows kò lè lu fídíò yìí. Gbìyànjú MP4 (H.264).
+
+There's no picture in this video.
+Fídíò yìí kò ní àwòrán.
+
+Top left
+Òkè lósì
+
+Top right
+Òkè lọ́tùn-ún
+
+Bottom left
+Ìsàlẹ̀ lósì
+
+Bottom right
+Ìsàlẹ̀ lọ́tùn-ún
+
+All apps
+Gbogbo áàpù
+
+Show the desktop
+Fi ojú tábìlì hàn
+
+All open windows
+Gbogbo fèrèsé tó ṣí
+
+Lock the PC
+Ti PC pa
+
+Push your mouse into the glowing corner
+Ti eku sí igun tó ń tàn
+
+Skip
+Fò ó
+
+That's a hot corner!
+Igun tó ń ṣiṣẹ́ nìyẹn!
+
+You're all set
+Gbogbo rẹ̀ ti tán
+
+Set more corners
+Ṣètò àwọn igun sí i
+
+Looking for the lyrics…
+Ó ń wá ọ̀rọ̀ orin…
+
+No timed lyrics for this one
+Kò sí ọ̀rọ̀ tó ní àkókò fún èyí
+
+Looking…
+Ó ń wá…
+
+You have the newest version.
+O ní ẹ̀dà tó tuntun jù.
+
+Restarting…
+Ó ń tún bẹ̀rẹ̀…
+
+See if there's a newer Flipside.
+Wò ó bóyá Flipside tuntun wà.
+
+Update
+Mú dójú ìwọ̀n
+
+Check
+Yẹ̀ ẹ́ wò
+
+A new version
+Ẹ̀dà tuntun
+
+Couldn't reach GitHub. Try again later.
+A kò lè dé GitHub. Gbìyànjú nígbà mìíràn.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside kò lè yí fáìlì inú àpò rẹ̀ padà. Gba ẹ̀dà tuntun láti GitHub dípò rẹ̀.
+
+The download came through damaged, so nothing was changed. Try again.
+Ohun tí a gbà wálẹ̀ ti bàjẹ́, nítorí náà a kò yí nǹkan kan padà. Tún gbìyànjú.
+
+The download stopped, so nothing was changed. Try again.
+Ìgbàsílẹ̀ náà dúró, nítorí náà a kò yí nǹkan kan padà. Tún gbìyànjú.
+
+Flipside will be back in a moment.
+Flipside máa padà wá láìpẹ́.
+
+The update didn't work
+Ìmúdójú ìwọ̀n náà kò ṣiṣẹ́
+
+Would you like to update?
+Ṣé o fẹ́ mú un dójú ìwọ̀n?
+
+All your settings are just how you left them.
+Gbogbo ààtò rẹ wà bí o ṣe fi í sílẹ̀.
+
+Not now
+Kì í ṣe báyìí
+
+Yes, update
+Bẹ́ẹ̀ ni, ṣe é
+
+Open GitHub
+Ṣí GitHub
+
+Nice
+Ó dára
+
+What's new in Flipside
+Kí ló jẹ́ tuntun ní Flipside
+
+Welcome to Flipside
+Káàbọ̀ sí Flipside
+
+Continue
+Tẹ̀síwájú
+
+Start using Flipside
+Bẹ̀rẹ̀ sí í lo Flipside
+
+How do you want it laid out?
+Báwo ni o ṣe fẹ́ kó wà?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Yan ọ̀kan kí o wo ojú ìbòjú rẹ bó ṣe ń yí padà. O lè yí i padà nígbà mìíràn ní Ààtò.
+
+Dock and top bar
+Dọ́ọ̀kì àti ọ̀pá òkè
+
+The full Flipside look
+Ìrísí Flipside kíkún
+
+Just the dock
+Dọ́ọ̀kì nìkan
+
+Nothing at the top
+Kò sí nǹkan ní òkè
+
+Just the top bar
+Ọ̀pá òkè nìkan
+
+Keeps the Windows taskbar
+Ọ̀pá iṣẹ́ Windows á wà síbẹ̀
+
+Show it on
+Ibi tí a ó ti fi hàn
+
+Every monitor
+Gbogbo ojú ìbòjú
+
+My main monitor only
+Ojú ìbòjú mi pàtàkì nìkan
+
+It comes straight back if you quit Flipside.
+Jáde ní Flipside, ó máa padà wá lójú ẹsẹ̀.
+
+Your dock
+Dọ́ọ̀kì rẹ
+
+You've chosen the layout without a dock, so there's nothing to set here.
+O yan ètò tí kò ní dọ́ọ̀kì, nítorí náà kò sí ohun tí a ó ṣètò níbí.
+
+Show the dock after all
+Ṣì fi dọ́ọ̀kì hàn
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Ó wà ní ìsàlẹ̀ ojú ìbòjú báyìí. Yí ìwọ̀nyí kí o sì wò ó, lẹ́yìn náà gbé eku kọjá lórí rẹ̀.
+
+How much icons grow
+Bí àmì ṣe ń tóbi tó
+
+When your mouse is over them.
+Nígbà tí eku bá wà lórí wọn.
+
+Show open windows
+Fi fèrèsé tó ṣí hàn
+
+Small live pictures when you hover over an app.
+Àwòrán kékeré lójú ẹsẹ̀ nígbà tí o bá tọ́ka sí áàpù.
+
+The Island and widgets
+Erékùṣù àti widget
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Widget wà lórí àwòrán ẹ̀yìn, lẹ́yìn fèrèsé, nítorí náà o máa rí wọn nígbà tí o bá parí níbí.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Kápúsù òkè tó ń jáde fún orin, ìró àti aago kíkà. Gbé eku lé e láti ṣí i. Fún aago kíkà, ṣí ìwákiri kí o sì tẹ “timer 10”.
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Wọ́n wà ní títì ní àyè wọn. Tan èyí láti fà wọ́n nígbà tí o bá parí níbí, lẹ́yìn náà tẹ àmì búlúù láti tún tì wọ́n.
+
+Pick your look
+Yan ìrísí rẹ
+
+This changes the dock, the menus and every panel.
+Èyí máa yí dọ́ọ̀kì, àkójọ àti gbogbo pánẹ́ẹ̀lì padà.
+
+Changes Windows and your apps too.
+Ó tún máa yí Windows àti áàpù rẹ padà.
+
+Icon colour
+Àwọ̀ àmì
+
+Sound and everyday things
+Ìró àti àwọn nǹkan ojoojúmọ́
+
+The volume changes as you move it.
+Ìró máa ń yí padà bí o ṣe ń gbé e.
+
+Volume
+Ìwọ̀n ìró
+
+Shortcuts like Win+E still work.
+Ọ̀nà àbùjá bíi Win+E ṣì ń ṣiṣẹ́.
+
+Red closes, yellow minimises, green fills the screen.
+Pupa máa pa á dé, ìyeyè máa dín in kù, ewé máa kún ojú ìbòjú.
+
+Windows pour into the dock
+Fèrèsé máa ń ṣàn sínú dọ́ọ̀kì
+
+When you open, close or minimise them.
+Nígbà tí o bá ṣí wọn, pa wọ́n dé tàbí dín wọn kù.
+
+How to use it
+Bí a ṣe ń lò ó
+
+Try them now if you like. Click anywhere else to close what opens.
+Gbìyànjú rẹ̀ báyìí tí o bá fẹ́. Tẹ ibòmíràn láti pa ohun tó ṣí dé.
+
+Tap the Windows key
+Tẹ bọ́tìnì Windows
+
+Click the magnifying glass at the top
+Tẹ awò ìmútóbi ní òkè
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Tẹ áàpù láti ṣí i, tún tẹ ẹ́ láti dín in kù. Fà á láti tò ó, tẹ ọ̀tún fún púpọ̀ sí i.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Àkójọ tó wà lósì jẹ́ ti áàpù tí o ń lò. Orin, ìró àti aago wà lọ́tùn-ún.
+
+Control centre
+Ibùdó ìdarí
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Bọ́tìnì kékeré méjì nítòsí aago. Ìró, ìmọ́lẹ̀, ipò dúdú àti àwòrán ojú ìbòjú.
+
+Window buttons
+Bọ́tìnì fèrèsé
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Ní ọ̀tún gbogbo fèrèsé. Pupa máa pa á dé, ìyeyè máa dín in kù, ewé máa kún ojú ìbòjú.
+
+Ask an AI
+Bi AI
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Yan Claude, ChatGPT, Gemini, Muse tàbí èyí tó ń ṣiṣẹ́ ní PC rẹ. A kì í fi nǹkan kan ránṣẹ́ àfi tí o bá béèrè.
+
+Settings and quitting
+Ààtò àti jíjáde
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Wá "Flipside" fún ààtò, tàbí "Jáde ní Flipside" láti dá Windows ti ìgbà gbogbo padà.
+
+This is what it looks like once you've picked one.
+Báyìí ló ṣe rí nígbà tí o bá ti yan ọ̀kan.
+
+Easiest
+Tó rọrùn jù
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Áàpù Claude tàbí ojúlé ChatGPT. Ìbéèrè rẹ máa ṣí níbẹ̀, ó ti ṣetán láti fi ránṣẹ́.
+
+Free, right in the bar
+Ọ̀fẹ́, nínú ọ̀pá gan-an
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini pẹ̀lú kọ́kọ́rọ́ ọ̀fẹ́ láti Google, tàbí Ollama tó ń ṣiṣẹ́ ní PC tìrẹ.
+
+With your own API key
+Pẹ̀lú kọ́kọ́rọ́ API tìrẹ
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT tàbí Muse nínú ọ̀pá. O máa san owó ohun tí o bá lò fún wọn.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Tẹ “Fi AI kún un” ní ọ̀pá òkè láti yàn. Kò burú tí o bá fo èyí.
+
+Ask your AI
+Bi AI rẹ
+
+Allow user tracking?
+Ṣé kí a gba títọpa oníṣe láàyè?
+
+It shows the person who makes Flipside how many people are using it.
+Ó máa ń fi hàn ẹni tó ṣe Flipside iye ènìyàn tó ń lò ó.
+
+What it sends
+Ohun tó ń fi ránṣẹ́
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Pé Flipside wà ní títàn, lẹ́ẹ̀kan ní ìṣẹ́jú mẹ́wàá, pẹ̀lú ẹ̀dà rẹ̀ àti kóòdù àìròtẹ́lẹ̀ tó ń yí padà nígbà gbogbo tó bá bẹ̀rẹ̀.
+
+What it never sends
+Ohun tí kì í fi ránṣẹ́ láé
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Orúkọ rẹ, fáìlì rẹ tàbí ohunkóhun tí o ń ṣe ní PC. A kì í fi àdírẹ́sì íńtánẹ́ẹ̀tì rẹ pamọ́.
+
+Yes, allow
+Bẹ́ẹ̀ ni, gbà á láàyè
+
+No thanks
+Rárá, o ṣé
+
+You can change this any time in Settings, under About.
+O lè yí èyí padà nígbàkúgbà ní Ààtò, ní abẹ́ Nípa rẹ̀.
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Tẹ àmì Flipside ní igun òkè lósì fún ààtò, tàbí láti jáde kí o sì dá Windows ti ìgbà gbogbo padà.\nO lè tún rí èyí ní Ààtò, ní abẹ́ Nípa rẹ̀.
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Wá "Flipside" láti ṣí ààtò, tàbí "Jáde ní Flipside" láti dá Windows ti ìgbà gbogbo padà.\nO lè tún rí èyí ní Ààtò, ní abẹ́ Nípa rẹ̀.
+
+It didn't send. Check your internet and try again.
+Kò lọ. Yẹ íńtánẹ́ẹ̀tì wò kí o sì tún gbìyànjú.
+
+Your complaint
+Ẹ̀sùn rẹ
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Ó máa fi ohun tí o kọ, ẹ̀dà Flipside rẹ àti ẹ̀dà Windows rẹ ránṣẹ́. Jọ̀ọ́ má kọ orúkọ, ọ̀rọ̀ aṣínà tàbí ohun àṣírí.
+
+Send
+Fi ránṣẹ́
+
+Write a few words first.
+Kọ́kọ́ kọ ọ̀rọ̀ díẹ̀.
+
+Sending…
+Ó ń fi ránṣẹ́…
+
+Something wrong?
+Ṣé nǹkan kan kò dára?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Sọ fún ẹni tó ṣe Flipside. A máa ń ka gbogbo wọn, ṣùgbọ́n a kò lè dáhùn láti ibí.
+
+Complaints
+Àwọn ẹ̀sùn
+
+Test
+Ìdánwò
+
+Server and Clients
+Sáfà àti oníbàárà
+
+Find in All Scripts
+Wá nínú gbogbo ìwé àṣẹ
+
+Recent places
+Àwọn ibi àìpẹ́
+
+Play
+Lù ú
+
+Play or Stop
+Lù ú tàbí dá a dúró
+
+Pause
+Dá dúró díẹ̀
+
+Next Frame
+Férémù tó kàn
+
+Build Settings…
+Ààtò kíkọ́…
+
+Build and Run
+Kọ́ ọ kí o sì ṣiṣẹ́ rẹ̀
+
+Recent projects
+Iṣẹ́ àìpẹ́
+
+Start Debugging
+Bẹ̀rẹ̀ wíwá àṣìṣe
+
+Run Without Debugging
+Ṣiṣẹ́ láìwá àṣìṣe
+
+Command Palette…
+Àkójọ àṣẹ…
+
+Go to File…
+Lọ sí fáìlì…
+
+Find in All Files
+Wá nínú gbogbo fáìlì
+
+Render
+Render
+
+Render Image
+Ṣe àwòrán jáde
+
+Render Animation
+Ṣe ìṣípòpadà jáde
+
+Play Animation
+Lu ìṣípòpadà
+
+Recent files
+Fáìlì àìpẹ́
+
+Speakers
+Agbọ́hùn
+
+Not connected
+Kò so pọ̀
+
+Data
+Dátà
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Ṣé kí a pa gbogbo ohun inú àpò ìdọ̀tí rẹ́ títí láé? A kò lè dá èyí padà.
+
+Restart your PC now? Save your work first.
+Ṣé kí a tún PC bẹ̀rẹ̀ báyìí? Kọ́kọ́ fi iṣẹ́ rẹ pamọ́.
+
+Shut down your PC now? Save your work first.
+Ṣé kí a pa PC báyìí? Kọ́kọ́ fi iṣẹ́ rẹ pamọ́.
+
+Stopped.
+Ó ti dúró.
+
+Choose your AI
+Yan AI rẹ
+
+Switch AI
+Yí AI padà
+
+Try again
+Tún gbìyànjú
+
+Settings, AI
+Ààtò, AI
+
+AI settings
+Ààtò AI
+
+Google gives you one free.
+Google máa fún ọ ní ọ̀kan lọ́fẹ̀ẹ́.
+
+Making one is free, then you pay for what you use.
+Ọ̀fẹ́ ni láti ṣe, lẹ́yìn náà o máa sanwó ohun tí o bá lò.
+
+Add key
+Fi kọ́kọ́rọ́ kún un
+
+Ask, and it opens in Claude
+Béèrè, ó máa ṣí ní Claude
+
+Ask, and it opens in ChatGPT
+Béèrè, ó máa ṣí ní ChatGPT
+
+Claude app
+Áàpù Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Ọ̀fẹ́, kò sí kọ́kọ́rọ́. Ó máa ṣí ìbéèrè rẹ ní áàpù Claude tàbí ojúlé rẹ̀.
+
+ChatGPT website
+Ojúlé ChatGPT
+
+Free, no key. Opens your question in your browser.
+Ọ̀fẹ́, kò sí kọ́kọ́rọ́. Ó máa ṣí ìbéèrè rẹ ní browser rẹ.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Ọ̀fẹ́, kò sí kọ́kọ́rọ́. Ó ń ṣiṣẹ́ ní PC tìrẹ, nítorí náà kò sí ohun tó ń jáde.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Ó nílò kọ́kọ́rọ́. Google ní ìpele ọ̀fẹ́, ó sì lè lo ohun tí o tẹ̀ níbẹ̀ láti mú ọjà rẹ̀ dára sí i.
+
+Get a key
+Gba kọ́kọ́rọ́
+
+Needs an API key. You pay Anthropic for what you use.
+Ó nílò kọ́kọ́rọ́ API. O máa san owó ohun tí o bá lò fún Anthropic.
+
+Needs an API key. You pay OpenAI for what you use.
+Ó nílò kọ́kọ́rọ́ API. O máa san owó ohun tí o bá lò fún OpenAI.
+
+Needs an API key. You pay Meta for what you use.
+Ó nílò kọ́kọ́rọ́ API. O máa san owó ohun tí o bá lò fún Meta.
+
+Counting
+Kíkà
+
+Count me
+Kà mí mọ́ ọn
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Ó máa fi hàn ẹni tó ṣe Flipside pé ẹ̀dà kan sí i wà ní títàn, àti ẹ̀dà wo ni. Kì í sọ ẹni tí o jẹ́ láé.
+
+left
+òsì
+
+right
+ọ̀tún
+
+bottom
+ìsàlẹ̀
+
+top left
+òkè lósì
+
+top right
+òkè lọ́tùn-ún
+
+bottom left
+ìsàlẹ̀ lósì
+
+bottom right
+ìsàlẹ̀ lọ́tùn-ún
+
+Folder
+Àpò
+
+Speaks your language
+Ó ń sọ èdè rẹ
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Yan án ní Ààtò, ní abẹ́ Gbogbogbò. Àti pé lẹ́ẹ̀kan lójúmọ́ ìwé kékeré máa fi ohun tí o kò tíì gbìyànjú hàn ọ́.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Ètò pípé máa ń yí àwòrán ẹ̀yìn, àwọ̀, àmì, dọ́ọ̀kì àti widget padà pa pọ̀. Wọ́n wà ní Ààtò, ní abẹ́ Àwọn ètò pípé, o sì lè padà nígbàkúgbà.
+
+Make every part your own
+Sọ gbogbo apá di tìrẹ
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Àṣà àmì mọ́kànlá, ìrí mẹ́jọ, àti àṣà ọ̀tọ̀ọ̀tọ̀ fún dọ́ọ̀kì, ọ̀pá òkè, erékùṣù, widget, aago àti lẹ́tà. Ààtò, lẹ́yìn náà Àwọn àṣà.
+
+See your wallpapers big
+Wo àwòrán ẹ̀yìn rẹ ní títóbi
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Tẹ àmì Flipside, lẹ́yìn náà Àwòrán ẹ̀yìn. Tí o bá ní Wallpaper Engine, tirẹ̀ náà wà níbẹ̀.
+
+Says hello to your AirPods
+Ó máa ń kí AirPods rẹ
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Nígbà tí AirPods, iPhone tàbí ohun tí a so bá so pọ̀, erékùṣù máa fi hàn, pẹ̀lú bátìrì rẹ̀ tí a bá mọ̀ ọ́n. Ààtò, lẹ́yìn náà Erékùṣù.
+
+Lyrics, and wallpapers that hear music
+Ọ̀rọ̀ orin, àti àwòrán ẹ̀yìn tó ń gbọ́ orin
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Gbé eku lé erékùṣù fún ẹ̀rọ orin kíkún. Ọ̀rọ̀ orin wà ní pípa títí o fi tan án. Àwòrán ẹ̀yìn tuntun mẹ́jọ ń rìn pẹ̀lú orin rẹ.
+
+Make your own widgets
+Ṣe widget tìrẹ
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Yan ohun tí wọ́n máa fi hàn kí o sì fún ọ̀kọ̀ọ̀kan ní àwọ̀ tirẹ̀. Ń lọ báyìí, aago ìfojúsùn, aago àgbáyé àti fọ́tò náà wà.
+
+Dotted icons and folders
+Àmì alámì tótó àti àpò
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Àmì alámì tótó máa ń tàn pẹ̀lú àwọ̀ kíkún ní abẹ́ eku. Fa áàpù kan lé òmíràn lórí ní dọ́ọ̀kì láti ṣe àpò.
+
+For people who make things
+Fún àwọn tó ń ṣe nǹkan
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+Roblox Studio, Unity, Blender àti VS Code máa ń ní àkójọ tiwọn ní ọ̀pá òkè. Tẹ ọ̀tún lórí wọn ní dọ́ọ̀kì fún iṣẹ́ àìpẹ́ rẹ.
+
+AI
+AI
+
+Search languages
+Wá èdè
+
+No language with that name.
+Kò sí èdè tó ní orúkọ yẹn.
+
+Choose your language
+Yan èdè rẹ
+
+You can change it later in Settings, under General.
+O lè yí i padà nígbà mìíràn ní Ààtò, ní abẹ́ Gbogbogbò.
+
+Write a script that says hello
+Kọ ìwé àṣẹ tó ń kíni
+
+Here's one in Python:
+Ọ̀kan nìyí ní Python:
+
+Save it as *hello.py*, then run it.
+Fi pamọ́ bíi *hello.py*, lẹ́yìn náà ṣiṣẹ́ rẹ̀.
+
+Save it as hello.py, then run it.
+Fi pamọ́ bíi hello.py, lẹ́yìn náà ṣiṣẹ́ rẹ̀.
+
+Example, not a real answer
+Àpẹẹrẹ, kì í ṣe ìdáhùn gidi
+
+Got an idea for dinner tonight?
+Ṣé o ní èrò fún oúnjẹ alẹ́ òní?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+*Pásítà bọ́tà àti aáyù* ńkọ́? Ó máa gba nǹkan bí ìṣẹ́jú 15, ó sì ṣeé ṣe kí o ti ní púpọ̀ nínú rẹ̀.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Pásítà bọ́tà àti aáyù ńkọ́? Ó máa gba nǹkan bí ìṣẹ́jú 15, ó sì ṣeé ṣe kí o ti ní púpọ̀ nínú rẹ̀.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Ti eku sí igun {0} nígbàkúgbà fún “{1}”. Láti yí i padà, lọ sí Ààtò, lẹ́yìn náà Ojú tábìlì àti dọ́ọ̀kì.
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Ó wà ní {0} ojú ìbòjú báyìí. Yí ìwọ̀nyí kí o sì wò ó, lẹ́yìn náà gbé eku kọjá lórí rẹ̀.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Lọ títí dé etí {0} ojú ìbòjú kí o sì fi eku síbẹ̀ fún ìgbà díẹ̀.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} ti ṣetán. Beta ni, nítorí náà ó lè ní àṣìṣe díẹ̀.
+
+Push your mouse to the {0} edge to bring it back.
+Ti eku sí etí {0} láti dá a padà.
+
+{0} needs a key first. Add one in Settings, AI.
+{0} kọ́kọ́ nílò kọ́kọ́rọ́. Fi kún un ní Ààtò, AI.
+
+{0} is ready. Your settings stay as they are.
+{0} ti ṣetán. Ààtò rẹ á wà bó ṣe wà.
+
+{0}, then type an app, a file or a setting.
+{0}, lẹ́yìn náà tẹ áàpù, fáìlì tàbí ààtò.
+
+{0} needs a key before it can answer here. 
+{0} nílò kọ́kọ́rọ́ láti dáhùn níbí. 
+
+Tap the Windows key or press {0}
+Tẹ bọ́tìnì Windows tàbí {0}
+
+What should the {0} corner do?
+Kí ni kí igun {0} ṣe?
+
+Search “{0}” on the web
+Wá “{0}” lórí wẹ́ẹ̀bù
+
+Windows Settings · {0}
+Ààtò Windows · {0}
+
+Clipboard · Copied {0}
+Pátákó ìdàkọ · A dà á kọ {0}
+
+Updated to version {0}
+A ti mú un dé ẹ̀dà {0}
+
+You have {0} monitors.
+O ní ojú ìbòjú {0}.
+
+Start a timer for {0}
+Bẹ̀rẹ̀ aago kíkà {0}
+
+You've tried {0} of {1}
+O ti gbìyànjú {0} nínú {1}
+
+Downloading {0}… {1}%
+Ó ń gba {0} wálẹ̀… {1}%
+
+Folder · {0} items
+Àpò · ohun {0}
+
+Ready, {0} models
+Ó ti ṣetán, módẹ́ẹ̀lì {0}
+
+Close {0} Windows
+Pa fèrèsé {0} dé
+
+Downloading {0}
+Ó ń gba {0} wálẹ̀
+
+Processor {0}%
+Prósẹ́sọ̀ {0}%
+
+{0} is out now
+{0} ti jáde
+
+You're on {0}
+O ní {0}
+
+Storage {0}%
+Ibi ìpamọ́ {0}%
+
+Battery {0}%
+Bátìrì {0}%
+
+Action · {0}
+Ìṣe · {0}
+
+Starting {0}
+Ó ń bẹ̀rẹ̀ {0}
+
+Version {0}
+Ẹ̀dà {0}
+
+Memory {0}%
+Ìrántí {0}%
+
+{0} minutes
+Ìṣẹ́jú {0}
+
+{0} widget
+Widget {0}
+
+{0} lines
+Ìlà mélòó: {0}
+
+Press {0}
+Tẹ {0}
+
+Hide {0}
+Fi {0} pamọ́
+
+Quit {0}
+Jáde ní {0}
+
+Line {0}
+Ìlà {0}
+
+{0} key
+Kọ́kọ́rọ́ {0}
+
+{0} of {1}
+{0} nínú {1}
+
+Ask {0}
+Bi {0}
+
+—  {0}
+—  {0}

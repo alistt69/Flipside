@@ -15,7 +15,7 @@ public static class Logo
     {
         get
         {
-            if (small != null) return small; var b = new FormatConvertedBitmap(Read("LogoSmall.png"), System.Windows.Media.PixelFormats.Pbgra32, null, 0); int w = b.PixelWidth, h = b.PixelHeight; var px = new byte[w * h * 4]; b.CopyPixels(px, w * 4, 0);
+            if (small != null) return small; using var s = typeof(Logo).Assembly.GetManifestResourceStream("LogoSmall.png"); var (px, w, h) = Pictures.Read(s);
             fixed (byte* p = px) return small = Gpu.Dc.CreateBitmap(new Vortice.Mathematics.SizeI(w, h), (IntPtr)p, (uint)(w * 4), new BitmapProperties1(new Vortice.DCommon.PixelFormat(Format.B8G8R8A8_UNorm, Vortice.DCommon.AlphaMode.Premultiplied)));
         }
     }

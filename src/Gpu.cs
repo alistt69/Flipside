@@ -63,7 +63,7 @@ public static class Gpu
                 }
             if (Main == null && all.Count > 0) { pick = all[0].ad; Main = all[0].d; Main.Main = true; }
             foreach (var (ad, d) in all.OrderByDescending(x => x.d.Main).ThenBy(x => x.d.Mon.L)) { d.Blind = ad != pick; d.Scale = Display.ScaleOf(d.Mon); if (d.Main || !Film.On) Displays.Add(d); }
-            D3D11.D3D11CreateDevice(pick, DriverType.Unknown, DeviceCreationFlags.BgraSupport, new[] { FeatureLevel.Level_11_0 }, out Dev, out Ctx).CheckError();
+            D3D11.D3D11CreateDevice(pick, DriverType.Unknown, DeviceCreationFlags.BgraSupport | DeviceCreationFlags.PreventInternalThreadingOptimizations /* the driver would start dozens of helpers for the little that is drawn here */, new[] { FeatureLevel.Level_11_0 }, out Dev, out Ctx).CheckError();
         }
         if (Film.On) Main.Mon = new RECT(0, 0, Film.SW, Film.SH);
         using (var mt = Ctx.QueryInterface<ID3D11Multithread>()) mt.SetMultithreadProtected(true);
@@ -86,9 +86,10 @@ public static class Gpu
         psHalf = Dev.CreatePixelShader(Shader("half_", "ps_5_0")); Main.Create();
     }
 
-    static byte[] Build(string entry, string profile, string extra)
+    static byte[] Build(string entry, string profile, string extra) => Ready.Get(Hlsl + extra, entry, profile) ?? Compile(Hlsl + extra, entry, profile);
+    public static byte[] Compile(string all, string entry, string profile)
     {
-        var r = Compiler.Compile(Hlsl + extra, entry, "glass.hlsl", profile, out Blob code, out Blob err);
+        var r = Compiler.Compile(all, entry, "glass.hlsl", profile, out Blob code, out Blob err);
         if (r.Failure) throw new Exception("shader " + entry + ": " + err?.AsString());
         return code.AsBytes();
     }
@@ -112,11 +113,12 @@ public static class Gpu
     public static int Frames, Skipped; public static double CopyMs; public static bool Whole;
 
     /// <summary>A small picture of the bare desktop, for the previews in Settings.</summary>
-    public static System.Windows.Media.Imaging.BitmapSource Wallpaper;
+    public static System.Windows.Media.Imaging.BitmapSource Wallpaper { get { var k = kept; if (k.px == null) return null; if (made != k.px) { var s = System.Windows.Media.Imaging.BitmapSource.Create(k.w, k.h, 96, 96, System.Windows.Media.PixelFormats.Bgra32, null, k.px, k.w * 4); s.Freeze(); picture = s; made = k.px; } return picture; } }
+    static (byte[] px, int w, int h) kept; static byte[] made; static System.Windows.Media.Imaging.BitmapSource picture; // only turned into a picture when a window asks for it
     public static void KeepWallpaper()
     {
         int w = Mon.W / 2, h = Mon.H / 2; byte[] b; lock (Lock) { using var t = Dev.CreateTexture2D(new Texture2DDescription(Format.B8G8R8A8_UNorm, (uint)w, (uint)h, 1, 1, BindFlags.ShaderResource)); Ctx.CopySubresourceRegion(t, 0, 0, 0, 0, Desk, 1); b = ReadBack(t, w, h); }
-        for (int i = 3; i < b.Length; i += 4) b[i] = 255; var s = System.Windows.Media.Imaging.BitmapSource.Create(w, h, 96, 96, System.Windows.Media.PixelFormats.Bgra32, null, b, w * 4); s.Freeze(); Wallpaper = s;
+        for (int i = 3; i < b.Length; i += 4) b[i] = 255; kept = (b, w, h);
     }
 
     /// <summary>Copies any BGRA texture back to memory (used for the built-in screenshot).</summary>
@@ -129,7 +131,7 @@ public static class Gpu
         Ctx.Unmap(st, 0); return b;
     }
 
-    const string Hlsl = @"
+    internal const string Hlsl = @"
 cbuffer C:register(b0){ float4 rect,surf,desk,tint,p0,p1,p2,fill,tail; };
 Texture2D T:register(t0); SamplerState S:register(s0);
 struct V{ float4 pos:SV_Position; float2 lp:TEXCOORD0; };

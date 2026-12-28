@@ -19,7 +19,9 @@ public class Stage : Canvas
     public Stage(string paper)
     {
         Width = W; Height = H; Clip = new RectangleGeometry(new Rect(0, 0, W, H), 18, 18); Background = B(0x20242C); Children.Add(wall); if (paper != null) Paper(paper, wall);
-        Loaded += (_, _) => BeginAnimation(TProperty, new DoubleAnimation(0, Long, TimeSpan.FromSeconds(Long)) { RepeatBehavior = RepeatBehavior.Forever }); Unloaded += (_, _) => BeginAnimation(TProperty, null);
+        AnimationClock clock = null; bool held = false; var look = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
+        look.Tick += (_, _) => { bool hold = Lean.Away || Window.GetWindow(this) is { WindowState: WindowState.Minimized }; if (hold == held || clock == null) return; held = hold; if (hold) clock.Controller.Pause(); else clock.Controller.Resume(); }; // no point in moving with nobody there
+        Loaded += (_, _) => { var a = new DoubleAnimation(0, Long, TimeSpan.FromSeconds(Long)) { RepeatBehavior = RepeatBehavior.Forever }; Timeline.SetDesiredFrameRate(a, 30); held = false; ApplyAnimationClock(TProperty, clock = a.CreateClock()); look.Start(); }; Unloaded += (_, _) => { look.Stop(); clock = null; ApplyAnimationClock(TProperty, null); };
     }
     public static bool Now; // draw wallpapers straight away, for the picture files
     static readonly Dictionary<string, BitmapSource> papers = new();
@@ -51,15 +53,24 @@ public class Stage : Canvas
 }
 
 /// <summary>What's new in each version. After an update people only see the parts that are new to them.</summary>
-public static class News
+public static partial class News
 {
     public sealed record Item(string Version, string Head, string Text, Func<Stage> Draw, Func<bool> Want = null);
     /// <summary>Add a line here for anything worth showing in a new version. A version without any gets the short "small fixes" page.</summary>
     static readonly Item[] All =
     {
+        new("1.2", "A whole new look in one click", "Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.", OneClick),
+        new("1.2", "Make every part your own", "Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.", Parts),
+        new("1.2", "See your wallpapers big", "Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.", Browse),
+        new("1.2", "Says hello to your AirPods", "When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.", Hello),
+        new("1.2", "Lyrics, and wallpapers that hear music", "Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.", Song),
+        new("1.2", "Make your own widgets", "Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.", Yours),
+        new("1.2", "Dotted icons and folders", "Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.", Dots),
+        new("1.2", "Speaks your language", "Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.", Tongues),
+        new("1.2", "For people who make things", "Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.", Making),
         new("1.0.1", "Wallpapers that move", "Twelve of them, from flowing silk to a black hole. Find them in Settings, under Wallpaper.", Papers, () => !Config.HadBeta),
         new("1.1", "Meet the Island", "A small pill at the top that comes out for music, volume and timers. For a timer, open search and type \u201Ctimer 10\u201D.", Island),
-        new("1.1", "Widgets for your desktop", "A clock, your PC's stats and a calendar. Switch them on in Settings, under Island & Widgets.", Widgets),
+        new("1.1", "Widgets for your desktop", "A clock, your PC's stats and a calendar. Switch them on in Settings, under Widgets.", Widgets),
         new("1.1", "Hot corners", "Push your mouse into a corner to open search, show the desktop and more. Set them up in Settings, under Desktop & Dock.", Corner),
         new("1.1", "Ask an AI from the top bar", "Pick Claude, ChatGPT, Gemini or one that runs on your own PC. It's optional, and nothing is sent until you ask.", Chat),
         new("1.1.1", "Put the dock where you like", "It can sit at the bottom, on the left or on the right. Pick one in Settings, under Desktop & Dock.", Sides),
@@ -109,7 +120,7 @@ public static class News
 
     static Stage Widgets()
     {
-        var s = new Stage("dunes") { Long = 7 }; const double q = 168; var now = DateTime.Now; var cu = CultureInfo.CurrentCulture; double y0 = (Stage.H - q) / 2; const double gap = 14, wide = 300; double x0 = (Stage.W - q * 2 - wide - gap * 2) / 2;
+        var s = new Stage("dunes") { Long = 7 }; const double q = 168; var now = DateTime.Now; var cu = L.Culture; double y0 = (Stage.H - q) / 2; const double gap = 14, wide = 300; double x0 = (Stage.W - q * 2 - wide - gap * 2) / 2;
         var face = new Canvas { Width = q, Height = q }; double c = q / 2 - 1, r = q / 2 - 13;
         for (int i = 0; i < 60; i++) { bool big = i % 5 == 0; var l = new Rectangle { Width = big ? 2.4 : 1, Height = big ? 8 : 4, RadiusX = 1, RadiusY = 1, Fill = Stage.B(0xFFFFFF, big ? .9 : .34), RenderTransform = new RotateTransform(i * 6, big ? 1.2 : .5, r - 4) }; Canvas.SetLeft(l, c - (big ? 1.2 : .5)); Canvas.SetTop(l, c - r + 4); face.Children.Add(l); }
         for (int i = 1; i <= 12; i++) { double a = i * Math.PI / 6, z = r - 21; var t = Stage.Say(i.ToString(), 12.5, 1, true); t.Width = 28; t.TextAlignment = TextAlignment.Center; Canvas.SetLeft(t, c + z * Math.Sin(a) - 14); Canvas.SetTop(t, c - z * Math.Cos(a) - 9); face.Children.Add(t); }
@@ -148,7 +159,7 @@ public static class News
         var talk = new Grid { Margin = new Thickness(16, 12, 16, 12) }; var head = new Grid { VerticalAlignment = VerticalAlignment.Top }; head.Children.Add(Stage.Say("Your AI", 13.5, 1, true)); head.Children.Add(new Border { HorizontalAlignment = HorizontalAlignment.Right, Background = Stage.B(0xFFFFFF, .14), CornerRadius = new CornerRadius(9), Padding = new Thickness(9, 2, 9, 3), Child = Stage.Say("Example, not a real answer", 10.5, .8) }); talk.Children.Add(head);
         var q = new Border { Background = K.Blue, CornerRadius = new CornerRadius(13), Padding = new Thickness(12, 6, 12, 8), HorizontalAlignment = HorizontalAlignment.Right, VerticalAlignment = VerticalAlignment.Top, Margin = new Thickness(0, 34, 0, 0), Child = Stage.Say("Got an idea for dinner tonight?", 13) }; talk.Children.Add(q); var a = Stage.Say("", 13.5, .95); a.TextWrapping = TextWrapping.Wrap; a.LineHeight = 20; a.VerticalAlignment = VerticalAlignment.Top; a.Margin = new Thickness(0, 78, 0, 0); talk.Children.Add(a);
         var ask = new Grid(); var at = Stage.Say("", 13); at.Margin = new Thickness(14, 0, 0, 1); ask.Children.Add(at); var send = new Border { Width = 24, Height = 24, CornerRadius = new CornerRadius(12), HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 0, 6, 0), Child = Stage.Sym("\uE74A", 11) }; ask.Children.Add(send); talk.Children.Add(new Border { Height = 36, VerticalAlignment = VerticalAlignment.Bottom, CornerRadius = new CornerRadius(13), Background = Stage.B(0xFFFFFF, .12), Child = ask });
-        var card = s.Put(Stage.Glass(400, 232, 20, talk), Stage.W - 400 - 28, 40); const string say = "Got an idea for dinner tonight?", reply = "How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.";
+        var card = s.Put(Stage.Glass(400, 232, 20, talk), Stage.W - 400 - 28, 40); string say = L.T("Got an idea for dinner tonight?"), reply = L.T("How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.");
         s.Step = t =>
         {
             double open = Stage.In(t, .3, .4) - Stage.In(t, 8.5, .35); card.Opacity = Math.Clamp(open, 0, 1); card.RenderTransformOrigin = new Point(.75, 0); double z = .92 + .08 * open; card.RenderTransform = new ScaleTransform(z, z); int n = (int)Math.Clamp((t - 1) / .045, 0, say.Length); bool sent = t > 2.8;

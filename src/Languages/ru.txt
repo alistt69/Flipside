@@ -1,0 +1,2810 @@
+# Flipside in another language. An English line, then the same line translated. {0} stands for something that changes.
+# These were not checked by a native speaker yet. Better words are welcome.
+
+Glass
+Стекло
+
+Frosted
+Матовое
+
+Pills
+Пилюли
+
+Shade
+Тень
+
+None
+Нет
+
+Solid
+Сплошной
+
+Desktop
+Рабочий стол
+
+File
+Файл
+
+Edit
+Правка
+
+View
+Вид
+
+Go
+Переход
+
+Window
+Окно
+
+Add AI
+Добавить ИИ
+
+Update Flipside…
+Обновить Flipside…
+
+About Flipside
+О Flipside
+
+About
+О программе
+
+Wallpapers…
+Обои…
+
+Setups…
+Наборы…
+
+Settings…
+Настройки…
+
+Appearance
+Оформление
+
+Report a problem…
+Сообщить о проблеме…
+
+Windows Settings…
+Параметры Windows…
+
+Task Manager
+Диспетчер задач
+
+Sleep
+Сон
+
+Restart…
+Перезагрузка…
+
+Shut Down…
+Выключение…
+
+Lock Screen
+Блокировка экрана
+
+Quit Flipside
+Выйти из Flipside
+
+New Window
+Новое окно
+
+Show Desktop
+Показать рабочий стол
+
+New
+Создать
+
+New Tab
+Новая вкладка
+
+Open…
+Открыть…
+
+Save
+Сохранить
+
+Print…
+Печать…
+
+Close Window
+Закрыть окно
+
+Undo
+Отменить
+
+Redo
+Повторить
+
+Cut
+Вырезать
+
+Copy
+Копировать
+
+Paste
+Вставить
+
+Select All
+Выделить всё
+
+Find…
+Найти…
+
+Emoji & Symbols
+Эмодзи и символы
+
+Zoom In
+Увеличить
+
+Zoom Out
+Уменьшить
+
+Actual Size
+Реальный размер
+
+Reload
+Обновить
+
+Full Screen
+Во весь экран
+
+All Windows
+Все окна
+
+Back
+Назад
+
+Forward
+Вперёд
+
+Home
+Домой
+
+Documents
+Документы
+
+Downloads
+Загрузки
+
+Pictures
+Изображения
+
+This PC
+Этот компьютер
+
+Recycle Bin
+Корзина
+
+Minimise
+Свернуть
+
+Restore Size
+Восстановить размер
+
+Fill Screen
+На весь экран
+
+Left Half
+Левая половина
+
+Right Half
+Правая половина
+
+Try it
+Попробовать
+
+Wallpapers that move
+Обои, которые движутся
+
+Twenty of them, and some dance to your music.
+Их двадцать, и некоторые танцуют под вашу музыку.
+
+Pick one
+Выбрать
+
+Search everything
+Ищите что угодно
+
+Tap the Windows key and start typing. Apps, files and settings all turn up.
+Нажмите клавишу Windows и начните печатать. Найдутся приложения, файлы и настройки.
+
+Peek at open windows
+Загляните в открытые окна
+
+Rest your mouse on an app in the dock to see its windows live.
+Задержите мышь на приложении в доке, чтобы увидеть его окна вживую.
+
+Wi-Fi, sound and brightness
+Wi-Fi, звук и яркость
+
+They're all behind this button, with dark mode and screenshots.
+Всё за этой кнопкой, вместе с тёмным режимом и снимками экрана.
+
+Open it
+Открыть
+
+A whole new look in one click
+Совсем новый вид одним щелчком
+
+A setup changes the wallpaper, icons, dock and widgets together.
+Набор меняет сразу обои, значки, док и виджеты.
+
+See them
+Посмотреть
+
+Setups
+Наборы
+
+Set a timer by typing
+Поставьте таймер с клавиатуры
+
+Open search and type “timer 10” for ten minutes.
+Откройте поиск и введите «timer 10», чтобы засечь десять минут.
+
+Put a clock on your desktop
+Поставьте часы на рабочий стол
+
+Or a calendar, a photo, your PC's stats, or one you make yourself.
+Или календарь, фото, данные компьютера или то, что сделаете сами.
+
+Choose widgets
+Выбрать виджеты
+
+Widgets
+Виджеты
+
+Make a folder in the dock
+Создайте папку в доке
+
+Drag one app onto another and hold it there for a moment.
+Перетащите одно приложение на другое и подержите там немного.
+
+Change every part
+Измените любую часть
+
+Icons, dock, top bar, clock and font each have their own styles.
+У значков, дока, верхней панели, часов и шрифта есть свои стили.
+
+Open Styles
+Открыть стили
+
+Styles
+Стили
+
+Transparent
+Прозрачный
+
+Normal
+Обычный
+
+Classic
+Классика
+
+Scroll to change the volume
+Меняйте громкость колёсиком
+
+Put your mouse on the speaker and turn the wheel. Right-click mutes it.
+Наведите мышь на динамик и крутите колёсико. Правый щелчок отключает звук.
+
+Hot corners
+Активные углы
+
+Push your mouse into a corner of the screen to make something happen.
+Уведите мышь в угол экрана, и что-нибудь произойдёт.
+
+Set one up
+Настроить угол
+
+Nothing
+Ничего
+
+Find what you copied earlier
+Найдите то, что копировали раньше
+
+Search looks through the things you've copied too.
+Поиск смотрит и среди скопированного.
+
+Clipboard
+Буфер обмена
+
+Keep your PC awake
+Не давайте компьютеру уснуть
+
+Turn on Keep Awake for a long download, and it won't go to sleep.
+Включите «Не засыпать» на время долгой загрузки, и он не уснёт.
+
+Show me
+Показать
+
+The dock can go on the side
+Док можно поставить сбоку
+
+Left or right leaves more room for tall windows.
+Слева или справа остаётся больше места для высоких окон.
+
+Move it
+Переместить
+
+Desktop & Dock
+Рабочий стол и док
+
+Bottom
+Снизу
+
+Do sums in search
+Считайте в поиске
+
+Type something like 18*24 and press Enter to copy the answer.
+Введите, например, 18*24 и нажмите Enter, чтобы скопировать ответ.
+
+Sing along
+Подпевайте
+
+The Island at the top can show the words in time with your music.
+Остров вверху может показывать слова в такт музыке.
+
+Turn on lyrics
+Включить тексты
+
+Island
+Остров
+
+Right-click for more
+Правый щелчок покажет больше
+
+Right-click anything in the dock to pin it, close it or open a new window.
+Щёлкните правой кнопкой по чему угодно в доке, чтобы закрепить, закрыть или открыть новое окно.
+
+Ask an AI from the top bar
+Спросите ИИ с верхней панели
+
+Connect the one you already use. Nothing is sent until you ask something.
+Подключите тот, которым уже пользуетесь. Ничего не отправляется, пока вы не спросите.
+
+Choose one
+Выбрать ИИ
+
+Another tip
+Ещё совет
+
+Got it
+Понятно
+
+Light
+Светлый
+
+Auto
+Авто
+
+General
+Общие
+
+Wallpaper
+Обои
+
+Menu Bar
+Строка меню
+
+Control Centre
+Пункт управления
+
+Spotlight
+Spotlight
+
+Tips
+Советы
+
+Search
+Поиск
+
+Same as Windows
+Как в Windows
+
+Language
+Язык
+
+Flipside's own words. Apps and Windows keep theirs.
+Слова самого Flipside. У приложений и Windows остаются свои.
+
+Open Flipside when you sign in
+Открывать Flipside при входе
+
+Starts with Windows.
+Запускается вместе с Windows.
+
+Hide the Windows taskbar
+Скрыть панель задач Windows
+
+It comes straight back when you quit Flipside.
+Она сразу вернётся, когда вы выйдете из Flipside.
+
+Show Flipside on every screen
+Показывать Flipside на всех экранах
+
+The dock and the bar at the top appear on all your monitors.
+Док и верхняя панель появятся на всех мониторах.
+
+Hide the Windows taskbar on my other screens too
+Скрыть панель задач Windows и на других экранах
+
+Screenshots
+Снимки экрана
+
+Show Flipside in screenshots and recordings
+Показывать Flipside на снимках и записях
+
+The glass holds a still picture of what's behind it while this is on, and refreshes when you switch windows.
+Пока это включено, стекло держит неподвижную картинку фона и обновляет её при смене окна.
+
+Puts your normal taskbar back.
+Возвращает обычную панель задач.
+
+Quit
+Выйти
+
+Dark
+Тёмный
+
+Clear to frosted.
+От прозрачного к матовому.
+
+Glass opacity
+Непрозрачность стекла
+
+Everything else
+Всё остальное
+
+Icons, dock, top bar, Island, widgets, clock and font
+Значки, док, верхняя панель, Остров, виджеты, часы и шрифт
+
+Each one has its own styles, shapes and colours.
+У каждого свои стили, формы и цвета.
+
+Dock
+Док
+
+Show the dock
+Показывать док
+
+Size
+Размер
+
+Where it sits
+Где он стоит
+
+Left
+Слева
+
+Right
+Справа
+
+Magnification
+Увеличение
+
+Hide the dock
+Скрывать док
+
+Never
+Никогда
+
+When a window covers it
+Когда его закрывает окно
+
+Always
+Всегда
+
+Covered
+Закрыт
+
+Coloured window buttons
+Цветные кнопки окон
+
+Red closes, yellow minimises, green maximises. Apps that hide their buttons from other programs keep their own.
+Красная закрывает, жёлтая сворачивает, зелёная разворачивает. Приложения, которые прячут кнопки от других программ, сохраняют свои.
+
+Open and close animations
+Анимация открытия и закрытия
+
+Windows grow out of the dock and pour back into it. On your main screen.
+Окна вырастают из дока и втекают обратно. На главном экране.
+
+Never used them?
+Ещё не пробовали?
+
+Try one out, it takes ten seconds.
+Попробуйте, это десять секунд.
+
+Push the mouse into a corner of the screen and hold it there for a moment. They rest while a game or video fills the screen.
+Уведите мышь в угол экрана и подержите там немного. Углы отдыхают, пока игра или видео на весь экран.
+
+Apps
+Приложения
+
+Show window previews
+Показывать превью окон
+
+Rest the mouse on an app that's open.
+Задержите мышь на открытом приложении.
+
+Mark the apps that are open
+Отмечать открытые приложения
+
+Dots, lines, a glow or a frame. Pick which under Styles.
+Точки, линии, свечение или рамка. Выберите в стилях.
+
+Show open apps that aren't kept in the dock
+Показывать открытые приложения, не закреплённые в доке
+
+Drag icons to reorder them. Hold one on top of another to make a folder. Drag one well away from the dock to remove it, or right-click it to keep it.
+Перетаскивайте значки, чтобы менять порядок. Подержите один над другим, чтобы создать папку. Утащите значок подальше от дока, чтобы убрать, или щёлкните правой кнопкой, чтобы оставить.
+
+Show the menu bar
+Показывать строку меню
+
+24-hour clock
+24-часовой формат
+
+Show seconds
+Показывать секунды
+
+Other apps' tray icons
+Значки других приложений в трее
+
+Click the « in the bar to show or hide them. Turning this off takes effect next time Flipside starts.
+Щёлкните « на панели, чтобы показать или скрыть их. Отключение сработает при следующем запуске Flipside.
+
+The Island
+Остров
+
+Show the Island
+Показывать Остров
+
+A small pill at the top of your main screen. It comes out for music and volume. Rest the mouse on it to open it.
+Маленькая пилюля вверху главного экрана. Появляется при музыке и громкости. Задержите на ней мышь, чтобы открыть.
+
+Lyrics
+Тексты песен
+
+Shows the words in time with the song. For that it sends the song's name, artist and length to lrclib.net, a free lyrics library. Off by default.
+Показывает слова в такт песне. Для этого отправляет название, исполнителя и длину на lrclib.net, в бесплатную библиотеку текстов. По умолчанию выключено.
+
+When a device connects
+Когда подключается устройство
+
+AirPods, an iPhone or iPad, or anything else that's paired with this PC. Shows its name, and its battery if it says.
+AirPods, iPhone, iPad или что угодно, связанное с этим компьютером. Показывает имя и заряд, если он известен.
+
+Any device
+Любое устройство
+
+Apple only
+Только Apple
+
+Off
+Выкл.
+
+Timer
+Таймер
+
+Or open search and type “timer 10”.
+Или откройте поиск и введите «timer 10».
+
+Start a timer
+Запустить таймер
+
+1 minute
+1 минута
+
+5 minutes
+5 минут
+
+10 minutes
+10 минут
+
+25 minutes
+25 минут
+
+1 hour
+1 час
+
+Music
+Музыка
+
+Music wallpapers
+Музыкальные обои
+
+Eight that move to whatever your PC is playing.
+Восемь обоев, которые движутся под то, что играет.
+
+Browse
+Смотреть
+
+Bars and wallpapers in
+Цвет полос и обоев
+
+The colour of everything that moves to music.
+Цвет всего, что движется под музыку.
+
+They listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Они слушают звук компьютера и никогда микрофон. Ничего не записывается, не сохраняется и не отправляется.
+
+Tiles
+Плитки
+
+Shortcut
+Сочетание клавиш
+
+Opens search from anywhere.
+Открывает поиск отовсюду.
+
+Another program is using this shortcut. Try a different one.
+Это сочетание занято другой программой. Попробуйте другое.
+
+Windows key opens search
+Клавиша Windows открывает поиск
+
+Tap it on its own. Shortcuts like Win+E still work.
+Нажмите её одну. Сочетания вроде Win+E продолжают работать.
+
+Search files
+Искать в файлах
+
+Uses Windows' own index of your user folder.
+Использует индекс Windows для вашей папки пользователя.
+
+Search clipboard history
+Искать в истории буфера обмена
+
+Only if clipboard history is on in Windows (Win+V).
+Только если журнал буфера обмена включён в Windows (Win+V).
+
+Web
+Интернет
+
+Search with
+Искать в
+
+A glass dock, menu bar, control centre and search for Windows 10 and 11.
+Стеклянный док, строка меню, пункт управления и поиск для Windows 10 и 11.
+
+Welcome screen
+Экран приветствия
+
+Set everything up again, and see how it all works.
+Настройте всё заново и посмотрите, как это работает.
+
+Open
+Открыть
+
+What's new
+Что нового
+
+The newest things in Flipside, in moving pictures.
+Всё новое во Flipside, в движущихся картинках.
+
+Show
+Показать
+
+Get help, hear about new versions and show off your desktop.
+Получите помощь, узнайте о новых версиях и покажите свой рабочий стол.
+
+Join
+Вступить
+
+Its files
+Файлы
+
+Your settings and a log. They stay on this PC.
+Ваши настройки и журнал. Остаются на этом компьютере.
+
+Updates
+Обновления
+
+Newer versions
+Новые версии
+
+Look for new versions
+Искать новые версии
+
+Asks GitHub once a day which version is newest. Nothing is installed until you press Update.
+Раз в день спрашивает у GitHub, какая версия последняя. Ничего не ставится, пока вы не нажмёте «Обновить».
+
+Everything Flipside can do that's easy to miss.
+Всё, что умеет Flipside и что легко не заметить.
+
+Point things out
+Подсказывать мне
+
+A small note about something you haven't used yet. One a day at most.
+Маленькая заметка о том, чем вы ещё не пользовались. Не чаще одной в день.
+
+Not tried yet
+Ещё не пробовали
+
+You've used these
+Этим вы уже пользовались
+
+Not chosen yet
+Пока не выбрано
+
+Show the AI button
+Показывать кнопку ИИ
+
+In the bar at the top of the screen.
+На панели вверху экрана.
+
+Your AI
+Ваш ИИ
+
+Pick who answers your questions.
+Выберите, кто отвечает на вопросы.
+
+Model
+Модель
+
+Bigger models answer better and use up more.
+Большие модели отвечают лучше и расходуют больше.
+
+Checking…
+Проверка…
+
+A separate free app. Pick its model by clicking the name in the chat.
+Отдельное бесплатное приложение. Модель выбирается щелчком по имени в чате.
+
+Don't have it?
+Нет его?
+
+Get Ollama
+Скачать Ollama
+
+Not running
+Не запущен
+
+Running, no models yet
+Запущен, моделей пока нет
+
+Ready, 1 model
+Готово, 1 модель
+
+Keys are locked with Windows' own encryption, so only your Windows account on this PC can open them. A key is only ever sent to the company it belongs to.
+Ключи защищены шифрованием Windows, поэтому открыть их может только ваша учётная запись на этом компьютере. Ключ отправляется только той компании, которой он принадлежит.
+
+Flipside sends nothing until you ask something, and then only to the AI you picked. It doesn't save your chats, but that company may keep what you send. A Claude or ChatGPT subscription doesn't include a key, so use the Claude app or ChatGPT website choice for those.
+Flipside ничего не отправляет, пока вы не спросите, и только выбранному ИИ. Чаты он не сохраняет, но компания может хранить то, что вы отправили. Подписка на Claude или ChatGPT не включает ключ, тогда выбирайте приложение Claude или сайт ChatGPT.
+
+Saved
+Сохранено
+
+Flipside never shows it again.
+Flipside больше его не покажет.
+
+Remove
+Удалить
+
+That doesn't look like a key. Copy it again and paste the whole thing.
+Это не похоже на ключ. Скопируйте его ещё раз и вставьте целиком.
+
+Windows couldn't save that key.
+Windows не смогла сохранить ключ.
+
+Paste your key
+Вставьте ключ
+
+Google gives you a key for free
+Google даёт ключ бесплатно
+
+Make a key
+Создать ключ
+
+Free use has a daily limit.
+У бесплатного доступа есть дневной лимит.
+
+Making one is free. You pay for each question, usually a tiny amount.
+Создать его бесплатно. Платите за каждый вопрос, обычно совсем немного.
+
+See them big
+Посмотрите их крупно
+
+Browse everything on the whole screen, your Wallpaper Engine ones too.
+Смотрите всё на полном экране, в том числе из Wallpaper Engine.
+
+Browse everything on the whole screen.
+Смотрите всё на полном экране.
+
+How a new one arrives
+Как появляются новые
+
+Between Flipside's own wallpapers.
+Между собственными обоями Flipside.
+
+Circle
+Круг
+
+Wipe
+Шторка
+
+Slide
+Сдвиг
+
+Fade
+Растворение
+
+Motion
+Движение
+
+Turn it off to keep the picture still. That also saves power.
+Выключите, чтобы картинка не двигалась. Это ещё и экономит энергию.
+
+Rest when you're away
+Отдыхать, когда вас нет
+
+After five minutes without the mouse or keyboard, moving things stop until you're back. Not while music or a video is playing.
+Через пять минут без мыши и клавиатуры движение замирает до вашего возвращения. Но не во время музыки или видео.
+
+Flowing colours
+Текущие цвета
+
+Handmade
+Ручная работа
+
+Space
+Космос
+
+Moves to your music
+Движутся под музыку
+
+Colour of the music ones
+Цвет музыкальных
+
+It can follow the cover of the song that's playing.
+Может повторять обложку играющей песни.
+
+These listen to the sound your PC is playing, never to your microphone. Nothing is recorded, saved or sent.
+Они слушают звук компьютера и никогда микрофон. Ничего не записывается, не сохраняется и не отправляется.
+
+Add a video
+Добавить видео
+
+Choose a video
+Выбрать видео
+
+Your videos
+Ваши видео
+
+Wallpapers play without sound and pause when a window or game covers the screen.
+Обои идут без звука и замирают, когда экран закрыт окном или игрой.
+
+From your Wallpaper Engine
+Из вашего Wallpaper Engine
+
+Your Steam wallpapers
+Ваши обои из Steam
+
+Shown big, with their names. Wallpaper Engine plays them, so the Motion switch doesn't change them. Anything marked as adult is left out.
+Крупно и с названиями. Их показывает Wallpaper Engine, поэтому переключатель «Движение» на них не действует. Всё, что помечено как взрослое, пропущено.
+
+From the cover
+С обложки
+
+White
+Белый
+
+Blue
+Синий
+
+Green
+Зелёный
+
+Amber
+Янтарный
+
+Coral
+Коралловый
+
+Pink
+Розовый
+
+Violet
+Фиолетовый
+
+Remove from this list
+Убрать из списка
+
+Move them around
+Перемещать
+
+They stay locked in place until you turn this on. Drag them where you like, then click the blue tick.
+Они закреплены, пока вы это не включите. Перетащите их куда хотите и нажмите синюю галочку.
+
+1 line
+1 строка
+
+Change
+Изменить
+
+Make your own
+Сделать свой
+
+Pick what it shows, how big and in which colours.
+Выберите, что он показывает, его размер и цвета.
+
+New widget
+Новый виджет
+
+My widget
+Мой виджет
+
+Day
+День
+
+Medium
+Средний
+
+Time
+Время
+
+Huge
+Огромный
+
+Date
+Дата
+
+Small
+Маленький
+
+Yours
+Ваши
+
+Ready-made
+Готовые
+
+Colours
+Цвета
+
+Photo
+Фото
+
+No photo yet
+Фото пока нет
+
+Choose
+Выбрать
+
+Focus timer
+Таймер фокуса
+
+Minutes
+Минуты
+
+World clocks
+Мировые часы
+
+Middle
+Середина
+
+Widgets lie on your wallpaper, behind your windows, on your main screen. Right-click one for more.
+Виджеты лежат на обоях, за окнами, на главном экране. Щёлкните по виджету правой кнопкой, чтобы увидеть больше.
+
+Text
+Текст
+
+Six letters and digits, like FF8800
+Шесть букв и цифр, например FF8800
+
+Tall
+Высокий
+
+Big
+Большой
+
+Name
+Название
+
+Shape
+Форма
+
+In the middle
+По центру
+
+Or against the left side.
+Или у левого края.
+
+Your own words
+Ваши слова
+
+Hello
+Привет
+
+Turn lyrics on under Island to see the words.
+Включите тексты в разделе «Остров», чтобы видеть слова.
+
+Line
+Строка
+
+Up
+Вверх
+
+Down
+Вниз
+
+Add a line
+Добавить строку
+
+Add
+Добавить
+
+What it shows
+Что показывает
+
+Pick a pair
+Выберите пару
+
+Or type your own.
+Или введите свою.
+
+Finished?
+Готово?
+
+It's already on your desktop.
+Он уже на рабочем столе.
+
+Delete
+Удалить
+
+Done
+Готово
+
+Changed your mind?
+Передумали?
+
+Puts everything back to how it was before the last setup.
+Возвращает всё, как было до последнего набора.
+
+Go back
+Вернуть
+
+Right-click one of yours to remove it.
+Щёлкните по своему набору правой кнопкой, чтобы удалить.
+
+Keep the way it looks now
+Сохранить нынешний вид
+
+Saves the wallpaper, colours, icons, dock and widgets.
+Сохраняет обои, цвета, значки, док и виджеты.
+
+A setup changes the wallpaper, light or dark mode, icons, dock and widgets. Your apps and everything else stay as they are.
+Набор меняет обои, светлый или тёмный режим, значки, док и виджеты. Приложения и всё остальное остаются как есть.
+
+Clear
+Прозрачные
+
+Outline
+Контур
+
+Default
+По умолчанию
+
+Tinted
+Тонированные
+
+Bold
+Жирный
+
+Pixel
+Пиксели
+
+Pastel
+Пастель
+
+Neon
+Неон
+
+Mono
+Моно
+
+Circles
+Круги
+
+Dotted
+Точечные
+
+Squares
+Квадраты
+
+Hexagons
+Шестиугольники
+
+Flowers
+Цветы
+
+After hours
+После работы
+
+Ink
+Чернила
+
+Sunday paper
+Воскресная газета
+
+Glass tiles
+Стеклянные плитки
+
+Paper
+Бумага
+
+Red
+Красный
+
+Sherbet
+Щербет
+
+Butter
+Масло
+
+Mint
+Мята
+
+Rose
+Роза
+
+Lilac
+Сирень
+
+Deep end
+На глубине
+
+Navy
+Тёмно-синий
+
+Record shop
+Магазин пластинок
+
+Greenhouse
+Теплица
+
+Forest
+Лес
+
+Arcade
+Аркада
+
+Far out
+Далеко-далеко
+
+Bare
+Голые
+
+No tile
+Без плитки
+
+Late shift
+Ночная смена
+
+Glow
+Свечение
+
+Rings
+Кольца
+
+Black
+Чёрный
+
+Cartridge
+Картридж
+
+Lines
+Линии
+
+Typewriter
+Пишущая машинка
+
+Soft play
+Мягкие игрушки
+
+Minimal
+Минимализм
+
+Friendly
+Дружелюбный
+
+Cover
+Обложка
+
+Dots
+Точки
+
+Before
+Раньше
+
+Go back to how it was
+Вернуть, как было
+
+Save this one…
+Сохранить этот…
+
+Drops
+Капли
+
+Leaves
+Листья
+
+Frame
+Рамка
+
+Roman
+Римские
+
+Digital
+Цифровые
+
+Clean
+Чистый
+
+Bookish
+Книжный
+
+Handwritten
+Рукописный
+
+Comic
+Комикс
+
+Style
+Стиль
+
+Colour
+Цвет
+
+No colour
+Без цвета
+
+Corners
+Углы
+
+Square to round.
+От прямых до круглых.
+
+Surprise me
+Удиви меня
+
+Mixes up a new look. Your wallpaper and widgets stay where they are.
+Собирает новый вид. Обои и виджеты остаются на месте.
+
+Back to normal
+Вернуть обычный вид
+
+Every style on this page, the way Flipside comes.
+Все стили на этой странице, как при установке Flipside.
+
+Reset
+Сбросить
+
+Icons
+Значки
+
+Dotted, Outline and Mono show their colours while the mouse is on them.
+«Точечные», «Контур» и «Моно» показывают цвета под мышью.
+
+Rounded
+Скруглённый
+
+For the Tinted style.
+Для стиля «Тонированные».
+
+Stretch across the screen
+Растянуть на весь экран
+
+From one side to the other, like a taskbar.
+От края до края, как панель задач.
+
+Open apps
+Открытые приложения
+
+Mark
+Метка
+
+Turned off right now. Picking one turns them back on.
+Сейчас выключено. Выбор метки снова включит их.
+
+Black or white, whichever shows best
+Чёрный или белый, что виднее
+
+Top bar
+Верхняя панель
+
+Not for Shade or None.
+Не для «Тени» и «Нет».
+
+Cover takes its colour from the song that's playing.
+«Обложка» берёт цвет у играющей песни.
+
+Always dark enough to read.
+Всегда достаточно тёмный, чтобы читать.
+
+Widgets you've given their own colours keep them.
+Виджеты с вашими цветами сохранят их.
+
+Clock
+Часы
+
+Menus, search and control centre
+Меню, поиск и пункт управления
+
+Letters
+Буквы
+
+Font
+Шрифт
+
+Light and dark mode and how clear the glass is are under Appearance. Save the whole look under Setups.
+Светлый и тёмный режимы и прозрачность стекла в разделе «Оформление». Сохранить весь вид можно в «Наборах».
+
+The time on a glass dial.
+Время на стеклянном циферблате.
+
+PC stats
+Данные компьютера
+
+Processor, memory and storage.
+Процессор, память и диск.
+
+Calendar
+Календарь
+
+Today and the month around it.
+Сегодня и весь месяц вокруг.
+
+Now playing
+Сейчас играет
+
+The song, its cover and buttons, with bars that follow the sound.
+Песня, обложка и кнопки, с полосами в такт звуку.
+
+The words, in time with the song.
+Слова в такт песне.
+
+Visualizer
+Визуализатор
+
+Just the bars, moving to your music.
+Только полосы, под вашу музыку.
+
+Click to start. Scroll on it to change the minutes.
+Щёлкните, чтобы начать. Крутите колёсико, чтобы менять минуты.
+
+The time in three places.
+Время в трёх местах.
+
+One of your pictures, on your desktop.
+Одна из ваших фотографий на рабочем столе.
+
+Processor
+Процессор
+
+Memory
+Память
+
+Storage
+Диск
+
+Done editing
+Готово
+
+Edit widgets
+Изменить виджеты
+
+Hide this widget
+Скрыть этот виджет
+
+Put widgets back in the corner
+Вернуть виджеты в угол
+
+Widget Settings…
+Настройки виджетов…
+
+Sky
+Небо
+
+Your own
+Свой
+
+Square
+Квадрат
+
+Wide
+Широкий
+
+Music bars
+Музыкальные полосы
+
+Nothing playing
+Ничего не играет
+
+Play something in any app
+Включите что-нибудь в любом приложении
+
+Lyrics are off
+Тексты выключены
+
+This player doesn't say where it is
+Этот плеер не сообщает, где он сейчас
+
+Asks lrclib.net for the words of each song
+Запрашивает слова каждой песни у lrclib.net
+
+Turn on
+Включить
+
+Click to stop
+Щёлкните, чтобы остановить
+
+min focus
+мин фокуса
+
+Tomorrow
+Завтра
+
+Yesterday
+Вчера
+
+Today
+Сегодня
+
+Click to choose a photo
+Щёлкните, чтобы выбрать фото
+
+That photo isn't there any more
+Этого фото больше нет
+
+Choose a photo
+Выбрать фото
+
+Time with seconds
+Время с секундами
+
+Greeting
+Приветствие
+
+Battery
+Батарея
+
+Song
+Песня
+
+Artist
+Исполнитель
+
+Large
+Крупный
+
+Good night
+Доброй ночи
+
+Good morning
+Доброе утро
+
+Good afternoon
+Добрый день
+
+Good evening
+Добрый вечер
+
+Plugged in
+От сети
+
+No timer
+Таймера нет
+
+Empty
+Пусто
+
+Choose a photo…
+Выбрать фото…
+
+Change this widget…
+Изменить этот виджет…
+
+Colour…
+Цвет…
+
+Your own…
+Свой…
+
+Bluetooth
+Bluetooth
+
+Network
+Сеть
+
+Now Playing
+Сейчас играет
+
+Dark Mode
+Тёмный режим
+
+Night Light
+Ночной свет
+
+Second Screen
+Второй экран
+
+Screenshot
+Снимок экрана
+
+Screen Recording
+Запись экрана
+
+Keep Awake
+Не засыпать
+
+Focus
+Фокус
+
+Display
+Экран
+
+Sound
+Звук
+
+Not available
+Недоступно
+
+On
+Вкл.
+
+This screen can't be dimmed from Windows
+Этот экран нельзя затемнить из Windows
+
+Edit Controls
+Изменить элементы
+
+Not Playing
+Ничего не играет
+
+No paired devices
+Нет связанных устройств
+
+Bluetooth is off
+Bluetooth выключен
+
+Bluetooth Settings…
+Настройки Bluetooth…
+
+Output
+Вывод
+
+Looking for speakers…
+Поиск динамиков…
+
+Play something and it shows up here
+Включите что-нибудь, и оно появится здесь
+
+Time's up
+Время вышло
+
+Again
+Ещё раз
+
+Stop
+Стоп
+
++1 min
++1 мин
+
+This player doesn't say where it is in the song
+Этот плеер не сообщает место в песне
+
+Stop the timer
+Остановить таймер
+
+Music wallpapers…
+Музыкальные обои…
+
+Hide the Island
+Скрыть Остров
+
+Island Settings…
+Настройки Острова…
+
+Connected
+Подключено
+
+Case
+Футляр
+
+Empty Recycle Bin…
+Очистить корзину…
+
+Rename…
+Переименовать…
+
+Take it apart
+Разобрать
+
+Remove from Dock
+Убрать из дока
+
+Keep in Dock
+Оставить в доке
+
+Put in a folder…
+Положить в папку…
+
+New folder
+Новая папка
+
+Show in File Explorer
+Показать в Проводнике
+
+Dock Settings…
+Настройки дока…
+
+Take out of the folder
+Вынуть из папки
+
+Name this folder
+Назовите папку
+
+Cancel
+Отмена
+
+Settings
+Настройки
+
+Files
+Файлы
+
+Actions
+Действия
+
+Default apps
+Приложения по умолчанию
+
+Browser, music, player
+Браузер, музыка, плеер
+
+Resolution, scale, HDR
+Разрешение, масштаб, HDR
+
+Sound settings
+Параметры звука
+
+Speakers, microphone
+Динамики, микрофон
+
+Wi-Fi settings
+Параметры Wi-Fi
+
+Networks
+Сети
+
+Bluetooth & devices
+Bluetooth и устройства
+
+Headphones, mice, phones
+Наушники, мыши, телефоны
+
+Background
+Фон
+
+Dark mode, accent
+Тёмный режим, акцент
+
+Themes
+Темы
+
+Windows themes
+Темы Windows
+
+Lock screen
+Экран блокировки
+
+Picture, status
+Картинка, состояние
+
+Taskbar
+Панель задач
+
+Icons, behaviour
+Значки, поведение
+
+Start menu
+Меню «Пуск»
+
+Layout, folders
+Макет, папки
+
+Installed apps
+Установленные приложения
+
+Uninstall, change
+Удаление, изменение
+
+Startup apps
+Автозагрузка
+
+What opens at sign-in
+Что открывается при входе
+
+Windows Update
+Центр обновления Windows
+
+Get updates
+Получить обновления
+
+Free up space
+Освободить место
+
+Notifications
+Уведомления
+
+Alerts, do not disturb
+Оповещения, не беспокоить
+
+Power
+Питание
+
+Screen and sleep times
+Время экрана и сна
+
+Mouse
+Мышь
+
+Speed, buttons
+Скорость, кнопки
+
+Keyboard
+Клавиатура
+
+Typing, shortcuts
+Ввод, сочетания клавиш
+
+Date & time
+Дата и время
+
+Time zone, clock
+Часовой пояс, часы
+
+Region, keyboards
+Регион, клавиатуры
+
+Accounts
+Учётные записи
+
+Your info
+Ваши данные
+
+Privacy
+Конфиденциальность
+
+Permissions
+Разрешения
+
+Gaming
+Игры
+
+Game mode, captures
+Игровой режим, записи
+
+Night light settings
+Параметры ночного света
+
+Warmer colours
+Более тёплые цвета
+
+Multitasking
+Многозадачность
+
+Snap, desktops
+Прикрепление, рабочие столы
+
+About this PC
+Об этом компьютере
+
+Specs, name
+Характеристики, имя
+
+Troubleshoot
+Устранение неполадок
+
+Fix problems
+Исправить проблемы
+
+Fonts
+Шрифты
+
+Add and view fonts
+Добавить и посмотреть шрифты
+
+Accessibility
+Специальные возможности
+
+Text size, contrast
+Размер текста, контраст
+
+Printers & scanners
+Принтеры и сканеры
+
+Add a printer
+Добавить принтер
+
+Private networks
+Частные сети
+
+Switch light and dark
+Переключить светлый и тёмный
+
+Warmer screen colours
+Более тёплые цвета экрана
+
+Lock this PC
+Заблокировать компьютер
+
+Put this PC to sleep
+Перевести компьютер в сон
+
+Stop this PC sleeping, or let it sleep again
+Не давать компьютеру уснуть или снова разрешить
+
+Restart
+Перезагрузка
+
+Asks first
+Сначала спросит
+
+Shut Down
+Выключение
+
+Empty Recycle Bin
+Очистить корзину
+
+Capture part of the screen
+Снять часть экрана
+
+Record Screen
+Записать экран
+
+Record a video
+Записать видео
+
+Hide every window
+Скрыть все окна
+
+See everything that's open
+Показать всё открытое
+
+Mute
+Без звука
+
+Turn sound on or off
+Включить или выключить звук
+
+Play or Pause
+Воспроизвести или пауза
+
+Control your music
+Управление музыкой
+
+Next Track
+Следующий трек
+
+Skip this song
+Пропустить песню
+
+5 Minute Timer
+Таймер на 5 минут
+
+Counts down at the top
+Обратный отсчёт вверху
+
+10 Minute Timer
+Таймер на 10 минут
+
+25 Minute Timer
+Таймер на 25 минут
+
+Stop Timer
+Остановить таймер
+
+Ends the countdown
+Завершает отсчёт
+
+Wallpapers
+Обои
+
+Browse them on the whole screen
+Смотрите их на полном экране
+
+Change the whole look with one click
+Смените весь вид одним щелчком
+
+Undo Setup
+Отменить набор
+
+Go back to how your desktop was
+Вернуть прежний рабочий стол
+
+Put things on your desktop, or make your own
+Поставьте что-нибудь на рабочий стол или сделайте своё
+
+Show or hide the words of songs
+Показать или скрыть слова песен
+
+Focus Timer
+Таймер фокуса
+
+Starts the minutes you picked for the focus widget
+Запускает минуты, выбранные для виджета фокуса
+
+Look, dock and bar
+Вид, док и панель
+
+Bring back the normal taskbar
+Вернуть обычную панель задач
+
+Setup, changes the whole look
+Набор, меняет весь вид
+
+Calculator · Press Enter to copy
+Калькулятор · Enter, чтобы скопировать
+
+Timer · Press Enter to start
+Таймер · Enter, чтобы запустить
+
+Web · Your browser
+Интернет · Ваш браузер
+
+App
+Приложение
+
+Search apps
+Поиск приложений
+
+Run
+Выполнить
+
+Moving
+Движущиеся
+
+Your Windows wallpaper
+Ваши обои Windows
+
+Picture
+Картинка
+
+Video
+Видео
+
+Asking Wallpaper Engine…
+Спрашиваю Wallpaper Engine…
+
+Fades in, as Wallpaper Engine shows this one itself
+Проявляются плавно, их показывает сам Wallpaper Engine
+
+Next kind
+Следующий вид
+
+Use it
+Применить
+
+Close
+Закрыть
+
+Silk
+Шёлк
+
+Tide
+Прилив
+
+Dunes
+Дюны
+
+Fern
+Папоротник
+
+Petals
+Лепестки
+
+Graphite
+Графит
+
+Cut paper
+Вырезки из бумаги
+
+Marbled ink
+Мраморные чернила
+
+Retro print
+Ретропечать
+
+Black hole
+Чёрная дыра
+
+Galaxy
+Галактика
+
+Eclipse
+Затмение
+
+Bars
+Полосы
+
+Dot matrix
+Точечная матрица
+
+Ring
+Кольцо
+
+Wave
+Волна
+
+Ridges
+Гребни
+
+Record
+Пластинка
+
+Ripples
+Рябь
+
+Skyline
+Силуэт города
+
+Wallpaper Engine didn't want to show that one. Open Wallpaper Engine and pick it there.
+Wallpaper Engine не захотел показать эти обои. Откройте Wallpaper Engine и выберите их там.
+
+This wallpaper couldn't be shown.
+Не удалось показать эти обои.
+
+That video isn't there any more.
+Этого видео больше нет.
+
+Windows can't play this video. Try an MP4 (H.264).
+Windows не может воспроизвести это видео. Попробуйте MP4 (H.264).
+
+There's no picture in this video.
+В этом видео нет изображения.
+
+Top left
+Слева вверху
+
+Top right
+Справа вверху
+
+Bottom left
+Слева внизу
+
+Bottom right
+Справа внизу
+
+All apps
+Все приложения
+
+Show the desktop
+Показать рабочий стол
+
+All open windows
+Все открытые окна
+
+Lock the PC
+Заблокировать компьютер
+
+Push your mouse into the glowing corner
+Уведите мышь в светящийся угол
+
+Skip
+Пропустить
+
+That's a hot corner!
+Это и есть активный угол!
+
+You're all set
+Всё готово
+
+Set more corners
+Настроить другие углы
+
+Looking for the lyrics…
+Ищу текст…
+
+No timed lyrics for this one
+Для этой песни нет текста в такт
+
+Looking…
+Ищу…
+
+You have the newest version.
+У вас самая новая версия.
+
+Restarting…
+Перезапуск…
+
+See if there's a newer Flipside.
+Проверить, есть ли новый Flipside.
+
+Update
+Обновить
+
+Check
+Проверить
+
+A new version
+Новая версия
+
+Couldn't reach GitHub. Try again later.
+Не удалось связаться с GitHub. Попробуйте позже.
+
+Flipside can't change files in its folder. Get the new version from GitHub instead.
+Flipside не может менять файлы в своей папке. Скачайте новую версию с GitHub.
+
+The download came through damaged, so nothing was changed. Try again.
+Загрузка повредилась, поэтому ничего не изменилось. Попробуйте ещё раз.
+
+The download stopped, so nothing was changed. Try again.
+Загрузка прервалась, поэтому ничего не изменилось. Попробуйте ещё раз.
+
+Flipside will be back in a moment.
+Flipside сейчас вернётся.
+
+The update didn't work
+Обновить не получилось
+
+Would you like to update?
+Хотите обновить?
+
+All your settings are just how you left them.
+Все настройки остались как были.
+
+Not now
+Не сейчас
+
+Yes, update
+Да, обновить
+
+Open GitHub
+Открыть GitHub
+
+Nice
+Отлично
+
+What's new in Flipside
+Что нового во Flipside
+
+Welcome to Flipside
+Добро пожаловать во Flipside
+
+Continue
+Продолжить
+
+Start using Flipside
+Начать пользоваться Flipside
+
+How do you want it laid out?
+Как всё расположить?
+
+Pick one and watch your screen change. You can change your mind later in Settings.
+Выберите и смотрите, как меняется экран. Позже можно передумать в настройках.
+
+Dock and top bar
+Док и верхняя панель
+
+The full Flipside look
+Полный вид Flipside
+
+Just the dock
+Только док
+
+Nothing at the top
+Вверху ничего
+
+Just the top bar
+Только верхняя панель
+
+Keeps the Windows taskbar
+Панель задач Windows остаётся
+
+Show it on
+Показывать на
+
+Every monitor
+Всех мониторах
+
+My main monitor only
+Только на главном мониторе
+
+It comes straight back if you quit Flipside.
+Она сразу вернётся, если вы выйдете из Flipside.
+
+Your dock
+Ваш док
+
+You've chosen the layout without a dock, so there's nothing to set here.
+Вы выбрали вид без дока, поэтому здесь нечего настраивать.
+
+Show the dock after all
+Всё-таки показать док
+
+It's at the bottom of the screen now. Move these and watch it, then run your mouse over it.
+Он сейчас внизу экрана. Двигайте ползунки и смотрите на него, потом проведите по нему мышью.
+
+How much icons grow
+Насколько растут значки
+
+When your mouse is over them.
+Когда на них мышь.
+
+Show open windows
+Показывать открытые окна
+
+Small live pictures when you hover over an app.
+Маленькие живые картинки при наведении на приложение.
+
+The Island and widgets
+Остров и виджеты
+
+Widgets lie on your wallpaper, behind your windows, so you'll see them once you finish here.
+Виджеты лежат на обоях, за окнами, поэтому вы увидите их, когда закончите здесь.
+
+A pill at the top that comes out for music, volume and timers. Rest your mouse on it to open it. For a timer, open search and type “timer 10”.
+Пилюля вверху появляется при музыке, громкости и таймерах. Задержите на ней мышь, чтобы открыть. Для таймера откройте поиск и введите «timer 10».
+
+They stay locked in place. Switch this on to drag them around once you finish here, then click the blue tick to lock them again.
+Они закреплены на месте. Включите это, чтобы перетаскивать их, когда закончите здесь, затем нажмите синюю галочку, чтобы снова закрепить.
+
+Pick your look
+Выберите свой вид
+
+This changes the dock, the menus and every panel.
+Меняет док, меню и все панели.
+
+Changes Windows and your apps too.
+Меняет также Windows и ваши приложения.
+
+Icon colour
+Цвет значков
+
+Sound and everyday things
+Звук и повседневное
+
+The volume changes as you move it.
+Громкость меняется, пока вы двигаете.
+
+Volume
+Громкость
+
+Shortcuts like Win+E still work.
+Сочетания вроде Win+E продолжают работать.
+
+Red closes, yellow minimises, green fills the screen.
+Красная закрывает, жёлтая сворачивает, зелёная разворачивает на весь экран.
+
+Windows pour into the dock
+Окна втекают в док
+
+When you open, close or minimise them.
+Когда вы их открываете, закрываете или сворачиваете.
+
+How to use it
+Как пользоваться
+
+Try them now if you like. Click anywhere else to close what opens.
+Попробуйте сейчас, если хотите. Щёлкните в другом месте, чтобы закрыть то, что открылось.
+
+Tap the Windows key
+Нажмите клавишу Windows
+
+Click the magnifying glass at the top
+Нажмите на лупу вверху
+
+Click an app to open it, click again to minimise it. Drag to rearrange, right-click for more.
+Щёлкните по приложению, чтобы открыть, ещё раз, чтобы свернуть. Перетаскивайте, чтобы менять порядок, правый щелчок покажет больше.
+
+The menus on the left belong to the app you're using. Music, volume and the clock are on the right.
+Меню слева относятся к приложению, которым вы пользуетесь. Музыка, громкость и часы справа.
+
+Control centre
+Пункт управления
+
+The two little switches near the clock. Sound, brightness, dark mode and screenshots.
+Два маленьких переключателя возле часов. Звук, яркость, тёмный режим и снимки экрана.
+
+Window buttons
+Кнопки окон
+
+On the right of each window. Red closes it, yellow minimises it, green fills the screen.
+Справа на каждом окне. Красная закрывает его, жёлтая сворачивает, зелёная разворачивает на весь экран.
+
+Ask an AI
+Спросите ИИ
+
+Pick Claude, ChatGPT, Gemini, Muse or one that runs on your PC. Nothing is sent until you ask.
+Выберите Claude, ChatGPT, Gemini, Muse или тот, что работает на вашем компьютере. Ничего не отправляется, пока вы не спросите.
+
+Settings and quitting
+Настройки и выход
+
+Search for "Flipside" to find Settings, or "Quit Flipside" to get normal Windows back.
+Найдите «Flipside», чтобы открыть настройки, или «Выйти из Flipside», чтобы вернуть обычную Windows.
+
+This is what it looks like once you've picked one.
+Так это выглядит, когда ИИ выбран.
+
+Easiest
+Проще всего
+
+The Claude app or ChatGPT's website. Your question opens there, ready to send.
+Приложение Claude или сайт ChatGPT. Вопрос откроется там, останется отправить.
+
+Free, right in the bar
+Бесплатно, прямо на панели
+
+Gemini with a free key from Google, or Ollama, which runs on your own PC.
+Gemini с бесплатным ключом Google или Ollama, которая работает на вашем компьютере.
+
+With your own API key
+Со своим ключом API
+
+Claude, ChatGPT or Muse in the bar. You pay them for what you use.
+Claude, ChatGPT или Muse на панели. Вы платите им за использование.
+
+Click Add AI in the top bar to pick one. It's fine to skip this.
+Нажмите «Добавить ИИ» на верхней панели, чтобы выбрать. Можно и пропустить.
+
+Ask your AI
+Спросите свой ИИ
+
+Allow user tracking?
+Разрешить отслеживание пользователей?
+
+It shows the person who makes Flipside how many people are using it.
+Это показывает автору Flipside, сколько людей им пользуется.
+
+What it sends
+Что отправляется
+
+That Flipside is on, once every ten minutes, with its version and a random code that changes each time it starts.
+Что Flipside включён, раз в десять минут, с версией и случайным кодом, который меняется при каждом запуске.
+
+What it never sends
+Что никогда не отправляется
+
+Your name, your files or anything you do on your PC. Your internet address isn't saved.
+Ваше имя, файлы и то, что вы делаете на компьютере. Ваш интернет-адрес не сохраняется.
+
+Yes, allow
+Да, разрешить
+
+No thanks
+Нет, спасибо
+
+You can change this any time in Settings, under About.
+Это можно изменить в любой момент в настройках, в разделе «О программе».
+
+Click the Flipside icon in the top left corner for Settings, or to quit and get normal Windows back.\nYou can see this again from Settings, under About.
+Нажмите значок Flipside в левом верхнем углу, чтобы открыть настройки или выйти и вернуть обычную Windows.\nУвидеть это снова можно в настройках, в разделе «О программе».
+
+Search for "Flipside" to open Settings, or "Quit Flipside" to get normal Windows back.\nYou can see this again from Settings, under About.
+Найдите «Flipside», чтобы открыть настройки, или «Выйти из Flipside», чтобы вернуть обычную Windows.\nУвидеть это снова можно в настройках, в разделе «О программе».
+
+It didn't send. Check your internet and try again.
+Не отправилось. Проверьте интернет и попробуйте ещё раз.
+
+Your complaint
+Ваша жалоба
+
+Sends what you write, your Flipside version and your Windows version. Please leave out names, passwords and anything private.
+Отправляет ваш текст, версию Flipside и версию Windows. Не пишите имён, паролей и ничего личного.
+
+Send
+Отправить
+
+Write a few words first.
+Сначала напишите пару слов.
+
+Sending…
+Отправка…
+
+Something wrong?
+Что-то не так?
+
+Tell the person who makes Flipside. They read every one, but can't write back from here.
+Расскажите автору Flipside. Каждое сообщение читают, но ответить отсюда нельзя.
+
+Complaints
+Жалобы
+
+Test
+Тест
+
+Server and Clients
+Сервер и клиенты
+
+Find in All Scripts
+Найти во всех скриптах
+
+Recent places
+Недавние места
+
+Play
+Воспроизвести
+
+Play or Stop
+Воспроизвести или остановить
+
+Pause
+Пауза
+
+Next Frame
+Следующий кадр
+
+Build Settings…
+Параметры сборки…
+
+Build and Run
+Собрать и запустить
+
+Recent projects
+Недавние проекты
+
+Start Debugging
+Начать отладку
+
+Run Without Debugging
+Запустить без отладки
+
+Command Palette…
+Палитра команд…
+
+Go to File…
+Перейти к файлу…
+
+Find in All Files
+Найти во всех файлах
+
+Render
+Рендер
+
+Render Image
+Рендер изображения
+
+Render Animation
+Рендер анимации
+
+Play Animation
+Воспроизвести анимацию
+
+Recent files
+Недавние файлы
+
+Speakers
+Динамики
+
+Not connected
+Не подключено
+
+Data
+Данные
+
+Permanently delete everything in the Recycle Bin? You can't undo this.
+Навсегда удалить всё из корзины? Отменить это нельзя.
+
+Restart your PC now? Save your work first.
+Перезагрузить компьютер сейчас? Сначала сохраните работу.
+
+Shut down your PC now? Save your work first.
+Выключить компьютер сейчас? Сначала сохраните работу.
+
+Stopped.
+Остановлено.
+
+Choose your AI
+Выберите свой ИИ
+
+Switch AI
+Сменить ИИ
+
+Try again
+Попробовать снова
+
+Settings, AI
+Настройки, ИИ
+
+AI settings
+Настройки ИИ
+
+Google gives you one free.
+Google даст его бесплатно.
+
+Making one is free, then you pay for what you use.
+Создать его бесплатно, дальше вы платите за использование.
+
+Add key
+Добавить ключ
+
+Ask, and it opens in Claude
+Спросите, и откроется Claude
+
+Ask, and it opens in ChatGPT
+Спросите, и откроется ChatGPT
+
+Claude app
+Приложение Claude
+
+Free, no key. Opens your question in the Claude app or website.
+Бесплатно, без ключа. Открывает вопрос в приложении или на сайте Claude.
+
+ChatGPT website
+Сайт ChatGPT
+
+Free, no key. Opens your question in your browser.
+Бесплатно, без ключа. Открывает вопрос в браузере.
+
+Free, no key. Runs on your own PC, so nothing leaves it.
+Бесплатно, без ключа. Работает на вашем компьютере, ничего не уходит наружу.
+
+Needs a key. Google has a free tier, and may use what you type there to improve its products.
+Нужен ключ. У Google есть бесплатный уровень, и введённое там может использоваться для улучшения её продуктов.
+
+Get a key
+Получить ключ
+
+Needs an API key. You pay Anthropic for what you use.
+Нужен ключ API. Вы платите Anthropic за использование.
+
+Needs an API key. You pay OpenAI for what you use.
+Нужен ключ API. Вы платите OpenAI за использование.
+
+Needs an API key. You pay Meta for what you use.
+Нужен ключ API. Вы платите Meta за использование.
+
+Counting
+Подсчёт
+
+Count me
+Считать меня
+
+Shows the person who makes Flipside that one more copy is on, and which version. It never says who you are.
+Показывает автору Flipside, что включена ещё одна копия и какой она версии. Кто вы, не сообщается никогда.
+
+left
+левый
+
+right
+правый
+
+bottom
+нижний
+
+top left
+левый верхний
+
+top right
+правый верхний
+
+bottom left
+левый нижний
+
+bottom right
+правый нижний
+
+Folder
+Папка
+
+Speaks your language
+Говорит на вашем языке
+
+Pick it in Settings, under General. And once a day, a small note points at something you haven't tried yet.
+Выберите его в настройках, в разделе «Общие». А раз в день маленькая заметка подскажет то, что вы ещё не пробовали.
+
+Setups change the wallpaper, colours, icons, dock and widgets together. Find them in Settings, under Setups, and go back any time.
+Наборы меняют сразу обои, цвета, значки, док и виджеты. Они в настройках, в разделе «Наборы», и всегда можно вернуться назад.
+
+Make every part your own
+Сделайте каждую часть своей
+
+Eleven icon styles, eight shapes, and separate styles for the dock, top bar, Island, widgets, clock and font. Settings, then Styles.
+Одиннадцать стилей значков, восемь форм и отдельные стили для дока, верхней панели, Острова, виджетов, часов и шрифта. Настройки, затем «Стили».
+
+See your wallpapers big
+Посмотрите обои крупно
+
+Click the Flipside logo, then Wallpapers. The ones from your Wallpaper Engine are there too, if you have it.
+Нажмите логотип Flipside, затем «Обои». Там есть и обои из Wallpaper Engine, если он у вас есть.
+
+Says hello to your AirPods
+Здоровается с вашими AirPods
+
+When AirPods, an iPhone or anything else you've paired connects, the Island shows it, with its battery if it says. Settings, then Island.
+Когда подключаются AirPods, iPhone или другое связанное устройство, Остров показывает его, с зарядом, если он известен. Настройки, затем «Остров».
+
+Lyrics, and wallpapers that hear music
+Тексты и обои, которые слышат музыку
+
+Rest the mouse on the Island for a full player. Lyrics are off until you turn them on. Eight new wallpapers move to your music.
+Задержите мышь на Острове, чтобы открыть полный плеер. Тексты выключены, пока вы их не включите. Восемь новых обоев движутся под музыку.
+
+Make your own widgets
+Делайте свои виджеты
+
+Pick what they show and give each one its own colours. There's also now playing, a focus timer, world clocks and a photo.
+Выберите, что они показывают, и дайте каждому свои цвета. Есть также «сейчас играет», таймер фокуса, мировые часы и фото.
+
+Dotted icons and folders
+Точечные значки и папки
+
+Dotted icons light up in full colour under your mouse. Drag one app onto another in the dock to make a folder.
+Точечные значки загораются цветом под мышью. Перетащите одно приложение на другое в доке, чтобы создать папку.
+
+For people who make things
+Для тех, кто создаёт
+
+Roblox Studio, Unity, Blender and VS Code get their own menu in the top bar. Right-click one in the dock for your latest projects.
+У Roblox Studio, Unity, Blender и VS Code появляется своё меню на верхней панели. Щёлкните по ним в доке правой кнопкой, чтобы увидеть последние проекты.
+
+AI
+ИИ
+
+Search languages
+Поиск языков
+
+No language with that name.
+Нет языка с таким названием.
+
+Choose your language
+Выберите язык
+
+You can change it later in Settings, under General.
+Позже его можно изменить в настройках, в разделе «Общие».
+
+Write a script that says hello
+Напиши скрипт, который здоровается
+
+Here's one in Python:
+Вот один на Python:
+
+Save it as *hello.py*, then run it.
+Сохраните его как *hello.py* и запустите.
+
+Save it as hello.py, then run it.
+Сохраните его как hello.py и запустите.
+
+Example, not a real answer
+Пример, не настоящий ответ
+
+Got an idea for dinner tonight?
+Есть идея для ужина?
+
+How about *garlic butter pasta*? It takes about 15 minutes, and you probably have most of it already.
+Может, *паста с чесночным маслом*? Это примерно 15 минут, и почти всё у вас, наверное, уже есть.
+
+How about garlic butter pasta? It takes about 15 minutes, and you probably have most of it already.
+Может, паста с чесночным маслом? Это примерно 15 минут, и почти всё у вас, наверное, уже есть.
+
+Push into the {0} corner any time for “{1}”. To change it, go to Settings, then Desktop & Dock.
+Уведите мышь в {0} угол в любой момент для «{1}». Изменить это можно в настройках, в разделе «Рабочий стол и док».
+
+It's on the {0} of the screen now. Move these and watch it, then run your mouse over it.
+Сейчас он у края экрана: {0}. Двигайте ползунки и смотрите на него, потом проведите по нему мышью.
+
+Go all the way to the {0} edge of the screen and hold it there for a moment.
+Дойдите до самого края экрана ({0}) и подержите там немного.
+
+{0} is ready. It's a beta, so it might have a few bugs.
+{0} готов. Это бета, так что могут быть ошибки.
+
+Push your mouse to the {0} edge to bring it back.
+Уведите мышь на {0} край, чтобы вернуть его.
+
+{0} needs a key first. Add one in Settings, AI.
+Для {0} сначала нужен ключ. Добавьте его в настройках, ИИ.
+
+{0} is ready. Your settings stay as they are.
+{0} готов. Ваши настройки останутся как есть.
+
+{0}, then type an app, a file or a setting.
+{0}, затем введите приложение, файл или настройку.
+
+{0} needs a key before it can answer here. 
+Чтобы {0} отвечал здесь, нужен ключ. 
+
+Tap the Windows key or press {0}
+Нажмите клавишу Windows или {0}
+
+What should the {0} corner do?
+Что должен делать {0} угол?
+
+Search “{0}” on the web
+Искать «{0}» в интернете
+
+Windows Settings · {0}
+Параметры Windows · {0}
+
+Clipboard · Copied {0}
+Буфер обмена · Скопировано {0}
+
+Updated to version {0}
+Обновлено до версии {0}
+
+You have {0} monitors.
+Мониторов: {0}.
+
+Start a timer for {0}
+Запустить таймер на {0}
+
+You've tried {0} of {1}
+Вы попробовали {0} из {1}
+
+Downloading {0}… {1}%
+Загрузка {0}… {1}%
+
+Folder · {0} items
+Папка · Элементов: {0}
+
+Ready, {0} models
+Готово, моделей: {0}
+
+Close {0} Windows
+Закрыть окна ({0})
+
+Downloading {0}
+Загрузка {0}
+
+Processor {0}%
+Процессор {0}%
+
+{0} is out now
+Вышла версия {0}
+
+You're on {0}
+У вас {0}
+
+Storage {0}%
+Диск {0}%
+
+Battery {0}%
+Батарея {0}%
+
+Action · {0}
+Действие · {0}
+
+Starting {0}
+Запуск {0}
+
+Version {0}
+Версия {0}
+
+Memory {0}%
+Память {0}%
+
+{0} minutes
+{0} мин
+
+{0} widget
+Виджет {0}
+
+{0} lines
+Строк: {0}
+
+Press {0}
+Нажмите {0}
+
+Hide {0}
+Скрыть {0}
+
+Quit {0}
+Выйти из {0}
+
+Line {0}
+Строка {0}
+
+{0} key
+Ключ {0}
+
+{0} of {1}
+{0} из {1}
+
+Ask {0}
+Спросить {0}
+
+—  {0}
+—  {0}
